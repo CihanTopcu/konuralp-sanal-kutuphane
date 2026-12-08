@@ -1176,17 +1176,17 @@ function goster(k){
   iler.style.transition="none";iler.style.width="0";void iler.offsetWidth;iler.style.transition=`width ${t}ms linear`;iler.style.width="100%";
   clearTimeout(zam);kalan=t;basT=Date.now();if(!dur)zam=setTimeout(()=>goster(i+1),t);
 }
-const PARCA=[["Desert City","ses/sunum_1.mp3"],["Lost Frontier","ses/sunum_2.mp3"],["Ancient Rite","ses/sunum_3.mp3"],["Unanswered Questions","ses/sunum_4.mp3"]],MSES=.45;
+const PARCA=[["Desert City","ses/sunum_1.mp3","Kevin MacLeod (incompetech.com) · CC BY 4.0"],["Lost Frontier","ses/sunum_2.mp3","Kevin MacLeod (incompetech.com) · CC BY 4.0"],["Ancient Rite","ses/sunum_3.mp3","Kevin MacLeod (incompetech.com) · CC BY 4.0"],["Unanswered Questions","ses/sunum_4.mp3","Kevin MacLeod (incompetech.com) · CC BY 4.0"],["Seikilos Kitabesi, bugüne tam ulaşmış en eski şarkı (MÖ 1. yy)","ses/sunum_5.mp3","seslendiren Marcus Harvey · CC BY-SA 2.5, Wikimedia Commons"],["Hüseyni Saz Semaisi","ses/sunum_6.mp3","Hafız Kemal Bey (kemençe), Hayriye Hanım (ud) · eski taş plak, kamu malı"]],MSES=.45;
 let muzAcik=localStorage.getItem("snMuzik")!=="0",cal=null,pi=-1,mHata=0;
-const mSira=PARCA.map((_,k)=>k).sort(()=>Math.random()-.5),mBtn=$("#snMuzik"),mYaz=$("#snParca");
+const mSira=[0,1,2,3].sort(()=>Math.random()-.5);mSira.splice(2,0,Math.random()<.5?4:5);mSira.push(mSira[2]===4?5:4);const mBtn=$("#snMuzik"),mYaz=$("#snParca");
 function mGuncelle(){mBtn.textContent=muzAcik?"♪ MÜZİK AÇIK":"♪ MÜZİK KAPALI";mBtn.setAttribute("aria-pressed",String(muzAcik))}
 function solma(a,hedef,ms,son){clearInterval(a._z);const b=a.volume,t0=Date.now();a._z=setInterval(()=>{const k=Math.min(1,(Date.now()-t0)/ms);a.volume=b+(hedef-b)*k;if(k>=1){clearInterval(a._z);son&&son()}},50)}
-function sonraki(){pi=(pi+1)%mSira.length;const[ad,yol]=PARCA[mSira[pi]],a=new Audio(yol),eski=cal;a.volume=0;cal=a;
+function sonraki(){pi=(pi+1)%mSira.length;const[ad,yol,kr]=PARCA[mSira[pi]],a=new Audio(yol),eski=cal;a.volume=0;cal=a;
   if(eski)solma(eski,0,3000,()=>{eski.pause();eski.removeAttribute("src");eski.load()});
   a.addEventListener("timeupdate",()=>{if(a===cal&&a.duration&&a.duration-a.currentTime<3.5&&!a._son){a._son=1;sonraki()}});
   a.addEventListener("playing",()=>{mHata=0});
   a.addEventListener("error",()=>{if(a===cal&&++mHata<PARCA.length)setTimeout(sonraki,800)});
-  mYaz.textContent="♪ "+ad+" · Kevin MacLeod (incompetech.com) · CC BY 4.0";
+  mYaz.textContent="♪ "+ad+" · "+kr;
   return a.play().then(()=>solma(a,MSES,3000))}
 function mBasla(){if(!muzAcik||kok.hidden||(cal&&!cal.paused))return;
   (cal?cal.play().then(()=>solma(cal,MSES,2000)):sonraki()).catch(()=>{mYaz.textContent="🔊 Müzik için ekrana bir kez dokunun"})}
