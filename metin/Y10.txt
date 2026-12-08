@@ -1,0 +1,2971 @@
+§ 1
+
+Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729
+ 
+ 
+Analytical decision support system proposal for the integrated conservation of mixed 
+heritage sites: The case of Konuralp (Prusias ad Hypium) 
+Mazlum Kalak1*
+, Özlem Sağıroğlu Demirci2
+ 
+1Department of Architecture, Faculty of Architecture and Design, Van Yüzüncü Yıl University, 65030, Van, Türkiye 
+2Department of Architecture, Faculty of Architecture, Gazi University, 06670, Ankara, Türkiye 
+Highlights: 
+Graphical/Tabular Abstract 
+ The system enabled 
+conservation decisions to 
+be based on a scientific 
+foundation, removing 
+subjective approaches 
+ Prioritization and an 
+integrated conservation 
+approach were provided 
+for different types of 
+heritage site 
+ A platform was created 
+where experts from 
+different disciplines can 
+make joint evaluations 
+This study aims to highlight the challenges encountered in decision-making processes within mixed (urban 
+and archaeological) heritage sites. As a solution to the issues arising from subjective approaches and personal 
+judgments in the management of such areas, a three-phase decision-support system based on the Analytical 
+Hierarchy Process (AHP) was developed, integrating both subjective and objective assessment criteria. The 
+system incorporates evaluations from two expert groups to identify heritage values, establish conservation 
+priorities, and determine the priority order of potential conservation interventions. The proposed system was 
+applied and tested through a case study conducted in Konuralp. The main framework of the study is presented 
+in Figure A. 
+ 
+ 
+Figure A. Flowchart of the study 
+Purpose: Developing a value-based decision support approach that transforms subjective expert evaluations 
+into objective, comparable priorities in heritage-site conservation, establishing conservation priorities in 
+hybrid heritage areas, and determining the priority order among potential interventions. 
+Theory and Methods: The study includes a literature review on mixed heritage sites, a field survey to 
+identify the heritage values of Konuralp, and the development of a decision-support system. The first expert 
+group evaluated the general values associated with mixed heritage sites, while the second expert group 
+assessed the values of Konuralp, determined their relative importance, and evaluated the potential 
+conservation interventions. The AHP method was used to compare the intervention alternatives and establish 
+their priority order. Thus, the system was developed through the synthesis of expert evaluations and the AHP 
+method. 
+Results: The values of the site were determined based on surveys conducted with experts, and using an 
+AHP-based, value-oriented approach, a numerical ranking of potential interventions was established. 
+Conclusion: The study conducted in the Konuralp area demonstrates that subjective expert evaluations can 
+be systematically transformed into measurable and comparable conservation priorities through the developed 
+AHP-based value-oriented decision support system. By incorporating multiple expert perspectives and 
+consistency checks, the system provides a more transparent, systematic, and reliable basis for identifying 
+heritage values and prioritizing conservation interventions in mixed heritage sites. 
+Keywords: 
+ Mixed heritage sites 
+ Cultural heritage 
+conservation 
+ Decision support system 
+ Analytic hierarchy process 
+Article Info: 
+Research Article 
+Received: 04.11.2025 
+Accepted: 08.08.2026 
+DOI: 
+10.17341/gazimmfd.1817633 
+Correspondence: 
+Author: Mazlum Kalak 
+e-mail: 
+mazlum_kalak@hotmail.com 
+phone: +90 545 206 5059 
+
+§ 2
+
+Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729
+ 
+1714 
+Karma sit Alanlarının bütünleşik korunmasına yönelik analitik karar destek sistemi 
+önerisi: Konuralp (Prusias ad Hypium) örneği 
+Mazlum Kalak1*
+, Özlem Sağıroğlu Demirci2
+ 
+1Van Yüzüncü Yıl Üniversitesi, Mimarlık ve Tasarım Fakültesi, Mimarlık Bölümü, 65030, Van, Türkiye 
+2Gazi Üniversitesi, Mimarlık Fakültesi, Mimarlık Bölümü, 06670, Ankara, Türkiye 
+Ö N E Ç I K A N L A R 
+ 
+Çalışma ile koruma kararlarını öznel yaklaşımlardan arındırarak bilimsel temele oturtulması sağlandı 
+ 
+Farklı sit türleri için önceliklendirme ve bütüncül koruma yaklaşımı sunuldu 
+ 
+Farklı disiplinlerden uzmanların ortak değerlendirme yapabildiği bir platform oluşturuldu 
+Makale Bilgileri 
+ÖZ 
+Araştırma Makalesi 
+Geliş: 04.11.2026 
+Kabul: 08.08.2026 
+DOI: 
+Bu çalışma, kültürel miras alanlarındaki sit alanlarının korunmasının toplumsal ve tarihî önemine odaklanmakta ve bu 
+değerlerin gelecek nesillere aktarılmasını amaçlamaktadır. Sit alanlarının korunmasında karşılaşılan en önemli 
+zorluklardan biri, farklı sit türlerinin bir arada bulunması durumunda hangi alanlara öncelik verileceğinin belirlenmesidir. 
+Bu durumda öznel yaklaşımlar ve kişisel değerlendirmeler öne çıkmakta, karar alma süreçlerini karmaşık hâle getirerek 
+bütüncül bakış açısını zayıflatmaktadır. Bu sorunun çözümü ve karar vericilere sistematik rehberlik sağlanabilmesi 
+amacıyla, çok kriterli karar verme yaklaşımına dayalı, değer odaklı bir karar destek sistemi önerilmektedir. Yapılan 
+çalışma, Analitik Hiyerarşi Süreci (AHP) tabanlı bir süreç tanımlamaktadır. Çalışmanın geliştirilmesi sürecinde alanında 
+uzman kişilerle iki aşamalı anket çalışması gerçekleştirilmiştir. İlk aşamada, kültürel ve tarihî değerler açısından öncelikli 
+kriterler belirlenmiş; ikinci aşamada ise kentsel ve arkeolojik değerleri bir arada barındıran Konuralp Kentsel ve 
+Arkeolojik Sit Alanı örneklem olarak seçilmiş ve kriterler bu alan üzerinde test edilmiştir. Analizler sonucunda, alanın 
+taşıdığı çoklu değerler ve müdahale gerektiren unsurlar arasında önem sıralaması oluşturulmuştur. Elde edilen bulgular, 
+AHP tabanlı çalışmanın özellikle karma sit alanlarında etkin olduğunu, uzman ve paydaşların tüm kriterleri aynı çerçevede 
+değerlendirmesine imkân tanıyarak öznel değerlendirmelerin olumsuz etkilerini azaltmayı ve kültürel mirasın 
+sürdürülebilir biçimde korunmasına katkı sağlamayı mümkün kıldığını göstermektedir. 
+10.17341/gazimmfd.1817633 
+Anahtar Kelimeler: 
+Karma sit alanları, 
+kültürel mirası koruma, 
+karar destek sistemi, 
+analitik hiyerarşi süreci 
+Analytical decision support system proposal for the integrated conservation of mixed 
+heritage sites: The case of Konuralp (Prusias ad Hypium) 
+H I G H L I G H T S 
+ 
+The study ensured that conservation decisions were based on scientific principles by removing subjective approaches 
+ 
+Prioritization and an integrated conservation approach were provided for different types of heritage site 
+ 
+A platform was created where experts from different disciplines can make joint evaluations 
+Article Info 
+ABSTRACT 
+Research Article 
+Received: 04.11.2025 
+Accepted: 08.08.2026 
+DOI: 
+This study focuses on the social and historical importance of preserving protected heritage sites within cultural heritage 
+areas and aims to ensure that these values are transmitted to future generations. One of the most significant challenges in 
+the conservation of protected sites is determining which areas should be prioritized when different types of sites coexist 
+within the same area. In such cases, subjective approaches and personal evaluations tend to dominate, complicating 
+decision-making processes and weakening a holistic perspective. In order to address this issue and provide systematic 
+guidance for decision-makers, a value-based decision support system based on a multi-criteria decision-making approach 
+is proposed. The study defines a process based on the Analytic Hierarchy Process (AHP). During the development of the 
+study, a two-stage survey was conducted with experts in the field. In the first stage, priority criteria in terms of cultural 
+and historical values were determined; in the second stage, the Konuralp Urban and Archaeological Site Area, which 
+contains both urban and archaeological values, was selected as the case study, and the criteria were tested within this area. 
+As a result of the analyses, a priority ranking was established among the multiple values carried by the site and the 
+elements requiring intervention. The findings indicate that the AHP-based approach is particularly effective in mixed site 
+areas, enabling experts and stakeholders to evaluate all criteria within the same framework, reducing the negative effects 
+of subjective evaluations, and contributing to the sustainable conservation of cultural heritage. 
+10.17341/gazimmfd.1817633 
+Keywords: 
+Mixed heritage sites, 
+cultural heritage 
+conservation, 
+decision support system, 
+analytic hierarchy process 
+ 
+ 
+ 
+ 
+ 
+*Sorumlu Yazar / Yazarlar / *Corresponding Author / Authors: *mazlum_kalak@hotmail.com, osagiroglu@gazi.edu.tr / Tel: +90 545 206 5059 
+ 
+
+§ 3
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1715 
+ 
+1. Giriş (Introduction) 
+ 
+Kültürel ve doğal varlıklar, insanlık tarihine ışık tutan evrensel ölçekte 
+değer taşıdıklarından yalnızca bulundukları coğrafyanın değil, tüm 
+insanlığın ortak mirası olarak kabul edilmekte ve korunmaları ulusal 
+ve uluslararası düzenlemelerle güvence altına alınmaktadır. Türkiye, 
+tarih boyunca birçok medeniyete ev sahipliği yapması ve coğrafi 
+özellikleri nedeniyle zengin kültürel ve doğal mirasa sahip bir ülke 
+olarak, bu mirasın korunması için kapsamlı politikalar geliştirmiş; 
+1983 yılında UNESCO Dünya Kültürel ve Doğal Mirasının 
+Korunmasına Dair Sözleşme’ye taraf olmuştur. Günümüzde Dünya 
+Miras Listesi’nde 21, Geçici Listede ise 84 alan ile temsil edilen 
+Türkiye’de, Göreme-Kapadokya ve Hierapolis-Pamukkale gibi 
+“karma miras” alanları kültürel ve doğal değerleri bir arada 
+barındırmaktadır. Ancak bu alanların tüm değerleriyle korunmasında 
+yaşanan zorluklar Türkiye’de olduğu gibi dünyada da devam 
+etmektedir. Farklı uygarlıkların tarihsel süreçte varlık gösterdiği 
+kentler, mirası katmanlar halinde barındırmakta; çok katmanlı 
+kentlerde fiziksel, sosyal, kültürel, antropolojik, coğrafi ve ekonomik 
+ilişkilerin bütünü ele alınarak koruma uygulamalarının yapılması 
+gerekmektedir. Ancak çağdaş yaşamın devam ettiği bu kentlerde kent 
+planlama ilkelerinin kentsel koruma hedefleri ile uzlaşması önem 
+taşımaktadır. İlk defa Avrupa Konseyi’nin 1975 tarihli Amsterdam 
+Deklerasyonu ile literatüre giren “bütünleşik koruma” kavramı, 
+kültürel mirasın tekil yapılar yerine kentsel/kırsal doku, sosyal ve 
+ekonomik yaşamla birlikte korunmasını öngörmüştür. 1999 yılında 
+yayınlanan Burra Tüzüğü kentsel bellek konusuna dikkat çekerken, 
+kültürel ve arkeolojik mirasın birlikte korunmasına yönelik çalışmalar 
+da önem kazanmıştır. Bu kapsamda 2005 yılında APPEAR tarafından 
+hazırlanan rehber ile arkeolojik alanların korunmasına yönelik ilkeler 
+belirlenmiştir [1]. Avrupa’nın pek çok kentinde (Londra, Nyon, 
+Zaragoza vb.) geçmiş medeniyet izleri planlama çalışmaları 
+kapsamında kent bütünü içinde korunma/sergilenme olanağı 
+bulmuştur [2]. Karma sit alanları, farklı türdeki kültürel ve doğal 
+varlıkları bir arada bulundurması nedeniyle özel bir koruma yaklaşımı 
+gerektirmektedir. Ancak ulusal mevzuatlarda karma sit tanımı ve 
+koruma 
+önceliklerinin 
+belirlenmesine 
+ilişkin 
+belirsizlikler 
+bulunmaktadır. UNESCO’nun Dünya Kültürel ve Doğal Mirasın 
+Korunması Sözleşmesi ve Uygulama Rehberi (2017) [3] ile 
+ICOMOS’un 
+Dünya 
+Mirası 
+Kültür 
+Varlıkları 
+için 
+Etki 
+Değerlendirmesi Rehberi (2011) [4], alanların bütünleşik korunmasını 
+ve müdahalelerin Üstün Evrensel Değerler üzerindeki etkilerinin 
+değerlendirilmesini vurgulamakta, ancak karma sit alanlarının 
+önceliklendirilmesine yönelik ayrıntılı yöntemler sunmamaktadır. Bu 
+durum, birden fazla miras unsurunun bulunduğu alanlarda kültürel ve 
+doğal değerlerin bütüncül biçimde korunmasını zorlaştırmaktadır. 
+Türkiye’de sit alanları, sit statüsü ve türleri bazında korunmakta olsa 
+da karma sit alanlarında hangi değerlerin öncelikli olarak korunacağı, 
+hangi müdahale yöntemlerinin uygulanacağı ve kurumlar arası 
+koordinasyon mekanizmalarının nasıl işletileceği net olarak 
+belirlenmemiştir. Bu durum özellikle kentsel ve arkeolojik sit 
+alanlarında planlama, uygulama, izleme-denetim ve sorumluluk 
+paylaşımı açısından sorunlar yaratmaktadır. Kurumlar arası iletişim 
+ve veri paylaşımındaki yetersizlikler ile uzman personel eksikliği, 
+yanlış kararların alınmasına ve alanların zarar görmesine neden 
+olabilmektedir. Bu bağlamda değer temelli koruma anlayışı, kültürel 
+miras alanlarının yalnızca fiziksel varlıkları üzerinden değil, 
+taşıdıkları tarihsel, sosyal, estetik ve bilimsel değerler bütünü 
+üzerinden değerlendirilmesini esas almaktadır. Bu yaklaşım, 
+korumayı statik bir “envanterleme” sürecinden çıkararak sürekli 
+izleme 
+ve 
+değerlendirmeye 
+dayalı 
+dinamik 
+bir 
+yönetime 
+dönüştürmektedir. Nitekim Heras vd. [5], değer temelli izleme 
+sistemlerinin koruma müdahalelerinin önceliklendirilmesini sağlayan 
+karar destek mekanizmalarına dönüştüğünü vurgulamaktadır. Bu 
+çerçevede değer, durum ve risk analizlerinin birlikte ele alınması 
+stratejik koruma planlamasının temelini oluşturmaktadır. Karar destek 
+sistemleri (KDS), farklı aktörler arasında bilgi paylaşımını sağlayan, 
+çok 
+kriterli 
+değerlendirme 
+süreçlerini 
+yöneten 
+ve 
+koruma 
+müdahalelerinde subjektifliği azaltan araçlar olarak öne çıkmaktadır. 
+Türkiye’de yapılan çalışmalar, restorasyon proje değerlendirme 
+süreçlerinin KDS tabanlı modellere dönüştürülmesinin karar 
+süreçlerini daha şeffaf ve izlenebilir hale getirdiğini göstermektedir 
+[6]. Uluslararası literatürde ise değer temelli koruma yaklaşımının 
+bütünleşik koruma stratejileriyle birlikte ele alındığı ve adaptif 
+yeniden kullanımın tarihsel çevrelerde sürdürülebilir koruma 
+açısından önemli bir araç olduğu görülmektedir [7]. Bu kuramsal 
+çerçeve, karma sit alanlarının korunmasındaki temel sorunun yalnızca 
+fiziksel koruma değil, farklı değer türleri arasındaki önceliklendirme 
+ve bütüncül yönetim eksikliği olduğunu göstermektedir. Bu nedenle 
+KDS ile güçlendirilmiş değer temelli ve bütünleşik koruma 
+yaklaşımları, karma sit alanlarında kültürel ve doğal değerlerin 
+dengeli biçimde korunabilmesi için önemli bir metodolojik zemin 
+sunmaktadır. 
+ 
+Bu çalışma ile Türkiye’de karma sit alanlarının korunmasında 
+yaşanan sorunlar tespit edilmiş, Konuralp (Prusias ad Hypium Kenti) 
+kentsel arkeolojik sit alanı kapsamında değerlendirilmiş ve KDS’nin 
+müdahale 
+önceliklerinin 
+belirlenmesinde 
+sunduğu 
+olanaklar 
+incelenmiştir. Birden fazla sit alanının çakışık olduğu durumlarda, 
+müdahalelerin her iki değere aynı oranda olumlu etkisinin olmaması 
+ve bir değere verilen önceliğin diğerine etkisinin bilinmemesi yanlış 
+kararlara ve kültür varlıklarının geri dönüşü olmayan biçimde 
+etkilenmesine yol açabilmektedir. Özellikle yetki karmaşası, uzman 
+görüşü eksikliği ve imar faaliyetleri, bir varlığın daha değerli 
+atfedilmesine ve diğer varlığa uygun olmayan müdahalelerde 
+bulunulmasına neden olabilmektedir. Bu çalışma ile olası 
+müdahalelerin her iki varlık üzerindeki etkilerinin bilimsel bir altyapı 
+ile görülebilirliğinin sağlanması ve karar sürecinin bilinçli 
+yürütülmesine 
+katkı 
+sunulması 
+amaçlanmaktadır. 
+Çalışmanın 
+kapsamı iki ana bölüm altında toplanmıştır. Kuramsal bölümde ulusal 
+ve uluslararası koruma mevzuatları, sit alanları ve karma sitlerin 
+tanımları ile karşılaşılan sorunlar incelenmiştir. Uygulama bölümünde 
+ise önerilen KDS, Düzce Konuralp kentsel ve arkeolojik sit alanı 
+örneğinde test edilmiştir. Bu kapsamda alanın taşıdığı değerler 
+belirlenmiş, olası müdahaleler uzman gruplarca değerlendirilmiş ve 
+Analitik Hiyerarşi Süreci (AHP) yöntemi ile müdahaleler arasında 
+önem/zarar sıralaması oluşturulmuştur. Çalışmanın hipotezi; karma 
+sit alanlarının değerlerinin belirlenmesi ve KDS aracılığıyla 
+önceliklendirilmesi durumunda, koruma sürecinin daha etkin, nitelikli 
+ve sürdürülebilir biçimde yürütülebileceği şeklinde belirlenmiştir. 
+ 
+2. Karma Sit ve Karma Sit Alanında Yaşanan Sorunlar 
+(Mixed Site and Problems Encountered in Mixed Site Areas) 
+ 
+Mevzuatta karma salanlara yönelik bir tanım bulunmamakta olup, bu 
+alanlara ilişkin koruma ve kullanım koşulları da belirlenmemiştir. 
+Türkiye’de mevcut yasal düzenlemelerde, doğal sit alanları ile kültür 
+varlıklarının 
+kesiştiği 
+bölgeler, 
+“çakışan 
+alanlar” 
+olarak 
+adlandırılmakta; bu tür alanlarda yapılacak işlemler ise Kültür ve 
+Turizm Bakanlığı ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığı 
+arasında imzalanan protokollere göre yürütülmektedir. Buna karşın, 
+farklı nitelikteki sit alanlarının bir arada bulunması durumu mevzuatta 
+karma sit olarak tanımlanmamaktadır. Literatürde ise “karma sit” 
+kavramına zaman zaman farklı isim ve tanımlarla değinilmektedir. 
+Örneğin, Ahunbay [8], bu alanları “karmaşık sit” olarak 
+adlandırmakta ve “en az iki sit özelliğine sahip alanlar” şeklinde 
+tanımlamış; Madran ve Özgönül [9] ise aynı tanımlamayı yaparak 
+özellikle doğal, arkeolojik ve kentsel değerlerin bir arada bulunduğu 
+alanlara dikkat çekmiştir. Özcan ve Koç [10], bu alanları “bütünleşik 
+sit alanı” olarak tanımlamakta ve farklı türdeki sit alanlarının yatay 
+
+§ 4
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1716 
+doğrultuda birleşmesi olarak açıklamaktadır. Uluslararası ölçekte ise 
+UNESCO, sit alanlarını doğal, kültürel ve karma miras olarak üç 
+başlıkta sınıflandırmaktadır. Bu kapsamda, karma miras alanı, doğal 
+ve kültürel miras alanlarının kesiştiği bölgeler olarak tanımlanmakta; 
+her iki miras türünün birlikte korunmasının önemi vurgulanmaktadır. 
+Ülkemizde, Kültür ve turizm bakanlığı sitesindeki karma sitler 
+istatiksel dağılımda yapılan kategorilerde sadece kültürel değerlerin 
+bir arada bulunduğu durumlar kapsamında ele alınmıştır (Tablo 1). Bu 
+bağlamda sadece kültürel sitlerin birlikteliği karma sit olarak 
+kategorize edilmiştir. 
+ 
+Tablo 1. Türkiye'de karma sit sınıflaması 
+(Mixed-site classification in Turkey), [11] 
+ 
+Türkiye Genelinde Karma Sit Alanları 
+Karma Sit Alanları 
+Sayısı 
+Arkeolojik ve Kentsel Sit Alanı 
+73 
+Arkeolojik ve Tarihi Sit Alanı 
+18 
+Arkeolojik, Tarihi ve Kentsel Sit Alanı 
+7 
+Tarihi ve Kentsel Sit Alanı 
+34 
+Toplam 
+132 
+ 
+UNESCO Dünya Miras Listesi, Dünya Miras Komitesi tarafından 
+“olağanüstü evrensel değer” taşıdığı kabul edilen kültürel ve doğal 
+miras varlıklarını kapsamaktadır. Güncel verilere göre listede 170 
+Taraf Devletin sınırları içerisinde yer alan toplam 1248 miras alanı 
+bulunmaktadır. Bunların 972’si kültürel, 235’i doğal ve 41’i karma 
+miras alanı niteliği taşımaktadır. Türkiye, bu listeye 2’si karma olmak 
+üzere toplam 22 miras alanıyla dâhil olmuştur. Karma Sit Alanlarına 
+yönelik gerekli ve yeterli tanım ve uygulama bilgisinin yer almaması 
+uluslararası düzeyde de problemlere sebep olmaktadır. Uluslararası 
+bildirgeler kapsamında yapılan araştırmada; 
+ 
+ ICOMOS tüzüklerinde (Washington Tüzüğü, 1987; Floransa 
+Bildirgesi, 2014; Geleneksel Mimari Miras Tüzüğü, 1999) sit 
+tanımı ve korunma yöntemlerine dair doğrudan bir ifade yer 
+almadığı; 
+daha 
+çok 
+kültürel/doğal 
+değerlerin 
+korunması 
+gerekliliğine ve bütüncül yaklaşımlara vurgu yapılmış olduğu [12]; 
+ Xi’an Bildirgesinin (2005), sitlerin korunması için mevzuatın 
+eksiksiz ve yeterli olması gerektiğini vurgulamasına rağmen karma 
+sitlere özgü bir düzenleme içermediği [12]; 
+ Nara Özgünlük Belgesinin (1994), anıt ve sitlerin özgünlük 
+ölçütlerini ayrıntılı şekilde tanımlamış olmasına rağmen karma 
+sitlere yönelik ayrı bir strateji geliştirmemiş olduğu [12]; 
+ UNESCO Dünya Miras Sözleşmesi (1972) ve Uygulama Rehberi 
+(2017) kapsamında karma mirasın; kültürel ve doğal miras 
+tanımlarının kesişimi üzerinden tanımlanmış olduğu; bu tanımın 
+kavramsal düzeyde kalarak korunma yöntemlerine dair netlik 
+sağlamadığı [6-9]; 
+ Kültürel 
+varlıkların 
+“kültürel 
+peyzaj” 
+kategorisinde 
+aday 
+gösterilmesi halinde IUCN ile istişare içinde ICOMOS tarafından 
+değerlendirme 
+yapıldığı, 
+buna 
+karşılık 
+karma 
+varlıkların 
+değerlendirmesinin ICOMOS ve IUCN tarafından ortaklaşa 
+gerçekleştirildiği; 
+ Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü’nün 
+(UNESCO) 2017 tarihli Dünya Mirası Sözleşmesi Uygulama 
+Rehberinde “karma kültürel ve doğal miras” kavramının 
+tanımlanmasına rağmen; bir varlığın sözleşmenin 1. ve 2. 
+maddelerinde yer alan kültürel ve doğal miras tanımlarının bir 
+kısmını veya tamamını karşılaması durumunda bu varlığın “karma 
+miras” olarak kabul edileceğinin belirtildiği, ancak bu tanımın, 
+karma miras alanlarında koruma ve müdahale önceliklerinin nasıl 
+belirleneceği konusunda yol gösterici bir çerçeve sunmaması 
+sebebiyle; uygulamada karar alma süreçlerinde belirsizliklere 
+neden olduğu [6] tespit edilmiştir. Her ne kadar uluslararası 
+çalışmalarda 
+sit 
+alanlarının 
+tanımlarına 
+yönelik 
+tam 
+bir 
+standartlaşma bulunmasa da; bütüncül koruma, kültürel peyzaj, 
+alan yönetimi, karma varlıklar gibi kavramlara özel bir vurgu 
+yapıldığı görülmektedir. Bu yönüyle uluslararası belgelerde 
+doğrudan “karma” ifadesi kullanılmasa da kavramın işaret ettiği 
+içerik çeşitli ifadelerle desteklenmektedir. Ulusal mevzuatta ise; 
+ 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu ve ilgili 
+yönetmeliklerde karma sit tanımının yer almadığı; yalnızca çakışma 
+alanlarında bakanlıklar arası protokollerle çözüm aranmakta 
+olduğu; 
+ Sitlerin türlerinin (arkeolojik, kentsel, doğal vb.) mevzuatta 
+tanımlansa dahi kırsal sit ve karma sit kavramlarının tanımlarda yer 
+almadığı (Türkiye Mimari Mirası Koruma Bildirgesi, 2013) [13]; 
+ Farklı nitelikteki sitlerin birlikteliğinde hangi değerin öncelikli 
+korunacağına dair bir yaklaşım bulunmaması sebebi ile bu tip 
+çakışan alanlara yönelik kararların kişisel yorumlara bırakılması 
+durumu [14]; 
+ Konuya yönelik karar yetkisi bulunan Kültür ve Turizm Bakanlığı, 
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Tarım ve 
+Orman Bakanlığı arasında zaman zaman yetki çakışmaları 
+yaşandığı, Kültür ve Turizm Bakanlığı ile Çevre, Şehircilik ve 
+İklim Değişikliği Bakanlığı arasında bu durumu düzenleyen bir 
+protokol bulunmasına rağmen, tüm ilgili kurumları kapsayan ortak 
+ve bütüncül bir protokolün bulunmamasının, uygulamada 
+koordinasyon eksikliğine ve karar süreçlerinde gecikmelere yol 
+açmakta olduğu; 
+ Üniversite ve STK’ların sürece dahil edilmesi konusunda 
+düzenleme olmaması sebebi ile “katılımcı koruma” konusunda 
+eksiklikler bulunduğu ve kurul üyelerinin bakanlıkça atanmasının 
+(648 sayılı KHK) bu sorunu derinleştirdiği; 
+ Bütçe planlamasının tekil sitler üzerinden yapılması sebebi ile, 
+karma sitlere yönelik özel bir finans mekanizması öngörülmemiş 
+olduğu; 
+ Kentsel arkeolojik sit düzenlemesi dışında, sitlerin mekânsal 
+birlikteliği durumunda uygulanacak politikanın açık olmadığı [15]; 
+ Türkiye Mimari Mirası Koruma Bildirgesinde (2013), ulusal 
+mevzuatta yer almayan kırsal ve karma sit kavramlarının da 
+tanımlandığı ancak bildirgede, farklı sit türleri arasında bir öncelik 
+veya üstünlük sıralamasına ilişkin herhangi bir açıklamaya yer 
+verilmemiş olduğu [15] tespit edilmiştir. Ulusal ve uluslararası 
+incelemeler, karma sit alanlarında en önemli sorunların; mevzuat 
+eksikliği, kurumlar arası iş birliği yetersizliği ve öznel yaklaşımlara 
+dayalı karar süreçleri olduğunu göstermektedir. Bu bağlamda temel 
+araştırma sorusu, “Türkiye’de korunması gerekli karma sit alanları 
+için nasıl bir yasal ve kurumsal düzenleme yapılabilir?” şeklinde 
+öne çıkmaktadır..Koruma süreci günümüzde çeşitli kurum ve 
+uzman görüşlerinin alınmasının akabinde taraflı ve/veya yanlış 
+yönlenebilen bir süreç olup, çakışan alanlarda çakışan her değerin 
+korunması sağlanamayabilmektedir. Bu çalışma ile önerilen 
+koruma karar sürecinin bilimsel ve analitik verilere dayanan bir 
+değerlendirme kapsamında her opsiyonunun gözden geçirilmesini 
+sağlayabilecek bir matris oluşturmak ve korunması gereken 
+değerler için daha bilinçli ve farkında kararlar alınabilmesine 
+olanak sağlayacak bir kurgunun meydana getirilmesidir. Koruma 
+sürecinde etkin olan aktörlerin karar sürecinde kısmi yer alabilme; 
+karar sürecinde yer alan yetki sahiplerinin ise kendi açısından karar 
+verme sürecini elimine edebilecek; tarafsız ve analitik bir bakış 
+açısı ile çözüm oluşturabilecek bir yöntem arayışında, karar destek 
+sistemlerinin 
+(KDS) 
+etkili 
+olabileceği 
+düşünülerek, 
+değerlendirilmiştir. 
+ 
+3. Karar destek sistemi (Decision Support System (DSS)) 
+ 
+Karar Destek Sistemleri (KDS), karar vericilerin yarı yapılandırılmış 
+ve yapılandırılmamış problemlerde doğru ve analitik çözümler 
+
+§ 5
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1717 
+üretebilmesine yardımcı olan, verileri, modelleri ve kullanıcıyı ortak 
+bir zeminde buluşturan bilgisayar tabanlı sistemlerdir [16, 17]. 
+KDS’nin temel amacı karar üretmekten ziyade, alternatifler arasından 
+en uygun seçeneğin belirlenmesine rehberlik etmektir [18]. Özellikle 
+çok kriterli karar verme (ÇKKV) yöntemleri, farklı ve çoğu zaman 
+birbiriyle çelişen kriterlerin birlikte değerlendirilmesine olanak 
+tanımaktadır [19, 20]. Bu kapsamda öne çıkan başlıca yöntemler 
+DEMATEL, AHP (Analytic Hierarchy Process), ANP (Analytic 
+Network Process), VIKOR, TOPSIS, MOORA ve ELECTRE’dir 
+[21], [46, 47]. Literatürde, kültürel mirasın korunmasına yönelik 
+çalışmalarda özellikle Analitik Hiyerarşi Süreci (AHP) yaygın olarak 
+kullanılmaktadır. AHP, kriterler ve alternatifler arasında ikili 
+karşılaştırmalar yaparak önem derecelerini belirlemekte hem öznel 
+hem de nesnel verilerin birlikte değerlendirilmesine imkân tanımakta 
+ve grup kararlarının alınmasında diğer yöntemlere kıyasla daha etkin 
+sonuçlar sağlamaktadır [22]. Bu nedenlerle çalışma kapsamında, 
+kültürel mirasın korunmasına yönelik karar verme süreçlerinde AHP 
+yönteminin uygulanması uygun görülmüştür. 
+ 
+Analitik Hiyerarşi Süreci (AHP), ilk olarak Saaty (1980) tarafından 
+geliştirilmiş, karmaşık karar problemlerinde kriter ve alternatiflerin 
+ikili karşılaştırmalar yoluyla değerlendirilmesine imkân tanıyan bir 
+yöntemdir. AHP, öznel ve nesnel yargıları bir arada ele alarak daha 
+analitik ve tutarlı kararlar üretilmesini sağlamaktadır [21, 22] Ayrıca, 
+grup karar verme süreçlerinde de diğer yöntemlere kıyasla daha etkin 
+sonuçlar ortaya koymaktadır. 
+ 
+AHP’nin temelinde, kriterler ve alternatifler arasında ikili 
+karşılaştırmalar yer almaktadır. Bu karşılaştırmalar, Saaty’nin 
+geliştirdiği 1–9 önem ölçeği ile yapılmaktadır (Tablo 2) [23]. 
+ 
+AHP’nin temel aşamaları şu şekilde özetlenebilir: 
+ 
+1. Problemin Tanımlanması – Karar verilecek ana hedef net bir 
+şekilde belirlenir [25]. 
+2. Kriter ve Alternatiflerin Belirlenmesi – Karar sürecini etkileyen 
+ölçütler ve seçenekler tanımlanır [21]. 
+3. Hiyerarşik Yapının Kurulması – Amaç, kriterler, alt kriterler ve 
+alternatiflerden oluşan yapı oluşturulur [23]. 
+4. İkili Karşılaştırmaların Yapılması – Kriterler ve alternatifler Saaty 
+ölçeğine göre değerlendirilir. Bu aşamada karşılaştırma matrisi 
+oluşturulur [26]. 
+5. Normalizasyon – Karşılaştırma matrisi normalize edilir ve her bir 
+kriter için öncelik vektörleri hesaplanır: 
+ 
+İkili karşılaştırma matrisi [x_ij ]nxn ile gösterilirken [𝑦𝑖𝑗]𝑛𝑥𝑛 
+normalizasyon değeri Eş. 1 ile elde edilmiştir. 
+ 
+𝑦𝑖𝑗 =
+ 𝑥𝑖𝑗
+∑
+𝑥𝑖𝑗
+𝑛
+𝑖=1
+ 
+ (1) 
+n kriterin yer aldığı bir problemde, öncelik vektörü, A= [𝑎𝑖]𝑛𝑥1 ile 
+gösterilmektedir. 
+Kriterlerin 
+öncelik 
+değerleri 
+Eş. 
+2 
+ile 
+hesaplanmaktadır. 
+ 
+𝑎1 =
+∑
+𝑦1𝑗
+𝑛
+𝑗=1
+𝑛
+ 
+ (2) 
+ 
+6. Tutarlılık Testi – Karşılaştırmaların mantıklı olup olmadığını 
+ölçmek için Tutarlılık İndeksi (CI) Eş 3., Eş. 4 ve Tutarlılık Oranı 
+(CR) Eş. 5 hesaplanır. 
+ 
+λ𝑚𝑎𝑥 = 
+∑
+𝑡𝑖
+ 𝑎𝑖
+𝑛
+𝑖=1
+ 
+𝑛
+ 
+ (3) 
+ 
+CI= 
+λ𝑚𝑎𝑥 −𝑛
+𝑛−1 
+ (4) 
+ 
+𝐶𝑅=
+𝐶𝐼
+𝑅𝐼 
+ (5) 
+ 
+Burada, CR < 0.10 ise matrisin tutarlı olduğu kabul edilir [20]. 
+ 
+7. Karar Matrisinin Oluşturulması – Tüm kriterler ve alternatifler için 
+öncelik vektörleri oluşturulduktan sonra bu veriler birleştirilerek karar 
+matrisi Eş. 6, Eş. 7 oluşturulur. 
+ 
+D=[𝐴1𝐴2 … … 𝐴İ … … 𝐴𝑛]𝑚𝑥𝑛 
+ (6) 
+ 
+D= 
+[
+ 
+ 
+ 
+ 
+ 𝑑11
+ 𝑑12 ⋯ 𝑑1𝑗…
+𝑑1𝑛
+𝑑21
+ 𝑑22 ⋱ 𝑑2𝑗 
+𝑑2𝑛
+…
+⋯
+…
+𝑑𝑖1
+ 𝑑𝑖2 ⋯ 𝑑𝑖𝑗⋯
+𝑑𝑖𝑛
+⋮
+⋱
+⋮ 
+𝑑𝑚1
+𝑑𝑚2 . .. 𝑑𝑚𝑗 
+𝑑𝑚𝑛]
+ 
+ 
+ 
+ 
+ 
+𝑚𝑥𝑛
+ 
+ (7) 
+ 
+Karar matrisi oluşturulduktan sonra D matrisle birlikte kullanılacak 
+olan kriterlere önem ağırlıklarını veren Eş. 8 gösterilmiştir. 
+ 
+W = [𝑤1𝑤2 … … 𝑤İ … … 𝑤𝑛]1𝑥𝑛 
+ (8) 
+ 
+8. Nihai Karar – Elde edilen kriter ağırlıkları ve alternatif öncelikleri 
+çarpılarak Eş. 9 nihai öncelik vektörü hesaplanır. 
+ 
+A=D.W 
+ (9) 
+ 
+AHP yöntemi, özellikle kültürel miras alanları gibi çok boyutlu karar 
+verme süreçlerinde, hem sezgisel yargıları analitik bir yapıya 
+dönüştürmesi hem de grup kararlarını nesnelleştirmesi nedeniyle 
+sıkça tercih edilmektedir [21]. 
+ 
+Tablo 2. Saaty’nin ikili karşılaştırma ölçeği (Saaty’s Pairwise Comparison Scale) [23] 
+ 
+Önem Yoğunluğu 
+Tanım 
+Açıklama 
+1 
+Eşit Önem 
+İki faaliyet hedefe eşit ölçüde katkıda bulunur. 
+2 
+Zayıf veya hafif 
+ 
+3 
+Orta derecede önem 
+İki faaliyetten birinin diğerinden biraz üstün olma durumu 
+4 
+Ortanın bir üstü 
+ 
+5 
+Önemli 
+İki faaliyet arasında birinin diğerine göre belirgin önem farkı olması durumu 
+6 
+Önemlinin bir üstü 
+ 
+7 
+Çok önemli 
+İki faaliyetten birinin diğerine göre çok üstün olma durumu 
+8 
+Çok önemlinin bir üstü 
+ 
+9 
+Son Derecede Önemli 
+Bir faaliyet diğerine göre mümkün olan en yüksek önem farklarının olması durumu 
+2,4,6,8 
+Ara Değerler 
+İki faaliyet arasında kıyaslamada karar vermede zorlanılan durumlarda ara değerler 
+kullanılmaktadır. 
+
+§ 6
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1718 
+4. Değer Bazlı Koruma Sistemi ve Çalışmanın Yöntemi 
+(Value-Based Conservation System and the Methodology of the Study) 
+ 
+Türkiye’deki sit alanlarının çeşitlilik göstermesi, koruma süreçlerinde 
+her alanın kendi değerleri doğrultusunda değerlendirilmesini zorunlu 
+kılmaktadır. Birden fazla kültürel unsurun bir arada bulunduğu 
+alanlarda tüm değerlerin aynı anda korunması çoğu zaman mümkün 
+olmadığından, 
+müdahale 
+önceliklerinin 
+belirlenmesi 
+önem 
+taşımaktadır. Bu doğrultuda çalışma, sit alanlarının sahip olduğu 
+değerler üzerinden koruma kararlarını yönlendiren değer odaklı bir 
+yaklaşımı benimsemektedir. Mirasın korunabilmesi için öncelikle 
+alanın sahip olduğu değerlerin tanımlanması, ardından bu değerler 
+arasındaki önem sırasının belirlenmesi gerekmektedir. Literatürde, 
+değerlerin mirasın korunmasını tanımlama ve yönlendirmede merkezi 
+bir rol üstlendiği vurgulanmaktadır [27]. Ancak, tüm değerlerin aynı 
+anda maksimum düzeyde korunması mümkün olmadığından, bir 
+değerin ön plana çıkarılmasının diğer değerler üzerinde olumlu ya da 
+olumsuz etkiler yaratabileceği kabul edilmektedir. Bu nedenle, değer 
+analizleri koruma kararlarının geliştirilmesinde kritik öneme sahiptir 
+[28]. Değerlere dayalı koruma yaklaşımı, geleneksel olarak yalnızca 
+fiziksel dokunun korunmasına odaklanan yöntemlerden farklılaşarak; 
+fiziksel durum, yönetim bağlamı ve kültürel-toplumsal değerleri bir 
+arada ele almayı önermektedir [28]. Bu çerçevede, mirasın yalnızca 
+kendi varlığı için değil, taşıdığı değerlerin korunması ve fiziksel 
+müdahalelerin bu değerler doğrultusunda şekillendirilmesi gerektiği 
+belirtilmektedir. Ayrıca değerlerin dinamik ve bağlamsal olduğu, 
+toplumlar ve dönemler arasında değişkenlik gösterebildiği ifade 
+edilmektedir [29]. Son dönemde yapılan araştırmalar, bu değişken 
+doğanın kavramsal planlama çerçevesine dâhil edilmesi ve çok kriterli 
+karar verme araçlarıyla desteklenmesi gerektiğini vurgulamaktadır 
+[30]. Getty Conservation Institute [30, 31] tarafından önerilen 
+yaklaşımlar, değerlerin sistematik olarak tanımlanması için analitik 
+araçların kullanılmasının gerekliliğine işaret etmektedir. Bu 
+doğrultuda, farklı tipolojilerden yararlanılarak miras alanlarına özgü 
+değerlerin belirlenmesi [32], koruma süreçlerinde daha nitelikli ve 
+alanın özgün niteliklerine uygun yaklaşımların geliştirilmesini 
+mümkün kılmaktadır. Kültürel mirasın korunmasında, değerlerin 
+belirlenmesi sürecin temelini oluşturmaktadır [33]. Literatürde, miras 
+varlıklarına atfedilen değerlerin türüne, bağlamına ve toplumsal 
+algıya göre değişkenlik gösterdiği; aynı nitelikteki varlıkların bile 
+farklı 
+mekânlarda 
+farklı 
+değerlerle 
+ilişkilendirilebileceği 
+vurgulanmaktadır 
+(Tablo 
+3). 
+Bu 
+nedenle 
+kapsamlı 
+değer 
+Tablo 3. Çalışma kapsamında belirlenen değerler tablosu (Table presenting the values defined in the scope of the research) 
+ 
+Kentsel Değerler 
+Arkeolojik Değerler 
+Mimari Değer 
+ Yapı veya yapıların Mimari akımın örneği olması 
+ Yapı veya yapıların yapım türü 
+ Kentsel planlaması (doku) 
+ Yapıların plan, cephe şemaları 
+ Yapıların birbirleriyle olan ilişkisi 
+ Kapalı- açık alan ilişkisi 
+ Yapıların bahçe, bahçe duvarı, girişler ve yol ile kurduğu ilişki 
+Mimari Değer 
+ 
+Yapı veya yapıların Mimari akımın örneği olması 
+ 
+Yapı veya yapıların yapım türü 
+ 
+Sit alanının planlaması (doku) 
+ 
+Yapıların plan, cephe şemaları 
+ 
+Yapıların birbirleriyle olan ilişkisi 
+ 
+Alanın kaç yıllık geçmişi olduğu 
+ 
+Sit alanında bulunan kalıntı miktarı 
+ 
+Sit alanında bulunan yazılı bilgi miktarı 
+Tarihi Değer 
+ Tarihi Anı değeri 
+ Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki yaşanan olaylar 
+veya kişiler hakkında bilgi taşıması) 
+ Kentsel sit alanının taşıdığı tarihi değerin bölge tarihine sağladığı katkı 
+Tarihi Değer 
+ Tarihi Anı değeri 
+ Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki yaşanan 
+olaylar veya kişiler hakkında bilgi taşıması) 
+ Arkeolojik sit alanının taşıdığı tarihi değerin bölge tarihine 
+sağladığı katkı 
+Teknik Değer 
+ Yapımda kullanılan teknikler ve yapım özelliği 
+ Yapıların işçilik niteliği 
+ Yapılardaki strüktürün niteliği 
+ Tarihi yapılarda yapım sisteminin günümüzdeki görünürlüğü 
+Teknik Değer 
+ Yapımda kullanılan teknikler ve yapım özelliği 
+ Yapıların işçilik niteliği 
+ Yapılardaki strüktürün niteliği 
+ Tarihi yapılarda yapım sisteminin günümüzdeki görünürlüğü 
+Bütünsellik Değeri 
+ Kentsel sitin topografya ile kurduğu bütünlük 
+ Kentsel Sit alanının bütünlüğü 
+ Kentsel Sit Kentsel sit alanında meydana gelen değişiklikler 
+ Kentsel sit alanında bulunan yapıların bütünlüğü (ne kadarı ayakta ne 
+kadarı çöküntü halinde) alanının bütünlüğü 
+ Kentsel sit alanına Sonradan yapılan uygulamaların etkisi 
+Bütünsellik Değeri 
+ Arkeolojik sitin topografya ile kurduğu bütünlük 
+ Arkeolojik sit alanında meydana gelen değişiklikler 
+ Arkeolojik Sit alanının bütünlüğü 
+ Arkeolojik sit alanında bulunan yapıların bütünlüğü (ne kadarı 
+ayakta ne kadarı kalıntı halinde) 
+ Arkeolojik sit alanına Sonradan yapılan uygulamaların etkisi 
+Sosyo-Kültürel Değer 
+ Alanın geçmiş toplumların kimliğini yansıtması 
+ Sit alanının geçmiş toplumların ve günümüz yaşantısıyla ilişkisini 
+koruması 
+ Alanın toplum bütünlüğüne sağladığı katkı (sosyal bütünlük) 
+ Alanın sahip olduğu manevi değer (dini, ruhani, ruhsal) 
+Sosyo-Kültürel Değer 
+ Alanın geçmiş toplumların kimliğini yansıtması 
+ Sit alanının geçmiş toplumların ve günümüz yaşantısıyla 
+ilişkisini koruması 
+ Alanın toplum bütünlüğüne sağladığı katkı (sosyal bütünlük) 
+ Alanın sahip olduğu manevi değer (dini, ruhani, ruhsal) 
+Özgünlük Değeri 
+ Alanın plan şeması, yapıların formu 
+ Malzemedeki özgünlük 
+ Fonksiyonun taşıdığı özgünlük 
+Özgünlük Değeri 
+ Alanın plan şeması, yapıların formu 
+ Malzemedeki özgünlük 
+ Fonksiyonun taşıdığı özgünlük 
+Estetik Değer 
+ Yapıların görsel özellikleri (cephe, çıkmalar, kotlar) 
+ Süslemeler 
+ Yapılarda kullanılan renkler 
+ Malzemenin sağladığı estetik görünüm 
+ Tarihi yapıların görünümünün sağladığı simgesel değer 
+Bilimsel Değer 
+ Tarih Bilimine Katkı 
+ Kültürel Antropoloji ve Sosyoloji Araştırmalarına Katkı 
+ Teknolojik Gelişmelerin ve İlerlemelerin İzlenmesi 
+ Doğa Bilimleri Araştırmalarına Katkı 
+ 
+
+§ 7
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1719 
+tipolojilerinin geliştirilmesi, koruma ve yönetim süreçlerinde ortak bir 
+anlayışın tesis edilmesi açısından kritik görülmektedir [34]. Değer 
+temelli bir sürece veri sağlamak ve çalışma kapsamında kullanılacak 
+alan analizlerinde sit alanlarının taşıdığı değerleri ve bu değerlere 
+ilişkin açıklamaları ortaya koymak amacıyla kapsamlı bir literatür 
+araştırması gerçekleştirilmiştir. Bu bağlamda özellikle değer odaklı 
+yaklaşımları ele alan Getty Conservation Institute çalışmalarının yanı 
+sıra, Burra Sözleşmesi (1999), Faro Sözleşmesi (2005), Floransa 
+Bildirgesi (2007) ve ICOMOS’un “Dünya Mirası Kültür Varlıkları 
+için 
+Etki 
+Değerlendirmesi 
+Rehberi” 
+incelenmiştir. 
+Literatür 
+incelemesi sonucunda, kentsel ve arkeolojik sit alanlarının sahip 
+olduğu değerler sistematik biçimde belirlenmiş ve çalışma için temel 
+bir çerçeve oluşturulmuştur. 
+ 
+Çalışmada, birden fazla sit alanının bir arada bulunduğu durumlarda 
+koruma sorunlarına nesnel ve bilimsel çözümler üretebilmek amacıyla 
+karar destek sistemine dayalı bir yöntem denenmiştir. Öncelikle 
+ulusal–uluslararası mevzuat, kurum ve kuruluş raporları (UNESCO, 
+ICOMOS, Getty vb.) ve literatür taraması yapılarak kültürel miras 
+değer tipolojisi belirlenmiş, ardından karar destek sistemleri 
+incelenmiştir. Bu inceleme sonucunda, kriter ve alternatifleri ikili 
+karşılaştırmaya 
+dayalı 
+olarak 
+değerlendirebilmesi 
+ve 
+grup 
+kararlarında etkin olması nedeniyle Analitik Hiyerarşi Süreci (AHP) 
+yöntemi uygun bulunmuştur. Uygulama alanı olarak Konuralp 
+Kentsel ve Arkeolojik Sit Alanı seçilmiş; sahada kentsel ve arkeolojik 
+değerler belgelenmiş, sorunlar tespit edilmiş ve ilgili kurumların 
+verileri toplanmıştır. 
+ 
+Çalışma, iki farklı uzman grubunun katıldığı üç aşamadan 
+oluşmaktadır (Şekil 1) 
+ 
+1. Çalışmanın birinci aşamasında, uzmanlara bir alanın kentsel veya 
+arkeolojik sit alanı olarak kabul edilebilmesi için belirlenen (Tablo 
+3) kültürel miras değerlerini puanlamaya yönelik bir anket 
+uygulanmıştır. Seçilen uzmanlar grubu 10 kişi olup, Kültür ve 
+Turizm Bakanlığı uzmanları, Öğretim üyeleri, doktora eğitimi olan 
+Mimari koruma uzmanları ve Arkeologlardan oluşturulmuştur. 27 
+Mayıs 2024 tarihinde Google Anketler aracılığıyla çevrim içi olarak 
+gerçekleştirilen bu çalışma sonucunda, uzmanların önem ağırlığına 
+göre 1–5 arası verdikleri puanların ortalaması alınarak her bir 
+kültürel miras değerinin beklenen sayısal değeri belirlenmiştir. 
+2. Alan değerlerinin tespiti: Konuralp’te çalışan veya alanla doğrudan 
+ilişkili uzmanlardan 10 kişilik ikinci anket grubu seçilmiştir. Bu 
+guruba Konuralp özelinde sorular sorularak alanın taşıdığı değerleri 
+1. Aşamada elde edilen beklenen değeri (bir alanın sit alanı olması 
+için taşıması gerektiği düşünülen değer) ne ölçüde karşıladığı tespit 
+edilmiştir. 
+3. Bu aşamada, ikinci uzman grubuna alan için önerilen dört olası 
+müdahale sunulmuş (Tablo 10) ve her bir müdahalenin, alanın sahip 
+olduğu 
+değerler 
+üzerindeki 
+etkisini 
+belirlemek 
+amacıyla 
+müdahaleler arasında ikili karşılaştırmalar yapılmıştır. Bu 
+değerlendirmeler, hangi müdahalenin alanın korunması açısından 
+en uygun seçenek olduğunu belirlemeye yöneliktir. Uzmanlardan 
+elde edilen veriler Excel ortamında toplanarak Analitik Hiyerarşi 
+Süreci (AHP) yöntemiyle analiz edilmiş; böylece müdahalelerin 
+ayrı ayrı alanda bulunan her bir değeri ne ölçüde etkilediği sayısal 
+olarak ortaya konmuştur. Bu süreç, karar verme mekanizmasının 
+nesnel, ölçülebilir ve bilimsel bir temele dayandırılmasını 
+sağlamıştır. 
+ 
+Bu yöntem sayesinde öznel yargılardan uzak, çok paydaşlı ve bilimsel 
+temele dayalı bir karar alma süreci geliştirilmiştir. 
+ 
+5. Alan çalışması ve Bulgular (Site Analysis and Findings) 
+ 
+Çalışma kapsamında hem kentsel hem arkeolojik değerleri 
+bünyesinde barındırdığı için Düzce, Konuralp kentsel ve arkeolojik sit 
+alanının çalışılması uygun görülmüştür (Şekil 2). Çalışma yapılan 
+alanın seçiminde 2021 yılında kentsel sit alanı içindeki Prusias ad 
+Hypium Kentinin 2. Derece Arkeolojik Sit Alanı olarak ilan edilmiş 
+ 
+ 
+Şekil 1. Çalışma uygulama aşamaları (Stages of the study) 
+
+§ 8
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1720 
+ve akabinde Koruma amaçlı imar planı sürecine girmiş olması, antik 
+kentin büyük bölümünün kentsel sit alanı sınırında mevcut olan 
+dokunun altında bulunması ve kazı sürecinde mevcut doku sebebi ile 
+problemler oluşması etkili olmuştur. 
+ 
+Konuralp, Prusias ad Hypium antik kentinin üzerine kurulmuş olup, 
+Bithynia, Roma, Osmanlı ve Cumhuriyet dönemlerine ait izleri bir 
+arada barındıran çok katmanlı bir kültürel peyzaj sunmaktadır. 
+Helenistik dönemde temelleri atılan ve Roma döneminde gelişen kent; 
+tiyatro, forum, hamam, su kemerleri, köprü, sur ve nekropol alanları 
+gibi anıtsal arkeolojik yapılarıyla öne çıkmaktadır [35, 36]. Osmanlı 
+dönemine ait hamam, türbe ve mezar taşlarının yanı sıra yakın 
+dönemde ortaya çıkarılan figürlü mozaikler alanın kültürel ve 
+arkeolojik önemini güçlendirmektedir [37, 38] (Şekil 3). Bununla 
+birlikte Konuralp; geleneksel konut dokusu, organik sokak sistemi ve 
+topoğrafyaya uyumlu yerleşim karakteriyle bütüncül bir tarihi çevre 
+niteliği taşımaktadır. Konuralp üzerine yapılan çalışmalar, alanın 
+farklı ölçek ve temalar üzerinden ele alındığını göstermektedir. Tuna 
+ve 
+Erdoğan, 
+kültürel 
+mirasın 
+korunması 
+ve 
+yeniden 
+işlevlendirilmesine yönelik “arkeolojik park” yaklaşımı kapsamında 
+bütünleşik bir çevresel tasarım modeli önermiştir [39]. Dikmen ve 
+Doruk ise antik kent üzerine gelişen mekânsal yapıyı ve anıtsal 
+yapıların korunması ile koruma amaçlı imar planı kararlarını 
+incelemiştir [40]. Koruma sorunlarına odaklanan Mutlu ve Kaya; 
+plansız yapılaşma, rant baskısı, tampon bölge eksikliği ve yüksek 
+yapılaşma kararlarına dikkat çekerek alan yönetimi ve sürdürülebilir 
+koruma politikalarının gerekliliğini vurgulamıştır [41]. Tanrıverdi ve 
+Demir, 
+arkeolojik 
+kalıntıların 
+ağırlıklı 
+olarak 
+korunduğunu, 
+geleneksel mimari dokunun ise yeterince ele alınmadığını belirterek 
+tarihi kentsel peyzaj yaklaşımını önermiştir [42]. Özkara ve Halaç ise 
+boşluk-doluluk ilişkilerini tipomorfolojik yöntemle inceleyerek açık 
+alanların tarihi çevre kimliğindeki önemini ortaya koymuştur [43]. 
+ 
+Konuralp’in özgün kent kimliği; organik sokak dokusu, topoğrafyaya 
+uyumlu yerleşim düzeni ve 19.–20. yüzyıl geleneksel konutlarıyla 
+şekillenmektedir. Çarşıiçi Caddesi ve Kaleler Sokak, arkeolojik 
+alanlarla bütünleşen ticari akslar olarak tarihsel sürekliliği görünür 
+kılarken; bahçeli parsel düzeni, iç/dış sofalı plan tipolojileri, ahşap 
+karkas sistem ve taş su basmanlı yapım teknikleri bölgenin mimari 
+karakterini yansıtmaktadır [45]. Bu bütüncül yapı, arkeolojik, mimari 
+ve kentsel değerlerin birbirine eklemlendiği özgün bir sit alanı 
+niteliğindedir [44]. Bununla birlikte mevcut çalışmaların çoğunlukla 
+arkeolojik koruma, mekânsal analiz, tasarım önerileri veya koruma 
+sorunlarına 
+odaklandığı; 
+farklı 
+değer 
+katmanlarının 
+birlikte 
+değerlendirilmesine yönelik analitik ve karar destek temelli 
+çalışmaların sınırlı kaldığı görülmektedir. Bu çalışma, söz konusu 
+boşluktan hareketle kültürel, arkeolojik ve kentsel değerlerin birlikte 
+değerlendirildiği bütünleşik bir karar destek yaklaşımı geliştirmeyi 
+amaçlamaktadır. 
+ 
+Çalışmanın uygulama aşamasında ilk olarak, kentsel ve arkeolojik sit 
+alanlarının taşıması gereken temel değerlerin belirlenmesi amacıyla 
+uzman görüşlerine dayalı bir anket çalışması gerçekleştirilmiştir. Elde 
+edilen veriler doğrultusunda, sit alanlarının değer tespitinde referans 
+oluşturabilecek beklenen sayısal değerler ortaya konmuştur (Tablo 4). 
+ 
+İkinci aşamada kullanılacak değerlerin önem ağırlıkları (wi) bu 
+aşamada, 1. grup uzmanlara yöneltilen değerlendirme soruları 
+doğrultusunda belirlenmiştir (Tablo 5). 
+ 
+Bu puanlama sürecinin sonucunda, değerlerin önem ağırlıkları (wᵢ) 
+belirlenmiş ve bu ağırlıklar, çalışmanın ikinci aşamasında alanın 
+değerini 
+hesaplamak 
+için 
+kullanılan 
+soruların 
+puanlarının 
+belirlenmesinde temel alınmıştır. Uzman görüşlerine göre, sit 
+alanındaki değerlerin önem dereceleri; konum, tarihi geçmiş ve 
+mevcut veriler gibi faktörlere bağlı olarak farklılık göstermektedir. Bu 
+nedenle, çalışma alanı için yapılan puanlamada her bir değere uzman 
+ekip tarafından yapılan derecelendirme sonucunda belirlenen 
+ağırlıklar doğrultusunda farklı önem düzeyleri atanmıştır. Bu şekilde, 
+her değerin alan üzerindeki etkisi nesnel biçimde ortaya konmuş ve 
+koruma kararlarının bilimsel bir temele dayandırılması amaçlanmıştır. 
+ 
+ 
+Şekil 2. Konuralp kentsel ve arkeolojik sit alanı (Konuralp Urban and Archaeological Site) 
+ 
+ 
+ 
+Şekil 3. Konuralp’te bulunan arkeolojik değerler (Archaeological Values in Konuralp) 
+
+§ 9
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1721 
+Sürecin ikinci aşaması, 2. Uzman Grup Anketi Sonucunda Konuralp 
+Karma Sit Alanının Değerinin Analitik Olarak Tespit Edilmesidir. Bu 
+aşamada Konuralp Kentsel ve Arkeolojik Sit Alanı’nın değerlerini 
+belirlemek amacıyla bir uzmanlar grubu daha oluşturulmuş ve 
+15.06.2024 tarihinde ikinci uzman grubuna yönelik çevrimiçi bir 
+anket uygulanmıştır. Bu süreçte değerlendirmeye katılan uzmanlar 
+alanda çalışmış veya alanla ilgili bilgi sahibi olan, koruma ve arkeoloji 
+alanında lisansüstü eğitimini tamamlamış ve uzmanlık alanında 
+uygulamaları bulunan uzmanlar içinden seçilmiştir. Anket öncesinde 
+uzmanlara, alanın tarihsel geçmişi, mekânsal özellikleri ve mevcut 
+durumu hakkında saha verileri, literatür bilgileri, dron görüntüleri ve 
+görseller üzerinden hatırlatıcı ve kapsamlı bir sunum yapılmıştır. 
+Ardından uzmanlardan, alanın kentsel ve arkeolojik niteliklerini, 
+belirlenen kriterler doğrultusunda puanlamaları istenmiştir. 
+ 
+Ankette kullanılan sorular, ilk aşamada elde edilen önem katsayılarına 
+(wᵢ) göre ağırlıklandırılmıştır. Her bir değer için “önem katsayısı × 
+100 / alt kriter sayısı” formülüyle soruların puanları belirlenmiştir. 
+Böylece, her değerin alanın toplam kültürel önemi üzerindeki etkisi 
+dengeli ve ölçülebilir bir biçimde analiz edilmiştir (Tablo 6). 
+Tablo 4. Uzman cevapları sonucunda elde edilen beklenen değeler (Expected values obtained from expert responses) 
+ 
+Arkeolojik Sit Alanı 
+Beklenen 
+Değer 
+Kentsel Sit Alanı 
+Beklenen 
+Değer 
+Mimari Değer (Kriter) 
+ 
+ 
+Mimari Değer (Kriter) 
+ 
+Yapı veya yapıların Mimari akımın örneği olması 
+3,7 
+Yapı veya yapıların Mimari akımın örneği olması 
+3,4 
+Yapı veya yapıların yapım türü 
+3,7 
+Yapı veya yapıların yapım türü 
+4,2 
+Alanın planlaması (doku) 
+4 
+Kentsel planlaması (doku) 
+4,9 
+Yapıların plan, cephe şemaları 
+4,1 
+Yapıların plan, cephe şemaları 
+4,4 
+Yapıların birbirleriyle olan ilişkisi 
+3,5 
+Yapıların birbirleriyle olan ilişkisi 
+4,2 
+Alanın kaç yıllık geçmişi olduğu 
+4,6 
+Kapalı- açık alan ilişkisi 
+3,5 
+Sit alanında bulunan kalıntı miktarı 
+4,7 
+Yapıların bahçe, bahçe duvarı, girişler ve yol ile 
+kurduğu ilişki 
+3,6 
+Sit alanında bulunan yazılı bilgi miktarı 
+4,1 
+ 
+ 
+Tarihi Değer (Kriter) 
+ 
+ 
+Tarihi Değer (Kriter) 
+ 
+Tarihi Anı değeri 
+3,8 
+Tarihi Anı değeri 
+4,2 
+Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki yaşanan 
+olaylar veya kişiler hakkında bilgi taşıması) 
+4,6 
+Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki 
+yaşanan olaylar veya kişiler hakkında bilgi 
+taşıması) 
+4,5 
+Arkeolojik sit alanının taşıdığı tarihi değerin bölge tarihine 
+sağladığı katkı 
+ 
+4,9 
+Kentel sit alanının taşıdığı tarihi değerin bölge 
+tarihine sağladığı katkı 
+4,5 
+Teknik Değer (Kriter) 
+ 
+ 
+Teknik Değer (Kriter) 
+ 
+Yapımda kullanılan teknikler ve yapım özelliği 
+4 
+Yapımda kullanılan teknikler ve yapım özelliği 
+4,4 
+Yapıların işçilik niteliği 
+3,5 
+Yapıların işçilik niteliği 
+3,5 
+Yapılardaki strüktürün niteliği 
+4 
+Yapılardaki strüktürün niteliği 
+3,97 
+Tarihi yapılarda yapım sisteminin günümüzdeki görünürlüğü 
+3,8 
+Tarihi yapılarda yapım sisteminin günümüzdeki 
+görünürlüğü 
+3,6 
+Bütünsellik Değeri (Kriter) 
+ 
+ 
+Bütünsellik Değeri (Kriter) 
+ 
+Arkeolojik sitin topografya ile kurduğu bütünlük 
+4,9 
+Kentsel sitin topografya ile kurduğu bütünlük 
+5 
+Arkeolojik sit alanında meydana gelen değişiklikler 
+4,6 
+Kentsel Sit alanının bütünlüğü 
+4,3 
+Arkeolojik Sit alanının bütünlüğü 
+4,2 
+Kentsel sit alanında meydana gelen değişiklikler 
+4 
+Arkeolojik sit alanında bulunan yapıların bütünlüğü (ne kadarı 
+ayakta ne kadarı kalıntı halinde) 
+4 
+Kentsel sit alanında bulunan yapıların bütünlüğü 
+(ne kadarı ayakta ne kadarı kalıntı halinde) 
+4 
+Arkeolojik sit alanına Sonradan yapılan uygulamaların etkisi 
+4,2 
+Kentsel sit alanına Sonradan yapılan uygulamaların 
+etkisi 
+4 
+Sosyo-Kültürel Değer (Kriter) 
+ 
+ 
+Sosyo-Kültürel Değer (Kriter) 
+ 
+Alanın geçmiş toplumların kimliğini yansıtması 
+4,8 
+Alanın geçmiş toplumların kimliğini yansıtması 
+4,9 
+Sit alanınn geçmiş toplumların ve günümüz yaşantısıyla 
+ilişkisini koruması 
+4,2 
+Sit alanının geçmiş toplumların ve günümüz 
+yaşantısıyla ilişkisini koruması 
+4,5 
+Alanın toplum bütünlüğüne sağladığı katkı (sosyal bütünlük) 
+3,8 
+Alanın toplum bütünlüğüne sağladığı katkı (sosyal 
+bütünlük) 
+4,2 
+Alanın sahip olduğu manevi değer (dini, ruhani, ruhsal) 
+3,7 
+Alanın sahip olduğu manevi değer (dini, ruhani, 
+ruhsal) 
+3,9 
+Özgünlük Değeri (Kriter) 
+ 
+ 
+Özgünlük Değeri (Kriter) 
+ 
+Alanın plan şeması, yapıların formu: 
+4,2 
+Alanın plan şeması, yapıların formu: 
+4,4 
+Malzemedeki özgünlük 
+4,5 
+Malzemedeki özgünlük 
+4,1 
+Fonksiyonun taşıdığı özgünlük 
+4,5 
+Fonksiyonun taşıdığı özgünlük 
+4,5 
+Bilimsel Değer (Kriter) 
+ 
+ 
+Estetik Değer (Kriter) 
+ 
+Tarih Bilimine Katkı 
+5 
+Yapıların görsel özellikleri (cephe, çıkmalar, kotlar) 
+4,6 
+Kültürel Antropoloji ve Sosyoloji Araştırmalarına Katkı 
+4,8 
+Süslemeler 
+4,2 
+Teknolojik Gelişmelerin ve İlerlemelerin İzlenmesi 
+4,5 
+Yapılarda kullanılan renkler 
+3 
+Doğa Bilimleri Araştırmalarına Katkı 
+3,9 
+Malzemenin sağladığı estetik görünüm 
+4,3 
+ 
+ 
+Tarihi yapıların görünümünün sağladığı simgesel 
+değer 
+4,2 
+ 
+
+§ 10
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1722 
+Değerlendirme sürecinde, 2. Aşamada uzmanların verdiği puanlarla 
+birinci aşamadaki “beklenen değerlerler” karşılaştırılmıştır. Uzman 
+puanı beklenen değere eşit veya büyükse, ilgili soru tam puan almış; 
+düşükse “(Uzman puanı / Beklenen değer) × Soru değeri” sonucunda 
+çıkan puanı alacak şekilde hesaplanmıştır. 
+ 
+Değerlendirme sonunda elde edilen tüm puanlar toplanarak 
+Konuralp’in analitik bir değerlendirmesi yapılmıştır. Yapılan 
+analizler sonucunda alanın arkeolojik değeri 83,61 (Tablo 7), kentsel 
+değeri ise 79,67 olarak belirlenmiş; böylece Konuralp’in korunması 
+gereken kültürel öneminin nicel olarak tespit edilmesi mümkün 
+olmuştur (Tablo 8). 
+ 
+Karar destek sisteminin üçüncü aşamasında, değerlendirme sürecinde 
+yer alan her bir değerin sistem içerisindeki göreli ağırlığını belirlemek 
+amacıyla önem katsayıları hesaplanmıştır. Bu katsayılar, her değerin 
+kendi alanı içerisindeki toplam değerine oranlanmasıyla elde 
+edilmiştir. Bu kapsamda, her bir ana değere (örneğin mimari, tarihi, 
+estetik vb.) ait alt kriterlerin toplam puanı, ait olduğu alanın (örneğin 
+arkeolojik veya kentsel alan) genel toplam puanına bölünmüştür. Elde 
+edilen oran, ilgili değerin söz konusu alan içerisindeki önem ağırlık 
+katsayısını göstermektedir. 
+ 
+Örneğin; arkeolojik alan için mimari değerin alt kriterlerinin toplamı 
+12,86, arkeolojik alanın genel toplamı ise 83,61’dir. Önem katsayısı 
+Eş. 10 şeklinde hesaplanmıştır. 
+ 
+𝑂̈𝑛𝑒𝑚 𝐾𝑎𝑡𝑠𝑎𝑦ı𝑠ı =
+12,86
+83,61 = 0,154 
+ (10) 
+ 
+Bu değer, arkeolojik alan kapsamında mimari değerin göreli 
+ağırlığının 0,154 olduğunu, yani genel toplam içinde yaklaşık %15,4 
+oranında bir öneme sahip bulunduğunu göstermektedir. Aynı yöntem, 
+diğer değer türleri ve kentsel alan için de ayrı ayrı uygulanmıştır. 
+Böylece her değer grubunun kendi alanı içerisindeki önem katsayıları 
+belirlenmiş ve karar destek sisteminin üçüncü aşamasında ağırlık 
+çarpanı olarak kullanılmıştır (Tablo 9). 
+Tablo 5. Uzman cevapları sonucunda elde edilen önem ağırlıkları (Importance Weights Obtained from Expert Responses) 
+ 
+Kentsel sit 
+değerlerinin 
+önem 
+ağırlığı 
+Arkeolog 
+1 
+Arkeolog 
+2 
+Arkeolog 
+3 
+Arkeolog 
+4 
+Arkeolog 
+5 
+Mimar 
+1 
+Mimar 
+2 
+Mimar 
+3 
+Mimar 
+4 
+Mimar 
+5 
+Geo 
+Ortalama 
+Önem 
+Ağırlığı 
+Bütünsellik 
+10 
+10 
+10 
+10 
+9 
+6 
+10 
+9 
+10 
+8 
+9,1 
+0,152 
+Mimari 
+10 
+9 
+10 
+10 
+8 
+4 
+10 
+10 
+10 
+9 
+8,7 
+0,146 
+Tarihi 
+10 
+8 
+7 
+8 
+8 
+5 
+10 
+10 
+9 
+10 
+8,3 
+0,139 
+Sosyo 
+Kültürel 
+10 
+10 
+10 
+8 
+9 
+9 
+10 
+10 
+9 
+4 
+8,6 
+0,144 
+Özgünlük 
+10 
+9 
+10 
+10 
+10 
+10 
+10 
+10 
+10 
+6 
+9,4 
+0,157 
+Teknik 
+Değer 
+10 
+10 
+7 
+8 
+8 
+7 
+9 
+8 
+9 
+7 
+8,2 
+0,137 
+Estetik 
+10 
+8 
+8 
+8 
+7 
+5 
+10 
+7 
+8 
+5 
+7,4 
+0,124 
+Arkeolojik 
+sit 
+değerlerinin 
+önem 
+ağırlığı 
+Arkeolog 
+1 
+Arkeolog 
+2 
+Arkeolog 
+3 
+Arkeolog 
+4 
+Arkeolog 
+5 
+Mimar 
+1 
+Mimar 
+2 
+Mimar 
+3 
+Mimar 
+4 
+Mimar 
+5 
+Geo 
+Ortalama 
+Önem 
+Ağırlığı 
+Mimari 
+7 
+9 
+8 
+7 
+10 
+8 
+10 
+9 
+10 
+10 
+8,8 
+0,145 
+Tarihi 
+9 
+10 
+10 
+10 
+10 
+4 
+10 
+10 
+10 
+9 
+9,2 
+0,152 
+Bilimsel 
+8 
+10 
+10 
+9 
+8 
+5 
+10 
+10 
+9 
+10 
+8,9 
+0,147 
+Sosyo 
+Kültürel 
+6 
+10 
+9 
+7 
+9 
+9 
+8 
+8 
+8 
+7 
+8,1 
+0,134 
+Özgünlük 
+6 
+9 
+10 
+9 
+9 
+7 
+10 
+10 
+10 
+8 
+8,8 
+0,145 
+Teknik 
+Değer 
+7 
+8 
+9 
+9 
+8 
+7 
+7 
+6 
+7 
+9 
+7,7 
+0,127 
+Bütünsellik 
+10 
+10 
+10 
+10 
+7 
+7 
+10 
+10 
+9 
+8 
+9,1 
+0,150 
+ 
+Tablo 6. Değer katsayılarına göre soru değerleri hesaplama tablosu (Table for Calculating Question Scores Based on Value Coefficients) 
+ 
+Kentsel Sit Alanı 
+Arkeolojik Sit Alanı 
+Değer 
+Önem katsayısı çarpı 100 
+bölü soru sayısı 
+Soru değeri 
+Değer 
+Önem katsayısı çarpı 100 
+bölü soru sayısı 
+Soru değeri 
+Mimari 
+0,146x100/7 
+2,09 
+Mimari 
+0,145x100/8 
+1,81 
+Tarihi 
+0,139x100/3 
+4,63 
+Tarihi 
+0,152x100/3 
+5,07 
+Teknik 
+0,137x100/4 
+3,43 
+Teknik 
+0,127x100/4 
+3,18 
+Bütünsellik 
+0,152x100/5 
+3,04 
+Bütünsellik 
+0,150x100/5 
+3,00 
+Sosyo-kültürel 
+0,144x100/4 
+3,60 
+Sosyo-kültürel 
+0,134x100/4 
+3,35 
+Özgünlük 
+0,157x100/3 
+5,23 
+Özgünlük 
+0,145x100/3 
+4,83 
+Estetik 
+0,124x100/5 
+2,48 
+Bilimsel 
+0,147x100/4 
+3,68 
+ 
+
+§ 11
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1723 
+Üç aşamadan meydana gelen çalışmanın üçüncü aşaması, Konuralp 
+Karma Sit Alanı’na önerilen müdahalelerin alanın sahip olduğu 
+değerler üzerindeki etkilerini belirlemeyi amaçlamaktadır. Bu 
+kapsamda Analitik Hiyerarşi Süreci (AHP) yöntemi kullanılarak, 
+kriterler (değerler) ve alternatifler (müdahaleler) arasında ikili 
+karşılaştırmalar yapılmıştır (Şekil 4). 
+ 
+Uzman grubuna AHP yöntemi ve ikili karşılaştırma tekniği 
+açıklanmış, hazırlanan anket uygulanmıştır. Uzmanlar, alanın 
+arkeolojik ve kentsel özelliklerini dikkate alarak dört müdahale 
+seçeneğini ayrı ayrı değerlendirmiştir. Her bir müdahalenin alan 
+değerlerine olan etkisi, Saaty’nin AHP ölçeği (Tablo 2) doğrultusunda 
+puanlandırılmıştır. 
+ 
+Elde edilen veriler, arkeolojik ve kentsel değerler üzerindeki etkileri 
+nicel olarak analiz etmek amacıyla değerlendirilmiştir. Her bir değer 
+için oluşturulan matrislerin sonuçları birleştirilmiş, 2. aşamada 
+belirlenen değer ağırlıkları (wi) ile çarpılarak müdahalelerin nihai 
+önem sırası elde edilmiştir. Son olarak, kararların geçerliliğini 
+doğrulamak üzere tutarlılık analizi yapılmış ve tutarlı bulunan 
+sonuçlar nihai olarak kabul edilmiştir. 
+Tablo 7. Konuralp arkeolojik sit alanının taşıdığı değerin sayısal olarak elde edilmesi 
+(Quantification of the Heritage Values of the Konuralp Archaeological Site) 
+ 
+Arkeolojik Sit Alanı 
+Beklenen 
+Değer 
+Alanın Değeri 
+(uzman cevabı) 
+Soru 
+Değeri 
+Sonuç 
+Değeri 
+Mimari Değer (Kriter) 
+ 
+ 
+ 
+ 
+Yapı veya yapıların Mimari akımın örneği olması 
+Yapı veya yapıların yapım türü 
+Alanın planlaması (doku) 
+Yapıların plan, cephe şemaları 
+Yapıların birbirleriyle olan ilişkisi 
+Alanın kaç yıllık geçmişi olduğu 
+Sit alanında bulunan kalıntı miktarı 
+Sit alanında bulunan yazılı bilgi miktarı 
+3,7 
+3,7 
+4 
+4,1 
+3,5 
+4,6 
+4,7 
+4,1 
+4,28 
+4,14 
+3 
+3,14 
+2,71 
+4,42 
+4,42 
+3,71 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,81 
+1,36 
+1,39 
+1,40 
+1,74 
+1,70 
+1,64 
+Mimari Değer İçin Toplam 
+12,86 
+Tarihi Değer (Kriter) 
+Tarihi Anı değeri 
+Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki 
+yaşanan olaylar veya kişiler hakkında bilgi taşıması) 
+Arkeolojik sit alanının taşıdığı tarihi değerin bölge 
+tarihine sağladığı katkı 
+3,8 
+4,6 
+ 
+4,9 
+3,4 
+4 
+ 
+4,42 
+5,07 
+5,07 
+ 
+5,07 
+4,53 
+4,41 
+ 
+4,57 
+Tarihi Değer İçin Toplam 
+13,51 
+Teknik Değer (Kriter) 
+Yapımda kullanılan teknikler ve yapım özelliği 
+Yapıların işçilik niteliği 
+Yapılardaki strüktürün niteliği 
+Tarihi yapılarda yapım sisteminin günümüzdeki 
+görünürlüğü 
+4 
+3,5 
+4 
+3,8 
+4,42 
+3,71 
+3,4 
+3,5 
+3,18 
+3,18 
+3,18 
+3,18 
+3,18 
+3,18 
+2,70 
+2,92 
+Teknik Değer İçin Toplam 
+11,97 
+Bütünsellik Değeri (Kriter) 
+- 
+Arkeolojik sitin topografya ile kurduğu bütünlük 
+Arkeolojik sit alanında meydana gelen değişiklikler 
+Arkeolojik Sit alanının bütünlüğü 
+Arkeolojik sit alanında bulunan yapıların bütünlüğü (ne 
+kadarı ayakta ne kadarı kalıntı halinde) 
+Arkeolojik sit alanına Sonradan yapılan uygulamaların 
+etkisi 
+4,9 
+4,6 
+4,2 
+4 
+ 
+4,2 
+3,7 
+2 
+2,85 
+3 
+ 
+2 
+3,00 
+3,00 
+3,00 
+3,00 
+ 
+3,00 
+2,27 
+1,30 
+2,04 
+2,25 
+ 
+1,43 
+Bütünsellik Değeri için Toplam 
+9,28 
+Sosyo-Kültürel Değer (Kriter) 
+Alanın geçmiş toplumların kimliğini yansıtması 
+Sit alanınn geçmiş toplumların ve günümüz yaşantısıyla 
+ilişkisini koruması 
+Alanın toplum bütünlüğüne sağladığı katkı (sosyal 
+bütünlük) 
+Alanın sahip olduğu manevi değer (dini, ruhani, ruhsal) 
+4,8 
+4,2 
+ 
+3,8 
+ 
+3,7 
+4 
+3,14 
+ 
+3,28 
+ 
+3 
+3,35 
+3,35 
+ 
+3,35 
+ 
+3,35 
+2,79 
+2,50 
+ 
+2,89 
+ 
+2,72 
+Sosyo-Kültürel Değer için Toplam 
+10,90 
+Özgünlük Değeri (Kriter) 
+- 
+Alanın plan şeması, yapıların formu: 
+Malzemedeki özgünlük 
+Fonksiyonun taşıdığı özgünlük 
+4,2 
+4,5 
+4,5 
+3,71 
+3,85 
+3,71 
+4,83 
+4,83 
+4,83 
+4,27 
+4,13 
+3,98 
+Özgünlük Değeri için Toplam 
+12,39 
+Bilimsel Değer (Kriter) 
+- 
+Tarih Bilimine Katkı 
+Kültürel Antropoloji ve Sosyoloji Araştırmalarına Katkı 
+Teknolojik Gelişmelerin ve İlerlemelerin İzlenmesi 
+Doğa Bilimleri Araştırmalarına Katkı 
+5 
+4,8 
+4,5 
+3,9 
+4,5 
+4,14 
+4,14 
+3 
+3,68 
+3,68 
+3,68 
+3,68 
+3,31 
+3,17 
+3,38 
+2,83 
+Bilimsel Değer için Toplam 
+12,69 
+Genel ToplaM 
+ 
+ 
+100,00 
+ 83,61 
+
+§ 12
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1724 
+ 
+ 
+Tablo 8. Konuralp kentsel sit alanının taşıdığı değerin sayısal olarak elde edilmesi 
+(Quantification of the Heritage Values of the Konuralp Urban Conservation Area) 
+ 
+Kentsel Sit Alanı 
+Beklenen 
+Değer 
+Alanın Değeri 
+(Uzman Cevabı) 
+Soru 
+Değeri 
+Sonuç 
+Değeri 
+Mimari Değer (Kriter) 
+ 
+ 
+ 
+ 
+Yapı veya yapıların Mimari akımın örneği olması 
+Yapı veya yapıların yapım türü 
+Kentsel planlaması (doku) 
+Yapıların plan, cephe şemaları 
+Yapıların birbirleriyle olan ilişkisi 
+Kapalı- açık alan ilişkisi 
+Yapıların bahçe, bahçe duvarı, girişler ve yol ile kurduğu ilişki 
+3,4 
+4,2 
+4,9 
+4,4 
+4,2 
+3,5 
+3,6 
+4 
+4 
+3,3 
+3,3 
+3,1 
+3,4 
+3,7 
+2,09 
+2,09 
+2,09 
+2,09 
+2,09 
+2,09 
+2,09 
+2,09 
+1,99 
+1,40 
+1,56 
+1,54 
+2,03 
+2,09 
+Mimari Değer İçin Toplam 
+12,69 
+ Tarihi Değer (Kriter) 
+- 
+Tarihi Anı değeri 
+Tarihi sosyal yaşantıya kanıt oluşturma (Geçmişteki yaşanan 
+olaylar veya kişiler hakkında bilgi taşıması) 
+Kentel sit alanının taşıdığı tarihi değerin bölge tarihine sağladığı 
+katkı 
+4,2 
+4,5 
+ 
+4,5 
+2,9 
+3,6 
+ 
+4,1 
+4,63 
+4,63 
+ 
+4,63 
+3,20 
+3,71 
+ 
+4,22 
+Tarihi Değer İçin Toplam 
+11,13 
+Teknik Değer (Kriter) 
+- 
+Yapımda kullanılan teknikler ve yapım özelliği 
+Yapıların işçilik niteliği 
+Yapılardaki strüktürün niteliği 
+Tarihi yapılarda yapım sisteminin günümüzdeki görünürlüğü 
+4,4 
+3,5 
+3,975 
+3,6 
+4,22 
+3,44 
+3,44 
+3,11 
+3,43 
+3,43 
+3,43 
+3,43 
+3,28 
+3,37 
+2,96 
+2,96 
+Teknik Değer İçin Toplam 
+12,57 
+ Bütünsellik Değeri (Kriter) 
+- 
+Kentsel sitin topografya ile kurduğu bütünlük 
+Kentsel Sit alanının bütünlüğü 
+Kentsel sit alanında meydana gelen değişiklikler 
+Kentsel sit alanında bulunan yapıların bütünlüğü (ne kadarı 
+ayakta ne kadarı kalıntı halinde) 
+Kentsel sit alanına Sonradan yapılan uygulamaların etkisi 
+5 
+4,3 
+4 
+4 
+ 
+4 
+3,22 
+3,44 
+2 
+3,11 
+ 
+2,3 
+3,04 
+3,04 
+3,04 
+3,04 
+ 
+3,04 
+1,96 
+2,43 
+1,52 
+2,36 
+ 
+1,75 
+Bütünsellik Değeri için Toplam 
+ 
+ 
+ 
+10,02 
+ Sosyo-Kültürel Değer (Kriter) 
+- 
+Alanın geçmiş toplumların kimliğini yansıtması 
+Sit alanının geçmiş toplumların ve günümüz yaşantısıyla 
+ilişkisini koruması 
+Alanın toplum bütünlüğüne sağladığı katkı (sosyal bütünlük) 
+Alanın sahip olduğu manevi değer (dini, ruhani, ruhsal) 
+4,9 
+4,5 
+ 
+4,2 
+3,9 
+4,1 
+3,66 
+ 
+3 
+2,66 
+3,60 
+3,60 
+ 
+3,60 
+3,60 
+3,01 
+2,93 
+ 
+2,57 
+2,46 
+Sosyo-Kültürel Değer için Toplam 
+10,97 
+Özgünlük Değeri (Kriter) 
+- 
+Alanın plan şeması, yapıların formu: 
+Malzemedeki özgünlük 
+Fonksiyonun taşıdığı özgünlük 
+4,4 
+4,1 
+4,5 
+3,11 
+2,88 
+3,11 
+5,23 
+5,23 
+5,23 
+3,70 
+3,68 
+3,62 
+Özgünlük Değeri için Toplam 
+10,99 
+Estetik Değer (Kriter) 
+Yapıların görsel özellikleri (cephe, çıkmalar, kotlar) 
+Süslemeler 
+Yapılarda kullanılan renkler 
+Malzemenin sağladığı estetik görünüm 
+Tarihi yapıların görünümünün sağladığı simgesel değer 
+4,6 
+4,2 
+3 
+4,3 
+4,2 
+4,22 
+3,77 
+3,77 
+4,5 
+3,11 
+2,48 
+2,48 
+2,48 
+2,48 
+2,48 
+2,28 
+2,23 
+2,48 
+2,48 
+1,84 
+Estetik Değer için Toplam 
+ 
+ 
+ 
+ 11,30 
+Genel Toplam 
+ 
+ 
+100 
+ 79,68 
+ 
+Tablo 9. Konuralp kentsel ve arkeolojik sit alanı için değerlerin önem katsayıları 
+(Importance weights of values for the Konuralp urban and archaeological site) 
+ 
+Değerler 
+Mimari 
+Tarihi 
+Teknik 
+Bütünsellik 
+Sosyo-Kültürel 
+Özgünlük 
+Bilimsel 
+Arkeolojik Sit alanı için 
+Önem katsayısı (wi) 
+0,154 
+0,162 
+0,143 
+0,111 
+0,130 
+0,148 
+0,152 
+Değerler 
+Mimari 
+Tarihi 
+Teknik 
+Bütünsellik 
+Sosyo-Kültürel 
+Özgünlük 
+Estetik 
+Kentsel Sit alanı için Önem 
+katsayısı (wi) 
+0,159 
+0,140 
+0,158 
+0,126 
+0,138 
+0,138 
+0,142 
+ 
+
+§ 13
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1725 
+Konuralp arkeolojik sit alanında yer alan değerler için müdahalelere 
+ait öncelik vektörünün belirlenmesi: Konuralp’te kentsel ve arkeolojik 
+değerlerin üst üste geçtiği çakışan alanların koruma sürecinde, her iki 
+değerin de bütüncül bir yaklaşımla ele alınması gerekmektedir. Bu 
+bağlamda, yapılacak müdahalelerin hangi değerler üzerinde ne tür 
+etkiler yaratacağının doğru biçimde analiz edilmesi kritik bir 
+aşamadır. Alan üzerinde gerçekleştirilen saha çalışmaları sonucunda, 
+fiziksel değişimler, tarihi doku kayıpları ve kullanım kaynaklı 
+bozulmalar tespit edilmiş; bu sorunlara doğrudan yanıt verebilecek 
+dört temel müdahale önerisi geliştirilmiştir (Tablo 10). 
+ 
+Konuralp arkeolojik sit alanında önerilen müdahalelerin alanın 
+taşıdığı değerler üzerindeki etkilerini belirlemek amacıyla Analitik 
+Hiyerarşi Süreci (AHP) yöntemi uygulanmıştır. Problem, değerler ve 
+müdahaleler tanımlandıktan sonra, AHP’nin temel adımlarından biri 
+olan öncelik vektörlerinin belirlenmesi aşamasına geçilmiştir. Bu 
+kapsamda, ikinci uzman grubuna, arkeolojik sit alanı özelinde 
+belirlenen yedi değer (Mimari, Tarihi, Bilimsel, Teknik, Bütünsellik, 
+Sosyo-Kültürel, Özgünlük) için önerilen dört müdahalenin değerleri 
+ne ölçüde etkilediği sorulmuştur. Uzmanlar, her bir değere ilişkin ikili 
+karşılaştırma matrislerini Saaty’nin AHP ölçeğine göre doldurmuş; 
+elde edilen yanıtların geometrik ortalaması alınarak ortak bir karar 
+matrisi oluşturulmuştur. Ardından, oluşturulan ikili karşılaştırma 
+matrisleri normalizasyon işlemine tabi tutulmuş; her sütundaki 
+değerlerin toplamına oranlanarak birim ölçeğe indirgenmiştir. 
+Normalizasyon sonucu elde edilen değerlerin satır ortalamaları 
+alınarak öncelik vektörleri hesaplanmış ve böylece her bir değer için 
+müdahalelerin göreli önem dereceleri belirlenmiştir. Konuralp kentsel 
+sit alanında önerilen müdahalelerin, alanın sahip olduğu kentsel 
+değerler üzerindeki etkilerini belirlemek amacıyla aynı işlemler ayrı 
+ayrı uygulanarak kentsel sit alanı için her bir değer (Mimari, Tarihi, 
+Estetik, Teknik, Bütünsellik, Sosyo-Kültürel ve Özgünlük) için de 
+müdahalelerin göreli önem dereceleri belirlenmiştir (Tablo 12). 
+ 
+Tablo 13’te sunulan arkeolojik sit alanına ilişkin mimari değerlerin 
+ikili karşılaştırma süreci, alanda belirlenen 7 arkeolojik ve 7 kentsel 
+değere ayrı olarak uygulanmıştır (Tablo 11). Son aşamada, hesaplanan 
+öncelik vektörlerinin tutarlılığı tutarlılık oranı (CR) üzerinden test 
+edilmiştir. Tüm değerler için yapılan analizlerde CR değerlerinin 
+0,1’in altında (arkeolojik alanı için: Mimari 0,03; Tarihi 0,009, 
+Bilimsel 0,01, Sosyo Kültürel 0,01, Özgünlük 0,03, Teknik değer 
+0,01, Bütünsellik 0,008, Kentsel alan için: Mimari (0,03), Tarihi 
+(0,05), Estetik (0,002), Sosyo-Kültürel (0,02), Özgünlük (0,02), 
+Teknik (0,04) ve Bütünsellik (0,02)) olduğu belirlenmiş; böylece 
+uzman değerlendirmelerinin tutarlı olduğu sonucuna ulaşılmıştır. 
+Matris sonucunca her bir değer için müdahalelerin önem sırası ayrı 
+ayrı elde edilmiştir. 
+ 
+Arkeolojik sit alanı için nihai karar matrisinin oluşturulması: Nihai 
+karar matrisi, her bir arkeolojik değere yönelik müdahalelerin ikili 
+karşılaştırması yapıldıktan sonra, tüm değerlerin tablo halinde 
+düzenlenmesi ve 2. uzman grubu tarafından 2. Aşamada belirlenen 
+değerlerin önem ağırlıklarının (wi) çarpan olarak eklenmesiyle elde 
+edilen son durumu ifade etmektedir. Bu sonuç, arkeolojik sit alanı için 
+müdahalelerin önem sırasının belirlenmesini sağlamıştır (Tablo 13). 
+ 
+ 
+Şekil 4. Üç seviyeli analitik hiyerarşi yapısı (Structure of a three-level analytical hierarchy) 
+ 
+Tablo 10. Konuralp’te olası müdahaleler (Possible Interventions in Konuralp) 
+ 
+Müdahaleler 
+Açıklama 
+Müdahale 1 (M1): 
+Antik tiyatro kalıntıları üzerinde yer alan bir dönemim yapım tekniği ve kültürünü yansıtan yapıların yıkılması 
+ve antik tiyatronun belirgin olarak açığa çıkaracak kazı çalışmasının yapılması. (Yapıların rölöve çizimlerinin 
+hazırlanarak gerekli ve yeterli belgeleme çalışması tamamlandıktan sonra yapıların yıkılması) 
+ 
+Müdahale 2(M2): 
+Sit alanı içerisinde yer alan yapıların restore edilmesi, yapıların bulunduğu alanda arkeolojik buluntular için 
+kazı çalışması yapılmaması, yapıların bulunduğu alanda çevre düzenlemesinin yapılması. (Yapıların aslına 
+uygun olarak restore edilmesi, yapıların özgünlüğüne zarar vermeyecek şekilde alanın ihtiyacına göre yeni 
+işlevler atanması) 
+ 
+Müdahale 3(M3): 
+Sit sınırları içerisindeki niteliksiz yapıların yıkılması, nitelikli yapıların olduğu gibi bırakılması, arkeolojik 
+buluntuların bulunduğu alanların dışındaki nitelikli yapıların bakım onarım ve restorasyon çalışmalarının 
+yapılması, bu alandaki arkeolojik alanda kazı yapılmayıp olduğu gibi bırakılması (rezerv alan). 
+ 
+Müdahale 4(M4): 
+Tiyatro alanın kapsayan arkeolojik sit alanında bulunan bütün yapıların kaldırılması, tiyatro alanının ve 
+çevresinin açığa çıkarılması, açığa çıkarılan tiyatro alanını dış etkenlere (iklim vb) karşı koruyacak alan 
+çalışmasının yapılması (üst örtü vb.). 
+ 
+
+§ 14
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1726 
+ 
+ 
+ 
+ 
+Tablo 11. Arkeolojik sit alanı için mimari değerin ikili karşılaştırılması, normalizasyonu, tutarlılık testi ve öncelik sırasının elde 
+edilmesi (Pairwise Comparison, Normalization, Consistency Test, and Priority Ranking of Architectural Value for the Archaeological Site) 
+ 
+Mimari Değer 
+M1 
+M2 
+M3 
+M4 
+ 
+M1 
+M2 
+M3 
+M4 
+1 
+ 1/6 
+ 1/5 
+1 1/2 
+6 
+1 
+2 1/2 
+6 
+5 
+ 2/5 
+1 
+5 
+ 2/3 
+ 1/6 
+ 1/5 
+1 
+ 
+Toplam 
+2,87 
+15,50 
+11,40 
+2,03 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Normalizasyon 
+M1 
+M2 
+M3 
+M4 
+Öncelik 
+Vektörü 
+M1 
+M2 
+M3 
+M4 
+0,35 
+0,06 
+0,07 
+0,52 
+0,39 
+0,06 
+0,16 
+0,39 
+0,44 
+0,04 
+0,09 
+0,44 
+0,33 
+0,08 
+0,10 
+0,49 
+0,38 
+0,06 
+0,10 
+0,46 
+Toplam 
+1,00 
+1,00 
+1,00 
+1,00 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tutarlılık 
+Öncelik Vektörü (ai) 
+Ti 
+Ti/ai 
+ 
+ 
+M1 
+M2 
+M3 
+M4 
+0,38 
+0,06 
+0,10 
+0,46 
+1,5634 
+0,2409 
+0,4213 
+1,9046 
+4,1624 
+4,0205 
+4,0395 
+4,1387 
+ 
+λmax : 
+CI: 
+CR: 
+4,0903 
+0,0301 
+0,033434 
+ 
+Tablo 12. Arkeolojik sit ve Kentsel sit alanlarındaki değerler için müdahalelerin önem sıralaması 
+(Priority Ranking of Interventions Based on Values in Archaeological and Urban Heritage Sites) 
+ 
+Değerler 
+Arkeolojik sit alanında değerler 
+için Müdahale Önem Sıralaması 
+Değerler 
+Kentsel sit alanında değerler için 
+Müdahale Önem Sıralaması 
+Mimari 
+Tarihi 
+Bilimsel 
+Sosyo Kültürel 
+Teknik 
+Bütünsellik 
+Özgünlük 
+M4> M1> M3> M2 
+M1> M4> M3> M2 
+M1> M4> M3> M2 
+M1> M4> M3> M2 
+M4> M1> M3> M2 
+M1> M4> M3> M2 
+M1> M4> M3> M2 
+Mimari 
+Tarihi 
+Estetik 
+Sosyo Kültürel 
+Teknik 
+Bütünsellik 
+Özgünlük 
+M2 > M3> M1 > M4 
+M2 > M3> M1 > M4 
+M2 > M3> M1 > M4 
+M2 > M3> M1 > M4 
+M2 > M3> M1 > M4 
+M2 > M3> M1 > M4 
+M2 = M3> M1 > M4 
+ 
+Tablo 13. Arkeolojik sit alanı için müdahale önem sıralamasının belirlenmesi 
+(Determination of Intervention Priority Ranking for the Archaeological Site) 
+ 
+ 
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+1 
+Değerlerin 
+Önem 
+ağırlığı 
+(Wi) 
+0,154 
+0,162 
+0,152 
+0,130 
+0,148 
+0,143 
+0,111 
+Müdahalelerin 
+Önem 
+Ağırlıkları 
+Sıralama 
+2 
+ Değerler 
+Mimari 
+Tarihi 
+Bilimsel 
+Sosyo 
+Kültürel 
+Özgünlük 
+Teknik 
+Değer 
+Bütünsellik 
+3 
+4 
+5 
+6 
+M1 
+M2 
+M3 
+M4 
+0,38 
+0,06 
+0,10 
+0,46 
+0,44 
+0,07 
+0,11 
+0,39 
+0,42 
+0,10 
+0,14 
+0,33 
+0,43 
+0,11 
+0,12 
+0,35 
+0,44 
+0,09 
+0,14 
+0,33 
+0,38 
+0,08 
+0,11 
+0,43 
+0,46 
+0,07 
+0,09 
+0,38 
+0,4189 
+0,0817 
+0,111 
+0,3822 
+1 
+4 
+3 
+2 
+ 
+Tablo 14. Kentsel sit alanı için müdahale önem sıralamasının belirlenmesi 
+(Determination of Intervention Priority Ranking for the Urban Heritage Site) 
+ 
+ 
+A 
+B 
+C 
+D 
+E 
+F 
+G 
+H 
+I 
+J 
+1 
+Değerlerin 
+Önem 
+ağırlığı (Wi) 
+0,159 
+0,140 
+0,142 
+0,138 
+0,138 
+0,158 
+0,126 
+Müdahalelerin 
+Önem 
+Ağırlıkları 
+Sıralama 
+2 
+ Değerler 
+Mimari 
+Tarihi 
+Estetik 
+Sosyo 
+Kültürel 
+Özgünlük 
+Teknik 
+Değer 
+Bütünsellik 
+3 
+4 
+5 
+6 
+M1 
+M2 
+M3 
+M4 
+0,09 
+0,53 
+0,32 
+0,07 
+0,09 
+0,52 
+0,33 
+0,06 
+0,13 
+0,40 
+0,38 
+0,09 
+0,10 
+0,47 
+0,37 
+0,07 
+0,10 
+0,41 
+0,41 
+0,07 
+0,10 
+0,42 
+0,42 
+0,06 
+0,09 
+0,50 
+0,34 
+0,06 
+0,1007 
+0,4640 
+0,3680 
+0,0684 
+3 
+1 
+2 
+4 
+ 
+
+§ 15
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1727 
+Kentsel sit alanı için nihai karar matrisinin oluşturulması: Kentsel sit 
+alanına yönelik nihai karar matrisi, her bir kentsel değere ilişkin 
+müdahalelerin ikili karşılaştırmaları tamamlandıktan sonra elde 
+edilmiştir. Bu aşamada, her bir değere ait öncelik vektörleri tablo 
+hâlinde bir araya getirilmiş ve 2. uzman grubunun 2. aşamada 
+belirlediği değer önem ağırlıkları (wi) çarpan olarak uygulanmıştır. 
+Elde edilen bu birleşik tablo, kentsel sit alanında önerilen 
+müdahalelerin tüm değerler üzerindeki bileşik etkisini nicel olarak 
+ortaya 
+koymakta 
+ve 
+müdahalelerin 
+nihai 
+önem 
+sırasının 
+belirlenmesini sağlamaktadır (Tablo 14). 
+ 
+Kentsel arkeolojik sit alanı için Nihai sonuç: Kentsel sit alanı ve 
+arkeolojik sit alanı için müdahalelere ait önem ağırlıkları ayrı ayrı 
+hesaplandıktan sonra, her iki alanın sonuçları karşılaştırmalı olarak 
+değerlendirilmiştir. Bu kapsamda, iki alan için elde edilen önem 
+ağırlıklarının aritmetik ortalaması alınarak, Konuralp’in bütüncül 
+koruma yaklaşımı doğrultusunda kentsel ve arkeolojik sit alanlarını 
+kapsayan nihai müdahale öncelik sıralaması oluşturulmuştur. Bu 
+sonuç, alanın çok katmanlı yapısına uygun olarak geliştirilen koruma 
+stratejilerinin önceliklendirilmesine bilimsel bir temel sağlamaktadır 
+(Tablo 15). 
+ 
+Tablo 15. Kentsel ve arkeolojik sit alanı için müdahalelerin önem 
+sırası 
+(Priority ranking of interventions for urban and archaeological heritage sites) 
+ 
+Müdahaleler 
+Önem Ağırlıkları 
+Sıralama 
+M1 
+M2 
+M3 
+M4 
+0,2598 
+0,2729 
+0,2426 
+0,2253 
+2 
+1 
+3 
+4 
+ 
+Uzmanların görüşlerine dayalı olarak yapılan analizler sonucunda, 
+alanın sahip olduğu kentsel ve arkeolojik değerlerin, önerilen 
+müdahalelerden farklı oranlarda etkilendiği tespit edilmiştir. 
+Müdahale 1 ve Müdahale 4’ün arkeolojik sit alanında bulunan 
+değerleri olumlu yöne etkilerken, kentsel sit alanında bulunan 
+değerleri olumsuz yönde etkileyeceği tespit edilmiştir. Müdahale 2 ve 
+Müdahale 3’ün kentsel sit alanında bulunan değerleri olumlu yöne 
+ 
+Tablo 16. Sonuç tablosu (Results table) 
+ 
+1. Kriterler Arası İlişkilerin ve Müdahalelerin Etki Analizi 
+Çalışma, mimari, tarihi, teknik, bütünsellik, estetik, özgünlük, bilimsel ve sosyo-kültürel değerlerin eş zamanlı olarak değerlendirilmesini 
+sağlayarak, karar alma sürecine bütüncül bir yaklaşım kazandırmıştır. Bu kapsamda, dört farklı müdahalenin (M1, M2, M3, M4) her bir değere 
+olan etkisi uzmanlar tarafından sayısallaştırılmıştır. Analizler sonucunda, koruma odaklı ve geri dönüşümlü müdahalelerin alanın özgünlüğü ve 
+bütünlüğü açısından olumlu sonuçlar verdiği, buna karşılık yoğun fiziksel müdahalelerin (yeniden yapılandırma, geniş ölçekli inşai 
+uygulamalar) alanın tarihi kimliği üzerinde olumsuz etkiler yarattığı sayısal olarak ifadesi sağlanarak analiz edilebilir hale getirilmiştir. 
+2. Müdahaleler Arasında Öncelik Sıralaması 
+AHP yöntemiyle yapılan değerlendirmelerde, Konuralp sit alanına yönelik müdahaleler M2 > M1 > M3 > M4 şeklinde önem sırasına göre 
+sıralanmıştır. Bu sonuç, çalışmanın müdahaleler arasında objektif ve analitik bir önceliklendirme yapabildiğini göstermektedir. Ancak, M1 
+müdahalesi her ne kadar ikinci sırada önem taşır görünse de tescilli yapıların yıkımını içermesi nedeniyle hem ulusal mevzuata hem de 
+uluslararası koruma ilkelerine aykırı bulunmuştur. Bu durum, süreç sonunda çıktıların mevzuat denetimi süzgecinden geçirilmesi gerekliliğini 
+açıkça ortaya koymuştur. 
+3. Karar Süreçlerinde Hız ve Güvenilirlik 
+Çalışma, karar alma süreçlerinde zaman tasarrufu sağlama, alandaki olası tahribatların erken tespiti ve müdahalenin daha hızlı yönlendirilmesine 
+olanak sağlama potansiyelini taşımaktadır. Konuralp özelinde yapılan bu çalışma kapsamında, yapılacak müdahalelerin etkileri AHP (Analitik 
+Hiyerarşi Süreci) yöntemi aracılığıyla uzman görüşlerine dayalı olarak değerlendirilmiştir. Müdahalelerin, alandaki koruma değerleri üzerindeki 
+etkilerini belirlemek amacıyla yapılan ikili karşılaştırmaların sonuçları, nihai analiz öncesinde tutarlılık testine tabi tutulmuştur. İlk aşamada, 
+uzman yanıtlarının yaklaşık %50’si tutarsız bulunmuş; bu durum, katılımcıların değerlendirmelerini yeniden gözden geçirmelerini 
+gerektirmiştir. Yenilenen yanıtlar tekrar test edilerek, tutarlılık oranı %80’e yükseltilmiştir. Analiz sürecinde yalnızca bu %80 oranındaki tutarlı 
+veri seti kullanılmış, tutarsız %20’lik kısım sistem dışında bırakılmıştır. Bu düzenleme ile, yalnızca doğrulanmış ve güvenilir verilerin karar 
+sürecine dahil edilmesi sağlanmış; böylece sonuçların bilimsel geçerliliği artırılmış ve hata payı en aza indirilmiştir. Bu yaklaşım, çalışmanın 
+karar verme sürecindeki güvenilirliğini ve analitik sağlamlığını güçlendiren temel bir unsur olmuştur. 
+4. Yönetimsel Süreçlerin İyileştirilmesi 
+Çalışma, farklı kurumlar (belediye, bakanlıklar, koruma kurulları) ile farklı disiplinlerden uzmanlar (mimar, arkeolog, sanat tarihçisi, harita 
+mühendisi) arasındaki koordinasyonu güçlendirme potansiyelini taşımaktadır. Yapılan çalışma ile uzman görüşleri sayısal verilerle 
+desteklenerek kurumsal iletişimde ortak bir platform oluşturulabilmekte böylece disiplinler arası koordinasyon artırarak yönetimsel süreçlerin 
+etkinliği geliştirilebilmektedir. 
+5. Objektif ve Esnek Bir Yapı 
+Bu çalışma ile nitel (uzman görüşleri) ve nicel (sayısal analizler) veriler bütünleştirilerek, sezgilere dayalı kararların yerine objektif ve 
+hesaplanabilir bir sistem önerilmektedir. Ayrıca, yapısı itibarıyla esnek ve uyarlanabilir olduğundan, farklı sit türlerine (doğal, tarihi, kırsal, 
+karma vb.) göre yeniden düzenlenebilir niteliktedir. 
+6. Bulguların Mevzuatla Uyum Analizi 
+Analiz sonuçları, Venedik Tüzüğü (1964), Valetta İlkeleri (2011) ve ICOMOS koruma yaklaşımlarında vurgulanan minimum müdahale, geri 
+dönüşümlülük, yerinde koruma ve özgünlüğün korunması ilkeleriyle değerlendirildiğinde; çalışma kapsamında geliştirilen karar destek 
+sisteminin bu ilkeleri yeniden tanımlayan bir yaklaşım sunmadığı, ancak müdahale seçeneklerinin söz konusu ilkelerle ilişkili koruma değerleri 
+(özgünlük, bütünlük, tarihi değer, estetik değer vb.) üzerindeki olası etkilerini uzman değerlendirmeleri aracılığıyla sayısallaştırarak 
+karşılaştırmalı bir değerlendirme olanağı sağladığı görülmektedir. Bu yönüyle çalışma, koruma kararlarının yalnızca nitel değerlendirmelere 
+dayalı olarak değil, farklı müdahale alternatiflerinin koruma değerleri üzerindeki etkilerini dikkate alan analitik bir süreç içinde desteklenmesine 
+katkı sağlamaktadır. 
+7. Bütçe ve Önceliklendirme Açısından Kullanılabilirlik 
+Yapılan çalışma ile bütçe yetersizliği durumunda hangi alanlara öncelik verilmesi gerektiğinin belirlenmesinde bir sıralama yapılma olanağı 
+mevcuttur. Konuralp sit alanı için yapılan analizde alanın toplam değeri 100 üzerinden 82,25 olarak hesaplanmış olup; bu tür ölçütlerin farklı 
+sit alanlarında uygulanmasıyla, öncelikli koruma gerektiren alanların belirlenmesi mümkün olabilecektir. 
+8. Uygulama ve Yazılım Önerileri 
+Çalışmada kullanılan Excel yazılımı veri işleme sürecinde etkili sonuçlar vermiş olmasına rağmen, ilerleyen çalışmalarda Expert Choice veya 
+Super Decisions yazılımlarının kullanılmasıyla sürecin hızının ve kolaylığının artırılması önerilmektedir. Ayrıca, süreci otomatikleştiren ve 
+çoklu veri setlerini bütünleştiren yeni yazılım destekli bir versiyonun geliştirilmesi, çalışmanın kurumsal ölçekte uygulanabilirliğini artıracaktır. 
+ 
+
+§ 16
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1728 
+etkilerken, arkeolojik sit alanında bulunan değerleri olumsuz yönde 
+etkileyeceği tespit edilmiştir. Konuralp kentsel ve arkeolojik sit 
+alanına yönelik uzman değerlendirmeleri kentsel alan ve arkeolojik 
+alan olarak ayrı ayrı incelendikten sonra, bu değerlendirme 
+sonuçlarının aritmetik ortalaması alınarak müdahalelerin önem sırası 
+belirlenmiştir. 
+Yapılan 
+değerlendirme 
+sonucunda, 
+müdahale 
+öncelikleri sırasıyla Müdahale 2, Müdahale 1, Müdahale 3 ve 
+Müdahale 4 şeklinde sıralanmıştır. Uzmanların verdiği tüm cevaplar 
+tutarlılık testine tabi tutulmuştur. Tutarlılık testini geçemeyen 
+cevaplar için uzmanlardan yeniden değerlendirme yapmaları 
+istenmiştir. Yeniden değerlendirilen cevaplar arasında tutarsız olanlar 
+işleme alınmamış böylece doğruluk ve tutarlılık oranı artırılmıştır. 
+ 
+6. Sonuçlar ve Tartışmalar (Results and Discussions) 
+ 
+Bu çalışma, arkeolojik ve kentsel sit alanlarının çakışık bulunması 
+durumunda bütüncül korunmasının bilimsel, bütüncül ve analitik bir 
+temelde nesnel karar alma süreçleri ile yapılabilirliğinde, karar destek 
+sisteminin verimliliğini incelemek amacındadır. Bu amaçla 3 aşamalı 
+bir sistem kurgulanarak Konuralp Kentsel ve Arkeolojik Sit Alanı 
+örneğinde denenmiştir. Çalışma sonucunda elde edilen bulgular, 
+Konuralp için koruma süreçlerinin daha sistematik ve ölçülebilir 
+biçimde yürütülmesi açısından önemli sonuçlar ortaya koymuştur 
+(Tablo 16). 
+ 
+Çalışma kapsamında elde edilen bulgular öznel yargılardan ziyade 
+analitik verilere dayanan bir koruma yaklaşımı sunarak, ICOMOS, 
+UNESCO ve benzeri uluslararası koruma kurumlarının da vurguladığı 
+değer temelli karar alma, bütüncül koruma ve sürdürülebilir müdahale 
+ilkeleriyle uyum göstermektedir. Bununla birlikte çalışma, Konuralp 
+örnek alanı ve sınırlı uzman görüşü kapsamında geliştirilen bağlama 
+özgü bir değerlendirme yöntemi niteliğindedir. Elde edilen sonuçlar, 
+AHP yönteminin koruma karar alma süreçlerinde kullanılabilirliğini 
+ortaya koymak açısından olumlu veriler sunsa da, farklı alanlar, 
+kullanıcı grupları ve veri setleriyle desteklenerek geliştirilmesine 
+ihtiyaç duymaktadır. Konuralp özelinde gerçekleştirilen bu çalışma, 
+karma sit alanlarında karar destek sistemlerinin kullanımına yönelik 
+deneysel bir uygulama örneği sunmakta olup, koruma süreçlerinde 
+analitik yöntemlerin kullanım potansiyeline ilişkin sınırlı ancak 
+geliştirilebilir bir çerçeve ortaya koymaktadır. Bu bağlamda çalışma, 
+gelecekte farklı örnek alanlarda yapılacak karşılaştırmalı araştırmalar 
+için bir değerlendirme altyapısı oluşturma potansiyeli taşımaktadır. 
+Öncelikle multidisipliner bir alan olan koruma konusunda, çakışık 
+alanın özelliğine göre detaylanacak şekilde sadece koruma uzmanı 
+mimar, sanat tarihçi ve arkeologlardan değil, ihtiyacı öngörecek 
+şekilde farklı bilim alanlarındaki uzmanlardan bir ekip kurmak, ekibin 
+sayı ve ağırlığını bu ihtiyaca göre şekillendirmek gerekmektedir. 
+Bununla birlikte, bu çalışmanın farklı sit alanlarında uygulanabilirliği 
+için her aşamanın ihtiyaca göre seçilecek uzmanlarla her çakışık alan 
+için tekrarlanması durumu, çalışmayı, ülke genelinde pratik ve 
+kolaylıkla uygulanabilir bir çözüm olmaktan uzaklaştırmaktadır. 
+Ancak sürecin altyapısının kurulması durumunda, zaman içinde farklı 
+müdahale olasılıklarında çok kısa sürede pratik bir biçimde 
+güncellenebilir olmasının, karar alma sürecine katkıda bulunacağı 
+düşünülmektedir. Gelecekte yapılacak çalışmalar kapsamında bu 
+sınırlılıklara yönelik önlemler alınması, süreçte hukuki ve yönetsel 
+açıdan yetki ve sorumluluklara yönelik altyapının da entegrasyonu ve 
+sürecin belirtilen sınırlılıkları azaltmak-kaldırmak bağlamında 
+geliştirilmesi önemlidir. Konuralp özelinde yapılmış olan bu 
+çalışmanın kısıtlılıklarının kaldırılması ve geliştirilmesi durumunda 
+birden fazla sit türünü barındıran alanlarda da stratejik koruma 
+kararlarının bilimsel temelde şekillendirilmesine rehberlik etme 
+potansiyeli bulunmaktadır. Bu durumda sit alanlarında objektif, 
+bütüncül ve güvenilir kararlar alınmasını, uluslararası koruma 
+ilkeleriyle uyumlu müdahale sıralamaları oluşturulmasını, kurumlar 
+arası 
+koordinasyonun 
+güçlendirilmesini, 
+bütçe 
+planlamasında 
+rasyonel önceliklendirme yapılmasını sağlama potansiyeli önemli 
+olarak değerlendirilmiştir. 
+ 
+Bu makale “Karma Sitlerin Bütünleşik Korunmasına Yönelik Karar 
+Destek Sistemli Bir Model Önerisi: Konuralp (Prusias Ad Hypium) 
+Örneği” başlıklı doktora tezinden üretilmiştir. 
+ 
+Kaynaklar (References) 
+ 
+1. 
+APPEAR, Erişilebilirlik Projeleri: Kent İçindeki Arkeolojik Kalıntıların 
+Koruma ve Değerlerinin Arttırılması Yönetimi İçin Rehber (Enhancing 
+the Values of Urban Archaeological Sites Practical Guide), 2005. 
+2. 
+Yurdugüzel, O. T., Karma sit alanı sınırları içinde fiziksel ve sosyal 
+katmanlaşmanın belgelenmesi ve kentsel koruma bağlamında 
+değerlendirilmesi için bir yöntem araştırması: Ankara örneği, Doktora 
+Tezi, Gazi Üniversitesi Fen Bilimleri Enstitüsü, Ankara, 2017. 
+3. 
+UNESCO. Dünya Mirası Sözleşmesi Uygulama Rehberi. Paris: Dünya 
+Miras Merkezi, http://www.alanbaskanligi.gov.tr/evrak/document-57-
+11.pdf. Yayın tarihi 2017, Erişim Tarihi aralık 12, 2022. 
+4. 
+ICOMOS. Dünya Mirası Kültür Varlıkları için Etki Değerlendirmesi 
+Rehberi. Uluslararası Anıtlar ve Sitler Konseyi. 
+http://www.alanbaskanligi.gov.tr/evrak/4365kmed-rehberipdf.pdf. 
+Yayın tarihi 2011, Erişim Tarihi aralık 15, 2022. 
+5. 
+Heras, V.C., Wijffels, A., Cardoso, F., Vandesande, A., Santana, M., 
+Van Orshoven, J., Steenberghen, T. ve Van Balen, K., “A value-based 
+monitoring system to support heritage conservation planning”, Journal 
+of Cultural Heritage Management and Sustainable Development, 3 (2), 
+130-147, 2013. 
+6. 
+Okar E., Demir Y., A methodological approach to historic building 
+conservation: A DSS for restoration project process optimisation, 
+Journal of Technology in Architecture, Design and Planning, 3 (1), 86-
+100, 2025. 
+7. 
+Akbar S.H., Shaker M., Mahar W.A., Iqbal N., Integrating heritage 
+conservation, adaptive reuse, and sustainable tourism: A value-based 
+framework for historic urban quarters, Heritage, 9 (5), 159, 2026. 
+8. 
+Ahunbay, Z., Tarihi çevre koruma ve restorasyon, Yem Yayın, İstanbul, 
+2017. 
+9. 
+Madran, E., ve Özgönül, N., Kültürel ve doğal değerlerin korunması. 
+TMMOB Mimarlar Odası, Ankara, 2005. 
+10. Özcan K., San Koç D., Kültürel miras yönetimi: Birgi bütünleşik sit 
+alanları için bir model, Başakşehir Üniversitesi Fen Bilimleri Enstitüsü 
+Dergisi, 13 (2), 97-111, 2011. 
+11. Kültür ve Turizm Bakanlığı, Türkiye Geneli Sit Alanları İstatistikleri, 
+https://kvmgm.ktb.gov.tr/TR-44973/turkiye-geneli-sit-alanlari-
+istatistikleri.html, Yayın tarihi 2025, Erişim Tarihi Nisan 15, 2025. 
+12. ICOMOS. Tüzükler, ICOMOS Türkiye, 
+https://www.icomos.org.tr/?Sayfa=Icomostuzukleri&dil=tr, Yayın tarihi 
+2025, Erişim tarihi Nisan 18, 2025. 
+13. ICOMOS, Türkiye Mimari Mirası Koruma Bildirgesi, ICOMOS 
+Türkiye, 
+http://www.icomos.org.tr/Dosyalar/ICOMOSTR_tr0784192001542192
+602.pdf, Erişim tarihi Nisan 22, 2025. 
+14. Savrum-Kortanoğlu, M., Arkeolojik sitler ve derecelendirme sorunu. In 
+Colloquium Anatolicum, 12, 271-290, 2013. 
+15. Kamacı E., 2863 Sayılı Kültür ve Tabiat Varlıklarını Koruma 
+Kanunu’nun uluslararası yasal düzenlemeler bağlamında 
+değerlendirilmesi, Journal of the Faculty of Architecture, 32 (2), 1-23, 
+2014. 
+16. Keen P., Decision support systems: A research perspective, Decision 
+support systems: Issues and challenges, Editör: Fick G., Pergamon 
+Press, Paris, 23-45, 1980. 
+17. Meyer, W., Expert systems in factory management Knowledge-based 
+CIM. London: Ellis Horwood, 1990. 
+18. Holtzman, S., Intelligent Decision Systems, Boston, MA: Addison-
+Wesley, 1988. 
+19. Malczewski, J., GIS and Multicriteria Decision Analysis. Toronto: 
+Wiley ve Sons, 1999. 
+20. Triantaphyllou E., Sanchez A., A sensitivity analysis approach for some 
+deterministic multi-criteria decision-making methods, Decision 
+Sciences, 28 (1), 151-194, 1997. 
+21. Çelikbilek Y., Özdemir M., Çok Kriterli Karar Verme Yöntemleri, 
+Nobel Akademik Yayıncılık, Ankara, 2020. 
+
+§ 17
+
+Kalak ve Sağıroğlu Demirci / Journal of the Faculty of Engineering and Architecture of Gazi University 41:3 (2026) 1713-1729 
+1729 
+22. Forman E.H., Gass S.I., The Analytic Hierarchy Process-An 
+Exposition, Operations Research, 49 (4), 469-486, 2001. 
+23. Saaty, T., Decision making with the analytic hierarchy process. 
+Services Sciences, 1 (1), 83-98, 2008. 
+24. Aziz M., Aman M., Decision support system for selection of expertise 
+using analytical hierarchy process method, IAIC Transactions on 
+Sustainable Digital Innovation, 1 (1), 49-65, 2021. 
+25. Satty, T. L., The Analytic Hierarchy Process. New York.: McGraw-
+Hill, 1980. 
+26. Güleç Korumaz, A., Kültürel Miras Yönetiminde Karar Destek 
+Sistemlerinin Kullanımına Yönelik Bir Model Önerisi. Doktora Tezi, 
+Selçuk Üniversiesi Fen Bilimleri Enstitüsü, Konya, 2015. 
+27. Avrami E., Macdonald S., Mason R., Myers D., Values in Heritage 
+Management: Emerging Approaches and Research Directions, The 
+Getty Conservation Institute, Los Angeles, 2020. 
+28. Avrami E., Mason R., Torre M., Values and Heritage Conservation, 
+The Getty Conservation Institute, Los Angeles, 2000. 
+29. Hall, S., Representation: Cultural Representations and Signifying 
+Practices. London: Sage/OpenUniversity, 1997. 
+30. Mason, R, Theoretical and practical arguments for values-centered 
+preservation. Cultural Resource Management: The Journal of Heritage 
+Stewardship, 3 (2), 21-48, 2006. 
+31. Darville, T., Value systems in archaeology. London: Routledge, 1995. 
+32. McClelland, A., Peel, D., Hayes, M., Montgomer, I., A values-based 
+approach to heritage planning: raising awareness of the dark side of 
+destruction and conservation. The Town Planning Review, 84 (5), 583-
+603, 2013. 
+33. Sahraiyanjahromi, F., Türker, Ö., Values-Based Framework For 
+Prioritizing Conservation of Heritage Buildings for Tourism. 6th 
+UNESCO UNITWIN Conference.University of Leuven, Belçika, 239-
+242, 2020. 
+34. Palumbo G., Teutonico J., Management planning for archaeological 
+sites, Proceedings of the Corinth Workshop, Getty Publications, Los 
+Angeles, 2002. 
+35. Coşkuncay, E., Konuralp: A Town between Antiquity and Today. Icaud 
+International Conference in Architecture and Urban Design Epoka 
+University. Tirana, 228-240, 2016. 
+36. Rollas, A., Konuralp-Üskübü klavuzu (Guide to Prusias Ad Hypium). 
+İstanbul: Türkiye Turing ve Otomobil Kurumu Belleteni, 1967. 
+37. BHA Planlama, Çok Katmanlı Tarihi Konuralp Yerleşiminin “Kentsel 
+Arkeolojik Sit Alanı” Olarak Korunmasına Yönelik Öneri Rapor. BHA 
+Planlama Ltd. Şirketi. Ankara, 22-38, 2021. 
+38. Prusias ad Hypium’da Aslanlı Mozaik, https://arkeofili.com/ duzcedeki-
+prusias-ad-hypiumda-aslanli-mozaik-bulundu/ Yayın tarihi 2023, 
+Erişim Tarihi nisan 18, 2025. 
+39. Tuna A., Erdoğan E., Evaluation of Prusias ad Hypium (Konuralp) 
+ancient city as archaeological park, Kastamonu University Journal of 
+Forestry Faculty, 17 (2), 256-274, 2017. 
+40. Dikmen Ç.B., Toruk F., Prusias ad Hypium antik kenti üzerinde bir 
+yerleşim: Konuralp, Researcher: Social Science Studies, 5 (4), 176-210, 
+2017. 
+41. Mutlu A., Kaya A., Kentsel arkeolojik alanların korunma sorunları: 
+Konuralp örneği, Turkish Studies, 17 (2), 255-271, 2022. 
+42. Kaya Tanrıverdi, A., Demir, Z., Konuralp arkeolojik sit alanlarındaki 
+değişim ve sorunlar. Ormancılık Dergisi, 11 (2), 111–122, 2015. 
+43. Özkaraca N., Halaç H.H., Tarihi çevrede boşluklar üzerine 
+tipomorfolojik bir okuma: Konuralp kentsel sit alanı örneği, Ege 
+Coğrafya Dergisi, 30 (2), 337-358, 2021. 
+44. Pınarcık, P., Berkant, E., Bir Şehrin hafızasını aralamak: Prusias Ad 
+Hypium. İdealkent, 16 (44), 906-943, 2024. 
+45. Sağıroğlu Demirci, Ö., Kalak, M., Zobi, B., Ayşegül, S., Düzce İli 
+Merkez İlçesi Konuralp Bölgesi Sit Alanında Koruma Amaçlı İmar 
+Planı Yapılması Hizmet Alımı İşi, Proje Raporu. Düzce, 2024. 
+46. Hocaoğlu M.F., Tosun E., Consensus among Multi-Criteria Decision-
+Making methods: Using methods as a vote, Journal of the Faculty of 
+Engineering and Architecture of Gazi University, 40 (1), 103-120, 
+2024. 
+47. Yavuz Güzeler Y., Akyüz G., An approach that combines multi-criteria 
+decision making and simulation in new product selection, Journal of the 
+Faculty of Engineering and Architecture of Gazi University, 39 (2), 
+1193-1208, 2023. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+§ 18

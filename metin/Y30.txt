@@ -1,0 +1,791 @@
+=====PAGE 1=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Makale Türü/Article Type: Araştırma Makalesi/Research Article
+DÜZCE’DE TÜRK DÖNEMİ ÇEŞMELERİ1
+Erdal OKUMUŞ2
+Öz
+Düzce, tarihsel süreçte pek çok medeniyete ev sahipliği yapmış; bu medeniyetlerin izleri, özellikle su mimarisi
+alanında günümüze ulaşan önemli yapılarla kendini göstermiştir. Özellikle antik dönemde Konuralp’te, suyun taşınması
+ve depolanması amacıyla inşa edilen su kemerleri ve sarnıçlar, bölgedeki su mühendisliğinin dikkat çekici örnekleri
+arasında yer almaktadır. Osmanlı döneminde ise, çeşme ve hamamlar gibi suyla ilişkili yapılar inşa edilerek halkın su
+ihtiyacı karşılanmış, aynı zamanda bu yapılar sosyal yaşamın ve kentsel estetiğin önemli unsurları arasında yer almıştır.
+Ancak, bölgenin jeolojik konumu nedeniyle sık sık meydana gelen depremler ve çeşitli doğal afetler, çeşme sayısında
+önemli bir azalmaya yol açmıştır. Bu nedenle günümüze ulaşabilen çeşmelerin, sayıca oldukça az oldukları tespit
+edilmiştir. Çalışma kapsamında gerçekleştirilen yüzey araştırmaları sonucunda, Düzce Merkez, Akçakoca ve
+Gümüşova'da toplamda 6 adet çeşme tespit edilmiştir. Sade bir görünüme sahip olan bu yapılar, köy ve mahalle
+çeşmelerinin karakteristik özelliklerini yansıtmaktadır. Başlangıçta bağımsız olarak inşa edilen çeşmelerden bir kısmı,
+zamanla duvar çeşmesine dönüştürülerek günümüze kadar ulaşmıştır. Genellikle tek cepheli olan çeşmelerden yalnızca
+biri, meydan çeşmesi özellikleri taşımaktadır. Bu çalışmada, söz konusu çeşmeler, detaylı bir kaynak araştırması ve
+yörede yaşayanlardan elde edilen bilgiler doğrultusunda incelenmiştir. Mimari tanımları, plan ve cephe özellikleri,
+süsleme programları, malzeme ve teknik açıdan değerlendirilerek öncelikle kendi içinde, ardından dönemin çağdaş
+örnekleriyle karşılaştırmalı bir analize tabi tutulmuştur. Ayrıca, söz konusu çeşmelerin Osmanlı mimarisi içindeki
+konumu ve önemi vurgulanmıştır.
+Anahtar Kelimeler: Osmanlı, Çeşme, Düzce, Akçakoca, Gümüşova.
+FOUNTAINS OF THE TURKISH PERIOD IN DÜZCE
+Abstract
+Throughout its history, Düzce has been home to numerous civilizations, the traces of which are particularly
+evident in surviving examples of water architecture. Notably, in the ancient period, aqueducts and cisterns constructed
+in Konuralp for the transportation and storage of water stand out as remarkable examples of water engineering in the
+region. During the Ottoman period, water-related structures such as fountains and baths were built to meet the public's
+water needs, while also serving as significant components of social life and urban aesthetics. However, due to the
+region's geological structure, frequent earthquakes and various natural disasters have caused a considerable decrease in
+the number of fountains. As a result, it has been determined that only a small number of fountains have survived to the
+present day. As a result of surface surveys conducted within the scope of this study, a total of six fountains were
+identified in Düzce Merkez, Akçakoca, and Gümüşova. These structures, characterized by their modest appearance,
+reflect the typical features of village and neighborhood fountains. Some of the fountains, originally constructed as
+freestanding structures, were later transformed into wall fountains and have survived to the present day. Most of them
+feature a single façade, with only one displaying the characteristics of a public square fountain. In this study, these
+fountains were examined based on a detailed review of historical sources and information gathered from local residents.
+Their architectural descriptions, plan and façade features, decorative elements, materials, and construction techniques
+were first evaluated within their own context and subsequently analyzed in comparison with contemporary examples
+from the same period. Furthermore, the study emphasizes the position and significance of these fountains within the
+broader context of Ottoman architecture.
+Key Words: Ottoman, Fountain, Düzce, Akçakoca, Gümüşova.
+1 Bu makale, Marmara Üniversitesi Türkiyat Araştırmaları Enstitüsü Türk Sanatı Anabilim Dalı’nda Prof. Dr. Abdülhamit
+Tüfekçioğlu danışmanlığında hazırlanan “Düzce'deki Türk Dönemi Taşınmaz Kültür Varlıkları” adlı doktora tezinden üretilmiştir.
+2 Araştırma Görevlisi, Sakarya Üniversitesi, Sanat Tarihi Bölümü. erdalokumus@sakarya.edu.tr. Orcid: 0000-0002-2793-7421
+Bu Yayına Atıfta Bulunmak İçin/Cite as: Okumuş, E. (2025). Düzce’de Türk dönemi çeşmeleri. Düzce
+Üniversitesi Sosyal Bilimler Dergisi, 15(1), 51-73
+Makale Geliş Tarihi: 18.03.2025 Makale Kabul Tarihi: 21.04.2025
+51
+=====PAGE 2=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Giriş
+“Çeşme” kelimesinin kökeninin Farsça “göz” anlamına gelen çeşm sözcüğüne dayandığı
+kabul edilmektedir. Suyun çıktığı kaynaklar, pınarlar ve su gözleri Farsça'da çeşm olarak
+adlandırılmış, zamanla bu su kaynaklarının aktarıldığı küçük yapılar da “çeşme” olarak
+isimlendirilmiştir (Eyice, 1993, s. 277). 13. ve 14. yüzyıllara ait kitabelerde, "çeşme" ifadesi yerine
+Arapça'da “göz” anlamına gelen ayn ve “su temini” anlamına gelen sikaye kelimelerinin
+kullanıldığı görülmektedir. Bu ifadelerin yanı sıra, Osmanlı çeşme kitabelerinde Farsça ve Arapça
+kelimelerden oluşturulmuş, “çeşme-i dilküşa”, “çeşme-i hayat”, “çeşme-i revan”, “çeşme-i kevser”,
+“çeşme-i ab-ı zülal” ve “çeşme-i rana” gibi ifadelerin yaygın olarak kullanıldığı da görülmektedir
+(Önge, 1997: 5). Çeşme kelimesi mimari bağlamda ise, halkın kullanımına sunulmak üzere hayrat
+olarak yapılmış ve insanların su temin ettiği yapıları ifade etmektedir (Turani, 2015, s. 29). Her
+mimari yapı gibi, çeşmeler de belirli bölümlerden oluşmaktadır. Bu bölümler; su haznesi (su
+deposu), su teknesi (yalak), ayna taşı (musluk taşı), lüle, taslık (maşrapalık), alınlık, kitabelik,
+bekleme sekileri, saçak ve çatı gibi unsurları içermektedir. (Çeşme gelişimi için bkz; Eyice, 1993, s.
+277-299, Okumuş ve Gülbudak, 2018).
+Çalışma kapsamında ele alınan Düzce ve ilçeleri, su kaynakları açısından oldukça zengin bir
+coğrafyaya sahiptir. Bölgeyi besleyen başlıca akarsular; Büyük Melen, Küçük Melen, Uğur Suyu,
+Asar Suyu ve Aksu’dur. Ayrıca, Düzce sınırları içerisinde biri Küçük Melen üzerine inşa edilen
+yapay Hasanlar Baraj Gölü, diğeri ise kentin 14 km güneybatısında yer alan doğal Efteni Gölü
+olmak üzere iki göl bulunmaktadır (Özçelik, 2013, s. 1). Yörenin su kaynakları açısından bu denli
+verimli olması, kadim bir su mühendisliğine sebep olmuştur. Özellikle Roma dönemine
+tarihlendirilen ve günümüzde, Çiftepınarlar Mahallesi ve Konuralp yakınlarındaki Kemer Kasım
+Köyü'nde kalıntıları bulunan su kemerleri, bölgedeki su sisteminin tarihsel önemini ortaya
+koymaktadır (Dikmen ve Toruk, 2017). Bu kalıntılar, suyun kente uzak bir yerden taşındığını
+göstermektedir. Osmanlı döneminde, 18. yüzyılın başlarında halkın su ihtiyacı, Üskübü
+yakınlarında bulunan Sovcuk Pınarı’ndan su kanalları aracılığıyla karşılanmıştır (Özlü, 2008, s.
+130,131,432). Ayrıca, Düzce kazasına büyük bendler aracılığıyla ırmak ve çaylardan faydalanılarak
+tarlalara su aktarılmış ve Asar Suyu’ndan, Üskübü’ye su getirilmiştir. Halkın temel su ihtiyacı ise
+kuyu sularından, borular ve künkler yardımıyla sağlanmıştır. Dağ yamaçlarındaki köyler; memba
+sularını, ova kenarındakiler dere ve çay sularını, ova içindeki köyler ise genellikle kuyu sularını
+kullanmıştır (Özlü, 2015, s. 48). 1900’lü yılların başında ise Düzce'nin içme su ihtiyacı, halk
+yardımıyla karşılanmıştır. Su hattının birinci ve ikinci kısmı için İstanbul'da tüccarlık yapan
+Akçaşehirli Mustafa Efendi aracılığıyla Avrupa'dan demir borular satın alınmıştır. (4 Safer 1325/19
+Mart 1907) (Özlü, 2015, s. 55).
+Çalışmanın ana konusunu teşkil eden çeşmelere bakıldığında, Düzce ve ilçelerinde
+gerçekleştirilen yüzey araştırmaları sonucunda günümüze ulaşabilen altı adet çeşme tespit
+edilmiştir. Kaynaklarda çeşmeler hakkında çok fazla detaylı bilgilere ulaşılamamıştır. Fakat
+salnamelerde, çeşmelerin bazı yıllardaki sayılarına ulaşılmıştır. Düzce kazasında, H.1292 (M.1875)
+tarihli salnameye göre; 25 çeşmenin tamir gördüğü, 1 tane çeşmenin de inşa edildiği kayıtlıdır
+(Önal, 2011, s. 196). H.1293 (M.1876) tarihli salnamede ise çeşmelerden 2 tanesinin tamir edildiği,
+1 yeni çeşmenin yapıldığı anlaşılmaktadır (Önal, 2011, s. 226). H.1308 (M.1891), H.1310 (M.1893)
+ve H.1312 (M.1895) salnamelerinde de, Düzce kazasında 11 adet çeşme ve sebil yapısının olduğu
+yazılıdır (Önal, 2011, s. 557,610,725).
+Çeşitli kaynaklarda, günümüzde mevcut olmayan çeşmelerle ilgili sınırlıda olsa bazı
+bilgilere ulaşılmıştır. Bunlardan ilk olarak; Şâdırvân (Şâd-i revân) Câmi-i Şerif-i ve Çeşmesi Vakfı,
+Üskübü’de tespit edilen ilk çeşme yapısıdır (R. Evvel 1113/ 1701). Yine aynı yerde kentin en büyük
+çeşmesi olduğu düşünülen Dilâver Ağa Çeşmesi bulunmaktaymış. Ayrıca günümüze sadece
+kitabesi ulaşabilmiş, Hacı Salahaddin Ağa Çeşmesi olduğu kayıtlıdır. Kitabesinde; “Gelüb
+52
+=====PAGE 3=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+içenlerden dileğim hayırla yaddır, Hacı Salahaddin Ağa sahib-i hayratıdır”, ifadeleri geçmektedir
+(Foto. 1), (Özlü, 2008, s. 132,133,134). Düzce kazasında, Davudiye Cami-i Şerifi’nin H.1312
+(M.1894/95) banisi Hacı Davut Ağa’nın vasiyeti üzerine oğlu Mustafa tarafından Hükümet Konağı
+meydanında yer alan Saat Kulesi önünde mermerden bir çeşme yaptırılmış olup günümüzde mevcut
+değildir (Foto. 2), (Birgören, 2008, s. 363). Akçakoca’da da günümüze ulaşamayan bazı çeşmeler
+tespit edilmiştir. 1600 tarihli Kapıkulu Camii’nin yanından akan bir suyun ve çeşmenin olduğu
+kaynaklarda geçmektedir. Akçakoca Hükümet Konağı önünde Karafar suyundan beslenen bir
+çeşmenin olduğu ayrıca yine çarşısında Dimiari Çeşmesi olarak bilinen bir yapının, antik çağlardan
+kalma bir pınar olan Soğuk Far kaynağından beslendiği bilinmektedir. 1921 senesinde Hacı Murat
+Suyu olarak anılan su kaynağını, Yüzbaşı Saffet Bey cami avlusundaki yaptırdığı çeşmeye
+aktarmıştır. Belediye Reisi Cemal Akçakoca tarafından Çörtlen suyunun bağlandığı Konakbayırı ve
+Kızlarağasın’da 2 adet çeşme yaptırdığı kayıtlıdır (Yerlikaya, 2001, s. 95,106,107). Son olarak
+günümüzde mevcut olmayan, Gümüşova merkezinde Kilise denen yerde “Betek Çeşmesi” adı
+verilen tarihi bir çeşmenin daha yapıldığı bilinir. Ancak çeşmenin ne zaman inşa edildiğine dair net
+bir bilgi bulunmamaktadır (Özlü 2015, s. 410).
+Çalışma kapsamında gerçekleştirilen yüzey araştırmaları sonucunda, Düzce Merkez’de
+Topçuzâde Mehmet Ağa Çeşmesi, Dağdibi Köyü Çeşmesi, Orhangazi Mahallesi Abdullah Tekin
+Çeşmesi ve Aynalı Köyü Mehmet Can Çeşmesi olmak üzere toplam dört adet çeşme yapısı tespit
+edilmiştir. Gümüşova’da Selamlar Köyü İbrahim Ağa Çeşmesi ve Akçakoca’da Osmaniye
+Mahallesi Çeşmesi ile birlikte, araştırma alanında toplam altı adet çeşme belirlenmiştir. Bu yapıların
+tespiti ve ayrıntılı biçimde incelenmesi, bölgenin tarihî ve kültürel dokusunun gün yüzüne
+çıkarılması açısından büyük önem taşımaktadır. Osmanlı şehirleşme anlayışının temel unsurlarından
+biri olan su mimarisi, özellikle küçük ölçekli yerleşimlerde yer alan çeşmeler söz konusu
+olduğunda, kimi zaman yeterince belgelenmemiş ve göz ardı edilmiştir. Bu bağlamda, Düzce ve
+ilçeleri kapsamında gerçekleştirilen bu çalışmayla hem literatüre katkı sağlanması hem de tespit
+edilen kültürel mirasın korunarak gelecek kuşaklara aktarılması amaçlanmaktadır. Bu sürecin,
+gerekli fiziksel müdahalelerle desteklenmesi ise sürdürülebilirlik açısından büyük önem
+taşımaktadır. Araştırma yalnızca mimari belgelerle sınırlı kalmayıp, sahada yapılan yüzey
+araştırmaları ve yerel kaynaklardan elde edilen verilerle desteklenmiştir. Bu yönüyle çalışma,
+yerinde gözlem ve sözlü tarih verilerini bir araya getirerek disiplinlerarası bir yaklaşım
+benimsemektedir. Çeşme yapılarına ait plan şemaları, mimari özellikler ve süsleme programları
+ayrıntılı biçimde ele alınmış; benzer yönleri farklı bölgelerde inşa edilmiş örneklerle
+karşılaştırılarak kapsamlı bir değerlendirme yapılmıştır. Böylece, söz konusu yapılar hem tarihî
+bağlamları içinde hem de mimari değerleri açısından bütüncül bir bakış açısıyla analiz edilmiştir.
+Topçuzâde Mehmet Ağa Çeşmesi
+Düzce ili Merkez ilçesine bağlı Terzialiler Mahallesi Çarşı İçi Caddesi'nde (Parsel: 2183,
+Pafta: 13) arkeolojik kazılar sonucu ortaya çıkarılan eski yapı kalıntılarının bulunduğu alanda, atıl
+vaziyette durmaktadır. Çeşme, üzerinde yer alan, 33 x 27 cm. ölçülerindeki üç satırlık sülüs hatlı
+kitabeye göre, Üskübü Kazası Ayanı Topçuzâde Mehmed Ağa tarafından H.1218 (M.1803) yılında
+inşa edilmiştir (Foto. 3). Konuralp Meydanı’nda yaptırılan çeşme, yol yapım çalışmaları nedeniyle
+bulunduğu yerden kaldırılarak Konuralp Çay Bahçesi'nin meydana bakan cephesine taşınmıştır.
+Daha sonra, 2000’li yıllarda çay bahçesinin yıkımı sırasında çeşme bugünkü yerine nakledilmiştir
+(www.kulturenvanteri.com).
+Topcuzâde gavsınaغاوصن
+طوبجی زادە
+ dellildir bu hayrât ه دللدر بو خيرات
+53
+=====PAGE 4=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Muhammed Ağa himmetiyle çeşmﻣﺤﻤّد
+e buldu اغا هﻤّتيله چشﻤه بولدی حيات
+hayât
+بيك ايكيوز ان سكزدە جاری اولدی ﻣإ
+الﺤيات
+Bin ikiyüz on sekizde cârî oldu maü'l-
+hayât1
+Çeşmenin günümüze ulaşan parçaları ve eski görsellerinden elde edilen bilgiler
+doğrultusunda, yapının bağımsız dört cepheli bir meydan çeşmesi olarak inşa edildiği
+anlaşılmaktadır (Foto. 4), (Çizim 1). Günümüzdeki kitabeli cephenin ölçüleri yükseklik: 1.62 m.,
+genişlik: 2.35 m. şeklindedir (Foto. 5). Bu cephede, 30 cm. genişliğinde ve ortadaki daha yüksek
+tutulmuş kaş kemer formunda yüzeysel üç niş yer almaktadır (Çizim 2). Her nişin içinde birer adet
+lüle bulunmaktadır. Ortadaki nişte, diğerlerinden farklı olarak iki sıra halinde kaş kemer uygulaması
+görülmektedir. Sağ ve sol taraftaki nişlerin alınlık kısımlarında ise kemer formuna atfen
+oluşturulmuş kabartmalar yer almaktadır. En sağdaki nişin üst kısmına denk gelen noktada, fazla
+suyun tahliyesini sağlamak amacıyla açılmış bir gider yolu bulunmaktadır. Ayrıca, ön yüze niş
+görünümü kazandıran sivri kemerli form yıkılmıştır. Fakat kemer izleri görülebilmektedir.
+Çeşmenin doğu cephesi, 1.26 m. yükseklik ve 1.15 m. genişliğe sahiptir. Bu cephede de sivri kemer
+uygulamasının izleri gözlemlenmektedir (Foto. 6). Alt bölümde, kitabeli cephede olduğu gibi 30
+cm. genişliğinde bir niş yer almakta olup, ortasında bir lüle bulunmaktadır (Çizim 3). Batı kanadı
+ise 1.26 x 1.04 m. ölçülerinde olup, benzer mimari uygulamalara sahiptir (Çizim 4), (Foto. 7). Eski
+görsellerden, çeşmenin üst örtüsünün düz dam şeklinde olduğu tespit edilmiştir. Yapının inşasında
+dikdörtgen kesitli iri taş bloklar kullanılmıştır. Çeşme, süsleme açısından sade bir görünüme
+sahiptir. Cephelerde ele alınan kaş kemer formundaki yüzeysel nişler ve bu nişlerin üzerindeki bazı
+detaylar, yapıdaki nadir hareketliliği sağlayan unsurlardır.
+Dağdibi Köyü Çeşmesi
+Çeşme, Düzce Merkez’e bağlı Dağdibi Köyü’nde (Ada: 113, Parsel 1) yer almaktadır. Ön
+cephesinin sağ üst köşesinde, daire içine alınmış bir kartuş içerisinde H.1326 (M.1908-1909) senesi
+yazılıdır (Foto. 10). Çeşme, kuzey-güney ekseninde bağımsız bir yapı olarak inşa edilmiştir
+(Foto.8). Yüksekliği 1.59 m. genişliği 2.37 m. ve derinliği 1.80 m. olan çeşme, dikdörtgen prizma
+formunda olup tek yüzlü bir cephe düzenine sahiptir (Çizim 5). Ön cephe, tek bir taş bloktan
+oluşmaktadır. Enine ikiye ayrılmış bu cephede, alt bölüm dar tutulmuş olup iki musluk yer
+almaktadır (Çizim 6). Zamanla, üstten borular eklenerek üçüncü bir su çıkışı ilave edilmiştir. Geniş
+tutulan üst bölümde, taş üzerine kabartma tekniğiyle işlenmiş dilimli kemerler içerisine alınmış
+sağlı sollu bitkisel motifler bulunmaktadır (Foto. 9). Tarih kitabesi, sağdaki kemerin hemen
+yanında, 18 cm. çapında bir daire/madalyon içerisindedir (Foto. 10). Çeşmenin su teknesi, 2.37 x
+0.60 m. ölçülerindedir. Cephenin en üst kısmında, çeşmeyi sınırlandıran 30 cm genişliğinde taştan
+bir korniş yer almaktadır. Ancak, yaklaşık 20 yıl önce gerçekleştirilen onarımlar sırasında korniş, su
+teknesi ve yan cephelerin mermerle kaplandığı, ayrıca düz dam şeklindeki üst örtünün sacdan
+yapılmış bir gölgelikle kapatıldığı tespit edilmiştir (Foto. 11). Bunun yanı sıra, yapının arka
+cephesine bir musluk eklenmiş ve önüne bir su teknesi yapılmıştır. Çeşme günümüzde akar
+vaziyettedir. Malzeme olarak taş kullanılmıştır. Süsleme açısından oldukça sade bir görünüme
+1 Çalışmadaki kitabe okumaları, Murat Alkan tarafından yapılmıştır.
+54
+=====PAGE 5=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+sahiptir. Ön cephede, dilimli kemerler içerisinde, sağlı sollu vazo içerisinden çıkan üzüm salkımları
+kabartma tekniğiyle işlenmiştir.
+Orhangazi Mahallesi Abdullah Tekin Çeşmesi
+Düzce Merkeze bağlı Orhangazi Mahallesi’nde yer almaktadır. Çeşmenin güney cephesinde
+dört satır halinde, son üç satırı iki bölümlü olarak yazılmış talik hatlı mermer kitabeye göre, Receb
+oğlu Abdullah tarafından, Bolulu Durmuş Usta’ya 1927 senesinde yaptırılmıştır (Foto. 12).
+بولی دورﻣش عوسطه
+حقك ازنيله ايلرك بو چشﻤهيی بنا كلن كچن صو ايچهرك ايدەلر دعا
+اً و سقاهم ربهم شراً طهور رحﻤت ايتسون ارواح بانيلرە خدا
+صاحب ﻣشتركلريله رجب اغلی عبد صاحب ﻣشتركلريله رجب اغلی عبد
+Bolu(lu) Durmuş Usta
+Gelen geçen su içerek ideler dua Hakkın izniyle eylerik bu çeşmeyi
+bina
+Rahmet etsun ervah-ı bânilere Hüdâ Ve sekahüm rabbühüm şarâben
+tahûra
+Sâhib-i müşterekleriyle Receb oğlu
+Abdullah
+Sâhib-i müşterekleriyle Receb oğlu
+Abdullah
+Çeşme, kuzey-güney ekseninde, hafif meyilli bir zemin üzerinde yer almaktadır (Foto. 13).
+İlk inşa edildiğinde bağımsız bir çeşme olarak tasarlanmış olan yapı, günümüzde bir evin bahçe
+duvarına bitişik halde bulunmaktadır. Çeşmenin yüksekliği, 1,70 m. genişliği 1,90 m. derinliği de
+1.78 m.’dir. Kare formuna yakın bir plan şeması yansıtan bu yapı, tek yüzlü ve bağımsız çeşmeler
+grubunda yer almaktadır (Çizim 7). Güney cephesi, her iki yandan 17 cm. genişliğindeki köşe
+sütunceleri ile sınırlandırılmıştır. Oldukça büyük tutulan aynalık kısmı 1.50 x 1.57 m. ölçülerinde
+olup tek bir musluğa yer verilmiştir. İlk yapımında lüle formunda olan bu kısım, günümüzde şebeke
+suyu bağlantısı nedeniyle musluk takılarak değiştirilmiştir. Aynalık bölümünün üst kısmı, 15 cm.
+genişliğindeki bir bordür ile sonlanmakta olup, bu detay depo kısmında da devam etmektedir.
+Bordürlerde ve köşe sütuncelerinin kaide ve başlıklarında, yatay silmelerle kademelenme
+oluşturulmuştur (Çizim 8). Su teknesi, 1.90 x 0.55 m. ölçülerinde olup, günümüzde neredeyse yol
+55
+=====PAGE 6=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+seviyesiyle aynı hizaya gelmiştir. Her iki yanında, 32 cm. genişliğinde oturma sekileri yer
+almaktadır. Bu kısımlar demir kelepçelerle yanındaki taşlara kenetlenmiştir. Su teknesinin hemen
+sağında, sonradan yapılmış ve teknenin devamı niteliğinde bir bölüm bulunmaktadır. Ön cephe, üst
+kısmında blok taşlarla çevrelenmiş, ortasında mermer bir yazıtın yer aldığı kitabelik bölümüyle
+sonlanmaktadır. Kitabeyi çevreleyen dalgalı hatlara sahip blok taşlar ve kitabeyi örten yarım daire
+formundaki taş, cepheye hareketlilik katmıştır. Kitabenin her iki yanındaki alanlarda ise volüt
+tarzında kıvrımlar yer almaktadır. Ayrıca, bu bölümün hemen sağında dikdörtgen bir kütle ve
+üzerinde dairesel bir form yer almakta olup, parçanın diğer eşinin kayıp olduğu gözlemlenmiştir. Su
+deposu, 1.78 x 1.90 m. ölçülerindedir ve kırma çatı ile örtülüdür (Foto. 14,15). Kitabelik bölümünde
+mermer, diğer alanlarda ise taş malzeme kullanılmıştır. Çeşme günümüzde faaldir.
+Süsleme açısından, yapı sade bir görünüme sahiptir. Ön cepheyi sınırlandıran köşe sütunları,
+çeşmeyi üç yönden çevreleyen bordürler ve bu kısımdaki kademelenme sadeliğin önüne geçen nadir
+unsurlardır. Ayrıca en üst kısımda kıvrımlı blok taşların oluşturduğu kitabelik bölümünü de bu
+unsurlar içinde değerlendirebiliriz.
+Aynalı Köyü Mehmet Can Çeşmesi
+Düzce’nin Merkez ilçesine bağlı Aynalı Köyü'nde yer alan çeşme, günümüzde köyde
+yaşayan Osman Ruhi Yılmaz’ın aktardığı bilgilere göre, annesinin dedesi Mehmet Can tarafından
+inşa ettirilmiştir. Hayırsever bir kişi olduğu öğrenilen Mehmet Can’ın, farklı bölgelerde de çeşitli
+hayır işlerine öncülük ettiği öğrenilmiştir. Çeşme üzerinde herhangi bir kitabe bulunmadığından,
+kesin inşa tarihi tespit edilememektedir. Ancak yöre sakinlerinin aktardığı bilgilere dayanarak,
+yapının en az 100 yıllık olduğu tahmin edilmektedir (İnceleme Tarihi: 21.09.2022).
+Çeşme, kuzey-güney ekseninde, bağımsız bir yapı olarak inşa edilmiştir (Foto. 16).
+Çeşmenin yüksekliği 1.65, genişliği 2.50, derinliği ise 1.46 metredir. Dikdörtgen prizma formunda
+tasarlanan çeşme, tek yüzlü bir cephe düzenine sahiptir (Çizim 9). Çeşmenin ön cephesi, tek bir taş
+bloktan oluşmaktadır. Dikdörtgen biçimli bu cephede, lüle tam merkezde konumlandırılmıştır. Lüle,
+kazıma tekniğiyle oluşturulmuş üç dilimli bir kemer içerisine alınmıştır (Çizim 10). Ayrıca, lülenin
+sağında ve üst kısmında tahliye boruları yer almaktadır. Su teknesi, 2.10 x 0.62 m. ölçülerinde olup,
+her iki yanında oturma sekileri bulunmaktadır. Çeşmenin cephesinin en üst bölümünde, yapıyı
+sınırlayan 25 cm. genişliğinde taş bir korniş yer almaktadır. Bu kornişin, birkaç blok taşın demir
+kelepçelerle birbirine sabitlenmesiyle oluşturulduğu görülmektedir. Ön cephede yer alan ve üç ayrı
+parçadan oluşan kornişin yalnızca orta bölümünde, yani dilimli kemerin hemen üzerinde, taşa
+oyulmuş çiçek motifleri bulunmaktadır. Diğer bölümler sade bırakılmıştır. Kornişin en üst kısmı ise
+yatay bir silme ile sonlanmaktadır. Çeşmenin arka tarafında, üst üste yerleştirilmiş iki blok taş ile
+bir basamak oluşturulmuş ve bu basamak aracılığıyla düz dam şeklindeki çatıya çıkış sağlanmıştır
+(Foto. 17,18). Konuralp’e 2 km. uzaklıkta bulunan Aynalı Köyü, yol güzergâhında yer aldığından,
+geçmişte buradan geçen yolcular ve yöre halkı, çeşmenin bu bölümünde dinlenir, sohbet eder ve
+namaz kılardı. Aynı zamanda, deponun kapağını oluşturan bu bölüm belirli aralıklarla açılarak su
+deposunun temizliği gerçekleştirilirdi. Günümüzde, su borularındaki sorunlar nedeniyle çeşmeye su
+ulaşmamakta ve bu nedenle yapı işlevini yerine getirememektedir. Çeşmenin inşasında temel
+malzeme olarak taş kullanılmıştır. Konuralp gibi bir antik yerleşim alanına yakın konumda
+bulunması sebebiyle yapıda kullanılan taşların devşirme malzeme olabileceği değerlendirilmektedir.
+Çeşme, süsleme açısından oldukça sade bir yapıya sahiptir. Ön cephede, kazıma tekniğiyle
+oluşturulmuş üç dilimli bir kemer yer almakta olup, ayrıca üst kısımda, kornişin yalnızca orta
+bölümünde taşa oyulmuş basit çiçek motifleri bulunmaktadır (Foto. 19). Ayrıca kornişin varlığı,
+yapının görsel hareketliliğini artıran unsurlardan biri olarak değerlendirilmektedir.
+56
+=====PAGE 7=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Selamlar Köyü İbrahim Ağa Çeşmesi
+Düzce İli, Gümüşova İlçesi, Selamlar Köyü'nde (Pafta: 2, Parsel: 351) yer alan çeşme,
+günümüzde merkez caminin kuzey avlu duvarına bitişik olarak konumlanmaktadır. Ankara Kültür
+ve Tabiat Varlıklarını Koruma Kurulu tarafından 10.08.1988 yılında tescil edilmiştir (Budak vd.,
+2014; 227). Çeşme üzerinde iki kitabe bulunmaktadır. Ön cephenin batı ve doğusunda, 46 cm.
+çapındaki madalyonlar içerisinde geçen bilgilere göre çeşme, H.1326 (M.1908) yılında Hacı Bekir
+Ağa ve İbrahim Ağa tarafından yaptırılmıştır. Her iki kitabenin, üstten iki tarafında 10 cm.
+çapındaki dairesel kartuşlar içerisinde, batıda (sağda) “Ameli”, (solda) “Düzceli” yazmakta, doğuda
+ise (sağda) “Ömer Usta”, (solda) “Maşallah” ifadeleri geçmektedir (Foto. 20,21). Her iki kitabede,
+taş üzerine celi sülüs hatlı olarak yazılmıştır.
+Batı yöndeki (sağdaki) kitabe:
+Sahibü’l-hayrât صاحب ال خيرات
+Ve’lhasenât el-Hac Bekir Ağa وال حسنات الﺤاج بكر اغا
+١٣٢٦ سنه
+اﻻخر
+ی
+جﻤاذ
+١٥
+ﻓی
+Fî 15 Cemaziyel Ahir Sene 1326
+(15 Temmuz 1908)
+Doğu yöndeki (soldaki) kitabe:
+Sahibü’l-hayrât صاحب ال خيرات
+Ve’l hasenât İbrahim Ağa وال حسنات ابراهيم اغا
+١٣٢ ١
+٤ تﻤوز سنه
+ﻓﻰ
+Fî 1 Temmuz Sene 1324
+(15 Temmuz 1908)
+Çeşme, kuzey-güney ekseninde, eğimli bir zemin üzerine bağımsız bir yapı olarak inşa
+edilmiş olup daha sonraki süreçte güney yönünde bir cami inşa edilmiştir (Foto. 22). Günümüzde,
+çeşmenin üzerinde caminin avlusu, batı yönünde ise dükkânlar yer almaktadır (Foto. 23). Çeşmenin
+yüksekliği, 2.60 m. genişliği 3.40 m. derinliği de 2.80 m.’dir. Yatay dikdörtgen prizma formuna
+sahip olan yapı, tek yüzlü bir cephe düzenine sahiptir (Çizim 11). Ön cephede 1.04 m. açıklığında
+yuvarlak kemerli nişin bulunduğu çerçevenin, üzengi taşları ve kilit taşı, cepheden öne doğru
+taşırılmıştır. Ayna taşında haznedeki fazla suyun tahliyesi için yapılmış bir gider yolu
+görülmektedir. Çeşme, 16 cm. genişliğinde iki kademeli bir silme ile yatay olarak ikiye ayrılmıştır.
+En alt kısımda, 50 cm. açıklığında dilimli kemerlerle çevrelenmiş üç adet lüle boşluğu
+bulunmaktadır (Çizim 12). Cephe boyunca uzanan su teknesinin, boyu 3.40 m. eni, 60 cm. derinliği
+de, 36 cm.’dir. Cephe üstten 20 cm. genişliğindeki bir silmeyle son bulmaktadır. Üst örtü düz dam
+şeklindedir. Malzeme olarak düzgün blok taşların kullanıldığı görülür. Daha sonraki süreçte,
+çeşmenin cephesi iki farklı renge boyanmış, kitabeler ise siyah renkte belirginleştirilerek kontrast
+oluşturulmuştur. Günümüzde çeşme faal değildir ve su haznesi, caminin ihtiyaçları doğrultusunda
+depo olarak kullanılmaktadır.
+57
+=====PAGE 8=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Süsleme unsurları açısından değerlendirildiğinde, çeşmenin doğu ve batısında yer alan her
+iki kitabenin de madalyon içerisine alındığı ve bu dairesel formun çelenk motifi ile kuşatıldığı
+görülmektedir. Madalyonların alt kısmında, yuvarlak kartuşlar içerisine işlenmiş basit çiçek
+motifleri bulunmaktadır. Ön cephede, yuvarlak kemerin kilit taşı üzerinde içi boş dairesel bir form
+yer almaktadır. Ayrıca, alt ve üst kısımlarda kullanılan silmeler, cephede yatay bir hareketlilik
+oluşturarak yapının görsel dinamizmini artırmaktadır.
+Osmaniye Mahallesi Çeşmesi
+Osmaniye Mahallesi, Başar Sokak’ta, (Ada: 59, Parsel: 23) Hacılı Camii’nin tam karşısında
+yer almaktadır. Çeşmenin kuzey cephesindeki üç satırlık celi sülüs hatlı mermer kitabeye göre,
+Islahlı Hacı Ahmedzâde merhûm Hacı Ahmed Efendi tarafından, fî 1 Ramazan Sene H.1327
+(M.1909-10) yıllarında yaptırılmıştır. Ankara Kültür ve Tabiat Varlıklarını Koruma Kurulu
+tarafından 12.06.1995 yılında tescil edilmiştir (Budak vd., 2014; 89).
+Ve sekâhum rabbuhum şarâben tahûrâ و سقيهم ربّهم شراباً طهوراً
+Sahibü'l-hayrât ve'l-hasenât Âb-ı Islahlı صاحب الخ يرات ولﺤسنات اب اصﻼحلﻰ حاجﻰ
+Hacı
+احﻤد زاده ﻣرحوم حاجىﻰ احﻤد اﻓندى
+١٣٢ ٧
+رﻣضان سنه
+١
+روحنه ﻓﻰ
+Ahmedzâde merhûm Hacı Ahmed Efendi
+rûhuna fî 1 Ramazan Sene 1327
+Kuzey-güney ekseninde, meyilli bir zemin üzerine bağımsız bir çeşme olarak inşa edilmiştir
+(Foto. 24). Çeşmenin yüksekliği, 2.04 m. genişliği 2.06 m. derinliği de 2.04 m.’dir. Kare
+formundaki yapı, tek yüzlü bir cephe özelliğine sahiptir (Çizim 13). Ön cephe, her iki yandan köşe
+sütunceleri ile sınırlandırılmış olup, ortada yer alan aynalık ve alınlık bölümleri yatay bir şekilde
+birbirinden ayrılmaktadır. Aynalık bölümü 0.54 x 1.42 m. ölçülerinde olup tek bir musluk
+barındırmaktadır. Aynalığın üst kısmında yer alan 0.90 x 1.42 m. boyutlarındaki alınlık ise daha
+büyük ölçektedir (Çizim 14). Mermer kaplı olan bu bölümde, 3 satır halinde cetvellerle birbirinden
+ayrılmış, celi sülüs hat ile yazılmış 36 x 84 cm. boyutlarında bir kitabelik bulunmaktadır. Kitabenin
+çerçevesi ve yazıları, siyah renkle belirginleştirilerek vurgulanmıştır (Foto. 25). Kitabenin hemen
+altında, su tasının asıldığı bölümün boşluğu dikkat çekmektedir. Köşe sütunlarının kaide ve
+başlıkları, yatay silmeler ile vurgulanmış, başlık kısmında ise mermer üzerine oyulmuş iki sıra
+halinde lale motifleri işlenmiştir. Bu süsleme detayları, çeşmenin görsel estetiğini zenginleştiren
+önemli unsurlar arasında yer almaktadır. Aynalık genişliğinde tutulmuş olan su teknesi, günümüzde
+yol seviyesinin altında kalmıştır. Geleneksel olarak çeşmelerde görülen oturma sekileri, bu yapıda
+tercih edilmemiştir. Çeşmenin en üst bölümünde, yapıyı sınırlandıran 30 cm. genişliğinde bir
+mermer korniş bulunmaktadır. Kornişin her iki yanında başlıklara yer verilerek alt kısımla uyumlu
+bir kompozisyon oluşturulmuştur. Kornişin en üst kısmı yatay bir silme ile sonlandırılmış olup,
+mevcut izlerden yan cephelerde de devam ettiği anlaşılmaktadır. Çeşmenin arkasında 2.04 x 2.08 m.
+ölçülerinde bir su deposu yer almaktadır. Tuğla malzeme ile inşa edilen bu bölüm, zamanla
+sıvanmış olmakla birlikte, günümüzde sıvaların tahrip olduğu ve yapının bakımsız bir halde
+bulunduğu görülmektedir. Yapının üst örtüsü düz dam şeklindedir. Malzeme açısından
+değerlendirildiğinde, ön cephede mermer kaplama kullanılmış, yan cepheler ve aynalık kısmı ise
+içten tuğla, dıştan sıva ile kaplanmıştır. İlk inşa edildiği dönemde taş malzeme kullanıldığı, ancak
+58
+=====PAGE 9=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+sonraki onarımlar sırasında bazı bölümlerin tuğla ile yenilendiği tahmin edilmektedir. Çeşme
+günümüzde faal durumdadır.
+Süsleme unsurları açısından değerlendirildiğinde, ön cephede simetrik bir düzen içinde
+yerleştirilmiş sütunların başlıklarında, mermere oyulmuş lale motifleri bulunmaktadır (Foto. 26). Bu
+bitkisel süslemeler, iki sıra halinde işlenmiş olup yapraklardaki damar ayrıntıları titizlikle
+betimlenmiştir. Bunun yanı sıra, ön cephenin her iki yanında konumlanan sütunlar ile yapıyı üstten
+sınırlayan korniş, cepheye hareketlilik kazandıran belirgin unsurlar arasında yer almaktadır.
+KARŞILAŞTIRMA VE DEĞERLENDİRME
+Düzce ve ilçelerinde gerçekleştirilen saha çalışmaları sonucunda tespit edilen çeşme
+sayısının oldukça sınırlı olduğu belirlenmiştir. Bu durumun başlıca nedenleri arasında, bölgenin
+deprem ve heyelan kuşağında yer alması ile birlikte, şebeke suyunun konutlara tahsis edilmesi
+sonucu geleneksel çeşmelere duyulan ihtiyacın zamanla azalması yer almaktadır. Bu süreç, çeşme
+sayısındaki azalmayı doğrudan etkilemiştir. Düzce ve ilçelerinde tespit edilen 6 adet çeşme,
+genellikle mahalle ve köy çeşmesi niteliğinde olup küçük ölçekli ve sade bir mimari anlayışla inşa
+edilmiştir. Topçuzâde Mehmet Ağa Çeşmesi dışındaki örnekler, tek cepheli olarak tasarlanmış olup
+tamamında su deposu bulunmaktadır. Kare ve dikdörtgen formlu plan şemalarının üzeri düz dam ile
+örtülmüş, yalnızca Orhangazi Mahallesi Abdullah Tekin Çeşmesi'nde kırma çatı tercih edilmiştir.
+Çeşmelerin su tekneleri, orijinal hallerini kısmen korumuşlardır. Orhangazi Mahallesi Abdullah
+Tekin Çeşmesi, Dağdibi Köyü Çeşmesi, Aynalı Köyü Mehmet Can Çeşmesi ve Selamlar Köyü
+İbrahim Ağa Çeşmesi’ne ait su tekneleri orijinal olup cephe boyunca uzanmaktadır. Ancak, Dağdibi
+Köyü Çeşmesi’nin tekne kısmı, sonraki süreçte mermerle kaplanmıştır. Diğer örneklerde herhangi
+bir müdahale bulunmamakla birlikte, zamanla yol seviyesinin altında kaldıkları gözlemlenmiştir.
+Akçakoca’daki Osmaniye Mahallesi Çeşmesi’nin su teknesi ise yenilenmiştir. Son olarak,
+Topçuzade Mehmet Ağa Çeşmesi’nden günümüze yalnızca cephe duvarları ulaşmış olup, su
+teknesine dair herhangi bir bilgi bulunmamaktadır.
+Malzeme açısından değerlendirildiğinde, Topçuzâde Mehmet Ağa Çeşmesi'nde düzgün blok
+taşların kullanıldığı tespit edilmiştir. Dağdibi Köyü Çeşmesi'nde de benzer şekilde taş malzeme
+tercih edilmiş, ancak sonraki müdahalelerle bazı bölümlerinin mermer kaplama ile yenilendiği
+görülmüştür. Orhangazi Mahallesi Abdullah Tekin Çeşmesi’nde kitabelik kısmında mermer
+malzeme kullanılırken, diğer bölümlerde taş tercih edilmiştir. Aynalı Köyü Mehmet Can Çeşmesi
+de blok taşlardan inşa edilmiştir. Ancak, yapının antik bir yerleşim alanına yakın konumda
+bulunması nedeniyle burada kullanılan taş malzemenin devşirme olabileceği değerlendirilmektedir.
+Selamlar Köyü İbrahim Ağa Çeşmesi'nde de düzgün blok taşlar kullanılmıştır. Cephe yüzeyinin
+sonraki dönemlerde iki farklı renge boyandığı görülür. Son olarak, Osmaniye Mahallesi
+Çeşmesi’nde ön cephede, taş malzemenin mermerle kaplandığı, yan cepheler ve aynalık bölümünün
+içten tuğla, dıştan sıvandığı görülmektedir. İlk inşa edildiği dönemde taş malzemenin kullanıldığı,
+ancak sonraki onarımlar sırasında bazı bölümlerin tuğla ile yenilendiği fark edilir.
+Günümüzde, Dağdibi Köyü Çeşmesi, Orhangazi Mahallesi Abdullah Tekin Çeşmesi ve
+Osmaniye Mahallesi Çeşmesi aktif olarak kullanılmaya devam ederken, diğer çeşmelerin su akışı
+kesilmiştir. Mimari yapıların kimliği mahiyetindeki kitabelere bakıldığında, incelenen çeşmeler
+arasında, yalnızca Aynalı Köyü Mehmet Can Çeşmesi'nde kitabenin olmadığı görülmüştür. Dağdibi
+Köyü Çeşmesi'nde ise dairesel bir kartuş içerisinde yalnızca tarih yazılıdır. Ancak yapının üzerinde
+banisine dair herhangi bir bilgiye rastlanmamıştır. Topçuzade Mehmet Ağa Çeşmesi, Orhangazi
+Mahallesi Abdullah Tekin Çeşmesi, Selamlar Köyü İbrahim Ağa Çeşmesi ve Osmaniye Mahallesi
+Çeşmesi’ne ait kitabeler mevcut olup günümüze kadar yapı üzerinde muhafaza edilmiştir.
+59
+=====PAGE 10=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Orhangazi Mahallesi Abdullah Tekin Çeşmesi ve Osmaniye Mahallesi Çeşmesi'nin kitabeleri
+mermer üzerine iken, Topçuzade Mehmet Ağa Çeşmesi, Dağdibi Köyü Çeşmesi ve Selamlar Köyü
+İbrahim Ağa Çeşmesi'nin kitabeleri, taş malzeme üzerine alçak kabartma yöntemi ile işlenmiştir.
+Topçuzade Mehmet Ağa Çeşmesi, Selamlar Köyü İbrahim Ağa Çeşmesi ve Osmaniye Mahallesi
+Çeşme’lerinin yazıtları sülüs, Orhangazi Mahallesi Abdullah Tekin Çeşmesi’nin yazıtı ise talik hatlı
+olarak verilmiştir. Orhangazi Mahallesi Abdullah Tekin Çeşmesi, Selamlar Köyü İbrahim Ağa
+Çeşmesi ve Osmaniye Mahallesi Çeşme’lerinin kitabe yazıları sonradan siyaha boyanarak daha
+belirgin hale getirilmiştir. Kitabeler, dikdörtgen ve dairesel formda tasarlanmıştır. Topçuzade
+Mehmet Ağa Çeşmesi’nde kitabe satırları kaş kemerli kartuşlar şeklinde iken diğer yazıtlar düz
+cetvellerle birbirinden ayrılır.
+Günümüzde, Düzce il merkezi ve ilçelerinde tespit edilen çeşmeler belirlenen araştırma
+yöntemi çerçevesinde gruplandırılmıştır. Çalışma kapsamında ele alınan çeşmelerin, zaman
+içerisinde bulundukları çevreyle birlikte çeşitli değişimler geçirdiği tespit edilmiştir. Osmaniye
+Mahallesi Çeşmesi, Orhangazi Mahallesi Abdullah Tekin Çeşmesi, Selamlar Köyü İbrahim Ağa
+Çeşmesi, Dağdibi Köyü Çeşmesi ve Aynalı Köyü Mehmet Can Çeşmesi ilk inşa edildiklerinde
+bağımsız birer çeşme niteliğinde olup, zamanla artan imar faaliyetleri sonucu bazı yapısal
+dönüşümlere uğramıştır. Bu kapsamda, Selamlar Köyü İbrahim Ağa Çeşmesi güney yönünde cami
+avlusunun duvarına bitişirken, Orhangazi Mahallesi Abdullah Tekin Çeşmesi ve Dağdibi Köyü
+Çeşmesi ise müstakil bir evin bahçe duvarlarıyla birleşerek kısmen duvar çeşmesi formuna
+bürünmüştür. Öte yandan, meydan çeşmesi olarak inşa edilen Topçuzade Mehmet Ağa Çeşmesi ise
+orijinal yerinden sökülerek başka bir konuma taşınmış olması nedeniyle bu özelliğini büyük ölçüde
+yitirmiştir.
+Çeşmeler, cephe düzenleri bakımından incelendiğinde, çalışmada ele alınan yapıların küçük
+farklarla benzer bir anlayışla inşa edildiği, ancak aralarında farklı cephe kompozisyonlarına sahip
+örneklerin de bulunduğu tespit edilmiştir. Orhangazi Mahallesi Abdullah Tekin Çeşmesi ve
+Osmaniye Mahallesi Çeşmesi, dikey dikdörtgen formda ve kemersiz olarak tasarlanmış olup,
+köşelerde sütunlar ve kademeli kornişlerle çerçevelenmiştir. Benzer mimari anlayışla farklı
+bölgelerde inşa edilen çeşmeler arasında; Edincik Nazlı Çeşmesi (Işıkakdoğan, 2013, s. 210),
+Tevfik Bey Çeşmesi (Can, 2015, s. 48), Kabiller Mahallesi Çaybaşı Sokak I. Çeşme (Can, 2015:
+69), İncili Çeşme (Demirtaş, 2022, s. 27), Çamaşırhane Çeşmesi (Demirtaş, 2022: 139), Sipahi
+Pazarı Vakfı Çeşmesi (Uçar, 2009, s. 137) ve Hacılar Ezanı Çeşmesi (Karademir, 2007, s. 304)
+sayılabilir. Özellikle Ilıcabaşı Çeşmesi (Özbalkan, 2019, s. 287) ve Oluklu Pınar Çeşmesi
+(Demirtaş, 2022, s. 117) kitabelik düzenlemeleri açısından, Abdullah Tekin Orhangazi Mahallesi
+Çeşmesi ile kısmen benzer özellikler taşımaktadır.
+Dağdibi Köyü ve Aynalı Köyü Mehmet Can Çeşmeleri, yatay dikdörtgen formunda blok
+taşların kullanılmasıyla inşa edilmiştir. Her iki örneğin cephesinde, kazıma yöntemiyle
+oluşturulmuş farklı formlarda yüzeysel kemerler ve süsleme unsurları görülmektedir. Benzer
+özellikler taşıyan diğer örnekler arasında; Solak Hacı Ali Ağa Çeşmesi, Hacı Yusuf Çeşmesi,
+Muhammet İbn-i Ahmet Çelebi Çeşmesi, Hasan Efendi Çeşmesi (Karademir, 2007, s. 291-301-302-
+315), Mirahor Cami Çeşmesi (Demirtaş, 2022, s. 206), Osman Ağa Çeşmesi (Özbalkan, 2019, s.
+83), Lefkoşa, Selimiye Cami Çeşmesi, Lefkoşa Dragoman Hadjigeorgakis Konak Çeşmesi-2
+(Kavalçalan, 2015, s. 126-171), Ulu Cami Çeşmesi (Kaşıkeman, 2005, s. 136) Saksağan Çeşmesi
+(Karademir, 2007, s. 322) ve Edincik Anbar (Çarşı) Çeşmesi (Işıkakdoğan, 2013, s. 184) sayılabilir.
+Selamlar Köyü İbrahim Ağa Çeşmesi, enine dikdörtgen formunda olup merkezinde
+yuvarlak bir kemer tasarlanmıştır. Bu formda inşa edilmiş benzer çeşme örnekleri arasında; Sülüm
+Çeşmesi 1 (Çelik ve Sel, 2008), Merzifonlu Kara Mustafa Paşa Çeşmesi (Okumuş, 2016, s. 311)
+60
+=====PAGE 11=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Şerbetli Pınarı Çeşmesi, (Okumuş, 2017, s. 187), Ak Mescit Orta Çeşme (Karasu, 2006, s. 85),
+Meydan Çeşmesi (Verim, 2019, s. 69), Nar Beldesi Hacı Osman Ağa Çeşmesi (Sevim, 2015, s.
+192), Ali Ağa Çeşmesi (Taş, 2023, s. 100), Karakol Çeşmesi (Özbalkan, 2019, s. 173) ve Çobanlı
+Şakir Paşa Çeşmesi (Derici, 2017, s. 99) sayılabilir. Ayrıca Selamlar Köyü İbrahim Ağa
+Çeşmesi’nin alt kısmında yer alan yan yana dizili kemerlerin benzer bir örneği olarak, Sarı Cami
+Çeşmesi (Karademir, 2007, s. 323) gösterilebilir.
+Son olarak dört cepheli bir meydan çeşmesi olarak inşa edilmiş olan, Topçuzade Mehmet
+Ağa Çeşmesi’nin eski fotoğrafları incelendiğinde, cephelerden ikisi gözükmektedir. Bir cephesi,
+blok taşların oluşturduğu kemersiz bir düzene sahipken diğer cephede, sivri kemerli bir mimari
+anlayış hakimdir. Benzer mimari üsluba sahip çeşmeler incelendiğinde, özellikle sivri kemerli
+cephe açısından; Merkez Karaoğlan Çeşmesi (Işıkakdoğan, 2013, s. 186), Mustafa Ağa Çeşmesi
+(Özbalkan, 2019, s. 196) ve Hacı Mustafa Ağa Çeşmesi (Demirtaş, 2022, s. 40) örnek olarak
+gösterilebilir. Topçuzade Mehmet Ağa Çeşmesi’nin günümüze ulaşan cephelerinde, kaş kemerli
+nişler içerisinde lüle boşluklarının yer aldığı görülmektedir. Bu tasarım öğesi, çeşmelerde yaygın
+olarak kullanılan bir uygulamadır. Yakın örnekler olarak; Çakmaklı Çeşmesi (Ölmez, 2012, s.
+44,45,46), Veli Ahmet Çeşmesi (Taş, 2023, s. 2088), Akbaba Köyü Canfedâ Hatun Çeşmesi I-II
+(Atak ve Okumuş, 2022) ve Demirciler Mahallesi Ulusu Sokak Çeşmesi (Can, 2015, s. 64)
+verilebilir. Bu farklı kompozisyonlar, yöredeki cephe düzeni çeşitliliğini artırması yönünden
+oldukça önemlidir.
+Çeşmeler, süsleme açısından oldukça sade bir anlayışla tasarlanmıştır. Genel
+kompozisyonlarında yalın bir üslup benimsenmiş olup, cephe düzenlemeleri ve küçük ayrıntılarda
+görülen hareketlilik, yapıların estetik kimliğine katkı sağlamaktadır. Merkezde yer alan çeşmelerden
+Topçuzade Mehmet Ağa Çeşmesi’nde, yüzeysel kaş kemerli nişler yapının tek süsleme unsuru
+olarak dikkat çekmektedir. Daha önce de belirtildiği üzere, çeşmelerde lüle etrafını çevreleyen bu
+form sıkça tercih edilmiştir. Benzer şekilde, Selamlar Köyü İbrahim Ağa Çeşmesi’nde de küçük
+nişlerle çevrili lüleler bulunmaktadır. Dağdibi Köyü Çeşmesi ve Aynalı Köyü Mehmet Can
+Çeşmesi’nde ise lülelerin, daha büyük ölçekli dilimli kemerlerle çevrelendiği tespit edilmiştir. Buna
+karşın, Orhangazi Mahallesi Abdullah Tekin Çeşmesi ve Osmaniye Mahallesi Çeşmesi’nde bu
+uygulamaya yer verilmemiştir.
+Dağdibi Köyü Çeşmesi’nin ön cephesinde, dilimli kemerler içerisinde, sağlı sollu
+yerleştirilmiş vazo içerisinden çıkan üzüm salkımları kabartma tekniğiyle işlenmiştir. Üzüm salkımı
+motifi, özellikle Osmanlı’nın geç dönem İstanbul çeşmelerinde sıkça kullanılan süsleme
+ögelerinden biridir. Nitekim, Emetullah Gülnuş Sultan Çeşmesi’nin aynalık bölümünde de daha
+kaliteli bir şekilde mermer üzerine işlenmiş üzüm salkımı motifleri görülmektedir (www.
+kulturenvanteri.com). Ayrıca, Tire Yalınayak Camii şadırvanının su haznesi panosunda da söz
+konusu motiflere yer verilmiştir (Geyik, 2007, s. 383).
+Orhangazi Mahallesi Abdullah Tekin Çeşmesi'nde, ön cepheyi sınırlandıran köşe sütunları
+ve çeşmeyi çevreleyen kademeli bordürler, yapıya hareketlilik kazandırmaktadır. Özellikle kitabeyi
+çevreleyen dalgalı hatlara sahip blok taşlar ile sağ köşede yer alan dikdörtgen kütle ve üzerindeki
+dairesel form, yapının en dikkat çekici süsleme detayları arasında yer almaktadır. Benzer bir mimari
+anlayışla inşa edilen Osmaniye Mahallesi Çeşmesi'nde de köşe sütunları ve üstten kademeli bir
+kornişle sınırlandırılan cephe düzeni, yapıya hareketlilik kazandırmaktadır. Bu örnekte farklı olarak,
+çift kademeli ele alınan sütun başlıklarının alt kısmında iki sıra halinde lale motiflerine yer
+verilmiştir. Lale motifi, çeşmelerde ve diğer mimari eserlerde sıklıkla tercih edilen bir süsleme
+unsurudur. İncelenen çeşmede, lale motifi oldukça basit bir şekilde işlenmiş olup daha nitelikli ve
+stilize edilmiş örnekler de mevcuttur. Hadım Ağa Çeşmesi (Karademir, 2007, s. 306), İzmir Merkez
+61
+=====PAGE 12=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Kızlarağası Hanı Çeşmesi (Geyik, 2007, s. 306) ve Emine Hanım Çeşmesi (Gökler, 2022, s. 2123)
+gibi yapılarda, lale motifinin kullanıldığı ve farklı üsluplarla işlendiği görülmektedir.
+Aynalı Köyü Mehmet Can Çeşmesi’nin ön cephesinde yer alan üç dilimli kemer formunun
+yanı sıra çeşmeyi üstten sınırlayan korniş ve orta bölümde oyma tekniğiyle işlenmiş çiçek motifleri,
+yapıdaki nadir süsleme unsurları arasında yer almaktadır. Kornişlerde yatay doğrultudaki çizgilerle
+oluşturulan kademelenme yaygın bir üslup olup, bazı örneklerde bitkisel motiflerin de tercih
+edildiği görülmektedir. Nitekim farklı bir yörede inşa edilen Manisa Üç Oluklu Çeşmesi’nin
+silmesinde de benzer bir süsleme anlayışının benimsendiği gözlemlenmektedir (Uçar, 2009, s. 70).
+Son olarak, Selamlar Köyü İbrahim Ağa Çeşmesi’nin ön cephesinde yer alan yuvarlak
+kemerli form, kemerin üzengi ve kilit taşının öne doğru taşırılması ile yatay silmeler, yapıya
+dinamik bir karakter kazandırmıştır. Özellikle, çeşmenin doğu ve batısında bulunan her iki
+kitabenin madalyon içerisine alınarak çelenk motifiyle kuşatıldığı görülmektedir. Madalyonların alt
+kısmında ise yuvarlak kartuşlar içine işlenmiş sade çiçek motifleri yer almaktadır. Çelenk motifi,
+çeşmelerde sıklıkla kullanılan bir unsur olmuştur. Nitekim İbrahim Paşa Çeşmesi’nde (Gökler,
+2018, s. 2125) yazıtın etrafını çevirirken, Canfeda Hatun Çeşmesi’nde alınlığın merkezinde yer alan
+tuğrayı sınırlayan bir unsur olarak karşımıza çıkar (Atak ve Okumuş, 2022).
+SONUÇ VE TARTIŞMA
+Su, insanlık tarihi boyunca en temel gereksinimlerden biri olmuştur. Antik çağlardan
+itibaren yerleşim yerleri su kaynakları etrafında şekillenmiş, suyun varlığı medeniyetlerin
+gelişiminde belirleyici bir unsur olmuştur. Türk-İslam kültüründe ise su, yalnızca yaşamın
+sürdürülebilirliği açısından değil, aynı zamanda dini ve sosyal pratikler bakımından da büyük bir
+öneme sahiptir. İslamiyet bağlamında düşünüldüğünde, temizlik ve arınma açısından vazgeçilmez
+bir unsur olarak kabul edilmiştir. Bu doğrultuda, suyun kullanımına yönelik çeşitli mimari yapılar
+inşa edilmiştir. Çeşmeler, sebiller, şadırvanlar ve hamamlar, su mimarisinin temel unsurlarını
+oluşturmaktadır. Özellikle çeşmeler, düşük maliyetleri ve kolay erişilebilir olmaları nedeniyle farklı
+toplumsal kesimler tarafından hayrat yapıları olarak inşa edilmiş; bu bağlamda sokaklarda,
+mahallelerde ve meydanlarda, kimi zaman anıtsal nitelikte olmak üzere çok sayıda çeşme
+yapılmıştır.
+Bu çalışma kapsamında, Düzce şehir merkezi ve ilçelerinde tespit edilen çeşmeler ayrıntılı
+bir şekilde incelenmiştir. Üzerinde kitabesi bulunan veya herhangi bir yazıt içermeyen çeşmelerin,
+mimari özellikleri, plan şemaları ve süsleme programları öncelikle kendi bağlamları içerisinde
+değerlendirilmiş; akabinde farklı yörelerde inşa edilmiş benzer örneklerle karşılaştırmalı olarak
+analiz edilmiştir. İnceleme sonucunda, söz konusu yapıların genellikle küçük ölçekli olduğu ve
+mahalle çeşmesi niteliği taşıdığı belirlenmiştir. Çeşmelerin, bir örnek dışında, tek cepheli ve
+bağımsız yapılar olarak inşa edildikleri görülmektedir. Ayrıca, bu yapıların yoğun bir süsleme
+programına dâhil edilmediği, işlevselliğin ön planda tutulduğu gözlemlenmiştir. Günümüze
+ulaşamayan çeşmelere ilişkin ise mimari özellikler açısından yeterli bilgi ve görsel malzemeye
+ulaşılamamıştır.
+Düzce şehir merkezi ve ilçelerinde inşa edilen çeşmelerin tespit edilip ayrıntılı biçimde
+incelenerek, literatüre kazandırılması ve ilgili araştırmacıların hizmetine sunulmasının; hem
+Düzce’nin tarihi ve kültürel mirasına katkı hem de gelecekte Osmanlı mimarisi alanında
+gerçekleştirilecek çalışmalara örnek teşkil etmesi açısından önem taşımaktadır. Bununla birlikte,
+belgelenen bu kültürel mirasın korunması ve gerekli fiziksel müdahalelerle desteklenerek, gelecek
+nesillere aktarılması büyük önem arz etmektedir.
+62
+=====PAGE 13=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+BEYANLAR
+Yazar Katkıları: Makale tek yazarlı olup, çalışmanın tamamı yazar tarafından hazırlanmıştır.
+Tüm yazarlar, makalenin yayınlanmış versiyonunu okumuş ve kabul etmiştir.
+Çıkar Çatışması Açıklaması: Yazar/yazarlar herhangi bir çıkar çatışması beyan
+etmemektedir.
+Etik Onay ve Katılımcı Onayı: Bu makale insan veya hayvan denekleriyle ilgili herhangi bir
+çalışma içermemektedir. Bu çalışmanın hazırlanma sürecinde bilimsel ve etik ilkelere uyulmuş ve
+yararlanılan tüm çalışmalar kaynakçada verilmiştir.
+YZ Araçlarının Kullanımı: Yazar/yazarlar, bu makalenin oluşturulmasında Yapay Zekâ
+(YZ) araçlarını kullanmadığını beyan etmektedir
+Kaynakça
+Atak, E. ve Okumuş, E. (2022). Osmanlı mimarisinde etkin bir kadın Bâni: Kethüdâ Canfedâ
+Hatun’un İmar Faaliyetleri. Sakarya Üniversitesi İlahiyat Fakültesi Dergisi, 24(46), 319-
+360.
+Bolu Vilâyeti Salnâmesi R.1341 / M.1925, (2008). Hazırlayan Hamdi Birgören, Bolu: Belediyesi
+Bolu Araştırmaları Merkezi.
+Budak, Ö. vd., (2014). Düzce Taşınmaz Kültür Varlıkları Envanteri. 1. Baskı, Düzce: T.C. Düzce
+Valiliği İl Kültür ve Turizm Müdürlüğü.
+Can, H. (2015). Bolu ve yöresinde bulunan tarihi çeşmeler. Yayınlanmamış Yüksek Lisans Tezi,
+Sakarya Üniversitesi, Sosyal Bilimler Enstitüsü, Sakarya.
+Çelik, M. Y. ve Sel, H. (2008). Afyon’daki tarihi çeşmelerde doğal taş kullanımı ve restorasyonu.
+Türkiye VI. Mermer ve Doğaltaş Sempozyumu, 26-27 Haziran, Afyonkarahisar.
+Demirtaş, M. (2022). Çankırı Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Selçuk Üniversitesi,
+Sosyal Bilimler Enstitüsü, Konya.
+Derici, D. (2017). Malatya Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Süleyman Demirel
+Üniversitesi, Sosyal Bilimler Enstitüsü, Isparta.
+Dikmen, Ç. B. ve Toruk, F. (2017). Prusias ad Hypium Antik kenti üzerinde bir yerleşim: Konuralp.
+Researcher: Social Science Studies, 5(4), 176-210.
+Düzce Resimleri-Gezilecek Yerler (2025). 1922 Düzce Saat Kulesi, https://duzceresim.com/1922-
+duzce-saat-kulesi-fotograflari/ (E.T.: 14.03.2025)
+Eyice, S. (1993). Çeşme. TDV İslam Ansiklopedisi, C.VIII, (ss.277-297), İstanbul: TDV İslam
+Araştırmaları Merkezi.
+63
+=====PAGE 14=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Geyik, G. (2007). İzmir su yapıları (Çeşme, Sebil, Şadırvan). Yayınlanmamış Yüksek Lisans Tezi,
+Atatürk Üniversitesi, Sosyal Bilimler Enstitüsü, Erzurum.
+Gökler, B.M. (2018). Kocaeli çeşmelerinde batı etkili süslemeler. Uluslararası Çoban Mustafa Paşa
+ve Kocaeli Tarihi-Kültürü Sempozyumu IV Bildirileri, 24-26 Mart, Kocaeli.
+Işıkakdoğan, A. (2013). Balıkesir çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Van Yüzüncü Yıl
+Üniversitesi, Sosyal Bilimler Enstitüsü, Van.
+Karademir, M. (2007). Edirne çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Selçuk Üniversitesi,
+Sosyal Bilimler Enstitüsü, Konya.
+Karasu, G. (2006). Afyon çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Gazi Üniversitesi, Sosyal
+Bilimler Enstitüsü, Ankara.
+Kaşıkeman, Ö. (2005). Tokat İli ve Niksar İlçesi Çeşme ile Şadırvanları Çeşmeleri. Yayınlanmamış
+Yüksek Lisans Tezi, Gazi Üniversitesi, Sosyal Bilimler Enstitüsü, Ankara.
+Kavalçalan, E. (2015). Kıbrıs'taki Osmanlı Dönemi Su Yapıları (Çeşme ve Hamamlar).
+Yayınlanmamış Yüksek Lisans Tezi, Akdeniz Üniversitesi, Sosyal Bilimler Enstitüsü,
+Antalya.
+Kültür Envanteri (2021). Emetullah Gülnuş Sultan Çeşme ve Sebili,
+https://kulturenvanteri.com/yer/yeni-valide-camii-sebili-ve
+cesmesi/#17.1/41.024776/29.015532 (E.T.: 10.03.2025)
+Kültür Envanteri (2021). Topçuzade Mehmet Ağa Çeşmesi,
+https://kulturenvanteri.com/yer/topcuzade-mehmet-aga-cesmesi/#17.1/40.905434/31.144451
+(E.T.: 16.03.2025)
+Okumuş, E. ve Gülbudak, Ö. (2018). Türk Sanatında İnşa Edilen (12.-20. Yüzyıllar) Çeşme
+Üslupları Üzerine Bir Deneme. Osmanlı Sanatına Dair Denemeler (ss.85-122), İstanbul:
+Cinius Yayınları.
+Okumuş, E. (2016). Çorum’dan Birkaç Çeşme Örneği. XX. Uluslararası Ortaçağ ve Türk Dönemi
+Kazıları ve Sanat Tarihi Araştırmaları Sempozyumu Bildirileri, 2-5 Kasım, Sakarya.
+Okumuş, E. (2017). Çorum Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Sakarya Üniversitesi,
+Sosyal Bilimler Enstitüsü, Sakarya.
+Ölmez, F. (2012). Kocaeli Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Gazi Üniversitesi,
+Sosyal Bilimler Enstitüsü, Ankara.
+Önal, G. (2011). Osmanlı Devri Kastamonu Vilayeti Salnamelerinde Bolu Sancağı I-II Cilt. Bolu:
+Bolu Belediyesi Bolu Araştırmaları Merkezi.
+Önge, Y. (1997). Türk Mimarisinde Selçuklu ve Osmanlı Dönemlerinde Su Yapıları. Ankara: Tarih
+Kurumu Yayınları.
+Özbalkan, S. (2019). Aydın Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Çanakkale Onsekiz
+Mart Üniversitesi, Sosyal Bilimler Enstitüsü, Çanakkale.
+64
+=====PAGE 15=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Özçelik, F. (2013). Cumhuriyet Döneminde Düzce (1946-1960). Doktora Tezi, Marmara
+Üniversitesi, Türkiyat Araştırmaları Enstitüsü, İstanbul.
+Özlü, Z. (2008). Batı Karadeniz’de Antik Bir Osmanlı Kenti Prusias Ad Hypium, Üskübü
+(Konuralp). 1. Baskı, İstanbul: Doruk Yayımcılık.
+Özlü, Z. (2015). 19. Yüzyılda Bir Batı Karadeniz Kenti Gümüşâbâd/Gümüşova (Sosyal-Kültürel ve
+Ekonomik Durum). 1. Baskı, İstanbul: Fırat Basım.
+Özlü, Z. (2015). İlk Çağdan Cumhuriyet’e Bir Batı Karadeniz Kenti Düzce (Ahali-yi Sadıka/Sefine-i
+Nuh). 1. Baskı, İstanbul: Fırat Basım.
+Sevim, A. (2015). Nevşehir ve ilçelerindeki çeşme mimarisi. Yayınlanmamış Yüksek Lisans Tezi,
+Atatürk Üniversitesi, Sosyal Bilimler Enstitüsü, Erzurum.
+Taş, E. (2023). Ali Ağa Çeşmesi. Kocaeli Ansiklopedisi, C. I, (ss.99-100), İstanbul: Kocaeli
+Büyükşehir Belediyesi, Kültür ve Sosyal İşleri Dairesi Başkanlığı Yayınları.
+Taş, E. (2023). Veli Ahmet Çeşmesi. Kocaeli Ansiklopedisi, C. 3, (ss.2087-2088), İstanbul: Kocaeli
+Büyükşehir Belediyesi, Kültür ve Sosyal İşleri Dairesi Başkanlığı Yayınları.
+Turani, A. (2015). Sanat Terimleri Sözlüğü. İstanbul: Remzi Kitabevi.
+Uçar, H. (2009). Manisa Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Ege Üniversitesi, Sosyal
+Bilimler Enstitüsü, İzmir.
+Verim, Y. (2019). Kütahya Çeşmeleri. Yayınlanmamış Yüksek Lisans Tezi, Sakarya Üniversitesi,
+Sosyal Bilimler Enstitüsü, Sakarya.
+Yerlikaya, E. T. (2001). Akçakoca Yöresi. Lisans Tezi, Yakın Doğu Üniversitesi, Fen-Edebiyat
+Fakültesi Türk Dili ve Edebiyat Bölümü, Lefkoşa.
+65
+=====PAGE 16=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Çizimler ve Fotoğraflar
+Çizim 1: Topçuzâde Mehmed Ağa
+Çeşmesi Planı (İlker Gümüş) Çizim 2: Topçuzâde Mehmed Ağa
+Çeşmesi Güney Cephe
+Çizim 3: Topçuzâde Mehmed Ağa
+Çeşmesi Doğu Cephe
+Çizim 4: Topçuzâde Mehmed Ağa
+Çeşmesi Batı Cephe
+66
+=====PAGE 17=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Çizim 5: Dağdibi Köyü Çeşmesi Planı
+(İlker Gümüş)
+Çizim 6: Dağdibi Köyü Çeşmesi Ön
+Cephe
+Çizim 7: Orhangazi Mahallesi
+Abdullah Tekin Çeşmesi Planı (İlker Gümüş)
+Çizim 8: Orhangazi Mahallesi Abdullah
+Tekin Çeşmesi Ön Cephe
+67
+=====PAGE 18=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Çizim 9: Aynalı Köyü Mehmet Can
+Çeşmesi Planı (İlker Gümüş)
+Çizim 10: Aynalı Köyü Mehmet Can
+Çeşmesi Ön Cephe
+Çizim 11: Selamlar Köyü İbrahim Ağa
+Çeşmesi Planı (İlker Gümüş)
+Çizim 12: Selamlar Köyü İbrahim Ağa
+Çeşmesi Ön Cephe
+Çizim 13: Osmaniye Mahallesi
+Çeşmesi Planı (İlker Gümüş)
+Çizim 14: Osmaniye Mahallesi Çeşmesi
+Ön Cephe
+68
+=====PAGE 19=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Foto.1: Hacı Selahaddin Ağa Çeşmesi
+Kitabesi (Özlü, 2008:134)
+Foto.2: Hacı Davut Ağa’nın oğlu,
+Mustafa tarafından yaptırılan çeşme
+(www.duzceresim.com)
+Foto.3: Topçuzâde Mehmed Ağa
+Çeşme Kitabesi
+Foto.4: Topçuzâde Mehmed Ağa
+Çeşmesi’nin Eski Hali (Özlü, 2008:134)
+Foto.5: Topçuzâde Mehmed Ağa
+Çeşmesi Güney Cephe
+Foto.6: Topçuzâde Mehmed Ağa
+Çeşmesi Doğu Cephe
+69
+=====PAGE 20=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Foto.7: Topçuzâde Mehmed Ağa
+Çeşmesi Batı Cephe
+Foto.8: Dağdibi Köyü Çeşmesi Ön
+Cephe
+Foto.9: Dağdibi Köyü Çeşmesi
+Aynalık Kısmı Süsleme Detayı (Sol)
+Foto.10: Dağdibi Köyü Çeşmesi Aynalık
+Kısmı Süsleme Detayı ve Tarih Yazısı (Sağ)
+Foto.11: Dağdibi Köyü Çeşmesi
+Kuzeydoğu Cephe
+Foto.12: Orhangazi Mahallesi Abdullah
+Tekin Çeşme Kitabesi
+70
+=====PAGE 21=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Foto.13: Orhangazi Mahallesi
+Abdullah Tekin Çeşmesi Ön Cephe
+Foto.14: Orhangazi Mahallesi Abdullah
+Tekin Çeşmesi Güneybatı Cephe
+Foto.15: Orhangazi Mahallesi
+Abdullah Tekin Çeşmesi Kuzeydoğu Cephe
+Foto.16: Aynalı Köyü Mehmet Can
+Çeşmesi Ön Cephe
+Foto.17: Aynalı Köyü Mehmet Can
+Çeşmesi Doğu Cephe
+Foto.18: Aynalı Köyü Mehmet Can
+Çeşmesi Kuzeybatı Cephe
+71
+=====PAGE 22=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Foto.19: Aynalı Köyü Mehmet Can
+Çeşmesi Kornişten Süsleme Detayı
+Foto.20: Selamlar Köyü İbrahim Ağa
+Çeşmesi Batı yöndeki (sağdaki) kitabe
+Foto.21: Selamlar Köyü İbrahim Ağa
+Çeşmesi Doğu yöndeki (soldaki) kitabe
+Foto.22: Selamlar Köyü İbrahim Ağa
+Çeşmesi Ön Cephe
+Foto.23: Selamlar Köyü İbrahim Ağa
+Çeşmesi Kuzey Doğu Cephe
+Foto.24: Osmaniye Mahallesi Çeşmesi
+Ön Cephe
+72
+=====PAGE 23=====
+DÜSOBED/JDUISS Düzce Üniversitesi Sosyal Bilimler Dergisi, Yıl: 15, Sayı: 1
+Duzce University Journal of Social Sciences, Vol: 15, Issue: 1
+Foto.25: Osmaniye Mahallesi Çeşmesi
+İnşa Kitabesi
+Foto.26: Osmaniye Mahallesi Çeşmesi
+süsleme detayı
+73

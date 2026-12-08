@@ -1,0 +1,937 @@
+§ 1
+
+ 
+ 
+GASTROIA: JOURNAL OF GASTRONOMY AND TRAVEL RESEARCH 
+ 
+8(2), pp. 250-264, 2024 - ISSN: 2602-4144 
+Received: 04.06.2024 / Accepted: 28.05.2024 
+DOI: 10.32958/gastoria.1495645 
+ 
+ 
+ 
+Düzce ilinin gastronomi turizm potansiyeli üzerine bir araş6rma 
+A study on the gastronomy tourism poten:al of Düzce province 
+A"f Akkila*, Zeynep Mescib, Aylin Yıldırımc, Öznur Durcand 
+a* Düzce Üniversitesi, Akçakoca Turizm İşletmeciliği ve Otelcilik Yüksekokulu, a=f_akkil@hotmail.com, ORCID: 0000-0002-6705-4965 
+b Düzce Üniversitesi, Akçakoca Turizm İşletmeciliği ve Otelcilik Yüksekokulu, zeynepmesci@duzce.edu.tr, ORCID: 0000-0003-0697-9005 
+c Düzce Üniversitesi, Sosyal Bilimler Ens=tüsü, yildirimaylin547@gmail.com, ORCID: 0009-0007-3206-2598 
+d Düzce Üniversitesi, Sosyal Bilimler Ens=tüsü, oznurdurcan87@gmail.com, ORCID: 0009-0004-8087-3094 
+ 
+ 
+ÖZ 
+Son yıllarda, insanların seyahat tercihleri önemli ölçüde değişim göstermeye 
+başlamış[r. Dolayısıyla deniz, kum, güneş üçlüsünü tercih edenlerin yanı sıra 
+kültürel ve gastronomik unsurlara olan ilgi de gün geç=kçe ar[ş göstermeye 
+başlamış ve farklı lezzetler deneyimlemeye olan ilginin artmasıyla birlikte 
+gastronomi turizm faaliyetleri hızlı gelişmiş=r. Türkiye, farklı mu\ak kültürlerini, 
+yeme içme alışkanlıklarını yiyecek içecek türlerini deneyimlemek; özellikle farklı 
+medeniyetlere ev sahipliği yapan ülkeler için vazgeçilmez bir unsur haline 
+gelmektedir. Bu kültürel çeşitlilik, farklı bölgelerde çeşitli geleneklerin ve yemek 
+kültürlerinin oluşmasına katkı sağlamış[r. Bu bağlamda çalışmada farklı 
+milletlerden birçok toplumun bir arada yaşadığı Düzce ilinin gastronomi turizmi 
+potansiyelini belirlemek amaçlanmaktadır. Bu çalışma, nitel araş[rma yöntemleri 
+içerisinde yer alan görüşme tekniği ile gerçekleş=rilmiş=r. Bu amaç doğrultusunda 
+Düzce ilinin yiyecek ve içecekleri hakkında bilgili 8 ka[lımcı ile görüşme 
+gerçekleş=rilmiş=r. Düzce ili demograﬁk yapısı açısından, çeşitli kültürel grupların 
+bir arada yaşadığı bir coğrafyada bulunması, bölgenin kendine özgü bir 
+gastronomik kimliğe sahip olmasını sağlamaktadır. Çalışma, bölgede yaşayan 
+farklı etnik grupların, göç tarihi ve =caret yollarının, Düzce'nin yemek kültürünü 
+nasıl etkilediğini incelemiş=r. Yerel malzemelerin kullanımı, pişirme teknikleri ve 
+yeme alışkanlıkları, Düzce'nin gastronomi mirasının diğer bölgelerden 
+ayrışmasında belirleyici olmuştur. Sonuç olarak, Düzce ilinde kendine özgü bir 
+lezzet haritasının bulunduğu ve bu durumun bölgenin kültürel çeşitliliği ve tarihi 
+geçmişiyle sıkı bir bağlan[sı olduğu tespit edilmiş=r. Düzce'ye ait yöresel 
+yiyeceklerin tanı[mı için öneriler sunulmuştur. 
+Anahtar Kelimeler: Gastronomi Turizmi, Yöresel Yemekler, Coğraﬁ İşaret, Düzce 
+ABSTRACT 
+In recent years, people's travel preferences have undergone signiﬁcant changes. 
+As a result, interest in cultural and gastronomic elements has been growing 
+alongside the tradi=onal appeal of sun, sea, and sand. With the increasing 
+fascina=on for trying new ﬂavors, gastronomic tourism ac=vi=es have rapidly 
+developed. Turkey has become an indispensable des=na=on for experiencing 
+diﬀerent culinary cultures, ea=ng and drinking habits, and food and beverage 
+varie=es, especially for countries hos=ng diverse civiliza=ons. This cultural 
+diversity has contributed to the forma=on of various tradi=ons and culinary 
+cultures in diﬀerent regions.In this context, the study aims to determine the 
+gastronomic tourism poten=al of Düzce province, where many communi=es from 
+diﬀerent na=ons live together. This research was conducted using the interview 
+technique, a qualita=ve research method. To achieve this goal, interviews were 
+conducted with 8 par=cipants knowledgeable about the food and beverages of 
+Düzce. The demographic structure of Düzce, with its diverse cultural groups 
+coexis=ng, contributes to the region's unique gastronomic iden=ty. The study 
+examines how the diﬀerent ethnic groups living in the region, migra=on history, 
+and trade routes have inﬂuenced Düzce's culinary culture. The use of local 
+ingredients, cooking techniques, and ea=ng habits have been decisive in 
+diﬀeren=a=ng Düzce's gastronomic heritage from other regions. As a result, it 
+was found that Düzce has a unique ﬂavor map closely connected to the region's 
+cultural diversity and historical background. Recommenda=ons have been 
+provided for the promo=on of local foods from Düzce. 
+Keywords: Gastronomy Tourism, Local Food, Geographical Indica=on, Düzce.
+ 
+ 
+GİRİŞ 
+Günümüzde turizm algısındaki değişiklikler, alternaAf turizm türlerinin çeşitlenmesi, bireyleri seyahat etmeye 
+yönlendiren yeni faktörlerin ortaya çıkmasını ve beklenAlerin değişmesini de sağlamış"r. AlternaAf turizm çeşitleri 
+arasında yer alan seçeneklerden bir tanesi de yöresel yiyecek ve içeceklerin ön planda olduğu "gastronomi turizmi" 
+kavramıdır (Oğuz, 2016: 43). Bir bölgede, yöresel yiyecek ve içecekler, turisAk ürünlerin bir parçası olarak öne 
+çıkabileceği gibi tek başına desAnasyon için çekici bir unsur olabilmektedir. Yiyecek ve içeceklerin odak noktası olan 
+gastronomi turizmi, birçok ülkede yaygın olarak kullanılmaktadır (Eren, 2016: 1). Gastronomi sözcüğünün tarihi 
+incelendiğinde, ilk defa AnAk Yunan döneminde kullanıldığı görülmektedir. “Gastronomi” kelimesi, Yunanca kökenli 
+olup, gaster (mide) ve nomas (kurallar) sözcüklerinden türeAlmişAr (SanAch, 2004: 16). Bu iki kelimenin 
+birleşArilmesiyle ortaya çıkan “Gastronomie” terimi, kısaca yeme ve içme bilimi anlamını taşımaktadır (Akbaba ve 
+Kendirci, 2016: 115). Gastronomi, dünya ülkeleri ve bölgelerinin mu[aklarını birbirlerinden ayıran özellikleri, 
+yemeklerin yapılış aşamalarını, yeme-içme alışkanlıklarını ve yiyecek-içecek kültürlerini tanımlayan bir kavramdır 
+(Cömert ve Özkaya, 2014: 63). Gastronomi terimi, yiyecek-içecek çeşitlerinin kullanılabilir duruma geldiği maddi ve 
+manevi süreçleri içermektedir (Scarpato, 2003: 52). 
+
+§ 2
+
+ 
+ 
+ 
+251 
+Gastronomi turizmi kavramı, farklı yiyecek ve içecekleri deneyimlemek amacıyla seyahat etme düşüncesini teşvik eden 
+bir alternaAf turizm türüdür (Çalışkan, 2013: 40). Gastronomi faaliyetlerinin turizm sektörüne, ziyaretçi sayısında ar"şa, 
+bölgede kalış sürelerinin uzamasına, turistlerin harcadıkları para miktarının artmasına ve turizm türlerinin gelişmesine 
+önemli katkıları bulunmaktadır (Yılmaz, 2017: 181). Yöresel yiyecek ve içecekler, desAnasyonun kültürel mirasının diğer 
+kültürlerle etkileşim içinde olmasında etkili bir faktör olarak kabul edilmekte ve bölge halkının yaşadığı coğrafyayı ve 
+yaşam tarzını en iyi şekilde temsil eden unsurlar arasında yer almaktadır. Yöresel yiyecek ve içecekler; turizm bölgesinin 
+pazarlamasında ve desAnasyon imajının oluşturulmasında rol oynamakta, aynı zamanda bulundukları bölgeye ait 
+özellikleri taşıması ve gelenekleri yansıtmasıyla gastronomi kavramı, turizm sektörü için önemli bir cazibe merkezi 
+haline gelmektedir (Durlu Özkaya, Sünnetçioğlu ve Can, 2013: 18). DesAnasyona ait yöresel yiyecek ve içecekleri 
+deneyimlemek amacıyla düzenlenen seyahatlerin turizm sektörü içindeki önemi artmaktadır. Bu seyahatler, bölge 
+halkının ekonomik gelir elde etmesine, etkinliğin düzenlendiği bölgede kalkınmayı sağlamasına ve gastronomi turizmi 
+açısından desAnasyon imajına önemli ölçüde katkıda bulunmaktadır (Bucak ve Aracı, 2013: 203). 
+KAVRAMSAL ÇERÇEVE 
+Turizm bölgesinin kültürel kimliğini temsil eden yöresel tatları içinde barındıran turisAk ürünlerin çeşitlilik kazanması 
+gerekmektedir (Okech, 2014: 13). AlternaAf turizm çeşitleri arasında yer alan gastronomi turizmine verilen önemin 
+artmasıyla birlikte çeşitli yaklaşımlar ve birçok yeni kavram ortaya çıkmış"r. Bir bölgeye ait olan kültürel özellikleri ve 
+kimliğini ötekilerinden ayrılmasını sağlayan büyük önem taşıyan kavramlardan bir tanesi de yöreye ait mu[ak"r. 
+Yemekler için "Bir toplumun yaşam biçiminin ifadesi" olarak tanım yapan yazarlar geçmişte ve günümüzde mu[ağın 
+kültür açısından büyük önem arz edği sonucunu ortaya çıkarmışlardır (Göker, 2011: 43). Gastronomi turizmi, "Ana 
+moAvasyon kaynağı özel bir yemeğin tadımı veya bir yemeğin üreAm aşamalarını görmek amacıyla, yöresel veya kırsal 
+alanları, yiyecek üreAcilerini, restoranları, yemek fesAvallerini ve özel alanları ziyaret etmekAr" olarak ifade 
+edilmektedir (Yüncü, 2010: 29). 
+Turizm bölgesine gelen ziyaretçilerin yeni deneyimler kazanmasında bölgeye ait yöresel gıda ürünleri, ziyaretçilerle 
+bölgenin kültürel mirası, gelenek-görenekleri ve yerel halk arasında duygusal bağ kurulmasını sağlamaktadır (Alliance 
+ve Present, 2015: 24). Gastro turistler, Dünya ülkelerindeki ve kültürlerindeki insanların farklı yerleri ve bölgeleri ziyaret 
+ederek oradaki yiyecek ve içecek çeşitlerini deneyimlemek, desAnasyonun yeme-içme kültürü hakkında bilgi edinmek 
+amacıyla diğer ülkeleri veya desAnasyonları ziyaret eden kişilerdir (Haliloğlu, 2019: 18). Bu tanımdan yola çıkarak gastro 
+turistler, yöresel gıda ürünlerinin hazırlanma aşamasını, lezzeAni, sunumunu, desAnasyona ait yemek öykülerini ve 
+bulunduğu bölgenin kültürlerini merak ederek deneyimsel turizm faaliyetlerinden bir tanesi olan gastronomi turlarına 
+ka"lım göstermektedir (Haliloğlu, 2019: 18). 
+Gastronomi turizmi bağlamında önem arz eden desAnasyonun gastronomik kimliği gelen ziyaretçilerin ilgisini çekmekte 
+ve seçimlerinin büyük bir kısmını etkilemektedir. Bir desAnasyonun kültüründe var olan; yeme-içme alışkanlıklarını ve 
+kültürel mirasını yansıtarak, o desAnasyona ait yemek olgusu ile farklı rakiplere karşı rekabet üstünlüğü sağlayan etkili 
+faktörlerden bir tanesidir (Henderson, 2009: 320). Bu gerekçe ile bölgeye ait mu[aklar, yerel halkın ekonomisine 
+önemli ölçüde gelir kaynağı sağlamaktadır. Yerel mu[aklar yalnızca yiyecek-içeceklerle sınırlı kalmayıp, desAnasyona ait 
+ürünlerin yerel halka özel pişirme tekniğiyle pişirilmesi ve sunulmasını da içine alarak yerel halkın kültürünü 
+göstermektedir. Yöreye ait kültürlerin öne çıkan yönlerini gösteren en önemli etkenlerin başında yerel mu[aklar 
+bulunmaktadır (Deniz ve A"şman, 2017: 59). 
+Tarih boyunca yaşanan göçlerle birlikte gelen insanlar ve onların nesilleri Düzce ilinin kültürel kimliğinin ve yemek 
+kültürünün oluşmasına önemli katkılar sağlamış"r. Bölgenin yemek kültüründeki çeşitlilik ve zenginlik, doğrudan 
+toplumsal yapısından kaynaklanmaktadır. İlk önce komşulukla başlayan ilişkiler devamında ise yemek ziyafetleri ile 
+birbirlerine uyum sağlayarak ortak bir yemek kültürü al"nda birleşmişAr. Aynı şekilde göçmenler, sahip oldukları mu[ak 
+kültürü ve kiler düzenini Düzce ilinde de yaygınlaş"rmışlardır. Örneğin, yaşadıkları bölgelerdeki mu[aklar için 
+hazırladıkları; tarhana, erişte, turşu, salça, peynir, böreklik yuia, hoşaf, manda ve inek tereyağı vb. ürünler kış ayları 
+için hep beraber üreAlerek, kilerde ve erzak ambarında saklanmaktadır. Bu doğrultuda yemek paylaşımı ile başlayan 
+ilişkiler üzerine kurdukları kültür günümüzde de devamlılığını sürdürmektedir (Düzce Belediyesi, 2023). 
+Tarım, gıda maddelerinin üreAm aşamasının gerçekleşArildiği, sosyal, ekonomik, kültürel ve stratejik nedenlerle hizmet 
+veren kapsamlı bir sektördür. Yalnızca üreAci konumundakileri değil, tükeAci konumundakileri de doğrudan 
+etkilemektedir. Bu durum, stratejik planlama yapılmasını zorunlu hale geArmişAr. Düzce ili, coğraﬁ konumu ve bitki 
+örtüsü çeşitliliği sayesinde tarımsal üreAmde önemli bir potansiyele sahipAr. Bölgede, şeker kamışı, balkabağı ve kndık 
+üreAmi önemli tarım faaliyetlerindendir (Düzce İl Kültür ve Turizm Müdürlüğü, 2023). Tarımsal faaliyetlerin geniş 
+
+§ 3
+
+ 
+ 
+ 
+252 
+olması, bölgede gastronomi kaynaklarının da genişliğine ev sahipliği yapmaktadır. Farklı ürünlerin bir araya gelmesi 
+farklı kültürlerle de buluşunca Düzce ili mu[ak kültürünün oluşmasına büyük katkılar sağlamış"r. 
+Düzce ilinde gastronomi turizminin gelişmesinin en önemli sebeplerinden bir tanesi, bölgedeki coğraﬁ işaretli ürünlerin 
+sürdürülebilirliğinin sağlanmasıdır. Coğraﬁ işaretli ürünler, günümüzde gastronomi turizmi kapsamında ön plana 
+çıkmaktadır. Aynı zamanda desAnasyonun gastronomi kimliğinin oluşmasına, kültürel mirasının korunmasına ve tarımı 
+destekleyerek yöresel ürünlerin üreAmine katkı sağlamaktadır. Yerel yemeklerin coğraﬁ işaret alması, turistlerin ilgisini 
+çekerek bölgenin ekonomisini olumlu yönde etkilemektedir (Baran ve Karaca, 2021: 254). Coğraﬁ işaret, "belirgin bir 
+nitelikte olan, ünü veya diğer özellikleri bakımından kökenin bulunduğu yöre, alan, bölge veya ülke ile özdeşleşmiş bir 
+ürünü gösteren işaredr" şeklinde tanımlanmaktadır (Türkpatent, 2023). Coğraﬁ işaret yalnızca bölgedeki tarım 
+ürünleriyle sınırlı değildir. Yerel halkın el emeğiyle yap"kları ürünler de coğraﬁ işaretli ürünler olarak 
+değerlendirilmektedir (Oraman, 2015: 76). 
+Coğraﬁ işaretler, mahreç adı veya menşei işareA olarak iki farklı şekilde tescil edilir. Menşe; "bir ürünün, tüm veya esas 
+nitelikleri belirli bir coğraﬁ alana ait doğal ve beşerî unsurlardan kaynaklanıyorsa bu durumdaki coğraﬁ işaretler" olarak 
+ifade edilir (Türkpatent, 2023). Bölgedeki ürünlerin kalitesi, üreAm şekilleri ve bulunduğu coğraﬁ konumuyla ilişkili 
+olduğu için, menşe ile ürün arasında güçlü bir bağ bulunmaktadır (Rahmah, 2017: 91). Menşe ismi taşıyan coğraﬁ 
+işaretli ürünler, yalnızca bulundukları bölgede üreAlmektedir (Boyraz, 2019: 30). Örnek olarak; Kayseri Pas"rması, 
+Pervari Balı ve Antep Fıs"ğı verilebilir (Çalışkan ve Koç, 2012: 196). Mahreç işaretli ürünlerin ise bulundukları bölgeye 
+ait olması gerekmektedir. Dolayısıyla mahreç işaretli ürünler, menşe işaretli ürünlerden ayrı olarak bulunduğu bölge 
+dışında üreAlebilmesi mümkün olmaktadır (Boyraz, 2019: 29). Mahreç; belirgin bir niteliğe sahip, ünü veya diğer 
+özellikleri iAbariyle belirli bir coğraﬁ alan içerisinde gerçekleşmesi gereken ürünlere verilen coğraﬁ işaredr (Türkpatent, 
+2023). İki kelime arasındaki fark, üreAm yerinin birbirinden ayrı yerler olmasıdır. Düzce ilinin coğraﬁ işaretli ürünleri 
+aşağıdaki tabloda yer almaktadır: 
+Tablo 1. Düzce ilinin coğraﬁ işaretli ürünleri 
+Düzce İlinin Coğrafi İşaretli Ürünleri 
+Coğrafi İşaretin Adı 
+Coğrafi İşaretin Türü 
+Tescil Tarihi 
+Akçakoca Melengücceği Tatlısı 
+Mahreç İşaretli 
+18.12.2017 
+Düzce Köftesi 
+Mahreç İşaretli 
+28.12.2017 
+Düzce Acıkası 
+Mahreç İşaretli 
+28.12.2017 
+Akçakoca Mancarlı Pide 
+Mahreç İşaretli 
+29.12.2017 
+Akçakoca Sarı Fındığı 
+Menşe Adı 
+27.02.2019 
+Konuralp Pirinci 
+Menşe Adı 
+25.06.2019 
+Düzce Kestane Kabağı 
+Menşe Adı 
+27.10.2020 
+Düzce Şırası 
+Mahreç İşaretli 
+06.11.2020 
+Yufkalı Konuralp Pilavı 
+Mahreç İşaretli 
+07.05.2021 
+Düzce Şeker Kamışı Pekmezi 
+Mahreç İşaretli 
+24.05.2021 
+Düzce Kestane Balı 
+Menşe Adı 
+06.09.2021 
+Fındıklı Tahinli Helvası 
+Mahreç İşaretli 
+10.02.2022 
+Akçakoca Kaplandede Kestanesi 
+Mahreç İşaretli 
+25.08.2022 
+Kaynak: Düzce İl Kültür ve Turizm Müdürlüğü, 2023 
+ 
+
+§ 4
+
+ 
+ 
+ 
+253 
+Yöresel yiyecekler, bölge insanı tarakndan birden fazla malzemenin, bölgeye özgü şekilde bir araya geArilerek bölge 
+insanı tarakndan özümsenmiş ve belleğinde yer edinmiş, kültür haline geArilmiş, yemekler şeklinde tanımlanmaktadır 
+(Bilmez ve Buyruk, 2022: 12). Düzce iline ait bazı yöresel yiyecek ve içecekler aşağıdaki tabloda sıralanmaktadır; 
+Tablo 2. Düzce 'l'n'n yöresel y'yecek ve 'çecekler' 
+Fındık 
+Haluj 
+İsli Çerkez Peyniri 
+Fındıklı Tahinli Helva 
+Abaza Turşusu 
+Kokulu Üzüm 
+Dağ Çileği Reçeli 
+Mamursa 
+Fındık Ezmesi 
+Mamalika 
+Düzce Kestane Balı 
+Fındıklı Balkabağı Pestili 
+Kestane 
+Acılı Abaza Sosu 
+Simit Makarnası 
+Kızılcık Tarhana Çorbası 
+Malay Yemeği 
+Hamsili Pilav 
+Şehr-i Deniz Kolonyası 
+Kestane Kolonyası 
+Kaynak: Düzce İl Kültür ve Turizm Müdürlüğü, 2023 
+ 
+Düzce, zengin doğal güzellikleri ve derin kültürel tarihi mekânları ile dikkat çeken bir desAnasyondur. Bu bölge, 
+geçmişten günümüze kadar birçok farklı medeniyete ev sahipliği yapmış ve Düzce’nin yiyecek ve içecek çeşitliliğinin 
+gelişmesine etki eden en önemli unsurlardan bir tanesidir. Türkiye'deki diğer illerde gastronomi turizmi potansiyelini 
+belirlemeye yönelik yapılan birçok çalışma, literatürde yer almaktadır. Bu çalışmalardan bazıları şunlardır: Deniz ve 
+A"şman'ın (2017) araş"rması, Kayseri mu[ağını gastronomik ürünleri açısından değerlendirmişAr. Bu çalışma, Kayseri 
+ilinin rekabet gücünü ar"rmak, bölgeye marka değeri oluşturmak ve yerel ekonomiye katkı sağlamak amacıyla 
+gastronomi turizminden elde edilen geliri arrrmanın gerekliliğine vurgu yapmış"r. Bozkurt, Yıldırım ve Dağ'ın (2019) 
+çalışması, Mardin ilinin gastronomi turizmi potansiyelini SWOT analizi doğrultusunda değerlendirmişAr. Araş"rma 
+sonuçları, Mardin mu[ak kültürünün çeşitlilik açısından zengin olduğunu, ancak gastronomi alanında ön plana 
+çıkarılması için gerekli çalışmaların yapılmadığını ortaya koymuştur. Türk’ün (2021) araş"rması, Muş ilinin gastronomi 
+turizmi potansiyelini değerlendirmeyi amaçlamış"r. Çalışma bölgenin tarihi geçmişi, zengin mu[ak kültürü, çeşitli tarım 
+ve hayvancılık faaliyetleri, bitki çeşitliliği ve alternaAf turizm çeşitleri, Muş ilinin gastronomi turizmi potansiyelinin 
+bulunduğunu ve daha da gelişArilebileceğini vurgulamış"r. Eryılmaz ve Orhan'ın (2021) çalışması, Elâzığ ilinin 
+gastronomi turizmi potansiyelini belirlemeyi amaçlamış"r. Araş"rma, Elâzığ ilinde tanı"m eksikliği, gastronomi turizmi 
+bilincinin olmaması ve çeşitli akAvitelerin yapılmamasının zayıf yönler olduğunu ortaya koymuştur. Bununla birlikte, 
+coğraﬁ konumun avantajı, yöresel yiyeceklerin unutulmaması ve ihracat potansiyeline sahip olması gibi güçlü yönler de 
+tespit edilmişAr. Zencir'in (2022) araş"rması, Afyonkarahisar ilinde gastronomi turizminin mevcut durumunu tespit 
+etmeyi amaçlamış"r. Araş"rma sonuçları, ilin gastronomi turizmi açısından güçlü yönlerini, bölgedeki ulaşımın kolay 
+olması ve coğraﬁ işaretli ürünlere sahip olması olarak belirtmişAr. Ancak, restoranlardaki gastronomik ürün çeşitliliğinin 
+yetersizliği ve kamu-özel sektör iş birliğinin eksikliği gibi zayıf yönler de ortaya çıkmış"r. Öz vd. (2023) çalışmasında, 
+Hatay ilinin gastronomi turizmi açısından mevcut durumunu ortaya koymayı amaçlamış"r. Araş"rma sonuçları, Hatay 
+ilinin zengin mu[ak kültürü, yöresel yiyecek ve içecek çeşitliliği, güçlü ve zayıf yönleri üzerinden yapılan SWOT analizi 
+ile belirlenmişAr. Pazarlama eksiklikleri, işletme sahiplerinin gastronomi turizmi konusundaki bilgi eksikliği ve yöresel 
+ürünlerin tanı"mlarının yapılmaması gibi zayıf yönlerin yanı sıra, etnik kültür çeşitliliği, tanınırlığın artması ve 
+etkinliklere ev sahipliği yapma gibi krsatlar ve sürdürülebilirlik sorunları ve hızlı nüfus ar"şı gibi tehditler arasında yer 
+almış"r. 
+YÖNTEM 
+Bu çalışma, nitel araş"rma yöntemini temel alarak gerçekleşArilmişAr. Nitel araş"rma, bireylerin kendi sınırlarını 
+belirlemesi ve toplumsal sistemleri derinlemesine anlama amacını taşıyan bir bilgi üretme ve gelişArme yöntemidir 
+(Özdemir, 2010: 326). Nitel bir araş"rma, araş"rma problemini çözümleme şeklinden ziyade, okuyucuya problemin 
+doğru çözümünün, araş"rma doğrultusunda sunulduğuna inandırmak"r. İnandırıcılık ile tutarlılık, nitel araş"rmanın 
+tekrarının yapıldığında benzer sonuçların bulunmasını garanA etme durumu şeklindedir (Connelly, 2016: 435). 
+Geçerlilik ve güvenilirlik gibi nicel araş"rmalara özgü kavramlar, nitel araş"rmalarda araş"rmacının yetkinliği, sonuçların 
+
+§ 5
+
+ 
+ 
+ 
+254 
+doğruluğu ve inanılırlığı gibi unsurlarla ifade edilmektedir (Başkale, 2016: 2). Nitel bir araş"rmanın inandırıcı olması, 
+geçerli ve güvenilir veriler sunmasıyla ilgilidir (Connelly, 2016: 435). 
+Geçerlilik yapılan araş"rma sonuçlarının doğruluğunu ya da problemini çözme yeteneğini konu edinmektedir. Nitel bir 
+araş"rmada geçerlik, araş"rmacının konu aldığı problemi olabildiği kadar tarafsız bir biçimde çözüme kavuşturma 
+düzeyidir. Bu durum neAcesinde elde edilen verilerin gerçekte var olma şeklini yansıtma düzeyi önemlidir. Araş"rma 
+problemini, bütün olarak incelemek ya da incelenen olgunun tüm yönlerine yoğunlaşmak, önemli geçerlik ölçütleridir. 
+Ayrıca araş"rmacının verileri başka bir uzmanın incelemesine izin vermesi, yani meslektaş ya da uzman teyidinin 
+sağlaması geçerliğe olumlu yönde katkı sağlamaktadır (Denzin ve Lincoln, 2008; Sandelowski, 1986). Araş"rma 
+kapsamında geçerliliği sağlamak için; çalışmada kullanılan görüşme formu için uzman görüşlerine başvurulmuştur. 
+Oluşturulan görüşme formu iki akademisyenden alınan uzman görüşü sonucunda anlaşılabilirlik doğrultusunda 
+değerlendirildikten sonra elde edilen veriler kapsamında araş"rmacı tarakndan tekrar incelenmiş ve gerekli olan 
+düzenlemeler yapılmış"r.Ayrıca geçerliliği sağlamak amaçlı çalışmada; araş"rma grubu, veri toplama araçları, verilerin 
+toplanması, analizi ve bulguların düzenlenme aşamalarının beAmlenmesi detaylı olarak yer almaktadır. 
+Güvenilirlik, aynı ortamda aynı ka"lımcılar ile aynı sonuçlara ulaşılmasını ifade etmektedir (Shenton, 2004). Denzin ve 
+Lincoln’a (2008) göre güvenilirlik, bulguların çoğal"labilmesi ya da yeniden üreAlebilme derecesidir. Merriam (2009), 
+güvenilirliğin araş"rma bulgularının ne düzeyde tekrarlanabilme durumunu ifade edğini belirArken, insan 
+davranışlarının durağan bir yapısının olmaması sebebiyle bunun sosyal bilimlerde bir sorun olduğunu vurgulamaktadır. 
+Fakat sosyal dünyanın değişken ve dinamik yapısı göz önüne alındığında tekrarlanabilirlik değerlendirmesine yaklaşımı 
+farklı olmaktadır (Arslan, 2021:70). 
+Bu bağlamda, çalışmanın veri toplama aşamasında yarı yapılandırılmış görüşme tekniğine başvurulmuştur. Görüşme 
+tekniği, önceden belirlenmiş ve uzman görüşlerin alınması sonucu oluşturulan konunun detaylı bir şekilde açıklanması 
+gerekAği düşüncesiyle uyumlu olarak, karşılıklı bir ileAşim sürecini içerir (Yıldırım ve Şimşek, 2021: 127). Bu yöntem, 
+araş"rmacının ka"lımcılarla derinlemesine etkileşim kurmasına olanak tanıyarak zengin, ayrın"lı ve ka"lımcı odaklı 
+verilerin elde edilmesini amaçlar. Görüşmeler, ka"lımcıların konuyla ilgili deneyimlerini, görüşlerini ve anlayışlarını daha 
+kapsamlı bir şekilde anlamak amacıyla gerçekleşArilmişAr. Bu süreç, araş"rmacıya ka"lımcıların duygusal, kültürel ve 
+bireysel deneyimlerini anlama ve yorumlama krsa" vermişAr. Bu sayede, araş"rma, konuyla ilgili derinlemesine bilgi 
+elde etmek hedeﬂenmektedir. 
+Araş"rmada kullanılan görüşme formu, toplamda 14 sorudan oluşmaktadır. Görüşme sorularının oluşturulmasında, 
+turizm alanında deneyime sahip iki farklı akademisyenden alınan uzman görüşleri ve literatür incelemesi temel 
+alınmış"r. Çalışmanın amacı kapsamında aşağıdaki sorulara yanıt aramış"r: 
+1. Düzce’de bulunan yiyecek içecek işletmeleri hangileridir? Bu işletmelerin yeterliliğini değerlendiriniz. (Sayı, 
+kapasite, kalite, çeşitlilik vb.) 
+2. Bu yiyecek içecek işletmeleri, Düzce’ye gelen ziyaretçilerin ihAyaçlarını karşılama durumunu değerlendirebilir 
+misiniz? 
+3. Yerel yöneAmlere, yiyecek içecek işletmeleri yöneAci ve Sahiplerine, sivil toplum örgütlerine, girişimcilere, yerel 
+halka ne gibi görevler düşmektedir? 
+4. Düzce’nin en çok tanınan yöresel lezzetleri nelerdir? 
+5. Düzce mu[ağının çeşitliliği /zenginliğini nasıl değerlendirirsiniz? 
+6. Düzce’nin sahip olduğu mu[ak kültürü, Düzce için nasıl bir turisAk çekicilik unsuru olabilir? Değerlendirebilir 
+misiniz? 
+7. Sizce Düzce’ye gelen turistler ne tür yemekleri tercih etmektedirler? 
+8. Düzce’nin sahip olduğu mu[ak kültürü, bölgenin turisAk imajına katkısı hakkında neler söyleyebilirsiniz? Bunun 
+için neler yapılabilir? 
+9. Düzce’nin yiyecek ve içecek çeşitliliği hakkında neler söyleyebilirsiniz? 
+10. Düzce’ de gastronomi turizminin gelişmesi için sizce ne yapılmalıdır? 
+11. Düzce’de gastronomi turizminin gelişArilmesine yönelik düşünceleriniz nelerdir? 
+12. Düzce’deki ya"rımların gastronomi turizminin gelişimine etkileri nelerdir? 
+13. Düzce’de gastronomi turizminin gelişimine krsat sağlayacak durumlar nelerdir? 
+14. Düzce’de gastronomi turizminin gelişiminin bölgeye olumsuz etkileri neler olabilir? 
+
+§ 6
+
+ 
+ 
+ 
+255 
+Sorular işletmelerin turistlere sağladığı hizmet kalitesinin belirlenmesi, Ka"lımcıların Düzce mu[ağının çeşitliliği 
+/zenginliği üzerine görüşler ve Düzce gastronomisinin durumu ile gelişArme önerileri şeklinde üç temel tema al"nda 
+değerlendirilmişAr. 
+Belirlenen sorularla gerçekleşArilen görüşmelerde, Düzce ilinin gastronomi turizmi potansiyelini değerlendirmek 
+amacıyla Düzce ilinin yiyecek ve içecekleri hakkında bilgili 8 kişiyle derinlemesine görüşmeler yapılmış"r. Bu ka"lımcılar 
+arasında sivil toplum kuruluşları, turizm paydaşları, esnaf ve sanatkârlar bulunmaktadır. Ka"lımcıların seçilme kriteri, 
+Düzce tarihini bilmeleri, yöresel lezzetler hakkında bilgi birikimi deneyime sahip olmalarıdır. 
+Görüşmeler, 16-26 Mart 2023 tarihleri arasında gerçekleşArilmiş olup, en kısa görüşme 17 dakika, en uzun görüşme ise 
+45 dakika sürmüştür. Görüşmeler, ka"lımcı izni alınarak elektronik ortamda ses kaydı al"na alınmış böylece veri kaybı 
+önlenmişAr. Aynı zamanda görüşme esnasında yazılı notlar tutulmuştur. Ka"lımcıların isimleri gizli tutularak, K1, K2, K3, 
+..., K8 şeklinde kodlanmış"r. 
+Elde edilen bulgular, beAmsel analiz tekniği kullanılarak detaylı bir şekilde analiz edilmişAr. Ka"lımcıların vermiş 
+oldukları işletme, yiyecek isimleri Word Art programına eklenip analiz edilmiş ve kelime bulutu oluşturulmuştur. 
+BeAmsel analiz, toplanan verilerin önceden belirlenmiş olan veya araş"rma sürecinde ortaya çıkan temalar 
+çerçevesinde özetlenip, yorumlanarak sunulmasını içermektedir (Yıldırım ve Şimşek, 2021). BeAmsel analiz, 
+araş"rmacılar için çalışmak istedikleri farklı olay ve olgular hakkında özet bilgi elde etmeleri için sıklıkla başvurulan bir 
+yöntem olduğu belirAlmektedir (Büyüköztürk vd., 2008: 25). Bu analiz türünde, araş"rmacı, elde edği bulguları 
+vurgulayarak dikkat çekici bir biçimde sunabilmektedir, bu nedenle sıklıkla doğrudan alın"lara yer verilmişAr (Üzümcü, 
+2016: 327). Yapılan birçok beAmsel analizde veriler önceden belirlenen temalara göre sınıﬂandırılır, sınıﬂandırılan 
+verilere yönelik bulgular özetlenir ve özetler ise araş"rmacılar tarakndan öznel bilgi birikimi ile yorumlanır. Ayrıca 
+araş"rmacılar bulgular arasında neden-sonuç ilişkisi kurar ve gerek duyulursa olgular arasında yapısal farklılık 
+analizleriyle karşılaş"rmalar yapmaktadır (Kitzinger, 1995: 301). 
+BULGULAR 
+Görüşmelerden elde edilen ka"lımcı bilgileri Tablo 3'te detaylı bir şekilde sunulmuştur. Bu tablo, görüşme yapılan 
+kişilerin temel özelliklerini içermektedir. Araş"rma kapsamında ka"lımcılara yönelAlen 14 adet soru, derinlemesine 
+görüşmeler yoluyla toplanan verileri içermektedir. Elde edilen veriler, 3 ana tema al"nda toplanmış"r. Bu temalar 
+aracılığıyla ka"lımcıların görüşleri sistemaAk bir şekilde analiz edilmiş ve bulgular ortaya çıkarılmış"r. Elde edilen bu 
+bilgiler, araş"rmanın temel bulgularını desteklemektedir. 
+Tablo 3. KaJlımcıların demograﬁk özellikleri 
+Katılımcı 
+Yaş 
+Cinsiyet 
+Eğitim Düzeyi 
+İşletmedeki Görevi 
+K1 
+28 
+Kadın 
+Lisans 
+Beltur MSM Müdürü 
+K2 
+28 
+Erkek 
+Lisans 
+Restoran Müdürü 
+K3 
+62 
+Erkek 
+Lise 
+Esnaf 
+K4 
+26 
+Kadın 
+Lisans 
+Restoran Müdürü 
+K5 
+25 
+Kadın 
+Lisans 
+Otel Müdür Yardımcısı 
+K6 
+30 
+Erkek 
+Lisansüstü 
+Restoran İşletmesi Sahibi 
+K7 
+27 
+Kadın 
+Lisans 
+Akçakoca Tarihi Mahalle ve Çevresi Kültür, 
+Dayanışma, Turizm Derneği Üyesi 
+K8 
+33 
+Erkek 
+Lisans 
+Otel Müdürü 
+ 
+Tablo 3’e göre araş"rmaya ka"lan kişilerin cinsiyet olarak dağılımına bakıldığında, 4 kadın, 4 erkek ka"lımcının yer aldığı 
+görülmektedir. Ka"lımcıların yaşları 25-62 arasındadır. Ka"lımcılar genellikle 20’li yaşlar aralığındadır. Ka"lımcıların 
+eğiAm düzeylerinin lise, lisans ve lisansüstü eğiAm şeklinde olduğu görülmektedir. Ka"lımcıların büyük çoğunluğun 
+lisans mezunu olduğu görülmektedir. Ka"lımcıların işletme ve kurumlarda yer aldığı görevler ise Beltur MSM müdürü, 
+restoran müdürü, esnaf, otel müdürü, restoran işletme sahibi, otel müdür yardımcısı ve Akçakoca Tarihi Mahalle ve 
+Çevresi Kültür, Dayanışma, Turizm Derneği üyesi şeklinde dağılmaktadır. 
+
+§ 7
+
+ 
+ 
+ 
+256 
+Düzce ilinin turizm potansiyelini belirlemeye yönelik yapılan çalışma hakkında ka"lımcıların ifadeleri şu şekildedir. 
+“İşletmelerin Turistlere Sağladığı Hizmet Kalitesini” Belirmeye Yönelik Sorulan Sorulara KaJlımcıların Vermiş 
+Oldukları Cevaplar 
+Ka"lımcılara yönelAlen “Düzce’deki yiyecek içecek işletmeleri, Düzce’ye gelen ziyaretçilerin ihAyaçlarını karşılama 
+durumunu değerlendirebilir misiniz?” Sorusuna verdikleri cevaplardan öne çıkan yanıtlar aşağıda yer almaktadır. 
+K3: “Düzce de çok fazla etnik köken bulunmaktadır. Bu durum mu[ak kültürü açısından çok çeşitli ve zengin olmasını 
+sağlamakta ve ulaşım olanaklarının kolay olması nedeniyle turistler tarakndan günübirlik tercih edilmektedir. Aynı 
+zamanda, yiyecek ve içecek işletmesi potansiyelinin çok olduğunu düşünüyorum”. 
+K2: “Gastronomi açısından değerlendirildiğinde zengin yemek çeşitliliği ve coğraﬁ işaretli ürünlere sahip olması 
+gastronomi turizm potansiyelini arrrmakta ve yöresel yiyecek ve içeceklerin sa"ldığı işletmelerin fazla olması 
+turistlerin bölgeye gelme tercihlerinde etkili olmakta” olarak cevap vermişlerdir. 
+Ka"lımcılara yönelAlen “Düzce’de bulunan yiyecek içecek işletmeleri hangileridir? Bu işletmelerin yeterliliğini 
+değerlendiriniz. (Sayı, kapasite, kalite, çeşitlilik vb.)” Sorusuna verdikleri cevaplardan öne çıkan ifade aşağıda yer 
+almaktadır. 
+K7: “Düzce'de yer alan yiyecek içecek işletmeleri yöresel ürünleri gastronomik deneyim olarak sunma konusunda 
+uzmanlaşmış"r. Kabalak Kö|ecisi, Rumeli Kebapçısı ve Bülent’in Yeri, Düzce'de lezzet tutkunlarının ilk tercihleri arasında 
+bulunmaktadır; bu başarılarını sadece popülerlikleriyle değil, aynı zamanda sundukları kaliteli hizmet ve özgün 
+lezzetlerle sağlamaktadırlar” olarak cevap vermişlerdir. 
+Ayrıca, Şekil 1'de sunulan kelime bulutu, Düzce'deki işletmelerle ilgili ka"lımcıların kullanmış olduğu terimleri görsel bir 
+şekilde özetlemektedir. 
+Değerlendirme Kriterleri 
+Kapasite: Her bir işletmenin kapasitesi belirAlmemiş ancak genel olarak yoğun talep gören işletmeler olduğu ifade 
+edilmişAr. 
+Kalite: Ka"lımcılar tarakndan en çok tercih edilen işletmeler arasında yer alarak kaliteli hizmet sundukları 
+düşünülmektedir. 
+Çeşitlilik: İşletmelerin menülerinde çeşitli seçeneklerin bulunması, müşterilere geniş bir yelpazede alternaAf 
+sunulduğunu göstermektedir. 
+Bu değerlendirme, ka"lımcıların tercih edkleri işletmelerin genel olarak olumlu bir izlenim bırak"ğını ortaya 
+koymaktadır. 
+ 
+ 
+ Şekil 1: Düzce’deki yiyecek içecek işletmelerine ilişkin kelime bulutu 
+ 
+
+§ 8
+
+ 
+ 
+ 
+257 
+Ka"lımcılara yönelAlen “Yerel yöneAmlere, yiyecek içecek işletmeleri yöneAci ve Sahiplerine, sivil toplum örgütlerine, 
+girişimcilere, yerel halka ne gibi görevler düşmektedir?” Sorusuna verdikleri cevaplardan öne çıkan ifade aşağıda yer 
+almaktadır. 
+K5: “Düzce’de yaşayan vatandaşlara ve yabancı turistlere yapılan ilgi çekici görsel ürün ve hizmetler sunmak ve bu yerleri 
+tanıtmak gibi görevler düşmektedir. Doğru ve yerinde yapılan çalışmalar hem diğer işletmelere örnek olacak ve 
+popülerlikleri artacak"r”. 
+K6: “Yerel yöneAmlere ve yiyecek içecek işletmelerine, yerel ekonomiyi ve toplumu güçlendirmek için iş birliği yapma 
+görevi düşmektedir. Düzce halkına ise kültürlerini korumak ve yerel yöneAme de tüm bunlara ortam sağlayacak güvenli 
+bir alan sunma görevi düşer”. 
+K1: “Yerel yöneAmler, altyapı ve düzenlemeleri sağlayarak destek olurken; işletme sahipleri sürdürülebilir ve kaliteli 
+hizmet sunmalıdır. Sivil toplum örgütleri farkındalık yara"p sosyal projeler gelişArir, girişimciler yenilikçi çözümler üreAr, 
+yerel halk ise yerel işletmeleri tercih ederek ve ka"lımcı olarak destek sağlar”. 
+ “Ka"lımcıların Düzce mu[ağının çeşitliliği /zenginliği üzerine görüşler” Belirmeye Yönelik Sorulan Sorulara 
+Ka"lımcıların Vermiş Oldukları Cevaplar 
+Ka"lımcılara yönelAlen “Düzce mu[ağının çeşitliliği /zenginliğini nasıl değerlendirirsiniz?” Sorusuna vermiş oldukları 
+yanıtlardan ön plana çıkanlar şu şekildedir. 
+K1: “Düzce mu[ağındaki çeşitlilik ve zenginlik Türkiye’de bu kelimeleri en çok hak eden yer Düzce ili olabilir. Çünkü 
+Düzce hem coğraﬁ konumundan dolayı hem de tarihsel süreç içerisinde yaşadıklarından dolayı gastronomi potansiyeli 
+olan bir yerdir”. 
+K6: “Düzce hem coğraﬁ konumundan dolayı hem de tarihsel süreç içerisinde yaşanmış olaylar nedeni ile mu[ak kültürü 
+potansiyeli olan bir yerdir. Kısaca geçmişte Abazalar, Çerkezler gibi etnik gruplar buraya bazı zorunlu göçler yapmış"r. 
+Bu tarz zorunlu göçler ile buranın mu[ak kültürü çok zenginleşmişAr”. 
+Araş"rmaya ka"lan bireylere yönelAlen " Düzce’ye gelen turistler ne tür yemekleri tercih etmektedirler?" sorusuna 
+verilen yanıtları daha ayrın"lı bir inceleme için, verilerden türeAlen kelime bulutu Şekil 2'de sunulmuştur. Bu kelime 
+bulutu, turistlerin tercih edği etnik mu[ak ürünleri arasındaki önemli kelimeleri ve tercih edilen mu[ak kültürleri 
+arasındaki öne çıkan unsurları vurgulamaktadır. 
+ 
+Şekil 2. Düzce’ye gelen turistlerin yiyecek tercihlerine ilişkin kelime bulutu 
+ 
+Ka"lımcılara yönelAlmiş olan, “Düzce’nin sahip olduğu mu[ak kültürü, Düzce için nasıl bir turisAk çekicilik unsuru 
+olabilir? Değerlendirebilir misiniz?” Sorusuna vermiş oldukları yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K4: “Bence bölge için ﬁziki görülebilecek konulardan sonra ilk sırada gelir. Düzceénin sahip olduğu mu[ak kültürü, o 
+bölgeye özgü tatlar ve gastronomik deneyimler sunarak turistler için güçlü bir çekim unsuru olabilir”. 
+K8: “Düzce İlinin yerel yemekleri, bölgenin tarihini, kültürünü ve yaşam tarzını yansı"r, bu da turistlerin özgün ve otanAk 
+deneyimler yaşamasını sağlar. Mu[ak kültürü, aynı zamanda bölgeye özel fesAvaller ve etkinliklerle desteklenerek 
+turizmi canlandırabilir ve bölgenin markalaşmasına katkıda bulunabilir”. 
+Ka"lımcılara sorulan “Düzce’ye gelen turistler ne tür yemekleri tercih etmektedir?” Sorusuna vermiş oldukları 
+yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+
+§ 9
+
+ 
+ 
+ 
+258 
+K8: “Düzce’ye gelen turistler Düzce’nin yöresel ürünleri nedir? Şeklinde merak ediyor ve araş"rma yapıyor. Örneğin; 
+mu[ak sanatları merkezinde düzce kö|esini yiyebilirim, Melengüçceği tatlısını Akçakoca da yiyebilirim, Konuralp 
+pilavını Konuralp’te yiyebilirim şekilde yemek rotası oluşturabiliyor. 
+K5: “Öncelikle Düzce’ye gelen misaﬁrler Düzce Kö|esini tercih etmekte ve Akçakoca Mancarlı pidesini deneyimleyerek, 
+bölgeden ayrılmadan önce yöresel ürünlerin sa"ldığı dükkânlardan dağ çileği reçeli, erişte ve kızılcık tarhanası gibi 
+yöreye ait ürünleri sa"n almaktadırlar”. 
+Ka"lımcılara yönelAlmiş olan, “Düzce’nin sahip olduğu mu[ak kültürü, bölgenin turisAk imajına katkısı hakkında neler 
+söyleyebilirsiniz? Bunun için neler yapılabilir?” Sorusuna vermiş oldukları yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K7: “Düzce’nin sahip olduğu mu[ak kültürü, turisAk imajına özgünlük ve çekicilik kazandırır. Ayrıca, kaliteli restoranlar 
+ve şeﬂerin öne çıkarılması da bölgenin gastronomik imajını yükseltebilir.” 
+K5: “Yerel yemekler, bölgenin kültürel kimliğini vurgular ve ziyaretçilere unutulmaz deneyimler sunar. Bu imajı 
+güçlendirmek için yerel yemek fesAvalleri düzenlenebilir, gastronomi turları oluşturulabilir ve bölgesel lezzetler 
+tanı"labilir”. 
+K6: “Düzce’ye gelen turistler kendi yaşamlarında edindikleri tecrübeler doğrultusunda bu bölge ile bağ kurup yemek ve 
+içecek kültürünü deneyimleyerek sonucunda akıllarında bir anı oluşturacaklardır. Bunun en iyi örneği şehre yapılan 
+güzelleşArme çalışmaları çevre ve doğal güzelliğini öne çıkarmak, çalışan ve yaşayan insanların refahını arrracak 
+iyileşArmeler ile yapılabilinir”. 
+Ka"lımcılara yönelAlmiş olan, “Düzce’nin en çok tanınan yöresel lezzetleri nelerdir?” soruya verilen cevaplar, Düzce'nin 
+yöresel ürünleriyle ilgili ka"lımcı görüşlerini de içeren Şekil 3'te sunulan kelime bulutu oluşturulmuştur. Şekil 3'te yer 
+alan kelime bulutu, Düzce'nin yöresel ürünlerine dair ka"lımcıların kullandığı terimleri graﬁksel bir şekilde 
+özetlemektedir. 
+ 
+Şek,l 3. Düzce yöresel ürünlere ,l,şk,n kel,me bulutu 
+ 
+Ka"lımcılara yönelAlmiş olan, “Düzce’nin yiyecek ve içecek çeşitliliği hakkında neler söyleyebilirsiniz?” Sorusuna vermiş 
+oldukları yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K4: “Düzce’nin yiyecek ve içecek çeşitliliği, bölgenin kültürel zenginliğini ve coğraﬁ özelliklerini yansı"r. Bu çeşitlilik, 
+yerel malzemeler, geleneksel tariﬂer ve farklı pişirme teknikleriyle şekillenir”. 
+K3: “Düzce’nin yiyecek ve içecek seçenekleri hem yerel halk hem de turistler için bölgenin cazibesini ar"rır, gastronomi 
+turizmini destekler ve bölgenin kimliğine katkıda bulunur”. 
+“Düzce Gastronomisinin Durumu ve GelişArme Önerilerini” Belirmeye Yönelik Sorulan Sorulara Ka"lımcıların Vermiş 
+Oldukları Cevaplar 
+Ka"lımcılara yönelAlmiş olan, “Düzce’de gastronomi turizminin gelişiminin bölgeye olumsuz etkileri neler olabilir?” 
+sorusuna K2’nin vermiş olduğu cevap dikkat çekmektedir. 
+K2: “Bölgeye olumsuz bir etkisi olduğunu düşünülemez. Gastronomi turizminin olumsuz bir etkileri olamaz. Bölgeye 
+gelen turistler yöresel ürünleri ve yöresel yiyecekleri için Para harcar ve bölgenin ekonomisine katkıda bulunur. Ayrıca 
+bölge para kazandığında zenginleşir”. 
+
+§ 10
+
+ 
+ 
+ 
+259 
+Ka"lımcılara yönelAlmiş olan, “Düzce’de gastronomi turizminin gelişArilmesine yönelik düşünceleriniz nelerdir?” 
+Sorusuna vermiş oldukları yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K7: “Düzce’nin gastronomi turizmini gelişArmek için, yerel mu[ak kültürünü tanıtacak etkinlikler düzenlenmeli, 
+gastronomi turları ve yemek atölyeleri oluşturulmalıdır”. 
+K8: “Düzce’de kaliteli yerel restoranlar ve şeﬂer desteklenmelidir. Ayrıca, bölgesel lezzetlerin ve geleneksel tariﬂerin 
+dijital pla[ormlarda tanı"lması, bölgenin gastronomik cazibesini ar"rabilir. 
+Ka"lımcılara yönelAlen, “Düzce’de gastronomi turizminin gelişmesi için sizce ne yapılmalıdır?” Sorusuna verilen 
+yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K4: “Düzce gastronomi turizminin gelişmesi için günümüzde sosyal medya da tanı"mı yapılmalıdır. Ayrıca seyahat 
+acenteleri aracılığıyla turlar düzenlenip; gastronomi rotaları oluşturularak bölgenin tanı"mı yapılmalıdır”. 
+K1: “Düzce de gastronomi turizminin gelişmesi için turizm işletmelerinin yöresel yiyecek ve içecek ürünlerini menülere 
+dâhil ederek sunum çeşitleriyle zenginleşArerek turistleri bu bölgeye çekecek yöntemler gelişArmesi gerekiyor”. 
+Ka"lımcılara yönelAlen, “Düzce’deki ya"rımların gastronomi turizminin gelişimine etkileri nelerdir?” Sorusuna verilen 
+yanıtlardan öne çıkanlar aşağıdaki gibidir: 
+K2: “Bölgede yapılan ya"rımlar, gastronomi turizmini gelişArir çünkü kaliteli restoranlar, oteller, eğiAmli personel ve 
+altyapı iyileşArmeleri sağlar”. 
+K7: “Düzce’nin tanı"mı ve etkinlikler için ﬁnansman sağlar. Bu ya"rımlar, ziyaretçi sayısını ar"rır ve bölgenin 
+gastronomik cazibesini güçlendirir”. 
+Ka"lımcılara yönelAlen, “Düzce’de gastronomi turizminin gelişimine krsat sağlayacak durumlar nelerdir?” sorusuna 
+verilen yanıtlar içerisinde dikkat çeken görüşler aşağıdaki şekildedir: 
+K1: “Düzce’de yaşayan yerel halkın gastronomi turizmine destek vermesi ve gastronomiye yönelik talepte yaşanan ar"ş 
+olarak söyleyebilirim. Düzce’ de çok fazla çeşitli akAvite yer almaktadır. Örneğin şelaleler, yaylalar, mağaralar var. Ankara 
+ve İstanbul illeri arasında transit yollar üzerinde bulunması ulaşım kolaylığı sağlayarak daha fazla ziyaretçinin bölgeye 
+gelmesini sağlıyor. Buraları gezip görmek için gelen insanlar yemek yemek için belirli yerler arıyorlar. Bölgeye ait, yöresel 
+yiyecek ve içecekleri deneyimlemek istemeleri onları arayışa yöneltmekte ve bu sayede gastronomi turizmi 
+canlanmaktadır. İlin çeşitli coğraﬁ işaretli ürünlere sahip olması da bu yiyeceklere olan talebi arrrmaktadır”. 
+K3: “Düzce’nin farklı etnik kökenlere ev sahipliği yapmış olması gastronomisinin gelişmesine krsat sağlamaktadır. 
+Özellikle Gürcü, Balkan ve Kaias mu[aklarının yiyecek içecek çeşitleri bölgeye gelen ziyaretçiler tarakndan ilgi 
+görmektedir”. 
+K7: “Düzce ilinin gastronomi turizmini destekleyecek şekilde tarımsal faaliyetlerin gelişmiş olması gastronomi 
+turizminin gelişmesine krsat sağlıyor. Bu bölge kndık üreAminde ve tükeAminde ön planda yer alıyor. Fındık ve kndıktan 
+üreAlen ürünler gastronomi alanına katkı sağlıyor” şeklinde cevaplar vermişAr. 
+SONUÇ VE ÖNERİLER 
+Turizm faaliyetlerinin sürdürülebilirliği, turisAk unsurların entegrasyonu ve uyumu ile gelecek nesillere aktarılması 
+açısından kriAk bir öneme sahipAr (Koster, 2018: 25). Bu bağlamda, turisAk bileşenler arasındaki organik ilişkiler ve 
+bütünlük, sürdürülebilir turizmin temelini oluşturur (Bramwell ve Lane, 2015: 43). Ayrıca, gastronomi ve kültürel 
+unsurlar arasındaki iç içe geçmişlik, gastronomiyi kültürel mirasın önemli bir parçası haline geArir (Richards, 2021: 59). 
+Bölgesel kültürel çeşitlilik, yerel gastronomiyi zenginleşArir ve böylece turistler için daha çekici bir deneyim sunar (Hall 
+ve Gössling, 2016: 78). Öte yandan, Düzce ili özelinde yapılan araş"rmalar, turizm ve gastronomi arasındaki 
+etkileşimlerin belirgin olduğunu ve sürdürülebilir turizmin bu temelde gelişAğini ortaya koymaktadır (ÇeAn ve Yıldız, 
+2023: 92). Bu nedenle, gastronomi turizminin kültür turizmiyle bütünleşArilmesi büyük önem taşır; çünkü bu 
+entegrasyon hem kültürel mirası korur hem de turisAk deneyimleri daha kapsamlı ve tatmin edici hale geArir (ÇeAnkaya, 
+2022: 65). 
+Düzce’nin Gastronomi, Turizm potansiyelinin değerlendirilmesi için oluşturulan görüşme soruları 3 ana tema al"nda 
+incelenmiş ve ka"lımcıların bazı sorulara görüşleri doğrudan aktarılmış"r. Bu temalara ilişkin ka"lımcıların görüşleri 
+incelendiğinde “İşletmelerin Turistlere Sağladığı Hizmet Kalitesini” belirlemeye yönelik sorulara ka"lımcılar genel olarak 
+Düzce’ye gelen turistlerin tarihi öneme sahip ve yöresel ürün hizmeA veren işletmeleri tercih edği belirAlmektedir. 
+
+§ 11
+
+ 
+ 
+ 
+260 
+Ayrıca Düzce’ye gelen turistlerin birçoğu Düzce'de yer alan yiyecek içecek işletmeleri arasında öne çıkan Kabalak 
+Kö|ecisi, Rumeli Kebapçısı ve Bülent’in Yeri, bölgedeki en çok tercih edilen mekânlar arasında yer almaktadır. Yapılan 
+genel inceleme sonucunda, söz konusu işletmelerin sadece popülerlikleriyle değil, aynı zamanda köklü geçmişleriyle ve 
+yöresel lezzetlere odaklanarak uzun yıllardır hizmet veren mekânlar olduğu gözlemlenmektedir. Bu durum, müşteri 
+sadakaAnin oluşmasına ve işletmelerin yerel toplulukta güçlü bir iAbara sahip olmasına katkıda bulunmaktadır. Ayrıca 
+yiyecek-içecek işletmelerinin hizmet kalitesi, bölgenin gastronomik zenginliğini ve bu zenginliğin turistlerin bölgeyi 
+tercih etme kararlarına olan etkilerini kapsamlı bir şekilde değerlendirmektedir. Ka"lımcıların verdikleri yanıtlardan elde 
+edilen bulgular, Düzce’deki yiyecek ve içecek işletmelerinin, yerel lezzetleri etkili bir şekilde sunduğunu ve bu sayede 
+hem turistlerin beklenAlerini karşıladığını hem de bölgenin gastronomi turizmi açısından önemli bir potansiyel taşıdığını 
+ortaya koymaktadır. Düzce’nin mu[ak kültürü, bölgenin tarihsel süreçte çeşitli etnik gruplara ev sahipliği yapmasıyla 
+zenginleşmişAr. Bu durum, Düzce’yi gastronomi turizmi açısından cazip bir desAnasyon haline geArmişAr. Özellikle 
+bölgedeki yiyecek ve içecek işletmeleri, yerel lezzetleri sunma konusundaki başarılarıyla öne çıkmaktadır. Bu yaklaşım, 
+Düzce mu[ağının çeşitliliğini ön plana çıkarmada önemli bir rol oynayabilir. Bu bulgular, Türkiye'nin farklı bölgelerinde 
+yapılan benzer çalışmalarda elde edilen sonuçlar ile uyum içinde olduğunu göstermektedir. Turan ve Kuloğlu (2015) 
+tarakndan Kayseri mu[ağı üzerinde gerçekleşArilen bir çalışmada, yerel lezzetlerin turistler tarakndan yüksek oranda 
+tercih edildiği ve bu durumun gastronomi turizminin gelişimine katkı sağladığı vurgulanmış"r. Benzer şekilde, Ergin ve 
+Yavuz (2020) tarakndan gerçekleşArilen araş"rmada, yerel mu[akların turistlerin seyahat kararları üzerindeki etkisi ve 
+restoran tercihlerindeki rolü ele alınmış, bu etkilerin gastronomi turizminin gelişimine nasıl katkı sağladığı incelenmişAr. 
+Ka"lımcıların Düzce mu[ağının çeşitliliği /zenginliği üzerine görüşler” boyutuna ka"lımcılar genellikle Düzce'ye özgü 
+gıda ürünleri arasında Düzce kö|esi, Melengücceği tatlısı ve Konuralp pilavı gibi yerel yiyeceklerin öne çık"ğını 
+göstermektedir. Bu tercihlerin yanı sıra, kabalak kö|ecisi, köydeyiz restoran ve Akçakoca'daki yukarı mahalle pazarında 
+konumlanan restoranların sıklıkla tercih edildiği belirAlmişAr. Ayrıca, ka"lımcılar etnik mu[ak tercihleri bağlamında, 
+turistlerin Gürcü, Balkan ve Kaias mu[aklarından türlü ürünleri ilgiyle karşıladıklarını belirtmişAr. Ayrıca Düzce’nin 
+gastronomi potansiyelini açığa çıkaran bir diğer husus ta desAnasyonda yapılan yöresel yiyecekler olmasıdır. Ka"lımcılar 
+bu yöresel yiyecekler hakkındaki görüşleri incelendiğinde Düzce'nin zengin ve çeşitli bir yerel mu[ak kültürünü 
+yansıtmaktadır. Genel olarak, ka"lımcılar tarakndan öne çıkarılan diğer yöresel lezzetler arasında Siyah Çilimli pirinci ve 
+kaşık makarna gibi tamamen Düzce'ye özgü ürünler bulunmaktadır. Bu ürünler, sadece lezzet açısından değil, aynı 
+zamanda kültürel bir mirasın da taşıyıcısı olarak öne çıkmaktadır. Düzce kö|esi, geleneksel bir lezzet olup yörede özel 
+malzemelerle hazırlanan ve özgün bir lezzet proﬁline sahip bir kö|e çeşididir (Al"ntaş ve Hazarhun, 2020: 19). 
+Melengücceği tatlısı ise yöresel tatlılar arasında öne çıkan bir lezzet olup, özgün malzeme kullanımı ve özel pişirme 
+teknikleriyle elde edilen bir tatlı çeşididir (Yılmaz, 2021: 72). Siyah Çilimli pirinci, bölgede yeAşen özel bir pirinç çeşidi 
+olup, hem yerel hem de bölgesel mu[aklarda önemli bir yer tutmaktadır (Karaca, 2022: 88). Kaşık makarna ise Düzce 
+mu[ağının özgün bir yemeği olarak öne çıkar (Ekinci ve Aydın, 2021: 33). Bu lezzetlerin hala akAf bir şekilde üreAliyor 
+olması, yerel halkın kültürel mirasa sahip çıkma ve gelecek nesillere aktarma konusundaki bağlılığını göstermektedir 
+(Türk, 2021: 10). Dolayısıyla, Düzce'nin yöresel lezzetleri sadece birer yemek değil, aynı zamanda bölgenin kültürel ve 
+tarihi dokusunu yansıtan önemli birer semboldür (ÇeAnkaya, 2022: 65). 
+“Düzce Gastronomisinin Durumu ve GelişArme Önerileri” ile ilgili yapılan değerlendirmeler, bölgenin bu alandaki 
+durumunu ve gelişArilmesi gereken yönlerini açıkça ortaya koymaktadır. Ka"lımcıların görüşleri, gastronomi turizminin 
+Düzce'ye olumsuz bir etkisi olmadığı, aksine ekonomik katkılar sağladığı ve bölgenin zenginleşmesine yardımcı olduğu 
+yönündedir. Ancak, bu görüşler potansiyel olumsuz etkilerin göz ardı edilebileceğini ve daha geniş bir analiz 
+gerekArdiğini düşündürmektedir. Gastronomi turizminin gelişimini desteklemek için sosyal medya üzerinden etkin bir 
+tanı"m yapılması, seyahat acenteleri aracılığıyla turlar düzenlenmesi ve yerel yiyeceklerin menülerde çeşitlendirilmesi 
+gibi stratejiler önerilmektedir. Bu stratejiler, bölgenin gastronomi turizmi potansiyelini ar"rarak turist çekmeye yönelik 
+önemli adımlar olarak değerlendirilmektedir. Sosyal medya ve seyahat acentelerinin kullanımı, Düzce'nin gastronomik 
+zenginliklerinin daha geniş bir kitleye ulaşmasını sağlayacak önemli araçlar olarak öne çıkmaktadır. Bölgenin gastronomi 
+turizmi açısından sunduğu krsatlar arasında yerel halkın desteği, coğraﬁ konum avantajları ve tarımsal faaliyetlerin 
+çeşitliliği bulunmaktadır. Yerel halkın gastronomi turizmine verdiği destek ve bölgeye olan talep ar"şı, bölgesel 
+kalkınmayı desteklemektedir. Ayrıca, Düzce’nin doğal güzellikleri, etnik çeşitliliği ve tarımsal ürünleri, özellikle kndık 
+üreAmi, gastronomi turizminin gelişimine önemli katkılarda bulunmaktadır. Bu unsurlar, bölgenin gastronomik 
+çekiciliğini ar"rarak ziyaretçilerin yerel ürünleri deneyimleme arzusunu teAklemekte ve turizmin canlanmasına 
+yardımcı olmaktadır. Genel olarak, Düzce'nin gastronomi turizmi, stratejik bir yaklaşımla desteklenerek hem ekonomik 
+hem de kültürel açıdan bölgesel kalkınmayı teşvik edebilecek önemli bir potansiyel taşımaktadır. 
+
+§ 12
+
+ 
+ 
+ 
+261 
+Düzce'nin coğraﬁ konumu, bölgeye gelen ziyaretçilerin, şelaleleri, yaylaları ve mağaraları ziyaret etmeleri esnasında 
+yöresel yiyecekleri içeren bir yemek rotası oluşturmalarına olanak tanımaktadır. Bu bağlamda, Düzce ili, zengin mu[ak 
+kültürü çeşitliliği sayesinde birçok turisA cezbetmekte ve adını gastronomik çekiciliğiyle duyurmaktadır. Karadeniz’in 
+yeşil vadisi olarak anılan coğraﬁ konumu, özellikle iklim özellikleri ve Düzce'de bir arada bulunan farklı etnik kökenler 
+ve kültürler, bölgenin zengin bir mu[ak kültürüne sahip olmasına katkıda bulunmaktadır. Düzce ilinin tarihsel süreç 
+boyunca çeşitli etnik kültürlere ev sahipliği yapmış olması, zengin yiyecek ve içecek çeşitliliği, tarımsal faaliyetler ve 
+özgün toprak yapısı, yerel halkın turizmi desteklemesi ve kurumların turizmin gelişmesine yönelik ya"rımları göz önüne 
+alındığında, Düzce'nin büyük bir gastronomi turizmi potansiyeline sahip olduğu ortaya çıkmaktadır. Bu kapsamda, 
+Düzce ilinde gastronomi turizminin gelişArilmesine yönelik aşağıda sıralanan öneriler değerlendirilebilir: 
+Turizm Komisyonu Oluşturma: İl genelinde gastronomi turizmini gelişArmek üzere turizm paydaşları arasında bir 
+komisyon oluşturulmalıdır. Bu komisyon, sektördeki tüm paydaşları bir araya geArerek ortak stratejiler gelişArebilir. 
+Stratejik Planlama: Oluşturulan komisyon, Düzce'nin gastronomi turizmi potansiyelini değerlendirerek stratejik bir plan 
+oluşturmalıdır. Bu plan, bölgenin gastronomik zenginliklerini öne çıkaracak etkinlikler ve projeler içermelidir. 
+Tanı"m ve Pazarlama Faaliyetleri: Düzce'nin yöresel yiyecek ve içeceklerinin ulusal ve uluslararası düzeyde tanı"lması 
+için etkili bir pazarlama stratejisi oluşturulmalıdır. TurisAk mekânlarda ve dijital pla[ormlarda gastronomi turizmiyle 
+ilgili içeriklere daha fazla yer verilmelidir. Ayrıca, bölgeye olan talebin ar"rılabilmesi için gereken tanı"m ve reklamların 
+ulusal ve uluslararası düzeyde etkili olması gerekmektedir (Sabancı ve Sarıışık, 2021: 41). Turizmde tanı"m eksikliği 
+devam edği sürece, potansiyel değerlerin ortaya çıkarılması beklenmemektedir (Mol ve Varlık, 2019: 65). Dolayısıyla, 
+bir ilin gastronomik değerlerini tanıtmak amacıyla yöreye özgü fesAvallerin düzenlenmesi, turizm etkinliklerinde yer 
+alınması, farklı mu[ak müzelerinin oluşturulması, sosyal medya aracılığıyla tanı"m ve reklam çalışmalarının yapılması 
+ve yöreye özgü yemekler için coğraﬁ işaret başvurusunun yapılması gerekmektedir (Al"ntaş ve Hazarhun, 2020: 19). 
+EğiAm Programları: Yerel halk, restoran işletmecileri ve şeﬂer için gastronomi turizmi konusunda eğiAm programları 
+düzenlenmelidir. Bu programlar, mu[ak becerileri, servis kalitesi ve yöresel lezzetlerin tanı"mı üzerine odaklanabilir. 
+Gastronomi turizmi kapsamında bir dizi strateji ve uygulamanın işlevsel hale geArilmesi, kültüre özgü değerlerin gelecek 
+kuşaklara aktarılmasını ve sürdürülebilirliğin sağlanmasını önemli ölçüde destekleyecekAr (Aydoğdu ve Duman, 2017: 
+18). 
+İş Birlikleri ve Etkinlikler: Turizm sektöründeki işletmeler, yerel üreAciler ve yerel halk arasında iş birliklerini teşvik eden 
+etkinlikler düzenlenmelidir. Gastronomi fesAvalleri ve etkinlikleri, bölgenin gastronomik çekiciliğini ar"rabilir. 
+Altyapı Ya"rımları: Turizmi desteklemek adına altyapı ya"rımları yapılmalıdır. Restoranlar, mu[aklar, gıda işleme 
+tesisleri ve benzeri alanlara yönelik modernizasyon ve iyileşArmeler sağlanmalıdır. 
+Bu çalışma, Düzce ilinin gastronomi turizmi potansiyelini incelediği için, gelecekte yapılacak gastronomi turizmi ve diğer 
+alternaAf turizm türleri ile ilgili çalışmalara öncülük edecekAr. Düzce ilinin gastronomi turizmi potansiyelinin literatüre 
+katkı sağlaması beklenmektedir. Gelecekte yapılacak çalışmalarda, bölgenin yöresel yiyecek ve içecek kültürünü daha 
+ayrın"lı bir şekilde ortaya koymak için farklı yöntemler kullanılabilir. Bu kapsamda, işletmeler dışında bölge halkıyla 
+yapılan görüşmeler araş"rmanın tamamlanmasına katkı sağlayabilir. Ayrıca, Düzce'nin merkezi ve ilçeleri içerisinde yer 
+alan lezzet rotası haritası oluşturulabilir. Araş"rmacılar, gelecekte yapılacak çalışmalarda Düzce'deki gastronomik 
+uygulamaların sağlık açısından etkilerini, tükeAcilerin yöreye özgü yiyecek ve içeceklere ulaşma durumlarını ve bu 
+ürünlerden elde edkleri memnuniyet düzeyini araş"rarak daha farklı bilgiler elde edebilirler. 
+KAYNAKÇA 
+Akbaba, A., ve Kendirci, P. (2016). Gastronomi turizmi ve coğraﬁ işaretlemeli 
+ürünler. 
+Yiyecek 
+içecek 
+endüstrisinde trendler (2). Ankara: Detay Yayıncılık. 
+Alliance, O. C. T., ve Present, S. (2015). The rise of food tourism. Ski| Trends 
+Reports, 
+1-29. 
+Al"ntaş, V., ve Hazarhun, E. (2020). İzmir’in gastronomi turizmi potansiyeline turist rehberlerinin 
+bakış 
+açıları. 
+InternaAonal Journal of Applied Economic and Finance Studies, 5(2), 13-36. 
+Arslan, E. (2021). TurisAk tükeAmin kimlik inşasındaki rolü. Doktora Tezi, Anadolu 
+Üniversitesi, Eskişehir. 
+Aydoğdu A., ve Duman S. (2017). DesAnasyon çekicilik unsuru olarak gastronomi 
+turizmi: Kastamonu örneği. 
+Turizm ve Araş"rma Dergisi. 
+6(1): 4-23. 
+
+§ 13
+
+ 
+ 
+ 
+262 
+Baran, Z., ve Karaca, Ş. (2021). Coğraﬁ işareAn sürdürülebilir gastronomi 
+turizminde 
+önemi. 
+Düzce 
+Üniversitesi Sosyal Bilimler EnsAtüsü Dergisi. 
+11(2), 253-263. 
+Başkale, H. (2016). Nitel araş"rmalarda geçerlilik, güvenilirlik ve örneklem 
+büyüklüğünün 
+belirlenmesi, 
+DEUHFED, 9(1), 23-28. 
+Bilmez, E., & Buyruk, L. (2022). Yöresel mu[akların sürdürülebilirliği kapsamında mu[ak 
+şeﬂerinin 
+düşüncelerinin araş"rılması: Bursa ili örneği (Master's thesis, Nevşehir Hacı Bektaş Veli Üniversitesi). 
+Boyraz, M. (2019). Coğraﬁ işaretli ürünler: Afyonkarahisar. InternaAonal Journal 
+ 
+Entrepreneurship and 
+Management Inquiries (Journal EMI) Dergisi, 3(4), 26- 46. 
+Bozkurt, İ. Yıldırım, E., ve Dağ, T. (2019). Mardin ilinin gastronomi turizmi 
+potansiyelinin değerlendirilmesi: Swot 
+Analizi örneği. 20. Ulusal - 4. 
+Uluslararası 
+Turizm Kongresi, Eskişehir, Türkiye. 
+Bramwell, B. ve Lane, B. (2015). Sustainable Tourism: A Comprehensive Review. 
+Routledge. 
+Bucak T., ve Aracı, Ü. E. (2013). Türkiye'de gastronomi turizmi üzerine genel bir değerlendirme. Balıkesir Üniversitesi 
+Sosyal Bilimler EnsAtüsü Dergisi, 
+16(30): 203-216. 
+Büyüköztürk, Ş., Çakmak, E. K., Akgün, Ö. E., Karadeniz, Ş. ve Demirel, F. (2008). Bilimsel 
+araş"rma yöntemleri 
+(2. Baskı). Ankara: Pegem Akademi. 
+Connelly, L. M. (2016). Trustworthiness in qualitaAve research. Medsurg Nursing, 25(6), 
+435-437. 
+Cömert, M., ve Özkaya, F. D. (2014). Gastronomi turizminde Türk Mu[ağının 
+önemi. 
+Journal 
+of 
+Tourism 
+ve 
+Gastronomy Studies, 2(2), 62-66. 
+Çalışkan, O. (2013). DesAnasyon rekabetçiliği ve seyahat moAvasyonu bakımından 
+gastronomik kimlik. Journal of 
+Tourism and Gastronomy 
+Studies 1(2): 39-51. 
+Çalışkan, V., ve Koç, H. (2012). Türkiye’de coğraﬁ işaretlerin dağılış özelliklerinin ve 
+coğraﬁ işaret potansiyelinin 
+değerlendirilmesi. Doğu Coğrafya Dergisi, 17(28), 3- 
+16. 
+ ÇeAn, B. ve Yıldız, M. (2023). Düzce'de Turizm ve Gastronomi Etkileşimleri: 
+Sürdürülebilirlik PerspekAﬁ. Sakarya: 
+Sakarya Üniversitesi Yayınları. 
+ÇeAnkaya, H. (2022). Gastronomi Turizmi ve Kültürel Bütünleşme. Bursa: Bursa Akademik 
+Yayınları. 
+Deniz, T., ve A"şman, E. (2017). Kayseri ilinin gastronomi turizmine yönelik bir SWOT 
+Analizi çalışması. Türk Turizm 
+Araş"rmaları Dergisi, 1(3), 56-65. 
+Denzin, N. K. ve Lincoln, Y. S. (2008). IntroducAon: The discipline and pracAce of 
+qualitaAve research. 
+Durlu Özkaya, F., Sünnetçioğlu, S., ve Can, A. (2013). Sürdürülebilir gastronomi turizmi 
+hareketliliğinde 
+coğraﬁ 
+işaretlemenin rolü. Journal of Tourism and 
+Gastronomy Studies, 1(1), 13-20. 
+Düzce Belediyesi (2023). Düzce İlinin Genel Özellikleri h„ps://duzce.bel.tr/ 
+adresinden 
+27 
+Mart 
+2023 
+tarihinde alınmış"r. 
+Düzce İl Kültür ve Turizm Müdürlüğü (2023). Düzce İlinin Genel Özellikleri 
+h„ps://duzce.ktb.gov.tr/ adresinden 
+28 Mart 2023 tarihinde alınmış"r. 
+Ekinci, N. ve Aydın, M. (2021). Yöresel Restoranlar ve Tercih Edilme Nedenleri. Trabzon: Karadeniz Teknik Üniversitesi 
+Yayınları. 
+Eren, R. (2016). Türkiye’nin gastronomi imajı, ziyaretçilerin bilgi kaynakları ve harcamaları. 
+Doktora 
+Tezi. 
+Gazi 
+Üniversitesi. Ankara. 
+Ergin, M. & Yavuz, N. (2020). "Yerel Mu[akların Turist Tercihleri Üzerindeki Etkisi: 
+Türkiye Üzerine Bir İnceleme." 
+Gastronomi ve Aşçılık Bilimleri Dergisi, 6(1), 55- 72. 
+Eryılmaz, G., ve Orhan, H. C. (2021). Elazığ ili gastronomi turizmi potansiyelinin SWOT analizi ile değerlendirilmesi. 
+Turizm Çalışmaları Dergisi, 3(2), 1-18 
+
+§ 14
+
+ 
+ 
+ 
+263 
+Göker, G. (2011). DesAnasyon çekicilik unsuru olarak gastronomi turizmi: Balıkesir ili 
+örneği. Yüksek Lisans Tezi, 
+Balıkesir Üniversitesi. Balıkesir. 
+Haliloğlu, S. (2019). Gastronomi marka imajının marka sadakaA ve sa"n alma niyeA üzerindeki etkileri: Sakarya 
+örneği. Yüksek Lisans Tezi, Sakarya Uygulamalı Bilimler Üniversitesi. Sakarya. 
+Hall, C. M. ve Gössling, S. (2016). Sustainable Tourism: The Global View. Routledge 
+Henderson, J. C. (2009). Food tourism reviewed. BriAsh Food Journal, 111 (4), 317-326. 
+Karaca, E. (2022). Siyah Çilimli Pirinci ve Bölgesel Mu[aklar. Kayseri: Erciyes Üniversitesi 
+Yayınları. 
+Kitzinger, J. (1995). QualitaAve research: Introducing focus groups. Bmj, 311(7000), 299- 
+302. 
+Koster, H. (2018). Sustainable Tourism Development: A Global PerspecAve. Cambridge University Press. 
+Merriam, S. B. (2009). QualitaAve Research: A guide to design and implementaAon: Revised 
+and expanded from 
+qualitaAve research and case study applicaAons in educaAon. The 
+Jossey-Bass Higher and Adult EducaAon 
+Series. 
+Mol, S. ve Varlık, C. (2019). İstanbul’un gastronomi turizmi potansiyeli ve balığın rolü. Aydın Gastronomy, 3 (2), 65-
+74. Retrieved from 
+h„ps://dergipark.org.tr/en/pub/aydingas/issue/47369/597546 
+Oğuz, S. (2016). Gastronomi turizminde stratejik gelişme: Doğu Akdeniz Bölgesi perspekAﬁ. Doktora Tezi, Mersin 
+Üniversitesi. Mersin. 
+Okech, R. N. (2014). Developing culinary tourism: The role of food as a cultural heritage in Kenya. In Proceedings of 
+The Second İnternaAonal 
+Conference on Global Business, Economics, Finance and Social Sciences. 11-13. 
+Oraman, Y. (2015). Türkiye’de coğraﬁ işaretli ürünler. Balkan ve Yakın Doğu Sosyal 
+Bilimler Dergisi, 1(1), 76-85. 
+Öz, H., Sormaz, Ü., Nizamlıoğlu, H. F. ve Akdağ, G. (2023). Hatay ilinin gastronomi 
+turizm potansiyelinin SWOT 
+Analizi ile değerlendirilmesi. 
+Gastroia: Journal of 
+Gastronomy 
+and 
+Travel 
+Research, 
+7(1), 
+95-107. 
+ 
+h„ps://doi.org/10.32958/gastoria.1159063 
+ 
+Özdemir, M. (2010). Nitel veri analizi: Sosyal bilimlerde yöntembilim sorunsalı üzerine 
+Bir Çalışma. Eskişehir 
+Osmangazi Üniversitesi Sosyal Bilimler Dergisi, 11(1). 
+Rahmah, M. (2017). The protecAon of agricultural products under geographical 
+indicaAon: An alternaAve tool 
+for agricultural development Indonesia. Journal of 
+Intellectual Property Rights, 22(2), 90-103. 
+Sabancı, M. ve Sarıışık, M. (2021). Gastronomi turizmi potansiyelinin 
+değerlendirilmesine yönelik nitel bir çalışma: 
+Manisa örneği. Turar Turizm ve Araş"rma 
+Dergisi, 
+10(2), 
+22-46. 
+Retrieved 
+from 
+ 
+h„ps://dergipark.org.tr/en/pub/turar/issue/64627/986932 
+ 
+Sandelowski, M. (1986). The problem of rigor in qualitaAve research. Advances in Nursing 
+Science, 8(3), 27–37. 
+SanAch, B. (2004). The study of gastronomy and its relevance to hospitality educaAon and training. InternaAonal 
+Journal of Hospitality Management, 23(1), 15-24. 
+Scarpato, R. (2003). Gastronomy as a tourist product: The perspecAve of 
+gastronomy 
+studies. In Tourism 
+and Gastronomy, 65-84. 
+Shenton, A. K. (2004). Strategies for ensuring trust worthiness in qualitaAve research projects. 
+EducaAon 
+for 
+İnformaAon, 22(2), 63-75 
+Turan, S. & Kuloğlu, A. (2015). "Kayseri Mu[ağı ve Gastronomi Turizmi Üzerine Bir 
+Değerlendirme." Türk Turizm 
+Araş"rmaları Dergisi, 2(1), 55-72. 
+Türk Patent ve Marka Kurumu [TÜRKPATENT] (2023). Coğraﬁ İşaret. 
+www.turkpatent.gov.tr. Adresinden 30 Mart 
+2023 tarihinde alınmış"r. 
+
+§ 15
+
+ 
+ 
+ 
+264 
+Türk, O. (2021). Muş ilinin gastronomi turizmi potansiyeli ve SWOT 
+Analizi. Journal of 
+InternaAonal 
+Social 
+Research. 14 (77). 
+Üzümcü, Ö. (2016). Nitel araş"rma yöntemine sahip tezlerin bazı değişkenler açısından incelenmesi, Akademik Sosyal 
+Araş"rmalar Dergisi, 4(32). 
+Yıldırım, A., ve Şimşek, A. (2021). Sosyal bilimlerde nitel araş"rma yöntemleri, (12. Baskı), 
+Seçkin 
+Yayıncılık. 
+Ankara. 
+Yılmaz, G. (2017). Gastronomi ve turizm ilişkisi üzerine bir değerlendirme. Seyahat ve Otel 
+İşletmeciliği 
+Dergisi, 
+14(2), 171-191. h„ps://doi.org/10.24010/soid.335117 
+Yılmaz, M. (2021). Düzce’nin Yöresel Tatlıları ve Gastronomi Turizmi. Zonguldak: Bülent Ecevit Üniversitesi Yayınları. 
+Yüncü, H. R. (2010). Sürdürülebilir Turizm Açısından Gastronomi Turizmi ve Perşembe Yaylası. Ankara. 
+Zencir, B. (2022). Afyonkarahisar ili gastronomi turizmi potansiyelinin SWOT Analizi ile değerlendirilmesi. 
+Anadolu 
+Üniversitesi Mesleki EğiAm ve Uygulama Dergisi 
+(ANAMEUD), 1(2): 13-36.

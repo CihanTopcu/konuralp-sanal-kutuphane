@@ -1,0 +1,955 @@
+§ 1
+
+Colloquium Anatolicum 2025 / 24
+From Roman City to Christian Town: A 
+Case Study on the Urban Transformation 
+of Prusias ad Hypium*
+Roma Kentinden Hıristiyan Kasabasına: Prusias ad Hypium’un Kentsel 
+Dönüşümüne Dair Bir İnceleme
+Onur Sadık KARAKUŞ**
+DOI: 10.58488/collan.1736530
+Keywords: Late Antiquity, Prusias, Bithynia, Christianity, Urban Life
+Abstract: From the 3rd century ad onwards, Prusias ad Hypium (Prousias) gradually began to lose its pre-
+vious urban character and transformed into a new urban form during the Late Roman and Early Byzantine 
+periods. During this transformation process, public structures gradually gave way to religious structures, and 
+the local elite class was increasingly replaced by members of the episcopal hierarchy. This study examines 
+how Prusias’ social structure transformed from a Roman urban model characterized by a citizenship-focused 
+administrative structure and the influence of phyle organizations to a Christian society where religious aut-
+hority assumed a central role. Furthermore, the study reevaluates the Christian period of Prusias in light of 
+current archaeological and epigraphic data, shedding new light on aspects of the city’s history that were not 
+adequately addressed in previous research.
+Anahtar Kelimeler: Geç Antik Çağ, Prusias, Bithynia, Hıristiyanlık, Kentsel Yaşam
+Özet: ms 3. yüzyıldan itibaren Prusias ad Hypium (Prousias), önceki kentsel karakterini kademeli olarak 
+yitirmeye başlamış ve Geç Roma ile Erken Bizans dönemlerinde yeni bir kent formuna dönüşmüştür. Bu 
+dönüşüm sürecinde, kamusal yapılar giderek dini yapılara yerini bırakmış, yerel elit sınıf ise giderek artan 
+biçimde piskoposluk hiyerarşisinin üyeleriyle yer değiştirmiştir. Bu çalışma, Prusias’ın sosyal yapısının, 
+yurttaşlık odaklı idari yapıya ve phyle organizasyonuların etkili olduğu bir Roma şehircilik modelinden, 
+dini otoritenin merkezi role yükseldiği bir Hıristiyan toplumuna nasıl dönüştüğünü incelemektedir. 
+Ayrıca çalışma, Prusias’ın Hristiyanlık dönemini güncel arkeolojik ve epigrafik veriler ışığında yeniden 
+değerlendirerek, kentin tarihine dair önceki araştırmalarda henüz yeterince ele alınmamış yönlerini de ilk 
+defa ortaya çıkarmaktadır. 
+* Hakeme Gönderilme Tarihi: 28.08.2025 Kabul Tarihi: 02.10.2025
+** Onur Sadık Karakuş, Düzce University, Faculty of Art and Sciences, Department of History, 81620, 
+Düzce/ Türkiye. email: onurskarakus@gmail.com; ORCID No: 0000-0001-6169-266X.
+Araştırma Makalesi
+
+§ 2
+
+Onur Sadık KARAKUŞ
+204
+Introduction
+Prusias ad Hypium, located across several neighborhoods of the Konuralp district ap-
+proximately 8 km north of Düzce, stands on a relatively elevated slope, in contrast to the 
+marshy and flat terrain that characterizes the modern city center of Düzce (Rollas 1967: 
+7).1 The presence of residential areas in the immediate vicinity of the hilly region where 
+the city’s great theatre is located makes it difficult to identify the remains of some of the 
+most important religious and public buildings of the city. 
+The city’s advantageous geographical position is evident through its connection to the 
+Black Sea coast via the river valley formed by the tributaries of the Hypius River and other 
+smaller rivers. So much so that it is known that the emporion of the city, Dia/ Diopolis 
+(=Düzce/ Akçakoca) was able to engage in overseas trade with the settlements that had 
+the characteristics of a commercial harbour (see below). Based on an inscription in the 
+village of Akçakoca/ Dadalı, close to the road leading to emporion, it is estimated that 
+there was also a rural settlement known as Leada/ Leadeis in the region (Kolb 2003: 115). 
+D. Braund argues that the city was well positioned to benefit from the transit of goods 
+through a network of routes that included much of the Black Sea world (both by sea, with 
+its harbour connection, and by road, with its location between Claudiopolis and Nicome-
+dia) (Braund 2005: s.117). In this sense, although the territory of the city of Prusias was 
+located inland from the coasts, it was not a fully inland settlement. On the contrary, access 
+to the Hypius and Sangarius rivers and the Black Sea from the city was quite convenient. 
+In short, the city has an advantageous position.
+The first surveys of the city, although not of a scientific nature, were started by trav-
+ellers in the first quarter of the 19th century. Research by Turkish scholars dates back to 
+the early 20th century. The most important archaeological discovery at the beginning of 
+the 20th century in Konuralp, where the city of Prusias ad Hypium is located, is the great 
+statue of Tyche (Lat. Fortuna) found in 1931 in a small meadow between a field bound-
+ary and a narrow road, c.250-300 m. south of the theatre.2 S. Eyice states that this statue, 
+which was moved to the Istanbul Archaeological Museums after its discovery and is still 
+exhibited there today, is located 12 km. north of Konuralp district (Eyice 1974: 3). It is 
+also known that a small marble statue, various earrings and coins were sold to antique 
+dealers as a result of treasure hunting activities carried out by some people in early 20th 
+century (Çığır 6 1939: 29).
+1 It is understood that, following the probable abandonment of the city, it came to be known by names 
+such as “Eski Bahçe (=Old Garden)” and “Eski bağ (=Old Vineyard),” and was later referred to as Üskübü.
+2 Following the local news that the statue was dismantled in pieces as a result of an illegal excavation, the 
+statue and its pedestal were excavated as a result of the efforts of Ali Sakip Bey, the governor of Bolu at the 
+time, and Hilmi Bey, the local director of education, and the statue and its pedestal were excavated and 
+largely completed together with the other parts (Çığır 6, 1939: 27-29).
+
+§ 3
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+205
+The earliest scientific survey in the city was conducted by archaeologist İ. K. Kökten 
+between 1948-1950 (Kökten 1951: 201-214). The first archaeological studies in the city 
+between 1948 and 1960 belong to Rüstem Duyuran, Director of Istanbul Archaeological 
+Museums, and his team. In addition to the excavations carried out by the team including 
+Lütfi Tuğrul, Muzaffer Ertoran and Ergun Ataçeri, the archaeological finds and epigraph-
+ic documents in the region were collected in the garden of Konuralp Primary School and 
+were tried to be brought to the local museum (AAMI 10, 23; Alkım 1960: 237).3 In 1948, 
+it is also mentioned in the sources that the remains of the theatre stage were unearthed 
+(Dörner 1957: 1131; Zeyrek, Baran Çelik 2005: 26). Several floor mosaics were also 
+found during these works and during the rescue excavation of the Istanbul Archaeological 
+Museum in 1998 (Rollas 1967: 10). In 2013, archaeological excavations were restarted 
+in Prusias ad Hypium (limited only to the site of the theatre) and excavations continue 
+actively today. Since 2013, recent excavations have revealed new architectural and epi-
+graphic evidence, providing insights into the continuous occupation and transformation 
+of Prusias ad Hypium throughout Late Antiquity. A significant part of the finds found in 
+the city and its immediate vicinity have been dated to the Roman Imperial and Early-Mid 
+Byzantine periods (Okan, Bulut 2019: 165-188; Okan, Bilir 2020: 333-355; Okan et al. 
+2022: 33-66).
+In recent years, the transformation of cities has increasingly become a prominent field 
+of research. Although significant studies have been conducted on cities of various sizes 
+such as Nicaea, Pergamum, Sardis, Amorium, Germa, and Euchaita, our knowledge of the 
+city of Prusias and modern research on it remain largely limited to the period of Roman 
+rule (See Zavagno 2021: 83-109). This study examines how the social structure of Prusias 
+transformed from a Roman urban model based on a citizenship-oriented administrative 
+system into a Christian society characterized by the increasing influence of religious au-
+thority. Also, this study represents one of the earliest comprehensive efforts to place pre-
+viously overlooked or insufficiently known Christian-related evidence at the core of the 
+analysis of Prusias’s urban and social transformation.
+Reconstructing the fragmented history of Prusias ad Hypium
+The founders of Prusias ad Hypium were Megarans, who were also the founders of He-
+raclea Pontica, and the process of founding these two cities was undoubtedly interrelated 
+(Robert 1980: 62; Fernoux 2004: 394).4 In this respect, some researchers consider the epic 
+poem Argonautica in the context of the urbanisation process of the region (Chirica 1998: 
+3 In this context, the theatre was cleaned, the area under the baths was excavated, the ancient gate known 
+today as the horse gate and the lento with the spolia inscription on it were repaired (Alkım 1962: 237).
+4 According to Zeyrek and Baran Çelik, Prusias ad Hypium identified Heracles as its founder in an effort 
+to gain admission to the Panhellenion league (Zeyrek, Baran Çelik 2005: 86).
+
+§ 4
+
+Onur Sadık KARAKUŞ
+206
+729). It is also known that the Heracleians called the city Cierus because of the nearby 
+river (Photius, 224.32.1)5, and later it was renamed “Prusias near the Hypius” (Προυσίας 
+πρὸς [τὸν] Ὕπιον) by King Prusias I of Bithynia in c. 185 BCE (Paganoni 2019: 141).6 This 
+settlement, which was called both Cierus and later Prusias, a city near Hypius, was named 
+using hydronyms due to its location in a wetland geography (Lebreton 2021: 179-80).
+While the pre-Roman history of the city of Prusias ad Hypium is generally not known 
+in detail, the Roman Imperial period of the city can be largely explained through coins 
+and inscriptions. It is clear that it was a prosperous city during the Roman Imperial peri-
+od and an insignificant and probably small settlement during the Hellenistic and Roman 
+Republican periods. 
+Although there were no major events in the history of the city, the fact that it was 
+visited by several emperors both in the 2nd century and in the first half of the 3rd century 
+is a very important event for the history of this city. Firstly, it was the visit of Hadrian 
+(117-138 CE) to the cities of Bithynia and also to Prusias ad Hypium, which resulted in 
+the construction of the theatre scene of the city.7 During this visit, emperor Hadrian made 
+important arrangements in the city and supported various philanthropic activities.8
+In the next few decades, the city came into much closer contact with the Roman Em-
+pire and its policies. A notable inscription in the city reveals that after the death of Em-
+peror Commodus (180-192 CE), a damnatio memoriae decree was issued, and evidence 
+suggests that this decree was also applied in Prusias ad Hypium, with relevant parts of his 
+inscription being erased.9 During the first half of the 3rd century, the city witnessed the 
+5 See also the coin of the reign of Antoninus Pius depicting the rivers Hypios and Cierus facing each other. 
+https://rpc.ashmus.ox.ac.uk/coins/4/11182 (Accessed on 20.01.2025)
+6 … Προυσίας ὁ Βιθυνῶν βασιλεὺς, δραστήριος ὢν καὶ πολλὰ πράξας, μετὰ τῶν ἄλλων καὶ Κίερον πόλιν 
+Ἡρακλεωτῶν οὖσαν ὑφ᾿ ἑαυτὸν ἔθετο τῷ πολέμῳ, ἀντὶ Κιέρου Προυσιάδα καλέσας. (Memnon, 15, 27. 1); In 
+Ptolemy’s Geography (5.1.13), the city is mentioned as Prusa by the Hypios River (Προῦσα πρὸς τῷ Ὑπίῳ 
+ποταμῷ).
+7 Based on the translation of the inscription on the theatre stage, M. Adak suggests that the theatre scene 
+was built during the reign of Hadrian and that Iulius Proclus, one of the important persons of the city, 
+agreed to finance the construction costs of this building. For further details, see (Adak 2021: 89-102).
+8 See below. In addition, a bronze hand bell and its inscription, published by A. Héron de Villefosse in 
+1913, was made by the phylai Thebais and Sebastene, probably also in the 2nd century AD, to be used for 
+agonistic games and events in the theatre. (de Villefosse 1913: 11-25; IPrusias 149). φυ(λῆς) Θηβαίδος καὶ 
+φυλῆς Σεβαστηνῆς; (Collections invisibles 2017: 37).
+9 Some corrections and additions to Karakuş 2017: EB. 101: «ἀ»γαθῇ [τύχῃ]·/〚[----------------------
+--]〛/〚[------------------------]〛/〚[------------------------]〛/Σεβαστον Νέον Ἥλιον/ Εὐσεβῆ Εὐτυχῆ 
+/«Γ»ερμανικὸν Σαρματικὸν/ «Β»ρεταννικὸν μέγιστο«ν»/ «[------------------------]». Since the ll. 2-4 of 
+the inscription, which are readable in the upper part and broken in the lower part, appear to have been 
+later erased, it is known that this inscription underwent damnatio memoriae. It has also been identified as 
+belonging to Commodus because of significant similarities with another inscription in the city (I.Prusias 
+38) which uses the same titles (i.e. Germanicus, Sarmaticus and Britannicus Maximus). (Kienast et al., 
+2017: 142); It is also understood that he was first seen as Neos Helios in this inscription in Prusias ad 
+Hypium. For a comprehensive evaluation of damnatio memoriae, see, (Bönisch-Meyer, Witschel 2014: 
+148ff).
+
+§ 5
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+207
+passage and stay of emperors and Roman legions during the Parthian campaigns of the 
+Severan dynasty. The passage of emperors from the Severan dynasty through the regional 
+cities led to an increase in inscriptions in the city (Karakuş 2018: 21-30). 
+ The honorary inscription, erected by the wife of M. Aurelius Augianus Philetianus, 
+shows that ([παρα]πέμψαντα τὸν κύριον [ἡμ]ῶ̣ν θειότατον Αὐτοκράτορα Μ. Αὐρήλιον 
+Ἀντωνῖνον...) Philetianus successfully completed many tasks and offices, as well as ac-
+companying Emperor Caracalla (I.Prusias 50).10 Another person, M. Domitius Candi-
+dus, was honoured by all the phylarchs in the city for fulfilling a similar duty (πολλάκις 
+παρα|πέμψαντα ἐν ταῖς ἱεραις διόδοις) (Dörner 1952: No.4; I.Prusias 6), examples of which 
+can be multiplied (Schwarz, Stauner 2007: 1-35).
+It is also observed that many inscriptions honouring the emperors directly or indirectly 
+and various coins were minted in the city during this period. The depiction of the emperor 
+Septimius Severus on horseback defeating the enemy11 or a coin with the inscription ΙϹ 
+ΕΩΝΑ ΤΟΥϹ [ΚΥΡΙΟΥϹ] ΠΡΟΥϹΙΕΩΝ, featuring the emperor Septimius Severus 
+and his sons Caracalla and Geta, are also remarkable coin types in this context.12
+Although the city was not directly invaded by Goths, it started to build fortifications 
+as a security measure after the Gothic attacks on the eastern coast of Propontis in the 
+third century (Volk 2020: 114). J. Nollé states that although some of the Bithynian cities 
+had fortifications on the reverse of their coins, these fortifications were not yet standing 
+at the relevant dates, but were intended to give the people a sense of security (Nollé 2006: 
+271-287). In this respect, the depiction of a fortification gate on the reverse of a coin from 
+the reign of Gallien (253-268 CE) can also be interpreted in the context of this comment, 
+and the fortification at Prusias ad Hypium was at most probably begun during the reign of 
+Gallien (TIB 9: 265).13 When the remains of the city walls in the city of Prusias ad Hypi-
+um are examined, it is clearly seen that the fortifications were started to be built in order 
+to protect the public and religious buildings of the city. As C. Volk states, the cities of 
+northwestern Anatolia felt secure under Roman rule because they did not face any groups 
+that could be considered enemies. For this reason, there was no need for a military pres-
+ence (Volk 2020: 115). In certain parts of the city walls (See, Fig.1), inscriptions from the 
+Roman period used as spolia indicate that the fortifications were restored or strengthened 
+under Byzantine rule with the use of Roman honorary inscriptions and pieces of public 
+buildings as spolia (Pallis 2019: 59-76). 
+10 During this period, coins were also minted with reverse depictions of Emperor Caracalla making offerings 
+at an altar. https://rpc.ashmus.ox.ac.uk/type/6803 (Accessed on 25.01.2025)
+11 https://rpc.ashmus.ox.ac.uk/type/64694 (Accessed on 25.01.2025)
+12 https://rpc.ashmus.ox.ac.uk/type/6807; https://rpc.ashmus.ox.ac.uk/type/71724 (Accessed on 
+25.01.2025)
+13 Cf. A. Dalyancı-Berns also cites the example of Nicaea and writes that the coins of the city with the image 
+of a city wall symbolize the transition to a new phase (Dalyancı-Berns 2020: 78).
+
+§ 6
+
+Onur Sadık KARAKUŞ
+208
+A follis from the reign of Emperor Flavius Arcadius, from the series bearing the leg-
+end VIRTVS EXERCITI (courage of the army), minted between 395 and 401/2 CE, 
+found outside the western wall of a late antique workshop located in the western part 
+of the theatre of Prusias ad Hypium, provides valuable evidence for understanding the 
+city’s historical trajectory (cf. Okan, Bilir 2020: fig. 6). This coin represents the first Late 
+Roman coin identified so far, following the cessation of coin minting in the city during 
+the reign of Gallien. From the second half of the 4th century onwards, the theatres and 
+theatrical plays were heavily criticised by Christians, but this evidence suggests that there 
+was still economic and social vitality in and around the theatre at the end of the 4th cen-
+tury (Saradi-Mendolovici 1988: 377-379). In this respect, it can be said that the city has 
+not yet completely declined socially.14 Similarly, the remains of the early Byzantine church 
+14 Himerius, one of the most important orators of Late Antiquity, who is thought to have been born in 
+Prusias ad Hypium (although this is debated) and raised in Athens, can be considered as a reflection of 
+the positive developments of the city in the Roman period (Penella 2007: 1-18). It is known that the 
+people of Prusias did not only focus on trade or military careers, but were also interested in education. 
+The inscriptions I.Smyrna 443 and IG II² 10119 shows students from Prusias ad Hypium who died in 
+Smyrna and Athens.
+Figure 1. J. Laurens, Ruins of Prusias city wall, Paris, école nationale supérieure des Beaux-Arts 
+(ENSBA), (Env. No. EBA2283) (https://images.grandpalaisrmn.fr/ark:/36255/17-637440)
+
+§ 7
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+209
+and a water pipeline system uncovered in front of and adjacent to the theatre in late 2024 
+indicate that the theatre and its immediate surroundings retained their central signifi-
+cance during the Christian period as well.15 In fact, a relatively recent study argues that the 
+handbell, originally believed to have been used in the theatre of Prusias ad Hypium, was 
+later repurposed for use in a church in the city (Amoroso et al. 2025).
+However, the ‘Domitius Bath’ in the city of Prusias ad Hypium, for the restoration of 
+which money was donated by M. Julius Gavinius Sacerdos, seems to have started its resto-
+ration at the very beginning of the 3rd century, but was used as spoila (such as for strength-
+ening the city walls in Byzantine era, building a church, etc.) in the 4th century and later, 
+and has not survived to the present day.16 The gymnasium, one of the earliest buildings 
+in the city, whose construction was supported by Tiberius Claudius Nestor, probably suf-
+fered the same fate (I.Prusias 42). According to Bakirtzis, as Christianity rose to a central 
+role, particularly ‘unwanted pagan institutions and elements’ in the fortified cities were 
+used as building materials (Bakirtzis 2024: 274). Based on the current archaeological ev-
+idence, it is difficult to determine the extent to which Christianisation displaced existing 
+structures from use in the city. However, it is reasonable to suggest that certain public 
+buildings, such as the colonnaded street and the theatre, which appear to have undergone 
+various repairs and modifications, continued to be used for some time. It is also well docu-
+mented that such public structures remained in use for extended periods in many Roman 
+cities, including Didyma, Priene, Aphrodisias and Aizanoi (Jacobs 2014: 6472).
+There are also some elements showing continuity in Late Antiquity. It is well known 
+that the number of inscriptions related to legal offices (i.e. syndikos (I.Prusias 2-6, 10, 48), 
+ekdikos (I.Prusias 2-3, 6), and proegoros (I.Prusias 10, 47)) found in the territory of the city 
+of Prusias ad Hypium and dated to the Roman Imperial period is quite high. Among the 
+local elite, Tiberius Claudius Piso notably specialized in legal affairs to the extent that he 
+attained the position of iuridicus in Rome, highlighting the city’s juridical prominence 
+(I.Prusias 47). It has even been suggested that Prusias may have been a court city like some 
+other cities in the Western and African provinces of the Roman Empire, and that court 
+trips may have been made to the city on several occasions (Haensch 1997: 288). In this 
+15 See, “Ancient infrastructure, church unveiled at Konuralp Theater”, Hürriyet Daily News, November 02, 
+2024. In addition, various cooking vessels, bone artifacts, and similar items have been found in the theatre 
+area, indicating that the theatre retained a degree of activity during Late Antiquity, even if in a secondary 
+or repurposed capacity (Okan, Aydın 2021: 1-20).
+16 ἀγαθῆι τύχηι·|τὸν ἱερέα τῶν Σεβαστῶν καὶ φιλό-|πατριν καὶ φιλότιμον, δὶς ἄρξαντα| καὶ πρῶτον ἄρχοντα καὶ 
+ἱερέα| καὶ ἀγωνοθέτην Διὸς Ὀλυμπίου|καὶ πατέρα δὶς χειλιάρχου| καὶ τιμητήν, ἀγορανομήσαντα| ὑπὲρ τοῦ υἱοῦ 
+μῆνας τρεῖς| ἐπιφανῶς, δόντα καὶ ὑπὲρ ἰδίας| ἀγορανομίας ἀργύριον εἰς |ἀνα-|λήψιν τοῦ Δομιτείου βαλανείου,| 
+παραπέμψαντα τοὺς μεγίστους| καὶ θειοτάτους Αὐτοκράτορας| καὶ τὰ ἱερὰ αὐτῶν στρατεύματα| πολλάκις, 
+πρεσβεύσαντα ὑπὲρ τῆς| πατρίδος, δόντα καὶ εἰς ἐπι-| σκευὴν τῆς ἀγορᾶς ὑπὲρ τῆς| ἱερεωσύνης (δην.) μυριάδας 
+πέντε| καὶ τὴν ἐπὶ τῇ προόδῳ διάδοσιν| εἰς κατασκευὴν τοῦ καινοῦ ὁλκοῦ,|καὶ τὰς λοιπὰς φιλοτειμίας| καὶ 
+λειτουργίας μεγαλοπρεπῶς| ἐ̣κτελέσαντα τῇ ἑαυτοῦ πατρίδι| Μᾶρκον Ἰούλιον Γαουείνιον| Σακέρδωτα|κρίματι 
+τῆς λαμπροτάτης πόλεως| Ὀλύμπιος Ὀλυμπίου| τὸν ἑαυτοῦ θεῖον (I.Prusias 20). Another possibility is that 
+the donated money was used for the construction of the city walls, and the bath could not be restored.
+
+§ 8
+
+Onur Sadık KARAKUŞ
+210
+sense, the specialisation in legal affairs in the region is noteworthy. A funerary stele from 
+Late Antiquity records a citizen of Prusias named Sergius, who served as a symbolaiogra-
+phos (Greek: συμβολαιογράφος; Latin: tabellio), a notary public in the city.17 H. Saradi 
+– Mendolovici notes that the primary function of this office, which appears in the inscrip-
+tion as συμβολαιογράφος, was to transcribe private contracts and to act as a notary public, 
+but in the 4th century and later these officials were also involved in notarial work in the 
+church administration (Saradi-Mendolovici 2009: 524). In this respect, it is understood 
+that a specialisation in legal affairs was achieved in the history of the city and that this 
+continued from the Roman period until Late Antiquity. 
+The most important phenomena in the city of Prusias ad Hypium were the institution-
+alisation of Christianity and its clergy and the disappearance of the local elite (See below). 
+Although it is controversial whether they are directly related to each other, the rise of 
+Christianity in the city and the unwillingness of local elites to invest in the city coincide. 
+Epigraphic documents, archaeological finds and ancient sources for the entire sixth cen-
+tury and the first half of the seventh century enter a period of darkness in the city’s history, 
+undoubtedly due to the Sasanian and then Umayyad Arab attacks that threatened even 
+the capital Constantinople (Haldon 2024: 156-176). During this period, the city must 
+have strengthened its defensive position by mostly shrinking towards the theatre and its 
+surroundings. For the city of Prusias, it is possible to accept the transformation extending 
+back to the Late Antiquity period through the term ‘Byzantine castle-town’ (Theop. AM 
+6271; Also see, Bakirtzis 2024: 272f). Although it is known that various public buildings 
+funded by the imperial budget were constructed in neighboring Bithynian cities in the 6th 
+century, there is no such information available regarding the city of Prusias based on the 
+existing evidence (Saradi 2006: 334). The decline and serious economic downturn did not 
+only affect Prusias; reputable cities from Lycia or Pamphylia such as Aphrodisias, Miletus, 
+Priene, Patara etc. which were once better known than Prusias ad Hypium, also underwent 
+processes of shrinkage and depopulation (Brandes 1989: 93-101; Zavagno 2021: 86). In 
+fact, the neighboring city Nicomedia experienced significant decline after the 8th century 
+and became quite weakened in terms of urban development (Foss 1996: 17).
+Prusias (‘Prousias’/ ‘Plousias’ as other variations18), last mentioned in 1206 by Histo-
+ria of Choniates, became a city famous for its archery and warriorship, undertaking the 
+task of defence in the chaotic period created by the disintegration of the Empire, and be-
+came a place that changed hands in the struggle for the throne of Laskarids – Komnenoi 
+17 ἔνθα κῖτε ὁ τῆς μ- | ακαρίας μνήμης | Σέργις, γενάμενο- | ς συμβολαιογρά- |φος ταύτης τῆς Πρ-|ουσιαδέον 
+πόλ-|εο̣ς, καὶ ἡ αὐτοῦ σύ-|νβιος Καλλινίκη. |ἐτελιόθη μ(ηνὸς) Ἰαννο- |αρίῳ ιʹ(?), ἰνδ(ικτιῶνος) ηʹ, οὒς |ὁ Κ(ύριο)
+ς ἀναπαύσι (I.Prusias 132).
+18 In Partitio terrarum imperii Romaniae 19, the city appears under the name Plusiadae (Plousias), listed 
+among Provincia Optimati, Provincia Tarsiae, Provincia Nicomediae, Plusiadae, et Metanobis cum 
+successibus, et cunctis omnibus quae sub ipsis... This designation suggests that the name Plousias was still in 
+use during that period, albeit in corrupted form.
+
+§ 9
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+211
+(Khoniates: 351-352).19 A similar circumstance also affected the neighbouring city of 
+Heraclea (Öztürk 2022: 329). Although the city of Prusias tried to gain a prestigious sta-
+tus with its nobles during the Roman Imperial period, this situation did not last long and 
+eventually turned into a border fortification with a constantly decreasing momentum in 
+the Middle Ages and was clearly depopulated.
+The dissolution of phyle organizations
+Although the city of Prusias ad Hypium was relatively weak in the economic fields of 
+the middle and lower classes, such as farming, orcharding, shepherding or craftsmanship, 
+it flourished thanks to commercial life and the philanthropy of Roman noble families 
+with senatorial/ military careers (Karakuş 2020: 222ff). L. Robert (and later B. Levick) 
+has also suggested that the city owed its development to the timber trade (Robert 1980: 
+68ff; Levick 2004: 185), but there is no epigraphic information to support the timber 
+trade with certainty, nor do we have any information on the craftsmen involved in this 
+trade or production. Nevertheless, there is no doubt that Dia, the emporium of the city, 
+contributed to the wealth of the city. Some of the earliest coins of the city also feature the 
+city goddess Tyche holding a rudder of a ship.20 The reverse of a coin minted for Augusta 
+Plautilla during the reign of Septimius Severus depicts a river god swimming next to Tyche 
+seated on the throne.21 These also show the city’s connection with the river and the sea. In 
+an inscription dated after 212 CE, Μ. Aurelius Chrysenius Damatrius was also honoured 
+for having increased the income of the emporion Dia and for having contributed to the 
+city’s (i.e. Prusias ad Hypium) projects and the construction of its buildings (I.Prusias 
+29). The phrase οἱ κατοικοῦντες τὸ ἐνπόριο[ν]|[καὶ οἱ Προυσι]εῖς πρὸς [Ὑπίῳ] in the last 
+two lines of the inscription shows that the people of Prusias increased their income by 
+expanding to foreign markets through their emporion during the Roman imperial period 
+and were pleased with the initiatives of Damatrius, as were the inhabitants of the emporion 
+(also see, Ruffing 2006: 134). In addition to this information, the knowledge of various 
+emporoi of Prusias origin in several port cities on the Black Sea also serves as evidence that 
+maritime trade was a significant source of income (Arrian. Peripl. XIII, 2; Elaios: TIB IX, 
+193, Lilaios: TIB IX, 248, Dia: TIB IX, 189-190). Brandes suggests that grain and goods 
+exchange in the Black Sea region continued until the 8th century and that the city of 
+Prusias also functioned as a kind of trade and tax collection center (Brandes 1989: 157). 
+However, there are currently neither commercial seals nor epigraphic or archaeological 
+19 Initially under the rule of the Nicaean Empire, the city changed hands several times; however, during the 
+final campaign of David Komnenos, the city of Prusias (Plousias) suffered severe damage, and a portion of 
+its population was taken captive (Khoniates, 641).
+20 https://rpc.ashmus.ox.ac.uk/coins/2/683 (Accessed on 25.01.2025)
+21 https://rpc.ashmus.ox.ac.uk/type/6808 (Accessed on 25.01.2025)
+
+§ 10
+
+Onur Sadık KARAKUŞ
+212
+findings to support this view, which therefore remains hypothetical yet consistent with 
+regional examples.
+Although in the early Late Antiquity period, various small rural settlements in regions 
+such as Western Bithynia and Thrace developed into new urban centers under imperial in-
+fluence, no such transformation occurred in the vicinity of Prusias ad Hypium. Undoubt-
+edly, this contributed to the stagnation in population growth and economic prosperity in 
+the area. Likewise, imperial estates were generally more widespread west of the Sangarius 
+River (Rizos, Sayar 2017: 85-100). 
+The wealthy families of Prusias, who were in an influential position in the social 
+structure thanks to their economic power and family ties, achieved this efficiency largely 
+through the tribal organisations called phylai. The phylai were organised in the city of 
+Prusias ad Hypium for reasons such as the eagerness of Hadrian, also called graeculus due 
+to his interest in the Greek world, to integrate the Mediterranean and Anatolian cities 
+into the empire with traditional Greek elements (SHA, Hadrian 1.5), the emperor’s visit 
+to the region as a result of the great earthquake that occurred during the reign of Hadrian 
+(117-138 CE), and the demographic imbalances and disorganisation caused by the citi-
+zenship transitions enabled by the lex Pompeia, as evidenced by a letter from the young 
+Pliny (Plin. epist. x.114). 
+Moreover, researchers such as J. Touloumakos and S. Mortensen emphasise that during 
+the reign of Hadrian, various steps were taken to strengthen the autonomy of cities that 
+had weak urban autonomy (Touloumakos 1971: 46; Mortensen 2004: 231). This view 
+is also of interest for understanding Hadrian’s policies in Anatolian cities and provides a 
+basis for the development of the phyle structure at Prusias ad Hypium, which was largely 
+under the control of wealthy families. In this respect, the phyle organisation of the Tra-
+jan-Hadrian period became a major development in the representation of the urban pop-
+ulation and the control of local dynamics.
+It is understood that local elites were empowered (or vice versa) to ensure the conti-
+nuity of urban representation through the phylai. Local elites in Eastern Bithynian cities 
+such as Prusias ad Hypium and Claudiopolis demonstrated a marked sensitivity towards 
+the conspicuous presence of phylai within their urban fabric, whereas in cities like Cius 
+and Prusa ad Olympum, phylai had become nearly imperceptible organizational entities. 
+This suggests that the appeal of phylai as instruments of urban representation was con-
+fined predominantly to Bithynian cities or select families keen on projecting a Roman 
+identity within the region (Marek 2002: 31-50). The leadership of phylai, which is seen as 
+φύλαρχοι in the inscriptions, was also emphasized in another inscription as … οἱ] τῆς ἀρχῆς 
+[αὐτου(?)] ᾑ[ρη]μένοι [φύλ]α̣ρχοι, which shows a well-known fact that the leadership with-
+in the phyle was by election (I.Prusias 4). 
+The phylai names of Prusias ad Hypium and Claudiopolis also largely reflect the names 
+of ‘Roman’ rulers. Indeed, only four of the twelve phylai in Prusias ad Hypium (i.e., The-
+bais, Dionysias, Prusias and Megaris) had traditional or pre-Roman names (Fernoux 2004: 
+
+§ 11
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+213
+67). The twelve phylai in the city are as follows: Thebais (=Θηβαίς); Megaris (=Μεγαρίς); 
+Dionysias (=Διονυσιάς); Prusias (=Προυσιάς); Iuliane (=Ἰουλιανῆ) (Lat. Julius); Sebas-
+tene (=Σεβαστηνῆ) (Lat. Augustus); Germanike (=Γερμανικῆ) (Lat. Germanicus); Tibe-
+riane (=Τιβεριανῆ) (Lat. Tiberius); Hadriane (=Ἁδριανῆ) (Lat. Hadrianus); Sabiniane 
+(=Σαβεινιανῆ) (Lat. Sabina); Antoniane (=Ἀντωνιανῆ) (Lat. Antoninus [for Caracalla ?] 
+(cf. Brelaz 2013: 392)); Faustiniane (=Φαυστινιανῆ) (Lat. Faustina) (Karakuş 2020: 222).
+It can be determined from various epigraphic finds that phylai in the neighbouring 
+regional cities (such as Galatia, Phrygia and Lydia) were more widely used in the context 
+of urban representation and local identities than those in Prusias ad Hypium (See, Petzl 
+2019).22 For example, the stadium in Ancyra and the seating arrangement of the theatres 
+in Phrygian Hierapolis and Aizanoi are planned according to the names of the phylai. 
+However, this is not the case in Prusias ad Hypium or other Bithynian cities. (Kolb 1974: 
+255-270). It seems that the Roman phyle organisations of the city of Prusias were main-
+tained by local elites and not embraced by the public. As the Phylai were used as a reflec-
+tion of Roman rule, they began to disappear in a sharp distinction towards the end of the 
+third century. Although various inscriptions have been found in Late Antiquity, it seems 
+that after Christianity the phylai lost their role as a means of civic belonging, identity or 
+continued to do so only to the extent that local elites saw them as a means of obtaining 
+various privileges. The policies of Diocletian’s reign and the far-reaching structural re-
+forms enacted by Constantine I must also have contributed to the loss of continuity of this 
+structure, as local elites were unwilling to take on the burden of the phylai’s expenditure 
+(Karakuş 2024: 248-258). 
+In the city of Prusias ad Hypium, epigraphic habit, local elites and phyle organisations 
+are almost intertwined, and it was the local elites who kept all this together, and even the 
+vitality of many other things such as agons, theatrical performances and other entertain-
+ments. The citizens of Prusias with low and fixed incomes, who are almost invisible in the 
+inscriptions, did not fully embrace the phylai as a means of civic identity, nor were they 
+able to survive by turning to areas of work where they could increase their incomes.
+The gradual disappearance of the local elites was undoubtedly a consequence of broad-
+er developments such as the crisis of the third century and the loss of Roman citizenship 
+as a mark of privilege—factors not unique to the city of Prusias ad Hypium. The cultural 
+transformation and economic decline of the urban elites played a significant role in the 
+dissolution of public space throughout the Roman world (Saradi 2006: 45). At this point, 
+it is worth noting that the economic stagnation and decline observed in Prusias, along 
+with the diminishing visibility of the local elites, may have been significantly influenced by 
+22 The use of the phyle names in the context of civic identity by Aurelius Diogenes of the Artemisias phyle 
+from Dorylaion or Aurelius Asklepiakos and his family of the Serapias phyle from the same city reinforces 
+the assumption that phylai, unlike those in Bithynia, were also recognised beyond the local elite (at least 
+in some cities) (Akyürek-Şahin, Uzunoğlu 2020: No.5, 7; Also see, Kunnert 2012: 134-135).
+
+§ 12
+
+Onur Sadık KARAKUŞ
+214
+the activities of the Gothic and other northern 
+tribes who settled in the northern Black Sea 
+region during the third century and severely 
+disrupted trade and security in the area (Ket-
+tenhofen 1992: 291-313; Bleckmann 1992: 
+passim; Goltz 2008: 449-464; Schwarcz 2020: 
+389-402). Given that the prosperity of Prusias 
+ad Hypium was largely dependent on overseas 
+trade rather than local markets, the collapse of 
+these commercial networks would have led to 
+a profound rupture in both the elite class and 
+the urban structure that was closely tied to it. 
+From the 4th century onwards, our knowl-
+edge of the city began to diminish, and the de-
+cline in epigraphic habit is also a factor in this. 
+Moreover, an article in Codex Theodosianus 
+XII. 119, dated to 388, shows how the inter-
+est in compulsory public services in the city 
+of Prusias declined: “We have learned that the 
+decurions of the towns and of the public post sta-
+tions of Claudiopolis, Prusias, Tottaus, and Doris 
+throught Bithynia, are eluding their compulsory 
+public services by flight, and We order that they 
+shall first be summoned by edicts to restore them-
+selves to the services of their municipalities and 
+to the municipalities to which they born… (Cod. 
+Theod. XII. 119. Trans. by Clyde Pharr.)”
+Urban Change under Christian Influence
+The letter from Peter, one of Jesus’ apostles, which reads, “To God’s chosen guests scatte-
+red throughout Pontus, Galatia, Cappadocia, Bithynia and Asia”, can be cited as the first 
+example of the existence of Christian communities in Bithynia in the first century (1 Peter 
+1.1). It is difficult to determine when Christianity began in the city of Prusias, the eviden-
+ce for early Christians in the city is equally limited, except for a few inscriptions. Likewise, 
+no dedicated study has been conducted on Christianity in Prusias. 
+An inscription discovered by F. K. Dörner is particularly valuable in this context (See, 
+Fig.2). Notably, the phrase κὲ ἔνθα Εὐτύχις ὁ παπᾶς appearing in lines 6–9 of an early 
+Christian inscription strongly suggests that the grave stele may have belonged to an early 
+Christian cleric within the city (Dörner 1952: 26, no.36; I.Prusias 124. cf. Mitchell 1982: 
+Figure 2. An early Christian funerary 
+inscription; (Dörner 1952: No.36).
+
+§ 13
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+215
+112). The phrase οὐδὶς ἀθάνατος (no one is immortal) is also a commonly used reference 
+among early Christians (largely between the 3rd and 5th centuries) (Simon 1936: 188-
+206). Apart from this early inscription, it is quite difficult to provide clear evidence of an 
+early Christian presence in Prusias, comparable to that observed in neighboring Bithyn-
+ian cities such as Claudiopolis, Nicaea or Nicomedia (cf. Brennecke 2020: 122f.; Johnson 
+1995: No. 3.10, 3.14-15; I. Klaudiupolis 44 and 177).
+The greatest challenge for the city lies in the extremely limited number of sources that 
+refer to its Christianization. In this sense, the presence of Christianity in Prusias can be 
+traced primarily through various councils and ecclesiastical records. An episcopus named 
+Georgius attended the Council of Nicaea in 325 (Concilium Nicaenum Primum XXX, 
+198). In 451, the Council of Chalcedon was attended by episcopus Olympius and the priest 
+Modestus (Price, Gaddis 2005: 99). 
+The Christians of Prusias were represented by the bishop Dometius at the Third 
+Council of Constantinople in 680. The fact that his name is close to gentilicum of Domi-
+tius, one of the most respected families of the city during the Roman Imperial period, 
+suggests the possibility of a genealogical connection (PmbZ 1356, Δομέτιος). A similar 
+continuity of names can be seen in the family of Cassii of Nicaea. A funerary inscription 
+from Nicomedia, dated to the early Late Antique period, reads that a person described as 
+τ]ῶν περ[ικ]λεῶν Κασσ[ί]ων served as a diaconus. This expression has been interpreted to 
+mean that the Christian cleric mentioned was a descendant of Cassius. This clearly shows 
+that the family members of the local elite continued their lives for many years in various 
+positions (TAM IV 1. 368; Corsten 2016: 206-207). Undoubtedly, Christianization did 
+not mean the end of all social and administrative life, but as L. Zavagno also explains, in 
+the new urbanism that began in Late Antiquity, the administrative restructuring of the 
+empire and the cities’ own resources also influenced the transformation of cities (Zavagno 
+2021: 86).
+In the following years, only the names of various clergymen are known in the city: 
+Georgius, the 7th century episcopus of Prusias (PmbZ 2079, Γεώργιος), Petrus, referred 
+to as θεοφιλέστατος ἐπίσκοπος (most god-beloved bishop) (IPrusias 131), and diaconus 
+Paulus are among the Christian clergy of late antique Prusias (IPrusias 130) (See, Fig. 
+3). In 787, the city of Prusias delegated Bardas, hegumen and archimandrite of Prusias 
+(ἡγούμενος καὶ ἀρχιμανδρίτης Προυσιάδος)23, to represent its clergy at the Second Council 
+of Nicaea (Mansi 1901, XIII 156 B-C; Darrouzès 1992: 91; Mansi 1901, XII 998 – XIII 
+486; XII 998A; XIII 369D). 
+23 The term hegumenos or hegumen here refers to the head of monasteries in the Eastern Churches. 
+Archimandrite, on the other hand, is a title given to hegumenoi who have received significant theological 
+training and are appointed by the archbishop to oversee monasteries or monks serving in major and 
+important monastic institutions. Therefore, unlike other bishops, Bardas was also involved in the 
+religious organization of the rural areas (Heim 1998: 37).
+
+§ 14
+
+Onur Sadık KARAKUŞ
+216
+Aside from the fact that the clergy of Prusias continued to participate in the councils, 
+the main significance is that by the 8th century, it can be understood that the Christians 
+in the city of Prusias had already organised themselves in the rural territory of Prusias 
+and formed monastic communities. At the beginning of the 10th century, Michael Ma-
+leinos, a renowned cleric, came to the region and founded the Monastery of Xerolimne 
+(Ξηρολίμνη, “dry lake”) on a hill near the lake—present-day Lake Efteni—south of Prusias 
+(Darrouzès 1992: 92; Berger 2006: 37; Janin 2022: 115-118). Interestingly, even today, 
+the lake still gives the impression of being a dry lake or marshland. Later, his relative Aga-
+pius, a monk (monachus), became the head of the monastery, which was home to fifty 
+monks (PmbZ 22315, Ἀγάπιος.). 
+Towards the end of the history of the city of Prusias, there are almost no local actors 
+except the clergy. In the iconoclasm period, which became an important religious issue in 
+the Byzantine world, Paulus, a bishop of Prusias, was martyred in 824 and later sainted 
+(Synax. Const. 518,4-19; PmbZ 5853, Παῦλος). The last recorded reference to a bishop 
+of Prusias appears in written sources in the Fourth Council of Constantinople in 869. 
+Constantinus, episcopus of Prusias, represented the city at this council (Mansi 1901, XVI 
+144E. 159D). 
+Three other bishops are known from the 9th-11th centuries. On the obverse of two 
+(one of Leo(n)24 and the other of Nicholas25) of the three different episcopal seals, there 
+is a depiction of Mary with the child Jesus, (i.e., the theotokos), while on the obverse of 
+24 Leo(n) served as a bishop of Prusias during the late 9th or early 10th century, possibly around the year 
+879. Doaks. BZS. 1955. 4655; TIB 9 264–266.
+25 Nicholas was the bishop of Prusias in the 11th century and is also the last known bishop of the city. 
+Doaks. BZS. 1955. 4666-4667.
+Figure 3. Saint of Prusias (Paulus?), Istanbul 
+Archaeology Museums, (Inv.No:6545) (Gerstel, 
+Lauffenburger 2011: No.XX.1)
+
+§ 15
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+217
+the seal of Basileios, who lived in the 
+11th century, there is a depiction of 
+Hagios Basileios making the sign 
+of salvation with his right hand and 
+holding a bible in his left hand (Do-
+aks. BZS. 1955: 4655; Doaks. BZS. 
+1955: 1.4636; Doaks. BZS. 1955: 
+4666-4667; See, Fig.4.). These few 
+seals show the last remaining urban 
+groups from the city. In short, the 
+city retained almost nothing of its 
+Roman social structure.26 As is well 
+known, by the 9th century, the po-
+lis and its institutions had officially 
+ceased to exist as a functioning struc-
+ture; however, it is known that traces 
+of civic institutions persisted within 
+the church as an institution. Indeed, 
+in Late Antiquity, joining the church 
+was often described using analogies 
+very similar to those used for becom-
+ing a citizen of a city (See, Rapp 2014: 
+155-163).
+A total of three wall tile decora-
+tions featuring Christian religious 
+figures, created by a craftsman from 
+Nicomedia, have been discovered in 
+Konuralp district of Düzce at differ-
+ent times. One of these was acquired 
+by the Istanbul Archaeological Mu-
+seums in 1960, while the other two 
+were sold to the Louvre Museum in 
+Paris and the Walters Art Museum in 
+Baltimore in 1955–56 (Gerstel, Lauﬀenburger 2001: 243, 279; See for the tile depicting 
+Mary and the Child Jesus, Fig. 5.). These artifacts are known to have been uncovered 
+during the construction works for a planned hospital in Konuralp in the 1960s. In this 
+26 In the neighbouring city of Heraclea Pontica, on the other hand, there are still a number of figures 
+engaged in administrative and public affairs as late as the 9th-10th century AD (Öztürk 2022: 324).
+Figure 4. Seal of St. Basil, Bishop of Prusias, (Doaks. 
+BZS.1955.1.4636)
+Figure 5. Mary and the Child Jesus, Louvre Museum, 
+Paris (Inv.No:AC 83); (Gerstel, Lauffenburger 2011: 
+No.B1)
+
+§ 16
+
+Onur Sadık KARAKUŞ
+218
+context, it is plausible that a church structure from the Late Antique–Early Byzantine 
+period once existed at the site (Gerstel 2017: 174). Furthermore, these tile works provide 
+evidence for the presence of Middle Byzantine religious architecture in the city.
+Conclusions
+The historical dynamics of Prusias and the development of Christianity in the region re-
+main subjects that are scarcely known. In particular, the fragmented and limited informa-
+tion concerning the 4th century and the subsequent periods has, for the first time, been 
+addressed in a comprehensive manner within the scope of this article. The city of Prusias, 
+alongside important Bithynian cities such as Nicomedia and Nicaea, managed to gain 
+visibility especially thanks to its wealthy families; however, due to its fragile economic 
+and social structure, it was significantly affected by all the developments in the Roman 
+Empire. When the structure of the city in Late Antiquity is examined, it serves as a strong 
+example where the dissolution of the traditional urban fabric and the increasing influence 
+of clergy over the city can be clearly observed.
+Christianity, as a new form of authority shaped around clergy and the church, may 
+have transformed or fragmented the social cohesion previously provided by the old phyle 
+structures, which themselves were valued and maintained not by the common people 
+but by local elites. Nevertheless, the decline in the value of Roman citizenship, economic 
+problems, and the adoption of Christianity by the emperors created an environment in 
+which the weak phyle organization was no longer sustained. Furthermore, the reluctance 
+of local elites or even the 4th-century decurions to fulfill public obligations accelerated 
+the weakening of Prusias and the disruption of balance in public life.
+A notable feature in the city is that an inscription dated to Late Antiquity shows that 
+Prusias maintained its reputation for legal affairs, which had been prominent during the 
+Roman period. The Symbolaiographos, who undertook functions akin to a notary in both 
+secular and church contexts, demonstrates the intertwining of administrative and reli-
+gious roles. This is significant in showing that certain features from the past continued to 
+exist in this small city.
+It appears that religious and political changes altered the structure of Prusias ad Hyp-
+ium from the Roman period, leading to the loss or transformation of the functions of 
+buildings such as the gymnasium, agora, baths, and theatre. However, the theatre and its 
+surroundings, which were central to public life in the Roman period, retained their central 
+role for many centuries despite changes in function. Considering the city’s transformation 
+process and archaeological research, it is suggested that various repair works were likely 
+left incomplete. Additionally, due to insufficient financial resources, instead of construct-
+ing new buildings, several existing structures were repurposed. Nevertheless, the current 
+archaeological findings remain insufficient to fully understand the transformations of 
+buildings in Late Antiquity.
+
+§ 17
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+219
+The human-centered transformation in the city has been more striking and evident. In 
+parallel with the withdrawal of local elites from urban life, control over public life passed 
+to the bishops. From the earliest Christians of Prusias to the clergy of the Byzantine pe-
+riod, various figures have been visible for at least centuries. Indeed, many clergymen who 
+participated in councils or represented the city have been identified, and the knowledge 
+that Michael Maleinos even operated in the region suggests that Prusias and its surround-
+ings attained a respected status in Christianity during the Byzantine era.
+ 
+Bibliography and Abbreviations
+AAMI
+İstanbul Arkeoloji Müzeleri Yıllığı- Annual of the Archeological Museums of İstanbul 
+Adak, M. 2021 
+Das Bühnengebäude von Prusias ad Hypium und seine Bauinschrift. Asia Minor. An International 
+Journal of Archaeology in Turkey 1: 89-102.
+Akyürek-Şahin, N.E., Uzunoğlu, H. 2012
+Neue Weihungen an Hosios und Dikaios aus dem Museum von Eskişehir. Gephyra 9: 189-230.
+Alkım, U. B. 1962 
+Archäologischer Bericht aus Anatolien (1960): Im Auftrage der türkischen wissenschaftlichen 
+Institute unternommene archäologische Untersuchungen. Orientalia 31(2): 236–249. 
+Amoroso N., Balzat. J.-S., Saura-Ziegelmeyer, A. 2025
+Sur une cloche de Prusias ad Hypium: un important témoin campanaire de la transition entre 
+périodes impériale et byzantine ? Colloque « Tintinnabula, cloches et clochettes. Actualités de la 
+campanologie, de l’Antiquité au XXIe siècle » (Musée d’art campanaire, L’Isle Jourdain, 6-7 mars 
+2025) Unpublished.
+Bakirtzis, N. 2024
+Fortifications and the Making of the Byzantine City. The Routledge Handbook of the Byzantine 
+City: From Justinian to Mehmet II (ca. 500 - ca.1500), N. Bakirtzis, L. Zavagno (ed.) Routledge, 
+London, New York: 272-289.
+Berger, A. 2006
+Life and Works of Saint Gregentios, Archbishop of Taphar: Introduction, Critical Edition and 
+Translation. De Gruyter, Berlin, Boston.
+Bleckmann, B. 1992
+Die Reichskrise des III. Jahrhunderts in der spätantiken und byzantinischen Geschichtsschreibung: 
+Untersuchungen zu den nach dionischen Quellen der Chronik des Johannes Zonaras, Tuduv, München.
+Bönisch-Meyer, S., Witschel, C. 2014 
+Das epigraphische Image des Herrschers. Entwicklung, Ausgestaltung und Rezeption der 
+Ansprache des Kaisers in den Inschriften Neros und Domitians. Nero und Domitian Mediale 
+Diskurse der Herrscherrepräsentation im Vergleich, S. Bönisch-Meyer et al. (ed.) Gunter Narr, 
+München: 81-179.
+Brandes, W. 1989 
+Die Stadt Kleinasiens im 7. und 8. Jahrundert. De Gruyter, Berlin.
+
+§ 18
+
+Onur Sadık KARAKUŞ
+220
+Braund, D. 2005
+Across The Black Sea: Patterns of Maritime Exchange on the Northern Periphery of Roman Asia 
+Minor. Patterns in the Economy of Roman Asia Minor, S. Mitchell, C. Katsari (ed.), Classical Press, 
+Swansea: 115–138. 
+Brelaz, C. 2013
+La vie démocratique dans les cités grecques à l’époque impériale romaine notes de lectures et 
+orientations de la recherche, Topoi 18/2 : 367-399.
+Brennecke, H. C. 2020 
+Christentum in Nikomedia und Nikaia. AMS 96, Imperial Residence and Site of Councils. The 
+Metropolitan Region of Nicaea / Nicomedia. A. Lichtenberger et al. (ed.), Rudolf Habelt, Bonn: 
+173-191.
+Chirica, E. 1998
+Le culte d’Héraclès Pharangeitès à Héraclée du Pont. Revue des Études Grecques 111 : 722-731.
+Codex Theodosianus
+The Theodosian Code and Novels, and the Sirmondian Constitutions, C. Pharr (trans.), Lawbook 
+Exchange, New Jersey, 2001.
+Concilium Nicaenum Primum
+Nicaenum Concilium. Primum generale, in quatuor libros distinctum per Alphonsum Pisanum, 
+Societatis Iesu.
+Collections invisibles 2017 
+Du château Warocqué au musée de demain. Guide du visiteur.
+Corsten, T. 2016
+Die berühmten Kassier in Bithynien. Philia Suppl.I, Vir Doctus Anatolicus, Studies in Memory of 
+Sencer Şahin, B. Takmer, A.N. Akdoğu-Arca, N. Gökalp-Özdil (ed.), Kabalcı, İstanbul: 206-210.
+Çığır 1939
+Çığır Dergisi, sayı 6, Bolu.
+Dalyancı-Berns, A. 2020
+The fortification wall as a symbol of urban identity: The cityscape of Nicaea in the 3rd century. 
+AMS 96, Imperial Residence and Site of Councils. The Metropolitan Region of Nicaea / Nicomedia, 
+A. Lichtenberger et al., (ed.), Rudolf Habelt Gmbh, Bonn: 71-82.
+Darrouzès J. 1992
+Notes de littérature et de géographie ecclésiastiques. Revue des études byzantines 50 : 87-112.
+de Villefosse, A.H. 1913
+Notules épigraphiques. Revue épigraphique 1: 11-25.
+Doaks. BZS. 
+Dumbarton Oaks, Byzantine Seals
+Dörner, F.K. 1952
+Bericht über eine Reise in Bithynien, Röhrer, Wien.
+Dörner, F.K. 1957
+Prusias (stadt). RE XXIII 1, G. Wissowa, W. Kroll, K. Mittelhaus and K. Ziegler (eds.), Alfred 
+Druckenmüller Verlag, Stuttgart: 1128-1148.
+Eyice, S. 1974 
+Tarihte Bolu. Türkiye Turing ve Otomobil Kurumu, İstanbul. 
+
+§ 19
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+221
+Fernoux, H.L. 2004 
+Notables et élites des cités de Bithynie aux époques hellénistique et romaine (IIIe s. av.-IIIe s. ap. J.-C.). 
+Essai d’histoire sociale, Maison de l’Orient et de la Méditerranée Jean Pouilloux, Lyon.
+Foss, C. 1996
+Survey of Medieval Castles of Anatolia II: Nicomedia, The British Institute at Ankara, Ankara.
+Gerstel S.E., Lauﬀenburger, J.A. 2001
+A Lost Art Rediscovered: The Architectural Ceramics of Byzantium, Penn State University Press, 
+Pennsylvania.
+Gerstel, S.E. 2017
+Tiles of Nicomedia and The Cult of Saint Panteleimon. Byzantine Religious Culture, Studies in 
+Honor of Alice-Mary Talbot, Brill, Leiden: 173-186.
+Goltz, A. 2008
+Die Völker an der mittleren und nordöstlichen Reichsgrenze. Die Zeit der Soldatenkaiser: Krise 
+und Transformation des Römischen Reiches im 3. Jahrhundert n. Chr. (235-284), Vol. I, K. P. Johne 
+et al. (ed.), Akademie Verlag, Berlin: 449–464.
+Haensch, R. 1997
+Capita provinciarum. Statthaltersitze und Provinzialverwaltung in der römischen Kaiserzeit. Kölner 
+Forschungen, Band 7. Verlag Philipp von Zabern, Mainz am Rhein.
+Haldon, J. 2024
+Arab Byzantine warfare, 660 1040 CE. Routledge Handbook of the Global History of Warfare (1st 
+ed.). K. Roy, W. M. Charney, (ed.), Routledge, London: 156-176.
+Heim, M. 1998
+Archimandrit. Kleines Lexikon der Kirchen Geschichte, C.H.Beck, München: 37.
+IG
+Inscriptiones Graecae
+I.Prusias
+Ameling, W., Die Inschriften von Prusias ad Hypium, IGSK 27; Bonn 1985.
+I.Smyrna 
+Petzl, G., Die Inschriften von Smyrna, I-II ½, IGSK 23-24 1/2; Bonn 1982-1990.
+Jacobs, I. 2014
+Late Antique Anatolia, Archaeology of. Encyclopedia of Global Archaeology (2.nd ed.), C. Smith 
+(ed.), Springer, New York: 6467-6480.
+Janin, R. 2022
+Les eglises et les monasteres des grands centres byzantins: (Bithynie, Hellespont, Latros, Galesios, 
+Trebizonde, Athenes, Thessalonique). Peeters. 
+Johnson, G.J. 1995 
+Early-Christian Epitaphs from Anatolia. Scholars Press, Atlanta.
+Karakuş, O.S. 2017
+Roma İmparatorluk Döneminde Prusias ad Hypium. Anadolu University, Social Science Institute, 
+History Department, (Unpublished MA Thesis), Eskişehir/ Turkey.
+Karakuş, O.S. 2018
+Severus Hanedanı Dönemindeki Parth seferleri sırasında Prusias Ad Hypium kenti. Uluslararası 
+Konur Alp Gazi ve Düzce Tarihi, A. Ertuğrul, F. Yaşa (ed.), Türk Tarih Kurumu, Ankara: 16-37.
+
+§ 20
+
+Onur Sadık KARAKUŞ
+222
+Karakuş, O.S. 2020
+Epigrafik Belgeler Işığında Prusias ad Hypium Kentinin İdari Yapısı. Eskiçağ Yazıları 14- Akron 
+18: 219-236.
+Karakuş, O.S. 2024
+Roma Egemenliğinde Bithynia: Toplum, Ekonomi ve Din, Kabalcı, İstanbul.
+Kettenhofen, E. 1992
+Die Einfälle der Heruler ins Römische Reich im 3. Jh. n. Chr. Klio 74: 291–313. 
+Kienast, D., Eck, W., Heil, M. 2017
+Römische Kaisertabelle: Grundzüge einer römischen Kaiserchronologie. 6. Überarbeitete auflage, 
+Wissenschaftliche Buchgesellschaft, Darmstadt. 
+Khoniates
+O City of Byzantium: Annals of Niketas Choniates (Byzantine Texts in Translation). H. J. 
+Magoulias (trans.), Wayne State University Press, Detroit, Michigan, 1984.
+Kolb, A. 2003 
+Δεκάνιον – ein Hapax legomenon. EA 36: 115-119.
+Kolb, F. 1974
+Zur Geschichte der Stadt Hierapolis in Phrygien: Die Phyleninschriften im Theater. ZPE 15: 
+255-270.
+Kökten, İ.K. 1951
+Kuzeybatı Anadolu‘nun tarihöncesi hakkında yeni gözlemler. Ankara Üniversitesi Dil-Tarih ve 
+Coğrafya Fakültesi Dergisi IX (III): 201-214.
+Kunnert, U. 2012
+Bürger unter sich. Phylen in den Städten des kaiserzeitlichen Ostens, Schwabe AG Verlag, Basel.
+Lebreton, S. 2021 
+Ô Méandre Sauveur, sois-nous secourable. La place des fleuves dans le processus de constructions 
+identitaires des communautés anatoliennes, L. Locatelli, É. Piguet, S. Podestà (ed.), Presses 
+universitaires de Franche-Comté, Besançon: 175-198.
+Levick, B. 2004
+The Roman Economy: Trade in Asia Minor and the Niche Market. Greece & Rome 51, no. 2: 
+180-198. 
+Mansi, J. 1901
+Mansi, G. D., Sacrorum conciliorum nova et amplissima collectio, H. Welter, Paris.
+Marek, C. 2002
+Die Phylen von Klaudiupolis, Die Geschichte Der Stadt Und Die Topographie Ostbithyniens. 
+Museum Helveticum 59, no. 1: 31–50. 
+Mitchell, S. 1982
+The Life of Saint Theodotus of Ancyra. Anatolian Studies 32: 93-113.
+Mortensen, S. 2004
+Hadrian. Eine Deutungsgeschichte, Rudolf Habelt Gmbh, Bonn. 
+Nollé, J. 2006
+Bronzene Reflexe einer Krise. Das städtische Münzwesen Kleinasiens als Indikator von 
+Phänomenen der Reichskrise des 3. Jahrhunderts und von zeitgenössischem Krisenempfinden. 
+Deleto paene imperio Romano. Transformationsprozesse des Römischen Reiches im 3. Jahrhundert 
+
+§ 21
+
+From Roman City to Christian Town: A Case Study on the Urban Transformation of Prusias ad Hypium
+223
+und ihre Rezeption in der Neuzeit. K.-P. Johne, Th. Gerhardt, U. Hartmann (Ed.), Franz Steiner, 
+Stuttgart: 271-287.
+Okan, E., Aydın, S. 2021
+Prusias ad Hypium Tiyatrosu Kazılarında Bulunmuş Kırmızı Astarlı (Pontik) Roma Seramikleri. 
+Colloquium Anatolicum 20: 1–26.
+Okan, E., Bulut, H. 2019
+Prusias ad Hypium Antik Tiyatrosunda Bir Geç Antik Çağ Kemik Atölyesi. Arkeolojiyle Geçen 
+Yarım Asır: Sevil Gülçur Armağanı, P. Çaylı, I. Demirtaş, B. Eser (ed.), Bilgin Yayınevi, Ankara: 
+165-188. 
+Okan, E., Bilir, A. 2020
+A Group of Heraclea Pontica Amphorae from The Late Antique Bone Workshop in Prusias ad 
+Hypium Theatre. PEUCE, Serie Nouă XVIII: 333-355. 
+Okan, E., Bilir, A., Çalışkan, D. 2022
+Prusias ad Hypium Antik Tiyatrosu: Yeni Kazılar, İlk Veriler. Höyük 9: 33-66. 
+Öztürk, B. 2022
+Epigrafik Buluntular Işığında Doğu Bithynia’nın Bizans Dönemi Yaşamına Bir Bakış. Türkiye’de 
+Bizans Çalışmaları: Yeni Araştırmalar, Farklı Eğilimler, N. Necipoğlu – K. Durak – T. Uyar (ed.), 
+Türkiye İş Bankası Kültür Yayınları, İstanbul: 317-344.
+Paganoni, E. 2019
+Forging the Crown. A History of the Kingdom of Bithynia from its Origin to Prusias I, Erma di 
+Bretschneider, Rome – Bristol.
+Pallis, G. 2019 
+The Second Life of Inscriptions in Late Antique and Byzantine Asia Minor: Some Remarks on 
+the Reuse of the Inscribed Material. Gephyra 18: 59-76. 
+Partitio terrarum imperii Romaniae
+Carile, A., Partitio terrarum Imperii Romanie, Leo S. Olschki, Firenze, 1965.
+Penella, R. J. 2007 
+Man and the Word: The Orations of Himerius (1st ed.). University of California Press, Berkeley.
+Petzl, G. 2019
+Sardis: Greek and Latin Inscriptions, Part II: Finds from 1958 to 2017, Harvard University Press, 
+Cambridge, Massachusetts.
+PmbZ
+Prosopographie der mittelbyzantinischen Zeit
+Price, R., Gaddis, M. 2005
+The Acts of the Council of Chalcedon, Vol. II, Liverpool University Press, Liverpool.
+Rapp, C. 2014
+City and Citizenship as Christian Concepts of Community in Late Antiquity. The City in the 
+Classical and Post-Classical World Changing Contexts of Power and Identity, C. Rapp, H. A. Drake, 
+(ed.), Cambridge University Press, New York.
+Rizos, E., Sayar, M.H. 2017
+Urban Dynamics in the Bosphorus Region During Late Antiquity. New Cities in Late Antiquity 
+Documents and Archaeology, E. Rizos, (ed.), Brepols: Turnhout: 85-100.
+
+§ 22
+
+Onur Sadık KARAKUŞ
+224
+Robert, L. 1980
+A Travers l’asie mineure. École Française d’Athènes et Paris, de Boccard, Paris.
+Rollas, A.N. 1967
+Konuralp- Üskübü kılavuzu (Çev: Nezih Fıratlı), Türkiye Turing ve Otomobil Kurumu, İstanbul.
+Ruffing, K. 2006
+Städtische Wirtschaftspolitik im hellenistisch-römischen Kleinasien? Zur Funktion der Emporia, 
+Staatlichkeit und politisches Handeln in der römischen Kaiserzeit, H.-U. Wiemer (ed.), De Gruyter, 
+Berlin-New York: 123-150.
+Saradi, H. 2006
+The Byzantine City in the Sixth Century, Society of Messenian Archaeological Studies, Athens.
+Saradi-Mendolovici, H. 1988
+The Demise of the Ancient City and the Emergence of the Mediaeval City in the Eastern Roman 
+Empire. Echos du Monde Classique/Classical Views XXXII, n.s. 7: 365-401.
+Saradi-Mendolovici, H. 2009
+A History of the Greek Notarial System. Handbuch zur Geschichte des Notariats der europäischen 
+Traditionen, Μ. Schmoeckel, W. Schubert (ed.), Rheinische Schriften zur Rechtsgeschichte 12, 
+Nomos, Bonn: 523-558.
+Schwarz, H., Stauner, K. 2007 
+Die Parapompé des Kaisers und seines Heeres im nordwestlichen Kleinasien. Gephyra 4: 1-35.
+Schwarcz, A. 2020
+Gotische und herulische maritime Einfälle in das Imperium Romanum in der zweiten Hälfte des 
+3. Jahrhunderts n. Chr. Empire in Crisis: Gothic Invasions and Roman Historiography, Tyche Vol. 
+Supplementband 12, F. Mitthof, G. Martin, J. Gruskova (ed.), Holzhausen, Wien: 389–402. 
+Simon, M. 1936
+Θάρσει οὐδεὶς ἀθάνατος: Étude de vocabulaire religieux. Revue de l’histoire Des Religions 113 : 
+188–206. 
+TAM
+Tituli Asiae Minoris
+TIB IX 
+Belke, K., Paphlagonien und Honorias. Tabula Imperii Byzantini. Band. IX, Wien: Verlag der 
+Österreichischen Akademie der Sissenschaften. 1996.
+Touloumakos, J. 1971
+Zum Geschichtsbewusstsein der Griechen in der Zeit der römischen Herrschaft, Rudolf Habelt 
+Gmbh, Koblenz.
+Volk, C. 2020
+Krisenphänomene im nördlichen Kleinasien des 3. Jahrhunderts vor Christus. Nikaia und die 
+Goten. Wiener Beiträge zur Alten Geschichte online (WBAGon) Bd. 2: 109-118.
+Zavagno, L. 2021
+The Byzantine City from Heraclius to the Fourth Crusade, 610–1204, Palgrave Pivot, Cham. 
+Zeyrek T.H., Baran Çelik, G. 2005
+Prusias Ad Hypium (Kieros) Anadolu’nun Kuzeybatısında bir kent (Konuralp/Üskübü). Ege 
+Yayınları, İstanbul.

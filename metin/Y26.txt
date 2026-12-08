@@ -1,0 +1,1909 @@
+§ 1
+
+769 
+ 
+Uluslararası Yönetim Akademisi Dergisi 
+ 
+ 
+ 
+ 
+ https://doi.org/10.33712/mana.1320474 
+Yıl: 2023, Cilt: 6, Sayı: 3, ss.769-783 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Düzce Ġli’nin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+Determination of the Rural and Urban Population of Duzce Province (1935 - 2022) 
+ 
+ 
+ 
+Ġrem OLĞAÇ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Makale BaĢvuru Tarihi: 27.06.2023 
+Doktorant, İstanbul Üniversitesi, SBE, 
+ 
+ 
+ 
+ Makale Kabul Tarihi: 17.09.2023 
+Coğrafya A.B.D., irem.olgac@ogr.iu.edu.tr 
+ 
+ 
+ 
+ 
+ Makale Türü: AraĢtırma Makalesi 
+https://orcid.org/0000-0002-7639-7011 
+ 
+Mesut DOĞAN 
+Prof. Dr., İstanbul Üniversitesi, Edebiyat Fakültesi, 
+Coğrafya Bölümü, esutan@istanbul.edu.tr 
+https://orcid.org/0000-0002-4926-5769 
+ÖZET 
+Araştırmanın konusu, Düzce İli’nin Kır ve Şehir Nüfusunun 1935 – 2022 yılları özelinde tespit ve analiz 
+edilmesidir. Kır ve şehir nüfusunun tespiti, demografik yapının anlaşılması, kalkınma planlamalarının 
+sağlıklı bir şekilde yapılmasında sağlamak ve var olan kaynakların etkin bir şekilde kullanılması ve 
+yönetilmesi açısından önemlidir. Düzce İl sınırlarının esas alındığı bu çalışmanın amacı; Düzce İli’nin kır ve 
+şehir nüfusunu tespit ederek ilin demografik yapısını anlamak ve bu doğrultuda ilin kalkınma planlamalarının 
+sağlıklı bir şekilde yapılmasına olanak oluşturmaktır. Ayrıca var olan kaynakların etkin bir şekilde 
+kullanılması ve yönetilmesine katkı sağlayacak öneriler geliştirmektir. Bu çalışmada, TÜİK tarafından 
+belirlenen idari kriter esas alınarak il ve ilçe merkezinde yaşayanlar şehir köy, nahiye ve bucaklarda 
+yaşayanlar ise kır nüfusu olarak ele alınmıştır. 1935-2000 yılları arasındaki veriler Genel Nüfus Sayımlarıyla 
+Devlet İstatistik Enstitüsü (DİE) ve 2000-2022 yılları arasındaki veriler ise Adrese Dayalı Nüfus Kayıt 
+Sistemi (ADNKS) üzerinden temin edilerek Düzce’nin kır-şehir nüfusunda meydana gelen gelişmeler tespit 
+edilmiştir. TÜİK’ten elde edilen verilerle oluşturulan harita için ArcGIS/ ArcMap 10.4.1 programları 
+içerisinde bulunan Kernel Yoğunluk Analizi yöntemi kullanılmıştır. Ayrıca konuyla ilgili literatür taraması, 
+bilgi arama ve gözlem yöntemleriyle elde edilen veriler Word, Excel ve ArcGIS/ArcMap 10.4.1 
+programlarından yararlanılarak tablo ve haritalarla desteklenmiştir. Bu doğrultuda Düzce İli’nin kır-şehir 
+nüfusunun tarihsel gelişimi, nüfus artış oranları, nüfus yoğunlukları ve cinsiyete göre dağılımları alt başlıklar 
+içerisinde incelenmiştir. Çalışma sonucunda kır nüfusunun 1935-2022 yılları arasında düzenli bir şekilde 
+azalmasına rağmen, 2008 yılına kadar toplam nüfus içerisindeki oranının şehir nüfusuna oranla daha fazla 
+olduğu gözlemlenmiştir. Ancak bu durum 2008 yılı itibariyle tersi yönde değişmiştir. 
+ 
+ABSTRACT 
+The subject of the research is the determination and analysis of the Rural and Urban Population of Düzce 
+Province for the years 1935-2022. It is important to determine the rural and urban population, to understand 
+the demographic structure, to ensure that development plans are made in a healthy way, and to use and 
+manage existing resources effectively. The aim of this study, which is based on Düzce Province borders; By 
+determining the rural and urban population of Düzce, it is to understand the demographic structure of the 
+province and to enable the development of the province to be made in a healthy way. In addition, it is to 
+develop suggestions that will contribute to the effective use and management of existing resources. In this 
+study, based on the administrative criteria determined by TUIK, those living in the province and district 
+center are considered the urban village population, and those living in the sub-districts and sub-districts are 
+considered as rural population. The data between the years 1935-2000 was obtained from the State Institute 
+of Statistics with General Population Census (DIE) and the data between the years 2000-2022 was obtained 
+from the Address Based Population Registration System (ADNKS), and the developments in the rural-urban 
+population of Düzce were determined. The kernel Density Analysis method in ArcGIS / ArcMap 10.4.1 
+programs was used for the map created with the data obtained from TUIK. In addition, the data obtained by 
+literature review, information search, and observation methods on the subject were supported with tables and 
+maps by using Word, Excel, and ArcGIS/ArcMap 10.4.1 programs. In this direction, the historical 
+development of the rural-urban population of Düzce, population growth rates, population densities, and 
+distribution by gender were examined under sub-headings. As a result of the study, it was observed that 
+although the rural population decreased regularly between 1935 and 2022, its ratio to the total population 
+was higher than the urban population until 2008. However, this situation changed in the opposite direction as 
+of 2008. 
+Anahtar Kelimeler: 
+ 
+Nüfus, 
+ 
+Kır Nüfusu, 
+ 
+Şehir Nüfusu, 
+ 
+Düzce, 
+ 
+Türkiye, 
+Keywords: 
+ 
+Population, 
+ 
+Rural Population, 
+ 
+Urban Population, 
+ 
+Duzce, 
+ 
+Turkiye, 
+
+§ 2
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+770 
+ 
+ 
+Önerilen Alıntı (Suggested Citation): OLĞAÇ, Ġrem ve DOĞAN, Mesut (2023), “Düzce İl’inin Kır ve Şehir Nüfusunun 
+Tespiti 
+(1935-2022)”, 
+Uluslararası 
+Yönetim 
+Akademisi 
+Dergisi, 
+S.6(3), 
+ss.769-783, 
+Doi: 
+https://doi.org/10.33712/mana.1320474 
+ 
+1. GĠRĠġ 
+Ġnsan - mekân iliĢkilerini inceleyen coğrafyanın, temel araĢtırma konularından biri de nüfustur. Nüfus 
+coğrafyası, nüfusun miktarı, dağılımı, geliĢimi, nitelikleri, sosyo-ekonomik özellikleri gibi konuları bünyesinde 
+barındırır (Doğanay, 1997:4). Ayrıca coğrafya biliminin iki ana dalından biri olan BeĢeri Coğrafyanın önemli 
+bir kısmını oluĢturmaktadır. Coğrafi prensipler içerisinde insanın mekânsal dağılımını, dağılıĢta etkili olan doğal 
+ve beĢeri faktörleri ele alan nüfus coğrafyası aynı zamanda sosyal ve ekonomik etkileĢimi geliĢen unsurlarla 
+birlikte açıklayarak nüfuslanma sürecinde etkili olan faktörleri bir bütün halinde değerlendirmektedir (Sertkaya 
+Doğan, 2019:27). Hem nicelik hem de nitelik bakımından bir ülke için önemli olan nüfus, dinamik bir olgu 
+olmakla beraber bir ülkenin kalkınması için mevcut doğal ve beĢeri kaynakların doğru bir Ģekilde kullanılması 
+ve dağıtılması açısından önemlidir. BeĢeri kaynaklar içerisinde nüfusun miktarı kadar niteliğinin de bilinmesi 
+önemli bir husustur (Doğan ve Olğaç, 2020:7). 
+Nüfus coğrafyası, mekânsal demografinin güçlü kökleri üzerine kurulmuĢ ve birçok farklı nicel ve nitel 
+metodolojileri bünyesinde barındırarak günümüzde insan hareketleri, bölgesel demografik değiĢkenlikler ve bu 
+doğrultuda ortaya çıkan sosyal iliĢkilere daha bütüncül bir zihniyet geliĢtirmeyi amaçlamaktadır (Gober ve 
+Tyner, 2004:46). Mekânsal demografi en belirgin Ģekilde kırsal ve Ģehirsel nüfusa sahip yerleĢmelerde 
+karĢımıza çıkmaktadır. Coğrafi açıdan bir yerleĢmenin kır veya Ģehir yerleĢmesi olarak tanımlanmasında birçok 
+faktör bulunmaktadır. Nüfus miktarı ve fonksiyonlar bir yerleĢmenin kır veya Ģehir olarak tanımlanmasında 
+önemlidir (ġahin, 2018:161). 
+Günümüzde dünya genelinde bilhassa da geliĢmekte olan ülkelerde sanayileĢme ile ĢehirleĢme faaliyetleri hız 
+kazanarak kır ve Ģehir nüfusu oranlarında değiĢimlerin yaĢanmasına neden olmuĢtur. SanayileĢen ülkelerde 
+kırsal nüfus oransal olarak hızla azalmaya, Ģehirsel nüfus ise artmaya eğilim göstermiĢtir. KuĢkusuz bu süreç 
+dünya genelinde eĢ zamanlı olarak yaĢanmaya baĢlamıĢtır. Özellikle Batı Avrupa ülkelerinde hızlı sanayileĢme 
+ve buna istinaden kırdan Ģehre yoğun göçler 1850’lerde ortaya çıkmıĢtır. Bu süreçlerin aksine geri kalmıĢ 
+ülkelerde toplam nüfusun önemli bir kısmının kırsal nüfusu oluĢturmaya devam ettiği gözlemlenmiĢtir. Ancak 
+Ģunu da ifade etmek gerekir ki dünya genelinde 1900’lerden itibaren toplam nüfus içerisinde kırsal nüfusta bir 
+azalma eğilimi, Ģehirsel nüfusta ise artma eğilimi belirgin hale gelmiĢtir (Yılmaz, 2015:163). Bu durum çalıĢma 
+içerisinde yer alan TÜĠK verilerinden de anlaĢılacağı üzere hem ülkemizde hem de çalıĢma sahamızı oluĢturan 
+Düzce’de de görülmektedir. 
+Ülkemizde kırsal ve Ģehirsel alanlarda nüfusun geliĢimi ve bunda etkili olan faktörler, büyük farklılıklarla 
+birbirinden ayrılmaktadır. Nüfusun dağılıĢı genel olarak kırsal alanlarda; topografik Ģartların yanı sıra tarım 
+alanlarının dağılıĢına, su kaynakların varlığına bağlıyken, Ģehirsel alanlarda ise sanayi, ticaret, ulaĢım, eğitim, 
+sağlık hizmetleri gibi daha çok beĢeri faktörlerin çevresinde meydana gelmektedir. Sonuç olarak, kırsal alanların 
+nüfuslanması doğal faktörlere, Ģehirsel alanların nüfuslanması ise beĢeri faktörlere bağlı olarak geliĢmektedir 
+(Sertkaya Doğan, 2019:1). 
+ÇalıĢma sahasını oluĢturan Düzce Ġli’nde nüfusun büyük bir kısmı Ģehir merkezinde yoğunluk kazanmıĢtır. 
+Burada ticaret, hizmet, sanayi ve eğitim sektörlerinde istihdam edilen insanların varlığından söz etmek 
+mümkündür. Diğer taraftan tarım ve hayvancılıkla uğraĢan nüfus, genel olarak Düzce Ġli’nin kırsal yerleĢim 
+alanlarında dağılım göstermiĢtir. Nüfusun dağılıĢında hem doğal hem de beĢeri faktörler etkili olmuĢtur. 
+Deprem sonrası Düzce’ye verilen il statüsüyle birlikte yerleĢimin geliĢmesi ve il sınırları içerisinde yapılan 
+yatırımlar nüfusun Ģehirlere doğru yoğunluk kazanmasına neden olmuĢtur. Böylelikle kır-Ģehir nüfusunun 
+dağılıĢ oranları arasında değiĢimler oluĢmaya baĢlamıĢtır. 
+Bu çalıĢma ile Düzce Ġli’nin kır-Ģehir nüfusunda meydana gelen değiĢim, 1935-2022 yılları arasında yapılmıĢ 
+olan nüfus sayımları doğrultusunda incelenmiĢtir. Ġnceleme sonucunda Düzce Ġli’nde ilk kez 2008 yılında Ģehir 
+nüfusu toplamı, kır nüfusu toplamını geçmiĢ olduğu tespit edilmiĢtir. 2008 yılında kır nüfusu toplamı 144.589 
+iken Ģehir nüfusu toplamı 184.022’ye yükselmiĢtir. 2008 yılı Düzce Ġli kır nüfus oranı %44, Ģehir nüfus oranı ise 
+%56 iken 2022 yılı itibariyle Düzce Ġli Ģehir nüfus oranı %68, kır nüfus oranı ise %32’ye ulaĢmıĢtır. 
+ 
+
+§ 3
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+771 
+ 
+2. ARAġTIRMA SAHASININ KONUMU VE COĞRAFĠ ÖZELLĠKLERĠ 
+Karadeniz Bölgesi’nin Batı Karadeniz Bölümü’nde yer alan Düzce Ġli, 40° 37′ ve 41° 06′ kuzey enlemleri ile 
+30° 49′ ve 31° 51′ doğu boylamları arasında yer almaktadır. ÇalıĢma sahası 2.492 km²’lik yüzölçümüne sahiptir. 
+Düzce Ġli’nin doğusunda Bolu, batısında Sakarya ve kuzeydoğusunda Zonguldak illeri bulunmaktadır. Ayrıca 
+kuzeyinde 35 km’lik kıyı uzunluğuna sahip olan Karadeniz yer almaktadır. 2022 TÜĠK verilerine göre Düzce 
+Ġli, merkez ilçeyle beraber toplam 8 ilçe, 10 belediye, 115 mahalle ve 278 köyden oluĢmaktadır. 2022 yılı adrese 
+dayalı nüfus kayıt sistemine göre Düzce Ġlinin nüfusu 405.131’e ulaĢmıĢtır (TÜĠK, 2023). 
+Harita 1. Düzce Ġli’nin Lokasyon Haritası 
+ 
+Düzce Ġli’nin genel jeoloji kesiti incelendiğinde sahanın jeolojik yapısının Prekambriyen, Paleozoik, 
+Mesozoyik, Tersiyer ve Kuvaterner yaĢlı birimlerinden oluĢtuğu tespit edilmiĢtir. Ayrıca il Tektonik 
+hareketliliğin aktif olduğu il birinci derece deprem kuĢağında bulunmaktadır. Türkiye’nin en önemli aktif 
+faylarından olan Kuzey Anadolu Fayı (KAF), doğuda Karlıova yöresinden baĢlayarak ülkenin kuzey yarısının 
+doğu ve batı yönünde boydan boya uzanmaktadır. Bolu yöresine kadar genelde tek kırıklardan meydana gelen 
+dar bir zonda izlenen Kuzey Anadolu Fayı, Bolu batısında (Dokurcum Vadisi) iki ana kola ayrılarak Marmara 
+denizine doğru uzanmaktadır. Sakarya- Düzce yöresinde Hendek ve Düzce fayları da 40 km’ye ulaĢarak KAF 
+sistemine katılmaktadır. ÇalıĢma sahasına en yakın olan ve deprem potansiyeli taĢıyan aktif faylar ise Düzce, 
+Hendek ve Çilimli faylarıdır. Düzce ve Hendek fayları aktif fay karakterlidir. Çilimli fayı ise olası aktif bir 
+faydır. Düzce ili hem Kuzey Anadolu fayının hem de bunun bir kolu olan Düzce fayının etki alanı içinde yer 
+almaktadır (Düzce Valiliği, 2011:24). 
+Karadeniz Bölgesi’nin yer Ģekillerinin özelliklerini önemli ölçüde yansıtan Düzce Ġli genel olarak dağlık ve 
+engebeli bir arazi yapısına sahiptir. Kuzeyden güneye ve batıdan doğuya doğru giderek yükselmekte olan 
+dağlar, batıda kıyıya paralelliklerini kaybederek seyrekleĢmektedir. Bu durum sıradağlar arasında vadilerin ve 
+ovaların yer almasına olanak sağlamaktadır. Ayrıca dağlar birçok yerde derin vadilerle yarılmıĢtır. Kuzeyinde 
+Akçakoca Dağları, doğusunda Bolu Dağları, güneyinde Elmacık Dağlarıyla çevrilmiĢ olan Düzce Ġli’nin orta 
+kesiminde tarımsal açıdan önemli Düzce Ovası bulunmaktadır. Düzce Ġli’nin en yüksek noktası 1.830 m. ile 
+Elmacık Dağları üzerinde bulunan Kardüz Yaylası’nda yer almaktadır. Düzce Ġli’nin ortalama yükseltisi ise 146 
+m.’dir. 
+Ġl sınırları içerisinde farklı yeryüzü Ģekillerine rastlanması ve ani sıcaklık değiĢimlerinin yaĢanmasının temel 
+sebebi yükseltinin kısa mesafelerden değiĢmesidir. Ġl genel olarak Karadeniz Bölgesi’nin kıyı kesimlerinde 
+görülen nemli ve fazla sert olmayan iklimin etkisi altındadır. Ayrıca ilin batıdan Marmara Bölgesi’ne komĢu 
+olması o bölgenin iklim koĢullarından da etkilenmesine zemin hazırlamıĢtır. Bunlarla beraber ilin sahip olduğu 
+topografik yapı özellikleri aynı iklim alanlarında farklı koĢulların yaĢanmasına olanak sağlamıĢtır. Kuzey ve 
+
+§ 4
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+772 
+ 
+güney yönleri doğrultusunda faylarla sınırlanmıĢ, doğu-batı doğrultusunda yükseltisi azalarak uzanan ve büyük 
+setler oluĢturmayan Batı Karadeniz dağ sıraları arasında yer alan Düzce Ovası genç bir çöküntü havzasıdır. 
+Melen Çayı’nın kuzey-güney yönleri doğrultusunda oluĢturduğu yatak sayesinde Karadeniz’e ulaĢması 
+sonucunda deniz etkisi Düzce Ovası ve çevresinde nemli ve ılıman koĢulların oluĢmasına neden olmuĢtur 
+(Özcan, 2004:70). Ġlde aynı iklim tipine sahip alanlarda yer yer farkı özellikler ortaya çıkmakla birlikte genel 
+olarak yazlar sıcak, kıĢlar ılık ve kısmen soğuk geçmektedir. 
+Ġl genelinde alüvyal, kolüvyal, kahverengi orman, kireçsiz kahverengi orman, gri kahverengi podzolik, kırmızı 
+sarı podzolik ve hidromorfik toprak grupları bulunmaktadır. Kireçsiz kahverengi orman toprakları il sınırları 
+içerisinde en yaygın olan toprak türüdür. Kuzey Anadolu Dağları’nın yüksek kesimlerinde yer alan ve fazla 
+yağıĢ aldığından dolayı rengi boz esmere dönüĢen bu topraklar Düzce Ovası’nın doğu ve güneyinde yer alan 
+yüksek dağlık alanlarda ve platolarda görülmektedir (Eraydın, 2022:54). Ġl sınırları içerisinde yer alan Büyük 
+Melen Havzası’nda alüvyal ve kolüvyal toprakları geniĢ alan kaplamaktadır. Tarıma oldukça elveriĢli alüvyal 
+topraklara sahip olan Düzce Ovası topografik bakımından geniĢ ve az eğimli bir araziye sahiptir. Ayrıca ova 
+çevresindeki akarsuların etrafında yer yer kumlu ve çakıllı kolüvyal topraklarda bulunmaktadır. Kırmızı sarı 
+podzolik topraklar ile kireçli ve kireçsiz kahverengi orman toprakları ise çalıĢma sahamızın dağlık alanlarında 
+yer almaktadır. Ayrıca doğal bitki örtüsü bakımından zengin olan ilin, kıyı kesiminde maki ve yalancı makiler 
+yer alırken, kıyı ardındaki dağlarda ise kayın, meĢe, kestane ve gürgenlerden oluĢan ormanlar bulunmaktadır. 
+Ġlin akarsularını; Küçük Melen, Büyük Melen, Uğur Suyu, Asar Suyu ve Aksu Deresi oluĢturmaktadır. Efteni 
+Gölü ise ilin baĢlıca doğal gölüdür. 
+ 
+3. ARAġTIRMANIN KONUSU, AMACI VE YÖNTEMĠ 
+AraĢtırmanın konusu, Düzce Ġli’nin Kır ve ġehir Nüfusunun 1935 – 2022 yılları özelinde tespit ve analiz 
+edilmesidir. Kır ve Ģehir nüfusunun tespiti, demografik yapının anlaĢılması, kalkınma planlamalarının sağlıklı 
+bir Ģekilde yapılmasında sağlamak ve var olan kaynakların etkin bir Ģekilde kullanılması ve yönetilmesi 
+açısından önemlidir. Düzce Ġl sınırlarının esas alındığı bu çalıĢmanın amacı; Düzce Ġli’nin kır ve Ģehir nüfusunu 
+tespit ederek ilin demografik yapısını anlamak ve bu doğrultuda ilin kalkınma planlamalarının sağlıklı bir 
+Ģekilde yapılmasına olanak oluĢturmaktır. Ayrıca var olan kaynakların etkin bir Ģekilde kullanılması ve 
+yönetilmesine katkı sağlayacak öneriler geliĢtirmektir. Bu doğrultuda doküman analiz yöntemi kullanılmıĢtır. 
+Kıral’a (2020:173) göre doküman analizi, basılı ya da elektronik kaynakları içeren belgeleri incelemek ve 
+değerlendirmek için kullanılan sistematik bir yöntemdir. Toplanan verilerin analiz edilmesi, çıkan sonuçların 
+değerlendirilmesi ve yorumlanması hususunda önemlidir. 
+Bu çalıĢmada, TÜĠK tarafından belirlenen idari kriter esas alınarak il ve ilçe merkezinde yaĢayanlar Ģehir nüfusu 
+olarak kabul edilirken köy, nahiye ve bucaklarda yaĢayanlar ise kır nüfusu olarak ele alınmıĢtır. 1935-2000 
+yılları arasındaki veriler Genel Nüfus Sayımlarıyla Devlet Ġstatistik Enstitüsü (DĠE) ve 2000-2022 yılları 
+arasındaki veriler ise Adrese Dayalı Nüfus Kayıt Sistemi (ADNKS) üzerinden temin edilerek Düzce’nin kır-
+Ģehir nüfusunda meydana gelen geliĢmeler tespit edilmiĢtir. TÜĠK’ten elde edilen verilerle oluĢturulan harita 
+için ArcGIS/ ArcMap 10.4.1 programları içerisinde bulunan Kernel Yoğunluk Analizi (Kernel Density 
+Analysis) yöntemi kullanılmıĢtır. Ayrıca konuyla ilgili literatür taraması, bilgi arama ve gözlem yöntemleriyle 
+elde edilen veriler Word, Excel ve ArcGIS/ArcMap 10.4.1 programlarından yararlanılarak tablo ve haritalarla 
+desteklenmiĢtir. Bu doğrultuda Düzce Ġli’nin kır-Ģehir nüfusunun tarihsel geliĢimi, nüfus artıĢ oranları, nüfus 
+yoğunlukları ve cinsiyete göre dağılımları alt baĢlıklar içerisinde incelenmiĢtir. 
+ 
+4. ARAġTIRMANIN BULGULARI 
+AraĢtırmanın amacı doğrultusunda toplanan verilerden elde edilen bulgular sırasıyla “Düzce İli’nin Kır-Şehir 
+Nüfusunun Tarihsel Gelişimi”, “Düzce İli’nin Kır-Şehir Nüfusunun Artış Oranı”, “Düzce İli’nin Kır-Şehir 
+Nüfusunun Yoğunluğu” ve “Düzce İli’nin Kır-Şehir Nüfusunun Cinsiyete Göre Dağılımı” alt baĢlıkları altında 
+ele alınacaktır. 
+ 
+4.1. Düzce Ġli’nin Kır-ġehir Nüfusunun Tarihsel GeliĢimi 
+Doğa, canlı ve cansız nesnelerden meydana gelen ortamı ifade ederken, beraberinde insan faaliyetlerinin 
+sınırlılığını da belirtmektedir. Bir arada yaĢayan bireylerin oluĢturduğu grubu ifade eden toplum ise kır ve Ģehir 
+yaĢam alanları olmak üzere iki yapısal kategori içerisinde sınıflandırılabilir (Özgen, 2018:2). ġehirlerin sanayi, 
+
+§ 5
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+773 
+ 
+ticaret, hizmet, turizm, maden iĢletmesi gibi birçok farklı faaliyetler ve diğer topluluklarla inĢa ettikleri 
+iliĢkilerle hayatlarını sürdürmelerine karĢılık, kırsal alanlar her açıdan içinde yer aldıkları yakın doğal çevre ve 
+toprağa sıkı sıkıya bağlı, tarım ve hayvancılıkla geçimini sağlayan toplulukları oluĢturmaktadır (Tanoğlu, 
+1969:193). Dünyanın her yerinde kırsal yaĢamı etkisi altına alan tarımda makineleĢme özellikle sanayi devrimi 
+sonrasında kırlardan Ģehirlere doğru bir göç hareketinin oluĢmasına zemin hazırlamıĢtır. Kırsal alanların sahip 
+olduğu itici, Ģehirsel alanların ise çekici faktörleri insanların kırlardan Ģehirlere doğru göç etmesine olanak 
+sağlamıĢtır (Gökburun, 2014:112). SanayileĢmeyle birlikte artan ĢehirleĢme hareketi aynı zamanda nüfus artıĢını 
+da meydana getirmektedir. Bu süreç doğrultusunda oluĢan konut ihtiyacı, çarpık ĢehirleĢme, yanlıĢ arazi 
+kullanımı gibi birçok faktör doğal çevreyi etkisi altına almaktadır (Doğan ve Olğaç, 2020:27). 
+YaĢam koĢulları, ihtiyaç ve taleplerin değiĢmesi beraberinde kırsal ile Ģehirsel alanlar arasında bir nüfus 
+hareketliliğini meydana getirmiĢtir. Türkiye’de bu tür bir hareketliliğin yaĢandığı ülkelerden biridir (Bakırcı, 
+2019:74). 1950 yılından sonra kırsal alanların iticiliği Ģehirlerin çekici özellikleri ile birleĢince köylerden ve 
+küçük Ģehirlerden büyük Ģehirlere doğru hızlı bir iç göç ile Türkiye hızlı bir ĢehirleĢme süreci yaĢamaya 
+baĢlamıĢtır. Kırdan Ģehirlere doğru meydana gelen bu göç hareketlerinin temel sebepleri arasında; kırsal 
+alandaki yüksek doğurganlık, iĢ gücü arzı, tarımda gizli iĢsizliğin artması, toprağın parçalanarak üretimin ve 
+verimliliğin azalması sayılabilir (ÜçıĢık Erbilen, 2019:75). ġehirlerdeki nüfus artıĢı, altyapı ihtiyaçlarının ve 
+hizmet taleplerini etkilerken, kırsal nüfusun yoğunluğu, tarım ve kırsal kalkınma politikalarını etkilemektedir. 
+Nüfus özellikleri değerlendirilmeden yapılacak olan bir planlamanın baĢarılı bir Ģekilde gerçekleĢmesi, planlama 
+dikkate alınmadan bir ülkenin kalkınması ve hedeflenen geliĢmeyi gerçekleĢtirmesi mümkün değildir. Bu 
+gerekçeyle nüfus hem geçmiĢte hem de günümüzde yöneticilerin ve bilim insanlarının üzerinde durduğu önemli 
+konulardan biri olmuĢtur (ġahin, 2006:315). 
+Tablo 1. Düzce Ġli’nin Kentsel Nüfus GeliĢimi 
+Yıllar Düzce (Merkez) 
+Akçakoca 
+Cumayeri 
+Çilimli 
+Gölyaka 
+GümüĢova 
+KaynaĢlı 
+Yığılca 
+Toplam 
+1935 
+6.480 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+6.480 
+1940 
+7.123 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+7.123 
+1945 
+8.759 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+8.759 
+1950 
+10.203 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+10.203 
+1955 
+12.612 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+12.612 
+1960 
+18.344 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+18.344 
+1965 
+22.274 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+22.274 
+1970 
+28.209 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+28.209 
+1975 
+32.129 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+32.129 
+1980 
+37.858 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+37.858 
+1985 
+45.077 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+45.077 
+1990 
+61.878 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+61.878 
+2000 
+56.649 
+25.560 
+7.434 
+7.147 
+8.572 
+12.103 
+9.439 
+3.728 
+130.632 
+2007 
+94.637 
+22.416 
+9.302 
+4.504 
+8.007 
+6.385 
+9.329 
+3.314 
+157.894 
+2008 
+119.410 
+22.522 
+7.972 
+6.168 
+8.778 
+6.479 
+9.362 
+3.331 
+184.022 
+2009 
+125.240 
+23.378 
+7.824 
+6.348 
+8.793 
+6.483 
+9.418 
+3.141 
+190.625 
+2010 
+129.118 
+23.346 
+7.790 
+6.383 
+8.766 
+6.306 
+9.396 
+3.023 
+194.128 
+2011 
+133.551 
+23.424 
+7.983 
+6.356 
+8.805 
+6.327 
+9.325 
+2.985 
+198.756 
+2012 
+135.557 
+23.359 
+8.165 
+6.438 
+9.059 
+6.354 
+9.395 
+3.107 
+201.434 
+2013 
+143.018 
+23.194 
+8.372 
+6.512 
+9.437 
+6.529 
+9.573 
+3.492 
+210.127 
+2014 
+148.061 
+24.161 
+8.698 
+7.231 
+9.403 
+6.600 
+9.857 
+3.213 
+217.224 
+2015 
+153.504 
+24.124 
+8.954 
+8.575 
+9.433 
+6.761 
+9.711 
+3.220 
+224.282 
+2016 
+162.897 
+24.401 
+9.393 
+9.455 
+9.571 
+6.872 
+9.914 
+3.194 
+235.697 
+2017 
+169.111 
+25.573 
+9.783 
+9.976 
+9.712 
+7.194 
+9.593 
+3.126 
+244.068 
+2018 
+173.838 
+25.903 
+9.730 
+10.156 
+9.897 
+7.742 
+9.526 
+3.370 
+250.162 
+2019 
+181.184 
+26.408 
+10.194 
+10.192 
+10.004 
+8.206 
+9.588 
+3.026 
+258.802 
+2020 
+184.040 
+27.245 
+10.630 
+10.078 
+10.228 
+8.579 
+9.867 
+3.061 
+263.728 
+2022 
+194.097 
+27.878 
+10.908 
+9.936 
+10.516 
+9.408 
+10.176 
+3.024 
+275.943 
+Kaynak: DĠE, 1935-2000; TÜĠK, 2007-2022. 
+
+§ 6
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+774 
+ 
+Tablo 1 incelendiğinde; Düzce Ġli’nde 1935-2022 yılları arasında kentsel nüfusunun düzenli olarak artıĢ 
+gösterdiği tespit edilmiĢtir. 1935-1990 yılları arasında yapılan sayımlarda Ģehir nüfusu içerisinde Ģu an Düzce 
+Ġli’ne bağlı olan Akçakoca, Cumayeri, Çilimli, Gölyaka, GümüĢova, KaynaĢlı ve Yığılca ilçeleri herhangi bir 
+etkiye sahip değillerdir. Günümüzde ilçe statüsünde olan bu idari birimlerden Akçakoca ilçesi 1999 yılına kadar 
+Bolu Ġli’ne bağlı bir ilçeydi. 
+GümüĢova Düzce Ġlçesi’ne bağlı bir bucak iken, 1991 yılında Cumayeri’nden ayrılarak ilçe statüsüne 
+yükselmiĢtir. Düzce Ġlçesi’ne bağlı diğer bucaklar ise; Yığılca 1954 yılında, Gölyaka 1987 yılında, Çilimli 1990 
+yılında, KaynaĢlı ise 1999 yılında ilçe olmuĢtur. Sonuç olarak 1999 yılında Düzce’nin il statüsüne 
+yükselmesiyle bu ilçeler Düzce’ye bağlanmıĢtır. Düzce Ġli’nin Ģehir nüfusunu gösteren Tablo 1 incelendiğinde; 
+Düzce Merkez ilçesinin 1935 yılında 6.480 olan Ģehir nüfusu 2022 yılında 194.097’ye yükselmiĢtir. Aradan 
+geçen 86 yıllık zaman diliminde Merkez ilçe nüfusu yaklaĢık olarak 29 kat artıĢ göstermiĢtir. 
+2000 yılında en yüksek Ģehir nüfusuna sahip olan Merkez ilçeyi sırasıyla; Akçakoca, GümüĢova ve KaynaĢlı 
+ilçeleri takip etmektedir. Akçakoca 25.560, GümüĢova 12.103 ve KaynaĢlı 9.439 nüfusa sahiptir. 2000 yılı 
+nüfus sayım sonuçlarına göre Ģehir nüfusu en düĢük olan ilçe ise 3.728 kiĢiyle Yığılca’dır. Bu durumun ortaya 
+çıkmasında en temel faktör Yığılca’nın sahip olduğu yüksek ve engebeli arazi yapısıdır. 2000 ve 2022 yılları 
+arasında Merkez, Akçakoca, Gölyaka, KaynaĢlı, Cumayeri ve Çilimli ilçelerinde nüfusun yıllar içerisinde artmıĢ 
+olduğu görülmektedir. Ancak GümüĢova ve Yığılca ilçelerinde yıllar içerisinde nüfusta düĢüĢler yaĢanmıĢtır. 
+GümüĢova ilçesinin 2000 yılında Ģehir nüfusu 12.103 iken 2022 yılında Ģehir nüfusu 9.408’e düĢmüĢtür. Ġlçe 
+nüfusu 22 yıl içerisinde %-28,64 oranında düĢüĢ yaĢamıĢtır. GümüĢova ilçesinde yaĢanan Ģehir nüfusu 
+miktarındaki azalmanın temel sebepleri arasında merkez ilçeye yapılan yatırımlar gösterilebilir. 2022 yılında 
+GümüĢova’da, 2000 yılına kıyasla Ģehirsel nüfus miktarının azaldığı, ancak 2007’ye göre arttığı hesaplanmıĢtır. 
+Ġlçenin Ģehirsel nüfusu 2022 yılında tekrar yükseliĢe geçmiĢtir. Bu durumun ortaya çıkmasındaki en temel faktör 
+ilçe/mahalle sınırlarında yaĢanan değiĢimlerdir (Düzce Belediyesi, 2022:66). Yığılca ilçesinin nüfusu ise 22 yıl 
+içerisinde %-23,28 oranında düĢüĢ yaĢayarak nüfusu 3.728 kiĢiden 3.024’e ulaĢmıĢtır. 
+Ġl geneline bakıldığında 2000 yılında Ģehir nüfusu 130.632 iken 2022 yılında 275.943’e ulaĢtığı görülür. 
+YaklaĢık olarak 2 kat artıĢ göstermiĢtir. 2000-2022 yılları arasında Ģehir nüfusunun düzenli olarak artığı 
+görülmektedir. Bu artıĢın meydana gelmesinde 2014 yılında Düzce Üniversitesi’nin yeni birimler açması, sanayi 
+faaliyetleri, motor fabrikasının açılması ve bazı köy yerleĢmelerinin belediye sınırlarına dâhil edilmesinin 
+(Konuralp ve ona bağlı köyler) etkisi büyüktür. 
+Tablo 2. Düzce Ġli’nin Kır Nüfusu GeliĢimi 
+Yıllar 
+Düzce 
+(Merkez) Akçakoca Cumayeri Çilimli Gölyaka GümüĢova KaynaĢlı Yığılca 
+Üskübü/ 
+Konuralp Bucağı 
+Toplam 
+1935 
+71.779 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+71.779 
+1940 
+57.288 
+- 
+- 
+- 
+- 
+11.321 
+- 
+8.226 
+- 
+76.835 
+1945 
+65.057 
+- 
+- 
+- 
+- 
+12.818 
+- 
+8.907 
+- 
+86.782 
+1950 
+73.775 
+- 
+- 
+- 
+- 
+15.140 
+- 
+10.318 
+- 
+99.233 
+1955 
+63.108 
+- 
+- 
+- 
+15.623 
+15.812 
+- 
+- 
+- 
+94.543 
+1960 
+31.770 
+- 
+- 
+11.193 
+16.523 
+17.490 
+13.522 
+- 
+12.588 
+103.086 
+1965 
+39.259 
+- 
+- 
+11.720 
+15.430 
+19.206 
+14.047 
+- 
+14.243 
+113.905 
+1970 
+43.181 
+- 
+- 
+11.417 
+16.163 
+19.233 
+13.970 
+- 
+14.726 
+118.690 
+1975 
+46.577 
+- 
+- 
+12.277 
+17.192 
+20.670 
+14.528 
+- 
+15.406 
+126.650 
+1980 
+56.782 
+- 
+- 
+13.233 
+18.687 
+22.491 
+16.661 
+- 
+17.195 
+145.049 
+1985 
+62.111 
+- 
+- 
+13.669 
+18.869 
+24.424 
+17.747 
+- 
+17.672 
+154.492 
+1990 
+59.300 
+- 
+- 
+- 
+- 
+- 
+18.308 
+- 
+16.840 
+94.448 
+2000 
+103.041 
+18.335 
+5.914 
+9.702 
+11.040 
+5.940 
+12.200 
+17.462 
+- 
+183.634 
+2007 
+88.758 
+14.528 
+3.503 
+11.812 
+11.630 
+8.142 
+11.559 
+15.502 
+- 
+165.434 
+2008 
+67.157 
+15.929 
+4.938 
+10.210 
+11.452 
+8.405 
+11.351 
+15.147 
+- 
+144.589 
+2009 
+67.604 
+14.976 
+4.970 
+10.260 
+11.579 
+8.407 
+11.374 
+15.361 
+- 
+144.531 
+2010 
+68.593 
+14.456 
+4.977 
+10.326 
+11.460 
+8.435 
+11.213 
+14.600 
+- 
+144.060 
+
+§ 7
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+775 
+ 
+2011 
+69.544 
+13.695 
+4.904 
+10.419 
+11.343 
+8.299 
+11.160 
+14.026 
+- 
+143.390 
+2012 
+72.124 
+13.857 
+4.671 
+10.355 
+11.231 
+8.256 
+11.013 
+13.552 
+- 
+145.059 
+2013 
+66.543 
+14.973 
+5.038 
+10.399 
+10.924 
+8.152 
+11.083 
+14.270 
+- 
+141.382 
+2014 
+66.930 
+13.586 
+4.634 
+10.414 
+10.823 
+8.085 
+10.976 
+12.877 
+- 
+138.325 
+2015 
+66.029 
+13.446 
+4.499 
+10.259 
+10.724 
+7.957 
+10.839 
+12.353 
+- 
+136.106 
+2016 
+65.573 
+13.259 
+4.283 
+10.237 
+10.635 
+7.988 
+10.752 
+11.947 
+- 
+134.674 
+2017 
+66.049 
+12.351 
+4.118 
+10.033 
+10.576 
+7.926 
+10.888 
+11.601 
+- 
+133.542 
+2018 
+66.795 
+12.943 
+5.165 
+10.110 
+10.456 
+7.905 
+11.246 
+13.062 
+- 
+137.682 
+2019 
+66.235 
+12.231 
+4.455 
+9.784 
+10.175 
+7.636 
+10.866 
+11.982 
+- 
+133.364 
+2020 
+65.655 
+11.984 
+4.372 
+9.824 
+10.180 
+7.675 
+10.678 
+11.583 
+- 
+131.951 
+2022 
+64.387 
+12.147 
+4.306 
+9.712 
+10.036 
+7.436 
+10.273 
+10.891 
+- 
+129.188 
+Kaynak: DĠE, 1935-2000; TÜĠK, 2007-2022. 
+Tablo 2 incelendiğinde; 1935 yılı nüfus sayım sonuçlarına göre Düzce Ġli’nin kır toplam nüfusu 71.779’dur. 
+1940 yılı nüfus sayım sonuçlarına göre 76.835, 1945 yılında 86.782, 1950 yılında 99.233, 1955 yılında 94.543, 
+1960 yılında 103.086, 1965 yılında 113.905, 1970 yılında 118.690, 1975 yılında 126.650, 1980 yılında 145.049, 
+1985 yılında ise 154.492’ye ulaĢmıĢtır. Yıllar içerisinde artan kır nüfusu 1990 yılında 94.448’e ulaĢarak azalma 
+eğilimi göstermiĢtir. 
+2000 yılında il statüsüne kavuĢan Düzce’de diğer ilçelerin de il sınırına katılmasıyla kırsal nüfusunda artıĢ 
+meydana gelmiĢtir. 1990 yılında 94.448 olan kır nüfusu 2000 yılında 183.634’e yükselmiĢtir. 2000 yılında en 
+yüksek kır nüfusuna sahip olan ilçe Merkez ilçedir. Düzce Merkez ilçesi 103.041 kır nüfusuyla en yüksek sayıya 
+sahipken ardından 18.335 kiĢiyle Akçakoca ilçesi takip etmektedir. Daha sonra sırasıyla; Yığılca 17.462, 
+KaynaĢlı 12.200, Gölyaka 11.040, Çilimli 9.702, GümüĢova 5.940 ve Cumayeri 5.914 nüfusa sahiptir. 2000 yılı 
+nüfus sayım sonuçlarına göre Merkez ilçede nüfusu en fazla olan köyler; Sallar, ġıralık, GümüĢpınar, 
+Sancakdere, Koçyazı ve Aydınpınar’dır. 2000 yılı nüfus sayım sonuçlarına göre Akçakoca ilçesinde; 
+Kurukavak, Uğurlu, Melenağzı, Tepeköy, Cumayeri ilçesinde; Avlıyan, Ören, Hamascık, Yukarıavlayan, 
+Dokuzdeğirmen, Çilimli ilçesinde; Pırpır, Dikmeli, Kırkharman, Esenli, Gölyaka ilçesinde; Saçmalıpınar, 
+Hacıyakup, Yunusefendi, Ġçmeler, GümüĢova ilçesinde; Kıyıköy, Elmacık, Selamlar, Dededüzü, YeĢilyayla, 
+KaynaĢlı ilçesinde; Üçköprü, Darıyerihasanbey, Dipsizgöl, Sarıçökek, Yığılca ilçesinde; Kırık, Gökçeağaç 
+köyleri ilçeler bazında nispeten daha fazla nüfusa sahiptirler (Tablo 2). 
+Düzce Ġli kır nüfusunda 2000-2010 yılları arasında düzenli bir düĢüĢ yaĢanmıĢtır. 2007 yılında 165.434, 2008 
+yılında 144.589, 2009 yılında 144.531, 2010 yılında ise 144.060’a düĢmüĢtür. 2010 yılı nüfus sayım sonuçlarına 
+göre Merkez ilçesinde; GümüĢpınar, Sancakdere, Koçyazı, Akçakoca ilçesinde; Uğurlu, Melenağzı, Tepeköy, 
+Cumayeri ilçesinde; Avlıyan, Ören, Hamascık, Yukarıavlayan, Dokuzdeğirmen, Çilimli ilçesinde; Pırpır, 
+Dikmeli, Gölyaka ilçesinde; Saçmalıpınar, Hacıyakup, Yunusefendi, Ġçmeler, GümüĢova ilçesinde; Kıyıköy, 
+Elmacık, Selamlar, Dededüzü, YeĢilyayla, KaynaĢlı ilçesinde; Üçköprü, Darıyerihasanbey, Dipsizgöl, 
+Sarıçökek, Yığılca ilçesinde; Kırık, Gökçeağaç köyleri ilçeler bazında nispeten daha fazla nüfusa sahiptirler 
+(Tablo 2). Ġlçeler bazında köy nüfuslarının fazla olduğu alanlarda tarım ve hayvancılık faaliyetlerinin yüksek 
+olduğu gözlenmiĢtir. 
+ÇalıĢma sahasının kır nüfusunda 2010-2021 yılları arasında 2012 yılı dıĢında düzenli bir düĢüĢ yaĢanmaya 
+devam etmiĢtir. Düzce Ġli’nde kırsal nüfus; 2011 yılında 143.390, 2012 yılında 145.059, 2013 yılında 141.382, 
+2014 yılında 138.325, 2015 yılında 136.106, 2016 yılında 134.674, 2017 yılında 133.542, 2018 yılında 137.682, 
+2019 yılında 133.364, 2020 yılında 131.951, 2022 yılında ise 129.188’dir. 
+Genel olarak Düzce Ġli’nin kır nüfusunda meydana gelen değiĢim özellikle 1999 yılında yaĢanan depremlerin 
+ardından Ģehir içerisinde meydana gelen konut hasarları ve konut eksikliğinden kaynaklı köylere doğru bir göç 
+hareketinin yaĢanmıĢ olduğunu görmekteyiz. YaĢanan depremler sonrası nüfusun özellikle Merkez ilçeden diğer 
+ilçelere doğru yönelmesiyle birlikte çevre ilçelerde müstakil kır evlerinin çoğaldığını görmekteyiz. Bu durum 
+Düzce Ovası’nda bazı olumsuz durumlara yaĢanmasına sebep olmuĢtur. Özellikle ovanın plansız yapılaĢması bu 
+durumun en büyük kanıtlarındandır (Tatar, 2005:7). 
+ 
+ 
+
+§ 8
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+776 
+ 
+ 
+1999 yılı sonrası Düzce’nin il statüsüne ulaĢmasıyla birlikte yapılan yatırımlar sonucunda konut ihtiyaçlarının 
+da giderilmesiyle bu kez Merkez ilçeye doğru göç hareketinin oluĢtuğunu görmekteyiz. 2022 yılında Merkez 
+ilçenin kır nüfusu 64.387’ye düĢmüĢtür. Doğal afetler dıĢında bazı ilçelerin kırsal nüfusunun düĢük olmasındaki 
+en önemli faktör yeryüzü Ģekilleridir. Yığılca ilçesinin sahip olduğu kayalık, engebeli ve ormanlık arazi yapısı 
+özellikle tarım ve hayvancılık yapılmasını zorlaĢtırmaktadır. Ancak fındık tarımının Yığılca ilçesinde yaygın bir 
+Ģekilde yapılması Doğu Anadolu, Doğu Karadeniz ve Güneydoğu Bölgeleri’nden gelen mevsimlik tarım 
+iĢçilerinin bölgede toplanmasına neden olmaktadır. Bu durum Yığılca ilçesinde kırsal nüfusun diğer ilçelere 
+nazaran daha yüksek olmasını açıklamaktadır. 
+ 
+4.2. Düzce Ġli’nin Kır-ġehir Nüfusunun ArtıĢ Oranı 
+Kır ve Ģehir nüfusunda meydana gelen artıĢ oranları zaman içinde koĢullara göre değiĢkenlik göstermektedir. 
+Doğum oranları, ölüm oranları, göç hareketleri, ekonomik geliĢmeler gibi birçok demografik faktör bu değiĢime 
+neden olmaktadır. Genel olarak kırsal alanlarda nüfus artıĢ oranları Ģehir alanlarına nazaran daha yavaĢ 
+gerçekleĢmektedir. Özellikle Ģehirlerin sahip olduğu çekici faktörler kırsal nüfusun Ģehirlere doğru göç etmesine 
+olanak sağlamaktadır. ġehirlerde iĢ imkanlarının fazla olması, eğitim ve sağlık hizmetlerinin ihtiyaçları 
+karĢılaması, altyapı ve iletiĢim gibi temel hizmetlere eriĢimin kolay olması, sosyal ve kültürel etkinliklerin 
+varlığı, politika ve planlamalar doğrultusunda Ģehir nüfusu oranında artıĢlar meydana gelmektedir. Düzce’nin il 
+statüsüne yükselmesiyle birlikte ilin kalkınmada öncelikli iller arasnda yer alması ve bu duğrultuda ilin 
+geliĢmesi için uygulanan politika ve planlamalar yıllar içinde kır ve Ģehir nüfusun artıĢ oranlarında değiĢimlerin 
+yaĢanmasına neden olmuĢtur. 
+Tablo 3. Düzce Ġli’nin ġehirsel Nüfus ArtıĢ Oranı (%) 
+Yıllar 
+Düzce 
+(Merkez) 
+Akçakoca 
+Cumayeri 
+Çilimli 
+Gölyaka 
+GümüĢova 
+KaynaĢlı 
+Yığılca 
+1935-1940 
+9,92 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1940-1945 
+22,96 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1945-1950 
+16,48 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1950-1955 
+23,61 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1955-1960 
+45,44 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1960-1965 
+21,42 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1965-1970 
+26,64 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1970-1975 
+13,89 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1975-1980 
+17,83 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1980-1985 
+19,06 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1985-1990 
+37,27 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1990-2000 
+-8,45 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+2000-2007 
+67,05 
+-12,30 
+25,12 
+-36,98 
+-6,59 
+-47,24 
+-1,16 
+-11,10 
+2007-2012 
+43,23 
+4,20 
+-12,22 
+42,93 
+13,13 
+-0,48 
+0,70 
+-6,24 
+2012-2018 
+28,23 
+10,89 
+6,69 
+57,75 
+9,25 
+21,84 
+1,39 
+8,46 
+2018-2022 
+10,43 
+7,08 
+10,79 
+-2,21 
+5,88 
+17,76 
+6,38 
+-1,01 
+Kaynak: DĠE, 1935-2000, TÜĠK, 2007-2022. 
+ 
+ 
+ 
+ 
+ 
+
+§ 9
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+777 
+ 
+ 
+Tablo 3 incelendiğinde; Düzce Merkez ilçesinin Ģehirsel nüfus artıĢ oranı 1935-1940 yılları arasında %9,92, 
+1940-1945 yılları arasında %22,96, 1945-1950 yılları arasında %16,48, 1950-1955 yılları arasında %23,61, 
+1955-1960 yılları arasında %45,44, 1965-1970 yılları arasında %26,64, 1970-1975 yılları arasında %13,89, 
+1975-1980 yılları arasında %17,83, 1980-1985 yılları arasında %19,06, 1985-1990 yılları arasında %37,27 ve 
+1990-2000 yılları arasında %-8,45 olarak gerçekleĢmiĢtir. 
+Özellikle 1990-2000 yılları arasında Ģehir nüfusunda yaĢanan düĢüĢün en temel sebebi, 1990 yılında Cumaova, 
+Çilimli ve Gölyaka ilçelerinin kurulmasıdır. Düzce 1999 yılında il statüsüne yükselmesiyle birlikte Merkez 
+ilçenin 2000-2007 yılları arasındaki Ģehir nüfusu %67,05’e yükselmiĢtir. Bu oran 2007-2012 yılları arasında 
+%43,23, 2012-2018 yılları arasında %28,23, 2018-2022 yılları arasında ise %10,43’e düĢmüĢtür. 
+Tablo 4. Düzce Ġli Kır Nüfusu ArtıĢ Oranı (%) 
+Yıllar 
+Düzce 
+(Merkez) 
+Akçakoca Cumayeri 
+Çilimli 
+Gölyaka GümüĢova KaynaĢlı 
+Yığılca 
+Üskübü/ 
+Konuralp Bucağı 
+1935 - 1940 
+-20,18 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+1940 - 1945 
+13,56 
+- 
+- 
+- 
+- 
+13,22 
+- 
+8,27 
+- 
+1945 - 1950 
+13,40 
+- 
+- 
+- 
+- 
+18,11 
+- 
+15,84 
+- 
+1950 - 1955 
+-14,45 
+- 
+- 
+- 
+- 
+4,43 
+- 
+- 
+- 
+1955 - 1960 
+-49,65 
+- 
+- 
+- 
+5,76 
+10,61 
+- 
+- 
+- 
+1960 - 1965 
+23,57 
+- 
+- 
+4,70 
+-6,61 
+9,81 
+3,88 
+- 
+13,14 
+1965 - 1970 
+9,99 
+- 
+- 
+-2,58 
+4,75 
+0,14 
+-0,54 
+- 
+3,39 
+1970 - 1975 
+6,81 
+- 
+- 
+7,53 
+6,36 
+7,47 
+3,99 
+- 
+4,61 
+1975 - 1980 
+21,90 
+- 
+- 
+7,78 
+3,89 
+8,80 
+14,68 
+- 
+11,61 
+1980 - 1985 
+9,38 
+- 
+- 
+3,29 
+0,97 
+8,59 
+6,51 
+- 
+2,77 
+1985 - 1990 
+-4,52 
+- 
+- 
+- 
+- 
+- 
+3,16 
+- 
+-4,70 
+1990 - 2000 
+73,76 
+- 
+- 
+- 
+- 
+- 
+-33,36 
+- 
+- 
+2000 - 2007 
+-6,79 
+-20,76 
+-40,76 
+21,74 
+5,34 
+37,07 
+-5,25 
+-11,22 
+- 
+2007 - 2012 
+-18,74 
+-4,61 
+33,34 
+-12,33 
+-3,43 
+1,4 
+-4,72 
+-12,57 
+- 
+2012 - 2018 
+-7,38 
+-6,59 
+10,57 
+-2,36 
+-6,90 
+-4,25 
+2,11 
+-3,61 
+- 
+2018 - 2022 
+-3,73 
+-6,55 
+-19,94 
+-7,66 
+-4,18 
+-6,30 
+-9,47 
+-19,93 
+- 
+Kaynak: DĠE, 1935-2000, TÜĠK, 2007-2022. 
+2022 yılı ADNKS sonuçlarına göre; Düzce Ġli’nin köy sayısı 278’dir. Köy yerleĢme sayısı en fazla Merkez 
+ilçede yer almaktadır. Merkez ilçeye bağlı 96 köy, Akçakoca’ya 43, Cumayeri’ne 21, Çilimli’ye 20, Gölyaka’ya 
+21, GümüĢova’ya 18, KaynaĢlı’ya 20 ve Yığılca’ya da bağlı 39 köy yerleĢmesi bulunmaktadır. 
+Tablo 4 incelendiğinde; Düzce Merkez ilçesinde 1990-2000 yılları arasında kır nüfus artıĢ oranı %73,76’dır. 
+2000-2007 yılları arasında kır nüfus artıĢ oranı Merkez ilçede %-6,79, Akçakoca’da %-20,76, Cumayeri’nde %-
+40,76, Çilimli’de %21,74, Gölyaka’da %5,34, GümüĢova’da %37,07, KaynaĢlı’da %-5,25, Yığılca’da ise %-
+11,22’dir (Tablo 4). Ġl genelinde 2018-2022 yılları arasında kır nüfus oranında Merkez ilçe, Akçakoca, 
+Cumayeri, KaynaĢlı ve Yığılca’da düĢüĢ görülürken; Çilimli, Gölyaka ve GümüĢova ilçelerinde artıĢ 
+gözlenmiĢtir. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+§ 10
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+778 
+ 
+ 
+Tablo 5. 1935-2022 Yılları Arası Düzce Ġli ġehir - Kır Nüfusunun Toplam Nüfusa Oranı (%) 
+Yıllar 
+ġehir Nüfusu 
+Oranı (%) 
+Kır Nüfusu Oranı (%) 
+Toplam Nüfus 
+1935 
+6.480 
+8 
+71.779 
+92 
+78.259 
+1940 
+7.123 
+8 
+76.835 
+92 
+83.958 
+1945 
+8.759 
+9 
+86.782 
+91 
+95.541 
+1950 
+10.203 
+9 
+99.233 
+91 
+109.436 
+1955 
+12.612 
+12 
+94.543 
+88 
+107.155 
+1960 
+18.344 
+15 
+103.086 
+85 
+121.430 
+1965 
+22.274 
+16 
+113.905 
+84 
+136.179 
+1970 
+28.209 
+19 
+118.690 
+81 
+146.899 
+1975 
+32.129 
+20 
+126.650 
+80 
+158.779 
+1980 
+37.858 
+21 
+145.049 
+79 
+182.907 
+1985 
+45.077 
+23 
+154.492 
+77 
+199.569 
+1990 
+61.878 
+40 
+94.448 
+60 
+156.326 
+2000 
+130.632 
+42 
+183.634 
+58 
+314.266 
+2007 
+157.894 
+49 
+165.434 
+51 
+323.328 
+2008 
+184.022 
+56 
+144.589 
+44 
+328.611 
+2009 
+190.625 
+57 
+144.531 
+43 
+335.156 
+2010 
+194.128 
+57 
+144.060 
+43 
+338.188 
+2011 
+198.756 
+58 
+143.390 
+42 
+342.146 
+2012 
+201.434 
+58 
+145.059 
+42 
+346.493 
+2013 
+210.127 
+60 
+141.382 
+40 
+351.509 
+2014 
+217.224 
+61 
+138.325 
+39 
+355.549 
+2015 
+224.282 
+62 
+136.106 
+38 
+360.388 
+2016 
+235.697 
+64 
+134.674 
+36 
+370.371 
+2017 
+244.068 
+65 
+133.542 
+35 
+377.610 
+2018 
+250.162 
+65 
+137.682 
+36 
+387.844 
+2019 
+258.802 
+66 
+133.364 
+34 
+392.166 
+2020 
+263.728 
+67 
+131.951 
+33 
+395.679 
+2022 
+275.943 
+68 
+129.188 
+32 
+405.131 
+Kaynak: DĠE, 1935-2000, TÜĠK, 2007-2022. 
+Tablo 5 incelendiğinde; Düzce Ġli Ģehir ve kır nüfusunun yıllar içindeki değiĢimini ortaya koyulmuĢtur. ġehir 
+nüfus oranı 1935-2022 yılları arasında düzenli olarak artıĢ göstermiĢtir. Kır nüfusunda ise 1935-2022 yılları 
+arasında düzenli bir Ģekilde azalma gözlenmiĢtir. 
+ 
+4.3. Düzce Ġli’nin Kır-ġehir Nüfusunun Yoğunluğu 
+Kırsal ve Ģehirsel nüfus birçok bakımdan farklılık göstermektedir. Nüfus miktarları, yoğunlukları, hareketliliği 
+ve büyüme oranları bu farklılıkların baĢında gelmektedir (Uğur ve Aliağaoğlu, 2013:133). Yoğunluk, herhangi 
+bir alanda yaĢayan nüfus ile o alanın yüzölçümü arasındaki oran olarak ifade edilmektedir. Nüfus yoğunluğu ya 
+da aritmetik yoğunluk birim baĢına düĢen nüfus miktarını ifade eden en çok kullanılan yoğunluk ölçütüdür 
+(Tümertekin ve Özgüç, 2017:321). ġehirlerdeki nüfus yoğunluğu kırsal alanlara göre daha yüksektir. Bu durum 
+çalıĢma sahamızı oluĢturan Düzce Ġli’nde de karĢımıza çıkmaktadır. 
+ 
+
+§ 11
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+779 
+ 
+Harita 2. ÇalıĢma Sahasının 2000 Yılı Köy Nüfus Yoğunluğu Haritası 
+ 
+ÇalıĢma sahamızın 1935 yılındaki toplam nüfusu 78.259’dur. 1935 yılında 6.480 kiĢi olan Ģehir nüfusu %8’li bir 
+orana sahipti. Aynı yıl 71.779 kiĢi olan kır nüfusu %92 oranına sahipti. 2000 yılında il statüsüne ulaĢan 
+Düzce’de toplam nüfus 314.266’dır. 2000 yılında 130.632 kiĢiye ulaĢan Ģehir nüfusu il genelinde %42’lik paya 
+ulaĢmıĢtır. 2000 yılında 183.634 kiĢiye ulaĢan kır nüfusu ise %58 oranına sahipti (Harita 2 ve 3). 
+Harita 3. ÇalıĢma Sahasının 2000 Yılı ġehir Nüfus Yoğunluğu Haritası 
+ 
+
+§ 12
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+780 
+ 
+ÇalıĢma sahamızı oluĢturan Düzce’de ilk kez 2008 yılında Ģehir nüfusu toplamı, kır nüfusu toplamını geçmiĢtir 
+(Tablo 5). 2008 yılında kır nüfusu toplamı 144.589 iken Ģehir nüfusu toplamı 184.022’ye ulaĢmıĢtır. 2008 yılı 
+Düzce Ġli kır nüfus oranı %44, Ģehir nüfus oranı ise %56’dır. 2008-2022 yılları arasında Ģehir nüfus oranı 
+düzenli olarak artıĢ göstermeye devam etmiĢtir. Bu durum 1999 yılında il statüsüne ulaĢan Düzce’de yapılan 
+yatırımların sonuç vermesinin en büyük göstergelerinden birini oluĢturmaktadır. 
+Harita 4. ÇalıĢma Sahasının 2022 Yılı Köy Nüfus Yoğunluğu Haritası 
+ 
+2022 yılı itibariyle il geneli toplam nüfus 405.131 iken Ģehir toplam nüfus miktarı 275.943, kır toplam nüfus 
+miktarı ise 129.188’dir. 2022 yılı Düzce Ġli Ģehir nüfus oranı %68, kır nüfus oranı ise %32’ye ulaĢmıĢtır. 
+Harita 5. ÇalıĢma Sahasının 2022 Yılı ġehir Nüfus Yoğunluğu Haritası 
+ 
+ 
+
+§ 13
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+781 
+ 
+4.4. Düzce Ġli’nin Kır-ġehir Nüfusunun Cinsiyete Göre Dağılımı 
+Kır ve Ģehir nüfusunun cinsiyete göre dağılımı bölge Ģartlarına göre değiĢkenlik gösterebilmektedir. Cinsiyet 
+dağlımını etkileyen en temel faktörlerin baĢında bölgelerin sahip oldukları sosyal, kültürel ve ekonomik 
+fonksiyonlar gelmektedir. Ancak bazı durumlarda özellikle kırsal alanlarda erkek nüfusun iĢ imkânların için 
+Ģehirlere doğru göç hareketinde bulunması Ģehirlerde erkek nüfus miktarını arttırırken, kırsal alanlarda ise kadın 
+nüfusun artmasına neden olmaktadır. Anca son yıllarda Ģehirlerin sahip oldukları iĢ imkânları, eğitim ve sağlık 
+koĢulları hem kadın hem de erkek nüfusunun Ģehirlere doğru göç hareketinde bulunmasına neden olmuĢtur. 
+Tablo 6. Düzce Ġli’nin 2000-2022 Yılları Arası ġehir - Kır Nüfusunun Cinsiyete Göre Dağılımı 
+Yıllar 
+ġehir Nüfusu 
+Kır Nüfusu 
+Toplam 
+Ġl 
+Nüfusu 
+Toplam 
+Nüfus 
+Erkek 
+Nüfusu 
+Kadın 
+Nüfusu 
+Toplam 
+Nüfus 
+Erkek 
+Nüfusu 
+Kadın 
+Nüfusu 
+2000 
+130.632 
+67.656 
+62.976 
+183.634 
+94.271 
+89.363 
+314.266 
+2007 
+157.894 
+78.068 
+79.826 
+165.434 
+82.755 
+82.679 
+323.328 
+2008 
+184.022 
+91.350 
+92.672 
+144.589 
+72.306 
+72.283 
+328.611 
+2009 
+190.625 
+95.163 
+95.462 
+144.531 
+72.533 
+71.998 
+335.156 
+2010 
+194.128 
+96.237 
+97.891 
+144.060 
+71.838 
+72.222 
+338.188 
+2011 
+198.756 
+98.684 
+100.072 
+143.390 
+71.622 
+71.768 
+342.146 
+2012 
+201.434 
+100.169 
+101.265 
+145.059 
+73.057 
+72.002 
+346.493 
+2013 
+210.127 
+104.469 
+105.658 
+141.382 
+71.602 
+69.780 
+351.509 
+2014 
+217.224 
+108.382 
+108.842 
+138.325 
+69.960 
+68.365 
+355.549 
+2015 
+224.282 
+112.871 
+111.411 
+136.106 
+68.326 
+67.780 
+360.388 
+2016 
+235.697 
+118.138 
+117.559 
+134.674 
+67.637 
+67.037 
+370.371 
+2017 
+244.068 
+122.001 
+122.067 
+133.542 
+66.854 
+66.688 
+377.610 
+2018 
+250.162 
+125.173 
+124.989 
+137.682 
+68.878 
+68.804 
+387.844 
+2019 
+258.802 
+129.797 
+129.005 
+133.364 
+66.697 
+66.667 
+392.166 
+2020 
+263.728 
+132.046 
+131.682 
+131.951 
+65.986 
+65.965 
+395.679 
+2021 
+269.728 
+134.799 
+134.706 
+131.471 
+65.813 
+65.658 
+400.976 
+2022 
+275.943 
+137.877 
+138.066 
+129.188 
+65.073 
+64.115 
+405.131 
+Kaynak: DĠE, 2000, TÜĠK, 2007-2022. 
+Tablo 6’da Düzce Ġli Ģehir ve kır nüfusunun 2000-2022 yılları arasında cinsiyet dağlılımında meydana gelen 
+değiĢimler ortaya koyulmuĢtur. Yıllar içerisinde artan nüfus miktarıyla birlikte Ģehir ve kır nüfusunda değiĢimler 
+meydana gelmiĢtir. Özellikle yapılan yatırımlar sonucunda Ģehir nüfusunun artmasıyla birlikte kırsal nüfusda 
+azalmalar meydana gelmiĢtir. Ancak bu durum il içerisinde cinsiyet dağılımı açısından büyük farklılığın 
+yaĢanmamasıyla birlikte dengeli bir dağılım söz konusu olmuĢtur. 
+ 
+5. SONUÇ 
+Eğitim, sağlık, ulaĢım, konut gibi temel hizmetlerin ihtiyaçları nüfusun dağılımına bağlı olarak farklılık 
+göstermektedir. ġehirlerdeki yoğun nüfus, alt yapı ve hizmet taleplerini artırırken, kırsal alanlardaki seyrek 
+nüfus, ulaĢabilirlik ve hizmet faaliyetlerinin dağılımını yönlendirmektedir. Kır ve Ģehir nüfusunun tespiti diğer 
+yandan ekonomik kalkınma planlarının belirlenmesinde de önemli bir faktördür. ġehirler, ekonomik 
+faaliyetlerin yoğun olarak gerçekleĢtiği, iĢ imkânları, yatırımlar, ticaret faaliyetleri açısından önemli yerler 
+olurken kırsal alanlarda ise tarım, hayvancılık, ormancılık gibi faaliyetler odak noktasındadır. Bütün bu 
+açılardan bakıldığında kır ve Ģehir nüfusu hakkında bilgi sahibi olmak, yerleĢim yerleri arasındaki kalkınmayı 
+dengeli bir Ģekilde gerçekleĢtirilmesinde, ekonomik kaynakların etkin bir Ģekilde dağıtılmasında, sosyal 
+hizmetlerin 
+planlamasında, 
+sektörel 
+politikaların 
+belirlenmesinde, 
+çevre 
+ve 
+altyapı 
+projelerinin 
+yönlendirilmesinde önem arz etmektedir. 
+
+§ 14
+
+OLĞAÇ, Ġrem ve DOĞAN, Mesut - Düzce Ġl’inin Kır ve ġehir Nüfusunun Tespiti (1935 - 2022) 
+782 
+ 
+ÇalıĢma sahamızda kır nüfusunun 1935-2022 yılları arasında düzenli bir Ģekilde azalmasına rağmen 2008 yılına 
+kadar toplam nüfus içerisinde kır nüfus oranının fazla olduğu gözlemlenmiĢtir. Ancak bu durum 2008 yılı 
+itibariyle Ģehir nüfusunun yıllar içerisinde düzenli bir Ģekilde artması sonucunda Ģehir nüfusu toplamı, kır 
+nüfusu toplamını geçmiĢtir. Özellikle 2022 yılı itibariyle Ģehir nüfus oranı %68’e yükselmiĢtir. Bu doğrultuda 
+Ģehirlerde artan nüfus yoğunluğu beraberinde alt yapı ve hizmet taleplerini de beraberinde getirmiĢtir. Ayrıca 
+Ģehir içerisinde gerçekleĢen ekonomik faaliyetlerin ve iĢ imkânlarının dengeli bir Ģekilde dağıtılmasını tekrar 
+gündeme getirmiĢtir. Ġl ekonomisinin tarım, sanayi ve hizmet sektörlerindeki faaliyetlerin bir kombinasyonu 
+üzerine kurulu olması sonucunda tarıma dayalı sanayi iĢletmeleri ve tarımsal üretimi destekleyen hizmet 
+sektörlerinin geliĢmesi ilin ekonomik kalkınması için önemlidir. Özellikle kırsal nüfusun korunması açısından, 
+kırsal alanlarda sosyal ve ekonomik koĢulların iyileĢtirilmesi gerekmektedir. Aksi halde tarımsal üretim 
+açısından önemli olan kırsal nüfusun azalması il içerisinde tarıma dayalı sanayi ve hizmet sektörlerinin 
+taleplerini karĢılamada da yetersiz kalacaktır. 
+Kırsal nüfusun azalması çalıĢma sahamızda bazı sorunları ortaya çıkarmaktadır. Genel olarak bakacak olursak 
+özellikle kırsal alanlarda yaĢayan nüfusun azalmasıyla birlikte tarım faaliyetlerinin azalması tarım üretiminin 
+düĢmesine ve gıda talebi üzerine olumsuz etkilerin doğmasına neden olmaktadır. Tarım sektöründe meydana 
+gelen bu düĢüĢ, tarıma dayalı gelir kaynaklarının azalmasına ve kırsal kesimde yaĢayan insanların ekonomik 
+olarak zor durumda kalmasına yol açmaktadır. Bu durum Düzce Ġli’nde nüfusun Ģehirlere doğru yönelmesine 
+neden olmuĢtur. Ayrıca kırsal kesimde eğitim, sağlık, ulaĢım ve diğer kamu hizmetlerinin yetersizliği nüfusun 
+kırsaldan Ģehirlere doğru yönelmesine ve kır-Ģehir nüfusu arasındaki eĢitsizliğin artmasına neden olmuĢtur. 
+Kırsaldan Ģehirlere yönelik yapılan göç hareketleri sonucunda özellikle çalıĢma sahamızı oluĢturan Düzce 
+Ġli’nde Ģehirsel nüfusun artmasıyla artan konut sorunları, iĢsizlik ve çevre sorunları Ģehirsel yaĢamdaki kaliteyi 
+düĢürmektedir. Azalan kırsal nüfusla birlikte tarım alanlarının terk edilmesi, ormanlık alanlarının tahrip edilmesi 
+ve biyoçeĢitlilik kaybı gibi önemli problemler sürdürülebilirliği etkilemektedir. Ayrıca genç nesillerin 
+geleneksel yaĢam koĢulları ve yerel kültürlerden kopmasına da neden olmaktadır. Sonuç olarak Düzce Ġli’nde 
+kır ve Ģehir nüfusunun dengeli bir Ģekilde dağılması demografik, sosyal, kültürel, ekonomik ve çevresel 
+faktörler açısından sürdürülebilirliğin sağlanması noktasında önemlidir. 
+ 
+ 
+YAZAR(LAR) BEYANI / AUTHORS’ DECLARATION: 
+Bu makale AraĢtırma ve Yayın Etiğine uygundur. Beyan edilecek herhangi bir çıkar çatıĢması yoktur. 
+AraĢtırmanın ortaya konulmasında herhangi bir mali destek alınmamıĢtır. Yazar(lar), dergiye imzalı “Telif 
+Devir Formu” belgesi göndermiĢlerdir. Mevcut çalıĢma için mevzuat gereği etik izni alınmaya ihtiyaç yoktur. 
+Bu konuda yazarlar tarafından dergiye “Etik İznine Gerek Olmadığına Dair Beyan Formu” gönderilmiĢtir. 
+/ This paper complies with Research and Publication Ethics, has no conflict of interest to declare, and has 
+received no financial support. The author(s) sent a signed "Copyright Transfer Form" to the journal. There is 
+no need to obtain ethical permission for the current study as per the legislation. The "Declaration Form 
+Regarding No Ethics Permission Required" was sent to the journal by the authors on this subject. 
+ 
+YAZAR KATKILARI / AUTHORS’ CONTRIBUTIONS: 
+KavramsallaĢtırma, orijinal taslak yazma, düzenleme – Y1 ve Y2, veri toplama, metodoloji, resmi analiz – 
+Y1 ve Y2, Nihai Onay ve Sorumluluk – Y1 ve Y2. / Conceptualization, writing-original draft, editing – 
+Y1 and Y2, data collection, methodology, formal analysis – Y1 and Y2, Final Approval and Accountability – 
+Y1 and Y2. 
+ 
+ 
+KAYNAKÇA 
+BAKIRCI, Muzaffer (2019), “Kır Yerleşmeleri”, BeĢeri ve Ekonomik Coğrafya (Ed. Mesut Doğan, Özlem 
+Sertkaya Doğan), Pegem Akademi Yayıncılık, Ankara, ss.55-85. 
+DĠE – DEVLET ĠSTATĠSTĠK ENSTĠTÜSÜ (1935-1940-1945-1950-1955-1960-1965-1970-1975-1980-1985-
+1990-2000), Genel Nüfus Sayım Ġstatistikleri, DĠE Yayınları, Ankara. 
+DOĞAN, Mesut ve OLĞAÇ, Ġrem (2020a), “Edirne Şehri Nüfusunun Gelişimi ve Yapısal Özellikleri”, Türk 
+Coğrafya Dergisi, S.75, ss.7-16. 
+
+§ 15
+
+Uluslararası Yönetim Akademisi Dergisi, 2023, C.6, S.3, ss.769-783 
+783 
+ 
+DOĞAN, Mesut ve OLĞAÇ, Ġrem (2020b), “Edirne Şehri’nin Arazi Kullanımının Zamansal Değişimi (1990-
+2018)”, Uluslararası Yönetim Akademisi Dergisi, S.3(1), ss.26-36. 
+DÜZCE BELEDĠYESĠ (2022), Düzce Ġli 1/50.000 Ölçekli Çevre Düzeni Planı’na Yönelik Stratejik 
+Çevresel Değerlendirme ĠĢi Taslak Kapsam Belirleme Raporu (Ek 4), 7P Proje Uygulama 
+DanıĢmanlık ve Ticaret Yayını, Ankara. 
+DÜZCE VALĠLĠĞĠ ĠL ÇEVRE VE ġEHĠRCĠLĠK MÜDÜRLÜĞÜ (2011), Düzce Ġl Çevre Durum Raporu, Ġl 
+Çevre ve ġehircilik Müdürlüğü Yayını, Düzce. 
+ERAYDIN, Engin (2022), “Düzce Merkez İlçesinde Araziden Yararlanma Biçimlerindeki Değişimlerin Coğrafi 
+Bilgi Sistemleri ve Uzaktan Algılama Teknikleri ile İncelenmesi”, Yüksek Lisans Tezi, Karabük 
+Üniversitesi Lisansüstü Eğitim Enstitüsü, Karabük. 
+GOBER, Patricia ve TYNER, James A. (2004), “Population Geography, in Gaile”, Geography in America at 
+the Dawn of the 21st Century (Eds. G. L. Gaile, C. J. WILLMOTT), Oxford University Press, Oxford 
+(UK), ss.185-199. 
+GÖKBURUN, Ġbrahim (2014), “Yüksekova İlçesinde Nüfus Hareketleri (1980-2013 Döneminde Yaşanan 
+Göçün Nedenleri ve Sonuçları)”, Ġstanbul Üniversitesi Coğrafya Dergisi, S.29, ss.99-119. 
+ÖZCAN, Esin (2004), “Düzce Ovası ve Çevresinin Sıcaklık Özellikleri”, Gazi Üniversitesi Gazi Eğitim 
+Fakültesi Dergisi, S.24(1), ss.67-80. 
+ÖZGEN, Nurettin (2018), “Doğa ve Toplum”, Sosyal Coğrafya (Ed. Nurettin Özgen), Pegem Akademi 
+Yayıncılık, Ankara, ss.1-48. 
+KIRAL, Bilgen (2020), “Nitel Bir Veli Analizi Yöntemi Olarak Domüman Analizi”, Siirt Üniversitesi Sosyal 
+Bilimler Enstitüsü Dergisi, S.15, ss.170-189. 
+SERTKAYA DOĞAN, Özlem (2019a), “Nüfus Coğrafyası”, BeĢeri ve Ekonomik Coğrafya (Ed. Mesut 
+Doğan, Özlem Sertkaya Doğan), Pegem Akademi Yayıncılık, Ankara, ss.27-54. 
+SERTKAYA DOĞAN, Özlem (2019b), “Türkiye Nüfus Coğrafyası”, Türkiye BeĢeri ve Ġktisadi Coğrafyası 
+(Ed. Nuran TaĢlıgil, Güven ġahin), Nobel Akademik Yayıncılık, Ankara, ss.1-51. 
+ġAHĠN, Cemalettin (2018), “Ordu İlinin Nüfus Özellikleri”, Memleket Pusulası Ordu (Ed. Cemalettin ġahin, 
+Topçu Ahmet Ertek), Babil Basım Yayıncılık, Ġstanbul, ss.132-182. 
+ġAHĠN, Salih (2006), “Türkiye’nin Nüfus Gelişiminde Bölgesel Farklılıklar”, TÜCAUM IV: Ulusal Coğrafya 
+Sempozyumu Bildiriler Kitabı, 25-26 Mayıs 2006 - Ankara, Ankara Üniversitesi Yayını, Ankara, 
+ss.315-323. 
+TANOĞLU, Ali (1969), BeĢeri Coğrafya Nüfus ve YerleĢme, Ġstanbul Üniversitesi Yayınları, Ġstanbul, 1.Cilt. 
+TATAR, Yılmaz (2005), Düzce Ġl GeliĢme Planı, Çevre ve Mekânsal GeliĢme Sektörü Raporu, Düzce 
+Valiliği Yayını, Düzce. 
+TÜĠK – TÜRKĠYE ĠSTATĠSTĠK KURUMU (2023), Adrese Dayalı Nüfus Kayıt Sistemi Sonuçları, TÜĠK 
+Yayını, Ankara. 
+TÜMERTEKĠN, Erol ve ÖZGÜÇ, Nazmiye (2017), BeĢeri Coğrafya: Ġnsan, Kültür, Mekân, Çantay Kitabevi 
+Yayını, Ġstanbul. 
+UĞUR, Abdullah ve ALĠAĞAOĞLU, Alpaslan (2013), ġehir Coğrafyası, Nobel Akademik Yayıcılık, Ankara. 
+ÜÇIġIK ERBĠLEN, Süheyla (2019), “Türkiye Yerleşme Coğrafyası”, Türkiye BeĢeri ve Ġktisadi Coğrafyası 
+(Ed. Nuran TaĢlıgil, Güven ġahin), Nobel Akademik Yayıncılık, Ankara, ss.53-89. 
+YILMAZ, Murat (2015), “Türkiye’de Kırsal Nüfusun Değişimi ve İllere Göre Dağılımı (1980-2012)”, Doğu 
+Coğrafya Dergisi, S.33(20), ss.161-188. 
+ 
+URL: https://biruni.tuik.gov.tr/medas/?kn=210&locale=tr (EriĢim Tarihi: 11.04.2023).
