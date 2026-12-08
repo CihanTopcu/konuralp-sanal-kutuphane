@@ -1,0 +1,1812 @@
+Kaynak dosya: Itinere_2025_SciData_RomanRoads.pdf (25 sayfa)
+
+§ 1
+
+1
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+Itiner-e: A high-resolution dataset 
+of roads of the Roman Empire
+Pau de Soto   1,16, Adam Pažout   2,16, Tom Brughmans   2,16 ✉, Peter Bjerregaard Vahlstrup3, 
+Álvaro Auir4, Toon Bongers   5, Jens Emil Bødstrup Christoffersen6, Maël Crépy   7, 
+Mathias Holland Johansen   8, Joseph Lewis   9, Louis Manière   7, Michele Rüzgar Massa   10, 
+Louise Matilde Harreby Møller   6, Bérangère Redon   7, Giuseppina Renda   11, 
+Hamdi Şahin   12, Adéla Sobotková   13, Amanda Leighton Spatzek6, Philip Verhagen   14 & 
+Barbora Weissova15
+The Roman Empire’s road system was critical for structuring the movement of people, goods and 
+ideas, and sustaining imperial control. Yet, it remains incompletely mapped and poorly integrated 
+across sources despite centuries of research. We present Itiner-e, the most detailed and comprehensive 
+open digital dataset of roads in the entire Roman Empire. It was created by identifying roads from 
+archaeological and historical sources, locating them using modern and historical topographic maps 
+and remote sensing, and digitising them with road segment-level metadata and certainty categories. 
+The dataset nearly doubles the known length of Roman roads through increased coverage and spatial 
+precision, and reveals that the location of only 2.737% are known with certainty. This resource is 
+transformative for understanding how mobility shaped connectivity, administration, and even disease 
+transmission in the ancient world, and for studies of the millennia-long development of terrestrial 
+mobility in the region.
+Background & Summary
+The study of roads of the Roman Empire is a centuries-old pursuit1,2. There is a wealth of information about 
+roads that were physically identified in archaeological excavations and surveys, about milestones which were 
+placed at regular intervals along Roman roads, and historical sources like the Antonine Itinerary3,4 or the Tabula 
+Peutingeriana5, describing major connections between settlements, as well as detailed regional summaries on 
+Roman roads6,7. However, finding and locating this diversity of research and the spatially precise locations of the 
+roads themselves is inhibited by a lack of an Empire-wide synthesis and digitisation.
+There have previously been very few other open digital representations of our knowledge of roads over the 
+entire Roman Empire. The Barrington Atlas of the Greek and Roman World8 is the main reference atlas for the 
+ancient world, and the roads recorded in it are openly digitally available from the Ancient World Mapping 
+Center (https://awmc.unc.edu) and Mapping Past Societies (formerly the Digital Atlas of Roman and Medieval 
+Civilizations, https://darmc.harvard.edu/). These two digitisations are highly similar and differ only in a few 
+areas where the latter also includes roads from the Tabula Imperii Byzantini for Greece and Asia Minor9–16. They 
+have proven invaluable resources for spatially explicit computational studies of ancient trade and mobility, and 
+as references for the overall structure of the Roman transport system17,18. However, both are of limited spatial 
+1Grup de Recerca en Arqueologia (GRAC_UAB), Universitat Autònoma de Barcelona, Barcelona, Catalonia, Spain. 
+2Department of History and Classical Studies, Social Resilience Lab, and Centre for Urban Network Evolutions 
+(UrbNet), Aarhus University, Aarhus, Denmark. 3Center for Humanities Computing, Aarhus University, Aarhus, 
+Denmark. 4University of Barcelona, Barcelona, Spain. 5Department of History, Ghent University, Ghent, Belgium. 
+6Aarhus University, Aarhus, Denmark. 7French National Centre for Scientific Research, HiSoMA Research Center 
+(UMR 5189), Lyon, France. 8Gothenburg university, Department of history, Gothenburg, Sweden. 9Department 
+of Archaeology, University of Cambridge, Cambridge, United Kingdom. 10Bilkent University, Ankara, Turkey. 
+11Department of Humanities and Cultural Heritage, University of Campania Luigi Vanvitelli, Santa Maria Capua 
+Vetere, Italy. 12Istanbul University, Istanbul, Turkey. 13Department of History and Classical Studies, Aarhus University, 
+Aarhus, Denmark. 14Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam, Amsterdam, 
+Netherlands. 15Institute of Classical Archaeology, Faculty of Arts, Charles University, Prague, Czechia. 16These 
+authors contributed equally: Pau de Soto, Adam Pažout, Tom Brughmans. ✉e-mail: t.b@cas.au.dk
+Data Descriptor
+OPEN
+
+§ 2
+
+2
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+detail as they reflect the spatial resolution of the Barrington Atlas (ranging from 1:500,000 to 1:1,000,000), which 
+results in disregarding natural corridors and barriers. Moreover, the sources used to create the roads included in 
+the Barrington Atlas are only available as a short list of references for all information in an atlas map sheet, and 
+not on a road-by-road basis. The sources and methods used to include roads in the Barrington Atlas and trace 
+their particular paths are not documented, and a quantitative assessment of how representative and reliable this 
+resource is is not possible.
+Itiner-e (dataset: https://doi.org/10.5281/zenodo.17122148, online platform: https://itiner-e.org/) addresses 
+this gap in resources for studying the ancient world. It presents an open, spatially high resolution digitisation of 
+Roman roads, drawing on published historical and archaeological information, topographic maps, and remote 
+sensing data, citing the sources used to create each road segment, and making each road segment uniquely cita-
+ble through a URI (Uniform Resource Identifier) that is linked to URIs of nearby ancient places in the Pleiades 
+gazetteer of ancient places (http://pleiades.stoa.org/). Itiner-e covers the area of the Roman Empire at its max-
+imum extent, ca. 150 CE, and includes any terrestrial route with an evidenced, conjectured, or hypothesised 
+location in the sources used for the study. This includes any road predating Roman conquest that continued to 
+be in use during Roman times.
+The resulting map includes, in total, 299,171.31 km of roads in an area of nearly 4,000,000 km2, which is 
+nearly double the length of other resources (the Digital Atlas of Roman and Medieval Civilizations road dataset 
+is 188,555 km). This increase is due to a higher coverage of roads (Figs. 1b, 2a; e.g., the Iberian Peninsula, Greece, 
+North Africa), but also by the decision to make a spatially explicit dataset that adapts routes to the geographical 
+reality (i.e., to cross a mountain, our roads follow a winding pass rather than a direct line), resulting in a higher 
+number of vertices for the road lines and higher total length (Figs. 1c; 2b). The dataset includes 14,769 road 
+segments and consists of 14 connected components, reflecting the contiguous landmasses (including conti-
+nental Europe, Britain, Asia–North Africa, and various Mediterranean islands). The core of the Roman terres-
+trial transport network were those roads classified as main roads (see Main/Secondary Roads) documented via 
+milestones or historical sources. Our dataset reveals these covered 103,477.9 km (34.58%), and this number is 
+unlikely to increase significantly, since these are the most documented and studied Roman roads. The dataset 
+enables studies of how these main roads structured and enabled phenomena including Roman conquest and 
+administration. Our dataset further includes 195,693.3 km (65.42%) of secondary roads which can be studied to 
+understand the structure of more local mobility, and future data collection focusing on understudied areas could 
+significantly increase this number. The dataset reveals for the first time that only 2.737% of the spatial location 
+of the total road length is certain, whilst 89.818% is conjectured and 7.445% hypothesised (see Certainty catego-
+ries). This shows a discrepancy between our knowledge of the existence and location of Roman roads: we know 
+all of the included roads were used at some point during the Roman period, but their precise locations are not 
+certain. Our confidence maps (see Technical validation) visualise this uncertainty and elaborate on it by express-
+ing differences across the dataset in road density, spatial accuracy of road digitisation, and source reliability.
+A major challenge is the absence of chronological evidence of the creation and change of roads, that is com-
+parable at an Empire-wide scale. This means the current dataset cannot show the growth and change over time of 
+Roman roads and the degree to which they built on and reused previously existing roads. Historical and archae-
+ological sources teach us that transport networks grow organically, new roads are constructed on top of old ones, 
+they change function and physical characteristics, and become disused. Detailed temporal evidence for road 
+construction, use and change is only available for a handful of cases, making an evidence-based reconstruction 
+of how the road system changed throughout the Roman period at an Empire-wide scale currently impossible. 
+This should be the subject of dedicated large-scale efforts in future research.
+Itiner-e makes such gaps in our current knowledge of Roman roads explicit for the first time, allowing this 
+information to inform robustness tests and uncertainty quantifications of future studies, and specifying how and 
+where future data collection efforts can improve our knowledge.
+Methods
+Road digitisation followed three steps (Fig. 3), with regional variation depending on the availability of sources 
+and intensity of research activity, as well as collaborators (see Regional overviews): (1) identifying roads through 
+relevant literature, historical and archaeological sources, gazetteers and milestones; (2) locating roads using 
+modern and historical aerial photographs, modern and historical topographic maps, and modern and historical 
+satellite imagery; (3) digitising roads using GIS, cross-checking with sources, and adding attribute information.
+The first step consisted of identifying roads in sources and those revealed in prior studies within the research 
+area, based on previously published atlases, regional summaries, surveys, milestones and excavations. Previous 
+studies identified roads through a set of historical and archaeological parameters19,20, often based on a combina-
+tion of historical and archaeological sources, diachronic studies of the landscape and the geographical character-
+istics of possible paths. A key factor in all prior research was the inclusion of roads on ancient itineraries such as 
+the Antonine Itinerary or the Tabula Peutingeriana. The location of milestones, and the location of cities or set-
+tlements close to each other also allowed researchers to assume the existence of roads that connected them, since 
+all ancient places must have been reachable by a terrestrial route. But only rarely have long stretches of Roman 
+roads been excavated or survived to the present day. Key overviews of roads of the entire Roman Empire include 
+the Barrington Atlas8, and its digital representation by the Ancient World Mapping Centre and by Mapping 
+Past Societies, as well as the Tabula Imperii Romani (https://tir-for.iec.cat/), and summaries of the Roman road 
+network in specific regions, provinces, countries or extensively surveyed areas (discussed per region in Regional 
+overviews). This phase further included collecting and summarizing relevant archaeological and historical 
+sources and publications for each region. Milestones were used as an important source to determine points 
+where roads passed through, and for chronology, as they were placed along the roads to indicate the distance 
+to ancient places and sometimes named infrastructure investments by emperors. Milestone data were collected 
+
+§ 3
+
+3
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+primarily using the geocoded database LIRE (Latin Inscriptions of the Roman Empire)21, which includes 8,388 
+milestones with Latin inscriptions. While milestones with Greek inscriptions are also included in LIRE, they 
+are not fully represented. The drawbacks of the sources used by LIRE include the absence of anepigraphic mile-
+stones, the imprecise or incorrect location of some milestones and missing or unknown chronological data. This 
+necessitated case-by-case corrections by consulting additional region-specific sources of the milestone data (see 
+per region in Regional overviews). Furthermore, milestones were not evenly distributed throughout the Roman 
+Empire and their explanatory potential is limited mainly to the major public roads (viae publicae)22. Additional 
+data about ancient places, sites and settlements was consulted from Pleiades, which is the gazetteer of ancient 
+0
+1 000 Km
+-923 - 0
+0 - 260
+260 - 562
+562 - 4 605
+a
+b
+c
+Difference in number of vertices
+DARMC
+Itiner-e
+(188,554.7 km)
+(299,273.3 km)
+Fig. 1  (a) The Itiner-e road dataset, and two comparisons with the DARMC dataset: (b) difference in coverage, 
+and (c) difference in spatial resolution as expressed by the number of vertices contained in the datasets. Itiner-e 
+increases the coverage in selected areas throughout the Empire, most notably in the Iberian Peninsula, the 
+Aegean and Egypt, and increases spatial detail throughout with a few exceptions marked in blue in c).
+
+§ 4
+
+4
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+places, and Vici.org, the archaeological atlas of antiquity (https://vici.org/). The archaeological, milestone, and 
+site data were used to identify the existence of individual roads and the general layout of the road network in 
+each region.
+In step two, we proceeded to spatially locate identified roads. The specific information obtained for each road 
+in the previous step (location of settlements, location of extant remains from survey or excavations, location 
+of bridges, milestones, road stations, etc.) was subsequently compared to different planimetric sources such as 
+Earthstar Geographics
+Earthstar Geographics
+Diocaesarea
+(Uzuncaburç)
+Corycus
+(Kızkalesi)
+0
+5 Km
+0
+90 Km
+Fig. 2  Comparison of DARMC (in orange) and Itiner-e (in black) datasets, (a) showing an example from 
+France of a region with increased coverage of roads, and (b) an example of increased spatial detail.
+Data 
+records
+Archaeological
+data
+Site data
+Road
+Identification
+Planimetric data
+Satellite
+imagery
+Aerial
+photography
+Road
+Localization
+Georeferencing
+Road
+Digitization
+Digital 
+Elevation
+Model
+Slope Analysis
+Archaeological
+publications
+Milestone
+data
+Topographic
+maps
+Fig. 3  Workflow summarizing the data collection and digitisation process.
+
+§ 5
+
+5
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+modern and historical aerial photographs (USAF 1950s photogrammetric flights23), modern satellite imagery 
+(ESRI World Imagery24, Google Satellite25) and historical satellite imagery (Corona mission26), and modern and 
+historical (19th–early 20th century) topographic maps (see a detailed overview of the sources for each region 
+in Regional overviews). Available topographic maps were scanned and georeferenced as needed. This enabled 
+locating the roads in the real world.
+In step three, each road section was manually digitised with a target spatial resolution of 5–200 m on a 
+Geographic Information Systems (GIS) platform and stored as a single data record in a vector layer with an 
+associated attribute table. A number of general principles or observations were followed to guide the digitisation 
+work. In ideal cases, ancient roads can be visually identified on satellite imagery, aerial imagery, or are marked 
+as such on topographic maps (Fig. 4a–g). These usually appear as straight linear features in flat areas (Fig. 4b), 
+or as sharp switchback roads on slopes (Fig. 4c). Roman land divisions (centuriation), which include the con-
+struction of roads in an orthogonal layout, are often preserved in modern networks of roads and agricultural 
+fields, especially in northern Italy27 (Fig. 4d), but also elsewhere (e.g., Tunisia28 and Syria29). All such identified 
+features were cross-checked against the primary publications and additional datasets (milestones and site data) 
+where applicable. However, in other cases where roads were not visible in imagery, the digitised road sections 
+follow a line connecting known archaeological road remains, milestones, and ancient sites. The digitised paths 
+of such segments are refined by comparing them to existing contemporary and historical roads on georeferenced 
+topographic maps and satellite imagery. It is then possible to approximate the layout of a Roman road to one of 
+the existing roads to achieve a more realistic road layout that takes into account local topography, especially in 
+areas where more formidable obstacles are present (wetlands, rugged terrain, mountain passes, etc.). In many 
+of these cases then, the conjectured line of a Roman road follows the line of a modern road, which is often cor-
+roborated by additional archaeological and historical evidence. The only modern roads which were excluded 
+from consideration for corroboration with Roman roads were modern highways/expressways, which in most 
+cases do not conform to any previous historical roads. This process results in a plausible digitised road course 
+Vantor
+Vantor
+Earthstar Geographics
+a
+b
+c
+d
+0
+2 000 m
+0
+1 000 m
+0
+100 m
+0
+300 m
+e
+f
+g
+Earthstar Geographics
+Earthstar Geographics
+0
+3 Km
+h
+i
+Fig. 4  Examples of the road locating process. (a) A Roman road indicated as ‘Voie Romaine’ on a topographic 
+map (Levant 1:50,000) leaving ancient Bostra (Bosra esh-Sham, Syria) due west; (b) Via Hadriana in the Eastern 
+Desert of Egypt appears as a wide light linear feature on a darker soil on satellite imagery; (c) the Klimax pass 
+between Argos and Mantinea (Greece) can be identified as a sharp switchback track on the mountain, partially 
+overlaid by a modern wider track; (d) orthogonal Roman land divisions are retained by modern roads north of 
+Padua, Italy; (e) a road drawn on the Tabula Imperii Romani Iudaea/Palaestina sheet; (f) the same area on the 
+modern 1:50,000 topographic map of Israel, indicating ‘remains of the Roman road’ (in Hebrew), and (g) the 
+same area on a modern orthophoto, where the Roman road appears as a straight line with sharp turns running 
+roughly southwest to northeast across the picture. (h) An example of employing Corona satellite imagery for 
+locating roads around the ancient city of Samosata (Samsat, Turkey) before flooding (Corona mission image 
+DS1107-2138DA061-62), and (i) its current state.
+
+§ 6
+
+6
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+recorded as ‘conjectured’ or ‘hypothetical’ (see Certainty categories), which is informed by Roman remains and 
+prior research whilst conforming to the geographical context. A consistent issue across all study areas was the 
+presence of modern water reservoirs and dams. In these cases, we relied on historical topographic maps or his-
+torical satellite imagery (especially Corona satellite photography for the Near East, from ca. 1967–1972) taken 
+before construction of any dams to digitise the road segments (Fig. 4h–i).
+Several parameters were calculated for each road segment and added to the attribute table. Geodesic length 
+in metres of each segment was calculated in GIS using the WGS 1984 World Mercator projected coordinate sys-
+tem (EPSG:3395). Average slope in degrees along the length of each segment was calculated over SRTM30 Global 
+Digital Elevation Model with a resolution of 3-arc seconds. The dataset was finally cleaned to ensure consistency 
+in terminology and topological continuity between line segments.
+The work was performed as a collaborative effort between the co-authors of this paper 
+undertaken between 2020 and 2024. The MINERVA (https://pure.au.dk/portal/en/projects/
+minerva-understanding-the-centuries-long-functioning-of-the-roman) project led the digitisation of the 
+Roman road system in North Africa, the Near East, Asia Minor, and Southeastern Europe. The Viator-e (https://
+viatore.icac.cat/) project led the digitisation of the roads in the Western Roman Empire, excluding North Africa. 
+The Viator-e project is a continuation of an earlier Mercator-e project, that focused on the Iberian peninsula 
+(https://fabricadesites.fcsh.unl.pt/mercator-e/). These two projects’ efforts were supplemented with road data-
+sets for the Eastern Desert of Egypt (ERC Desert Networks, https://desertnetworks.huma-num.fr/), Bithynia 
+(Weissova), Rough Cilicia (Şahin), Pamphylia (Massa), Campania (Renda), the Dutch part of the Roman fron-
+tier (Verhagen), the Meuse and Scheldt basins (Bongers), and Britannia and Sardinia (Lewis). The data collec-
+tion per region is described in Regional overviews.
+Research area. 
+The geographical limits of the data collection are broadly defined by the extent of the Roman 
+Empire during the Antonine dynasty, ca. 150 CE, when the Empire reached its largest extent (Fig. 1a). The 
+inclusion of some regions does not strictly follow this chronological framework and is rather founded on avail-
+able source material and natural connections of these regions to the Roman provinces in the 2nd century CE. 
+Therefore, the road system on the left bank of the Euphrates between Samosata and Edessa (modern Samsat and 
+Şanlıurfa, Turkey) is included, since the exact boundary between the Roman Empire and the Edessan kingdom is 
+impossible to define exactly. Dura–Europos in Syria is included, although it was permanently annexed around the 
+year 165 CE. Further regions to the east (Armenia, Mesopotamia) are not included as they were annexed by the 
+Romans only for a short time in the early 2nd c. CE. A string of north Saharan oases (Jaghbub, al-Wahat, Marada, 
+Zillah, Waddan and Fezzan in Libya, and Touggourt in Algeria) are included – even though they were not part 
+of the Roman Empire they were part of the Roman trade network in North Africa. The region between Hadrian’s 
+Wall and the Antonine Wall in Britain is also included, even though Roman control there was only ephemeral 
+(ca. 142–182 CE).
+Chronological boundaries. 
+CE (Common Era) and BCE (Before Common Era) are used throughout this 
+paper and in the dataset. The lower chronological limit of the data collection is broadly defined by the first incor-
+poration of each territory into the Roman dominion as a province (be it under the Republic or the Empire). Thus, 
+the earliest dated road in the dataset is the Via Appia between Rome and Capua, built in 312 BCE. The lower 
+boundary then varies on a regional basis (Table 1).
+However, the Romans usually incorporated older roads into their road system, which they then improved, 
+paved, or equipped with bridges and milestones20. Therefore, evidence for the pre-Roman road network in each 
+region was taken into account during data collection, based on available published data. Only in rare specific 
+cases is it possible to establish a precise date for the construction of a completely new road. For this reason, the 
+start date of most roads in the dataset is not fixed, and in such cases the date fields are filled with the value 9999, 
+to indicate missing data (see the next section, Data field description). The upper chronological boundary for the 
+data collection was set at 400 CE, as there were minor changes in the Roman road system until the early part of 
+4th century CE. That means we also only used milestones dated up to ca. 400 CE.
+Data field description. 
+Each data record represents a road section between two ancient places or road cross-
+ings, and additional information associated with it (Table 2). Due to limited sources about many roads and limits 
+Incorporation of the areas under study 
+into the Roman dominion
+Region
+300–200 BCE
+Italy, Sicily, Sardinia, Corsica
+200–100 BCE
+Hispania, Greece, Africa (Tunisia, eastern Algeria, western Libya), western Asia Minor, 
+southern Gallia, Adriatic coast
+100–50 BCE
+Crete, eastern Libya, western Algeria southern and northern Asia Minor, Cyprus, Syria
+50 BCE–1 CE
+Gallia (France), Germania (Benelux, Rhine valley), upper Danube, western Balkans, central 
+Asia Minor, Egypt
+1–50 CE
+Central and eastern Balkans, Judaea, Mauretania (northern Morocco), Britannia
+50–100 CE
+Upper Euphrates, southern Syria
+100–150 CE
+Arabia (Jordan), Dacia (Romania)
+Table 1.  Chronological period marking regions’ incorporation into the Roman dominion.
+
+§ 7
+
+7
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+to the scope of data collection, it was not always possible to assign all values to every data record. As a minimum, 
+each data record contains ID, Name, Type, Citation, Bibliography, and Segment Certainty, in addition to Shape 
+Length and Average Slope.
+Each record is identified by a unique numerical identifier and a descriptive name. The name is constructed 
+from the two origin–destination place names of the digitised section, connected by a hyphen ‘-’. The ancient 
+place name is used when known. The present-day toponym was used instead in cases where the name of the 
+ancient settlement was unknown or did not exist. A characteristic geographical element was chosen as a place 
+name in cases where the road ended without the existence of a settlement.
+Further attributes are included for each road section related to the chronology of its creation and abandon-
+ment and, if known, the name of an emperor or a magistrate under whose mandate the road was built. Few 
+roads can be dated with certainty, and it was outside of the scope of our data collection to obtain chronological 
+information for all roads. These fields will be especially relevant to capture future new findings about road chro-
+nology, when the attributes will enable us to visualise the evolution of the Roman road system, or to compare the 
+infrastructure investment of each Roman emperor.
+Additional fields describe the type of road in the road system hierarchy (‘Main Road’ or ‘Secondary Road’), 
+the creator of each data record, bibliography, field identifying the ancient name of the road or itinerary it is part 
+of, and segment certainty (‘Certain’, ‘Conjectured’, and ‘Hypothetical’). Additional fields describe physical prop-
+erties of the road segments – length (in metres), and average slope (in degrees). Each entry also has a URI on the 
+live itiner-e.org version of the dataset, which enables linking to other online resources.
+Definition of road section/record. 
+For the purposes of the data collection, a road was defined as any line 
+of terrestrial communication connecting sites existing within the defined geographical and chronological bound-
+aries. This definition includes both formal (built, engineered) and informal (non-built) roads, i.e., both paved and 
+unpaved roads which are in regular use as an accepted line of communication (e.g., desert camel tracks). Every 
+inhabited place in the Roman world must have been reachable within its continental or island terrestrial context 
+by a path of some sort, but road digitisation was not attempted in cases where no information was available for 
+tracks and pathways leading to an inhabited place.
+In the dataset, all roads are represented as line (vector) segments, where each segment corresponds to a single 
+data record. A road segment spans from an intersection with another segment to the next intersection with a 
+different segment, or from a starting point to the nearest intersection. This means that a single named road (e.g., 
+Rome–Capua) will be split into multiple segments as the road is intersected by other roads along its course. 
+These multiple segments will share many attributes (name, type, author, etc.) but not all of them – Shape Length 
+and Average Slope are almost always unique, and the FID is a unique identifier for each record.
+Main/Secondary Roads. 
+A basic road hierarchy is provided by designating each road segment as either a 
+‘Main Road’ or ‘Secondary Road’. The assignment of these categories to the road segments is for the most part 
+based on prior designations by archaeological and historical publications used in the digitisation process (see 
+Attribute
+Value
+Description
+Example
+FID
+Numeric
+Unique numerical identifier
+3612
+Name
+Text
+Start and end point of the road segment, ancient or modern 
+toponyms
+Caesarea Maritima–Legio
+Type
+Text
+‘Main Road’ or ‘Secondary Road’
+Main Road
+Lower_Date
+Numeric
+Start date of the road, negative values for dates BCE. 9999 means 
+uncertain.
+70
+Low_Date_E
+[Lower Date Error]
+Numeric
+Possible time span before the ‘Lower Date’ when the road might 
+have existed. 9999 means uncertain.
+1
+Upper_Date
+Numeric
+End date of the road, negative values for dates BCE. 9999 means 
+uncertain.
+9999
+Up_Date_E
+[Upper Date Error]
+Numeric
+Possible time span after the ‘Upper Date’ when the road might 
+have still been in use. 9999 means uncertain.
+9999
+Descriptio
+[Description]
+Text
+Brief description
+ Conjectured part of the road 
+through Carmel range
+Citation
+Text
+Author performing the digitisation
+Adam Pažout
+Bibliograp
+[Bibliography]
+Text
+Short bibliographical reference (name, year) of the source(s) used 
+for the digitisation
+Tepper 2007, Paz and Paz 
+2006
+Cons_per_e
+[Construction Period]
+Text
+Name of the magistrate or emperor during whose tenure the road 
+was formalised, with exact dates in parenthesis
+Vespasian (69–70 CE)
+Itinerary
+Text
+Conventional name of the road in ancient or modern sources, 
+ancient itinerary it was part of
+Tabula Peutingeriana
+Segment_s
+[Segment Certainty]
+Text
+‘Certain’, ‘Conjectured’, Hypothetical’
+Conjectured
+Shape_Leng
+[Shape Length]
+Numeric
+Geodesic length (in metres)
+18158.767
+Avg_Slope
+[Average Slope]
+Numeric
+Average slope along the length of the segment (in degrees)
+4.03
+Table 2.  Fields in the Itiner-e dataset.
+
+§ 8
+
+8
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+further below). We used the following principle in cases where prior designations were lacking. A road segment 
+is defined as a ‘Main Road’ if it has more than one of these characteristics: (a) the presence of milestones, (b) is 
+part of an ancient Itinerary (chiefly the Antonine Itinerary and Tabula Peutingeriana), (c) it shares (a large part of) 
+its course with a historically known major road indicated on 19th/early 20th century maps. The remaining roads 
+were classified as a ‘Secondary Road’. This two-tier hierarchy is satisfactory for most of the study area, although in 
+several regions with detailed road data an additional third tier could have been used (e.g., the region of Sicyon in 
+Greece, Sagalassos in Turkey, Durocortorum–Reims in France, etc.), but due to the limited extent of these regions 
+this was not implemented.
+Certainty categories. 
+The segment certainty specifies the spatial accuracy and confidence in the digitised 
+location of the road segment. Three values are defined: ‘Certain’, ‘Conjectured’, and ‘Hypothetical’. ‘Certain’ des-
+ignates well-documented segments in our sources that were digitised with high spatial accuracy (less than 50 m 
+deviation in the mountainous terrain, less than 200 m in the plains). Most roads fall into the ‘Conjectured’ cate-
+gory, i.e., identified road segments with lower spatial accuracy due to lower level of documentation in our sources. 
+‘Hypothetical’ is reserved for identified but not located roads, or identified roads where the physical infrastructure 
+of the roads was less fixed or where multiple parallel tracks might have existed (e.g., desert areas, flood plains). 
+In addition, ‘Hypothetical’ is used for roads which are speculated to have existed in antiquity but insufficient evi-
+dence exists to classify them as either ‘Certain’ or ‘Conjectured’.
+Regional overviews. 
+The following section provides an overview summarised by region of the main sources 
+used in the processes of identifying and locating roads and in specific cases methods used in the process of dig-
+itising roads.
+North Africa.  For Morocco, the main source was the Barrington Atlas31, supplemented by a few other 
+studies32,33. Except for a road intersection at the site of ancient Volubilis (Fertassa) which is visible on the satellite 
+imagery, all roads are only conjectured, following existing roads. The primary topographic map used for digiti-
+sation was a 1:200,000 map from the Army Map Service34. In comparison to previous datasets, this work resulted 
+in improving the spatial accuracy of the road data.
+Algeria, Libya, and western Libya (Tripolitania) is covered by a map by Pierre Salama6. This source was sup-
+plemented by a study on the region of Sitifis (Sétif)35. Data on ancient sites from Pleiades and Vici were corrob-
+orated with the Atlas Archéologique d’Algérie36. Milestone data in LIRE were cross-checked against the Corpus 
+Inscriptionum Latinarum37, but their interpretation and the assignment of construction dates to roads was found 
+to be beyond the scope of the present research and only a few roads were unambiguously dated. The data for 
+Tunisia is more detailed, with up-to-date research on several roads (Carthage–Theveste, Capsa–Tacape, etc.)38. 
+Further roads could be digitised using an atlas of Roman land divisions (centuriation), which marks several 
+Roman roads on modern 1:50,000 topographic maps28. A number of these roads could have been digitised with 
+high accuracy as it was possible to visually identify them on modern satellite imagery. The majority of roads tend 
+to follow a variety of modern roads, field roads, and tracks marked on topographic maps and corroborated on 
+modern satellite imagery. Primary topographic maps used for Algeria were 1:50,000, and 1:200,000 Army Map 
+Service maps, and for Tunisia, 1:50,000, 1:100,000, and 1:200,000 Army Map Service maps39–43. In comparison 
+to previous datasets, this work resulted in improving spatial accuracy across the region, and increased coverage 
+in northern Tunisia, the desert region, and Algeria.
+The primary source for Libya was Mattingly44 and two sheets of the Tabula Imperii Romani45,46, and the 
+outlines of the main Roman roads and their milestones are provided in Inscriptions of Roman Tripolitania47 
+and Inscriptions of Roman Cyrenaica48. A study of roads in the hinterland of Lepcis Magna (el-Khoms)49 and 
+Cyrene50 provided detailed data that could be corroborated with modern satellite imagery and topographic 
+maps, resulting in high accuracy of digitisation for the two cities. The road network for the Fezzan region was 
+reconstructed based on the Archaeology of Fazzan51. Roads around Bani Walid, Misrata District, mostly follow 
+wadi beds, along which settlements and water sources are concentrated, occasionally crossing rocky plateaus 
+where indicated on modern topographic maps. However, their exact course, as with other desert roads, is hypo-
+thetical. Coastal roads in both Libya and Tunisia avoided sabkhas – seasonally inundated coastal salt pans not 
+suitable for travel. Principal topographic maps used for coastal Tripolitania and Cyrenaica were 1:100,000 maps 
+produced by the Army Map Service52,53. The desert area was covered by 1:250,000 maps by the Army Map 
+Service54. In comparison to previous datasets, this work resulted in increased spatial accuracy and increased 
+coverage in Tripolitania and the city of Cyrene.
+In Egypt, many desert routes were identified on both modern topographic maps and satellite imagery, follow-
+ing the approach to the identification of caravan routes outlined by Bubenzer and Bolten55. A specific problem 
+is presented by the Nile Valley and its delta, which traditionally relied primarily on water transport. Both the 
+Barrington Atlas56,57 and the Tabula Imperii Romani58 suggest a land route along the Nile and the delta, based 
+on ancient sources (the Tabula Peutingeriana and the Antonine Itinerary); therefore, these roads were included. 
+However, due to the regular flooding of the Nile and numerous waterworks in the valley (irrigation channels, 
+dykes), the location of these roads is very uncertain and they were likely located closer to the edges of the Nile 
+Valley (such as modern roads). The main reference work used for the Western Desert and Sinai was Paprocki59. 
+Primary topographic maps used for Egypt were 1:250,000 maps by the Army Map Service54. In comparison to 
+previous datasets, this work resulted in increased spatial accuracy and increased coverage in the Eastern Desert, 
+Western Desert and the Nile Valley.
+The road system in the Eastern Desert included in our dataset was developed by the ERC Desert Networks 
+project (https://desertnetworks.huma-num.fr/). Our knowledge about these routes came from the Tabula 
+
+§ 9
+
+9
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Imperii Romani (sheet 36 Coptos)58, supplemented by regional surveys60,61 and archaeological work on the sta-
+tions of the Coptos–Myos Hormos road62 and the Coptos–Berenike road63. However, the roads themselves and 
+their exact routes were not well known as there are, e.g., no milestones. To overcome this lack of data, the Desert 
+Networks project has adopted an original, semi-empirical approach, combining 1:50,000 scale maps from the 
+Egyptian Survey Authorities, a DEM with a spatial resolution of 11 m, a corpus of 288 archaeological sites with 
+precise locations, and 60 reconstructed itineraries by modern travellers (18th–19th centuries) who travelled 
+through the desert in conditions comparable to Roman ones (environment, transport means and logistics)64. 
+These data were used to calibrate various factors involved in camel caravan travel and to validate the least-cost 
+routes calculated between sites. The modelled network was then used to generate routes, taking into account 
+transport infrastructure, navigation conditions, difficulties of the terrain and the topographical constraints spe-
+cific to camels. The Roman roads were reconstructed by calculating the least-cost paths65,66 between the known 
+Roman road stations according to ancient sources (the Tabula Peutingeriana and the Antonine Itinerary, and 
+ostraca found at the stations67). The occupation of most of them is well-dated thanks to recent excavations. It 
+was thus possible to refine the route and propose an itinerary for each 50-year period between 1 CE and 300 
+CE, allowing us to consider the evolution of the network over time. The ERC Desert Networks project data were 
+adapted to our data structure (removal of multiple overlapping segments, merging of segments diverging less 
+than 200 m from each other, adjustment of start and end point vertices to archaeological sites).
+The Near East.  The principal source for the southern Levant (Israel, Jordan, Palestinian Territories, south-
+ern Syria) is the Tabula Imperii Romani68, supplemented by numerous detailed studies on individual roads 
+(Legio-Scythopolis69, Jerusalem-Jaffa70, Via Nova71–73, Gaza-Petra74), cities (Caesarea75, Jerusalem76, Petra77), and 
+regions (Galilee78, southern Syria79, Negev80, north-east Jordan81). Many of the Roman roads were in continual 
+use until the 20th century and are clearly marked on 19th/early 20th century maps, such as the Survey of Western 
+Palestine82, or the 1:50,000 Levant map series by the French Army83. Many are still used to this day as modern 
+paved roads or local field roads and tracks. In the case of Israel and the Palestinian Territories, high-resolution 
+orthophotos and detailed 1:50,000 modern topographic maps were available on the Israeli government portal 
+GovMap (https://www.govmap.gov.il/), which enabled digitisation with high spatial accuracy and resolution. 
+Jordan was mostly covered by the French Army 1:50,000 Levant series and 1:250,000 topographic maps by the 
+Army Map Service83,84. In comparison to previous datasets, this work resulted in increased spatial accuracy and 
+better coverage in the desert and mountainous regions.
+A key overview of Lebanon and Syria is the study by Thomsen85 and by Bauzou86. The Syrian desert was 
+covered by research by Antoine Poidebard and René Mouterde87,88. Northern Syria and southeastern Turkey was 
+covered in the Tabula Imperii Byzantini project89 and Comfort90. Limited detailed studies were dedicated to only 
+a few areas, mainly the city of Apamea91 and Antioch92. As in the southern Levant, many Roman roads have been 
+used continually, corresponding to modern paved and unpaved roads marked on topographic maps (1:50,000 
+French Army series83) and visible on modern satellite imagery. The road system in flooded areas of the Atatürk 
+and Assad dams was digitised over Corona satellite imagery and historical topographic maps recording the sit-
+uation before the construction of the dams. The maps produced by Poidebard and Mouterde were corroborated 
+with historical topographic maps (1:200,000 by the French Army93) and modern satellite imagery. The area 
+between the Euphrates and the Taurus Mountains was covered by 1:100,000 military maps by the USSR General 
+Staff94. In comparison to previous datasets, this work resulted in increased spatial accuracy and better coverage 
+in the Euphrates valley, and desert and pre-desert areas.
+The roads of ancient Cyprus were described in detail by Bekker-Nielsen95, and a detailed survey was 
+conducted on the Akamas Peninsula96. Most roads could be corroborated with historical roads recorded 
+in Kitchener’s survey of Cyprus (1:63,360)97 and modern topographic maps (1:50,000) by the Army Map 
+Service98,99. Several roads not recorded on these maps (mainly on the Akamas Peninsula) could be identified on 
+modern satellite imagery. In comparison to previous datasets, this work resulted in increased spatial accuracy 
+and increased coverage across the island.
+Asia Minor.  The principal source for the main Roman roads and their milestones in Asia Minor was the 
+work by David French100–107 and the Tabula Imperii Byzantini10,12–16,108. This general survey is supplemented 
+by various regional studies for the Euphrates frontier109, Cappadocia110,111, Pontus112, Lycia113, Caria114, and the 
+Küçükmenderes valley115; and by further studies focusing on individual roads (Pilgrim’s road116,117) and cities 
+(Tavium118,119, Neoclaudiopolis120, Pergamum121, Aphrodisias122, and Sagalassos123).
+Many Roman roads were in continual use until the 20th century and thus could be corroborated with 
+Kiepert’s Karte von Kleinasien (1:400,000)124 and the Deutsches Heereskarte (1:200,000)125 and with modern 
+satellite imagery. The remainder of the roads mostly follow modern paved and unpaved roads as recorded on 
+1:100,000 USSR General Staff topographic maps94. A group of abandoned historical roads likely correspond-
+ing to Roman roads were identified on modern satellite imagery principally along the Euphrates frontier (the 
+Melitene–Satala road) and in Lycia (the Patara–Phellos road above Kalkan, etc.). They were digitised in places 
+where these could be corroborated with additional archaeological and historical data. In places where both his-
+torical and modern topographic maps lacked roads that could guide digitisation, a preference was given either 
+to valley bottoms or ridges as suitable places for unobstructed travel. Particular problems occurred in digitis-
+ing roads in dynamic fluvial environments where coastal progression and silting occurs. It necessitated using 
+georeferenced maps published by geoarchaeological research in the Büyük Menderes126,127, Küçükmenderes128, 
+and Dalyan129 river valleys. Detailed archaeological reports and visible remains identifiable on modern satellite 
+imagery permitted the road network to be digitised in the vicinity of several cities with very high accuracy and 
+detail (Ephesus, Magnesia130, Pergamum, Milet, Laodicea, Sagalassos, Tavium).
+
+§ 10
+
+10
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Mountain roads in Pisidia and Pamphylia (Termessus, Selge and Etenna, Antalya Province) were supplied as 
+GPS tracks by Michele Massa and adapted to our data structure. These roads were digitised as part of a project 
+aimed at creating a new archaeological trail in the region, and for the most part have not been published before 
+with the exception of the ‘Döşeme Boğazı’ (Via Sebasteia)131. In comparison to previous datasets, this work 
+resulted in increased spatial accuracy and increased coverage, especially in western and north-eastern Asia 
+Minor.
+Bithynia.  The road data for Bithynia were directly supplied by Barbora Weissova132 and adapted to our data 
+structure. The first descriptions of Roman roads in Bithynia were published in the 19th century133–136. A funda-
+mental contribution to the study of the road system represents W. M. Ramsay’s The Historical Geography of Asia 
+Minor137.
+Bithynia was explored in the last two decades of the 19th century by von Diest, von der Goltz and Anton138–142. 
+Results of their travels are particularly helpful for the present study as they brought to light 28 remains of pave-
+ments of roads and nine bridges with meticulous descriptions of their geographic positions, allowing for the 
+rectification of the courses of ancient roads.
+Researchers in the 20th century focused mainly on the reconstructions of the courses of the supra-regional 
+Pilgrim’s Road116,143,144 and the regional ‘Northern Road’145,146, leaving the course of the Pilgrim’s Road in 
+Nicomedia and following the eastern direction through Prusias ad Hypium-Claudiopolis–Cretia Flaviopolis–
+Hadrianopolis. The development of the roads from the Early Byzantine period onwards was examined by 
+Belke108,147,148 and Avramea149.
+Reconstructions in the present study were furthermore based on nodal points and roads compiled in the 
+Barrington Atlas150, French’s103 compendium of milestones in Pontus and Bithynia, and information about 
+remains of roads and bridges scattered among regional archaeological and epigraphic studies and reports151–159. 
+In comparison to previous datasets, this work resulted in increased spatial accuracy and increased coverage in 
+the Marmara region.
+Rough Cilicia.  The milestones from Cilicia were first compiled by Theodor Mommsen in 1873 as part of CIL 
+III160, in 1902 expanded together with Hirschfeld and Domaszewski, with milestones from Pamphylia and 
+Cilicia. Additional milestone inscriptions in Cilicia were collected by Keil and Wilhelm161, and by Mitford and 
+Bean162,163. French published several studies on local finds164–168 and a new catalogue of milestones169. In 2014, 
+French provided a revised monograph, which includes new milestones from Cilicia106.
+Sayar’s essay published in 2002 on the ancient road connections of Cilicia in the Roman imperial period 
+provided a repetition that was enriched with some milestone inscriptions, listed in Tabula Imperii Byzantini 5, 
+of the road connections of Cilicia170.
+Information from this prior research was combined with new surveys in Rough Cilicia (the regions of 
+Anemurium-Anamur and Diocaesarea/Olba-Uzuncaburç), which began in 2011, to collect and publish mile-
+stone inscriptions from the area. During the fieldwork, several new Roman roads, showing connections between 
+ancient cities, as well as new milestones, were discovered171–174, and previously published inscriptions were 
+re-analysed and re-interpreted in some cases. The identified roads were recorded with GPS and entered into a 
+topographic map (MapSource TOPO). To compile the milestone inscriptions, a database was developed using 
+FileMaker Pro database software, in which the inscriptions were already entered. GPS tracks were adapted to 
+our data structure and incorporated into the dataset. In comparison with previous datasets, this work resulted in 
+increased spatial accuracy and increased coverage in the region.
+Southeastern Europe.  Most of Greece, European Turkey, and parts of Bulgaria were covered by the Tabula 
+Imperii Byzantini9,11,175,176. The Tabula Imperii Romani covered parts of Greece, Albania, North Macedonia, 
+Kosovo, and southern Serbia177–179. Several maps from the Barrington Atlas were used as a basis to digitise espe-
+cially secondary roads in Dacia (Romania), Moesia Superior and Moesia Inferior (Serbia and Bulgaria)180,181.
+Detailed studies for Greece covered mainly the western Peloponnese182,183, including individual city territo-
+ries (Corinth184 and Sicyon185), Attica186–188, Thessaly189, southern Euboea190, and lower Macedonia191. Pritchet 
+described several individual roads192–194. The Via Egnatia, spanning from the Adriatic to the Bosporus, attracted 
+most scholarly attention195–199. It was possible to corroborate most of the roads with the known historical roads 
+presented on the Carte der Europaeischen Tuerkey (1:575,000)200, Carte de la Morée (1:200,000)201, Carte de la 
+Grèce (1:900,000)202, Karten von Attika (1:25,000)203, and modern topographic maps (1:50,000 USSR General 
+Staff)204, since many of these were used until the 20th century or they survive as local roads and tracks. In 
+several cases, it was possible to identify the ancient roads on modern satellite imagery. Pikoulas182,183 provided 
+precise GPS coordinates of the remains of roads which were used for digitisation. In other cases, the roads fol-
+low modern paved and unpaved roads and tracks, marked on modern topographic maps and visible satellite 
+imagery. Several roads in the central Peloponnese (Arcadia) connecting Pheneos, Orchomenos, and Mantinea 
+were added as hypothetical (based on the Carte de la Morée), since they must have existed in the Roman period. 
+Coastal progression re-shaped the landscape in the deltas of several rivers, and georeferenced maps stemming 
+from geoarchaeological research were used in these cases: the Vardar river205,206, the Sperchios river207,208, the 
+Acheron river209 and the Kalamas river210. The road network of Crete should be treated as preliminary, since only 
+limited studies were done on the cities of Aptera and Hierapytna211,212. The rest of the road network was recon-
+structed by connecting identified sites from the Tabula Peutingeriana with known and still existing historical 
+roads identified by Pendelbury213 and corroborated on 1:50,000 British Army topographic maps. In compari-
+son to previous datasets, this work resulted in increased spatial accuracy and increased coverage in Attica, the 
+Peloponnese, Acarnania, and Epirus.
+
+§ 11
+
+11
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+The Roman and ancient road network in Albania was investigated mainly in its southern part214, along 
+the Via Egnatia198, and in the city of Butrint215,216. For the remainder of the roads, the main reference was the 
+Barrington Atlas180. Most of the digitised roads follow modern paved and unpaved roads and tracks found on 
+the 1:50,000 topographic maps (USSR General Staff)217 and corroborated with modern satellite imagery. In 
+comparison to previous datasets, this work resulted mainly in increased spatial accuracy and increased coverage 
+in the region of Butrint.
+A principal overview for Roman roads in Serbia and Kosovo was Petrović7, more detailed albeit limited 
+surveys were conducted around Viminacium (Kostolac, Serbia)218, Ulpiana (Gračanica/Graçanicë, Kosovo)219, 
+and on the road Naissus (Niš, Serbia)–Ratiaria (Arčar, Bulgaria)220,221. For a variety of secondary roads, the 
+main source was the Barrington Atlas180 and the Tabula Imperii Romani177, which were also principal sources 
+for Northern Macedonia. All of the roads could be corroborated with historical and modern roads found 
+on both historical and modern topographic maps (Yugoslavia 1:100,000 by the War Office, 1:575,000 Carte 
+der Europaeischen Tuerkey, and 1:864,000 General-Karte der Europaeischen Turkei und des Konigreiches 
+Griechenland)200,222,223 and identified on modern satellite imagery. In comparison to previous datasets, this 
+work resulted in increased spatial accuracy and increased coverage in several areas along the Danube (e.g., 
+Viminacium).
+An overview of Roman roads in Bulgaria was provided by Madžarov224, which was supplemented by a num-
+ber of studies focusing on Via Militaris225, and the region of the middle Strymon river226. The lower Danube was 
+treated by Panaite227 and Ţentea et al.228, and the geoarchaeological reconstruction of the landscape surrounding 
+ancient Histria (Istria, Romania) was used to reconstruct the roads approaching the city229. The only additional 
+source for European Turkey, besides the Tabula Imperii Byzantini, was a study of a ‘North Road’ by Karaca230. 
+Many of the Roman roads remained in continual use until the 20th century and it was possible to corroborate 
+them with historical topographic maps (Bulgaria 1:126,000, 1:575,000 Carte der Europaeischen Tuerkey, and 
+1:864,000 General-Karte der Europaeischen Turkei und des Konigreiches Griechenland)200,222,231 and modern top-
+ographic maps (1:100,000 USSR General Staff)232. Some roads that do not appear on these maps (mainly along 
+the lower Danube and the Danube delta) were digitised using modern paved and unpaved roads and tracks that 
+connect the ancient sites obtained from modern satellite imagery. In comparison to previous datasets, this work 
+resulted in increased spatial accuracy and increased coverage in all areas south of the Danube.
+The Roman roads of Dacia (Romania) were treated by Fodorean233,234. The data on Roman sites was improved 
+by consulting the dataset of archaeological sites from the National Archaeological Repertory (RAN) of Romania 
+(http://ran.cimec.ro/). Most of these roads were corroborated with historical topographic maps (1:200,000 by 
+Austria-Hungary military mapping), modern topographic maps (1:100,000 USSR General Staff)235,236, and mod-
+ern satellite imagery. The roads typically follow the course of modern paved and unpaved roads, and tracks. In 
+comparison to previous datasets, this work resulted in increased spatial accuracy and increased coverage in the 
+Transylvanian plateau.
+Italy.  The roads in central Italy have Rome as a focal point, they are numerous, many are named and are well 
+known237. The roads published in the Barrington Atlas synthesised the previously published information and 
+were used as a starting point. It was supplemented by the works of Crainz and Giuliani238 and Valenti239. The 
+digital documentation offered by the Appia Regina Viarum (http://appia.beniculturali.it/appia/) project has been 
+used to reconstruct the course of the Via Appia. Works used to identify possible road layouts in Northern Italy 
+include, Bosio240 and Mateazzi27 for the Venice area, Page241 and Luccardini242 for the Po valley and Liguria, and 
+Nouvel and Cramate243 for Alpine routes, in addition to the Barrington Atlas244,245. Finally, most of the Roman 
+roads of Puglia, Basilicata and Calabria have been digitised following the Barrington Atlas246,247 and using 
+sources such as Zocco248 and Ceraudo249. In comparison to previous datasets, this work resulted in increased 
+spatial accuracy and increased coverage in the Alpine piedmont.
+Northern Campania and the middle Volturno valley.  The road data is based on the work by Prof. Giuseppina 
+Renda250–253, which in turn is based on a diversity of sources: archaeological documentation, fieldwalking and 
+direct knowledge of the territory, combined with literary and ancient itineraria, epigraphic, ancient and con-
+temporary cartographic sources, and supported by remote sensing and spatial analysis. The dataset originates 
+from field surveys of the tracks, combined with the digitisation of ancient cartography and the results of photo 
+interpretation and archaeological excavation. In comparison to previous datasets, this work resulted in increased 
+spatial accuracy and increased coverage in Campania.
+Sardinia.  The location of Roman roads in Sardinia was digitised using the Roman road system as presented by 
+Attilio Mastino254 and digitised by Lewis255. Roman roads were predominantly identified from excavation and 
+survey data. Where possible, in-situ milestones were also utilised. In comparison to previous datasets, this work 
+resulted mainly in increased spatial accuracy.
+Gallia.  In Narbonensis (southern France), one of the most important roads was the Via Domitia, which has 
+been studied by Laforgue et al.256. The territory and the roads from this region have been studied by Leveau257. 
+The eastern part of this region was published by Leveau and Segard258 (after Benoit259), while Passelac260 has been 
+working on the route of the Via Aquitania. In the region of Aquitania, we relied on data from the Aquitaviae 
+research group, who conducted a field survey of Roman roads (https://aquitaviae.hypotheses.org/). Some of the 
+most recent sources used to digitise Roman roads in this region have been Baret261 and Cribeller262. For com-
+pleting the Lugdunensis province (northern and central France), the work of Bayard and Lemaire263, Cloppet264, 
+Cribellier265, Ferdière, Monnier and Cassard were used266. Nouvel and Venault267 studied the Roman roads of the 
+
+§ 12
+
+12
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Alps. Provost268 and Taboué269 were primary sources for north-east of France. For the region of Bretagne, we also 
+have used the information provided by the Voies Romaines de Bretagne (https://voies-romaines-bretagne.com/
+index.html). In comparison to previous datasets, this work resulted in increased spatial accuracy and increased 
+coverage in northern France and Belgium.
+The Iberian Peninsula.  As general sources, we have used Arias’ publication about all Roman roads of the 
+Iberian peninsula270, completing certain areas with information from the Barrington Atlas271–274. The northeast-
+ern territories have been studied in detail by de Soto275. Magallón276 published all the Roman roads of the central 
+and western Pyrenees and Pre-Pyrenees regions. Arasa and Rosselló277 published a book about the Roman roads 
+of the western coast of the peninsula. The Roman roads of the Baetican province have been studied by Corso278 
+and Sillières279. Lusitania and the Portuguese territories were studied by Mantas and Alvarez Martinéz280. For 
+the territory of Castilla y León, the principal source was Moreno Gallo (https://www.viasromanas.net/). Finally, 
+to complete the Northwestern part of the Iberian peninsula, we used the work done by Argüelles-Álvarez281, 
+Güimill-Fariña and Parcero-Oubiña282, Losada Pérez283 and Rodríguez Colmenero284. In comparison to pre-
+vious datasets, this work resulted in increased spatial accuracy and increased coverage across the whole of the 
+Iberian peninsula.
+Germaniae, Raetia and Noricum.  The principal reference source for the digitisation of roads in the upper 
+Germanian and upper Danubian provinces (Raetia, Noricum) and the Alps was the Barrington Atlas244,285 and 
+Corpus Inscriptionum Latinarum286, which also provided data on the milestones and the itineraries. The com-
+munication and exchange networks in the Alps were examined by Flügel et al.287. The routes starting in the Po 
+valley and leading up to the Alpine passes were examined by Bosio240. In comparison to previous datasets, this 
+work resulted mainly in increased spatial accuracy.
+Pannonia.  The principal reference source for the digitisation of roads in Pannonia (roughly modern day 
+Hungary, on the left bank of the Danube and eastern Austria) was the Barrington Atlas288. A comprehensive 
+description of the Limes road and associated sites was provided by the Danube Limes project, conducted in 
+the context of inscribing the Danubian Limes as a UNESCO World Heritage Site289,290. Recent research con-
+centrated on the site of Brigetio (Komárom, Hungary)291. The local road network in the hinterland of Savaria 
+(Szombathely, Hungary) was briefly examined by Borhy et al.292 and around nearby Arrabona (Győr, Hungary) 
+by Teichner293. The road network around the legionary camp and the civil settlement at Carnuntum (Petronell 
+and Bad Deutsch-Altenburg, Austria) was based on the published maps by Gugl et al.294. In comparison to 
+previous datasets, this work resulted in increased spatial accuracy and increased coverage in the region of 
+Carnuntum.
+Lower Germania, the Dutch part of the Roman frontier.  The reconstructions of the Dutch Roman road system 
+south of the Rhine are based primarily on registered observations in the Dutch national archaeological data-
+base system, ARCHIS (https://archis.cultureelerfgoed.nl/), and are supplemented with information from the 
+Dutch national repository for archaeological research data, DANS DataverseNL (https://dataverse.nl/dataverse/
+dans/). While usually quite accurate in terms of location, many observations have low degrees of accuracy when 
+it comes to dating, simply being referred to as ‘Roman’. Establishing an end date for the observed segments is 
+often especially problematic. Coverage is best for the western part of the Rhine frontier (from Utrecht to the 
+North Sea) and in the province of Limburg (the valley of the Maas and the so-called Via Belgica). Conjectured 
+and hypothesised road sections are mostly based on maps and descriptions in the secondary literature295–298. 
+These mostly rely on archaeological, historical and topographical analysis, and their accuracy can often not be 
+assessed. Notably, reconstructions for the southwestern part of the Netherlands (Zeeland, parts of Zuid-Holland 
+and most of Noord-Brabant) are either absent or have no underlying evidence, due to the major changes of the 
+landscape since the Roman period. No additional modelling or reconstruction was attempted. In comparison 
+to previous datasets, this work resulted in increased spatial accuracy and increased coverage along the Rhine.
+Lower and Upper Germania, Gallia Belgica, and the Meuse and Scheldt basins.  For the Scheldt and Meuse 
+basins, the project used the detailed reconstructions by M.-H. Corbiau299–303, supplemented by various regional 
+studies297,304–309. Despite a large amount of data, several regions remain underrepresented, such as the (Campine) 
+Meuse-Demer-Scheldt area. Notably, the dataset exclusively relies on digitisation of published sources and does 
+not represent additional analyses. The data was compiled as part of the project Inland Waterways in the Roman 
+Transport Network of the Gallic and Germanic Provinces (c. 50 BC–c. AD 400, https://research.flw.ugent.be/en/
+projects/inland-waterways-roman-transport-network-gallic-and-germanic-provinces). In comparison to pre-
+vious datasets, this work resulted in increased spatial accuracy and increased coverage in north-eastern France 
+and Belgium.
+Britannia.  The reconstruction of the Roman road system in Britain is primarily based on recorded obser-
+vations by Margary310. Additional roads in the south-east midlands of Britain are conjectured by the Viatores 
+group311. These two sources were digitised by Bishop312. To create an interconnected network, a number of road 
+sections were connected using straight lines313. In comparison to previous datasets, this work resulted mainly in 
+increased spatial accuracy.
+Data cleaning. 
+A data cleaning phase was designed for this collaborative data collection effort, which 
+included three steps: 1) ensuring consistent use of standardised terminology across data records; 2) proofreading 
+
+§ 13
+
+13
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+and corrections of all textual fields; 3) checking for topological continuity and identifying topological errors in the 
+vector polyline layer containing road segments. First, standardised terminology was applied to all fields following 
+Table 2 (e.g., ‘Main Road’/’Secondary Road’, ‘CE’/’BCE’, etc.). Second, all ancient place names were corrected to 
+conform to the Latin and Greek versions as recorded in the Barrington Atlas of the Greek and Roman World8 and 
+the Pleiades dataset. Modern place names were derived from modern topographic maps, but omitting diacritic 
+marks and other grammatical markings. Diacritics were retained only for personal names in the ‘Citation’ and 
+‘Bibliography’ fields. Third, the vector geometry of all road segments was checked, so that all are cut to inter-
+sections with other roads and are connected with (i.e., snapped to) vertices at the intersections. Continuity of 
+road names and itineraries was checked, so they do not contain gaps or are not otherwise disconnected (e.g., the 
+‘Via Appia’ will be presented as a continuous line of vector segments, same as all roads belonging to the ‘Tabula 
+Peutingeriana’ itinerary). The data cleaning was performed manually in GIS by a small team of three people over 
+the course of four months.
+Data Records
+The dataset is available in an open Zenodo repository314 with a canonical citation315. It contains 14,769 data 
+records (road segments) and is stored as a polyline vector layer in the shapefile format (itinere_roads.shp), as a 
+geopackage (itinere_roads.gpkg), and as a geojson database (itinere_roads.geojson). The shapefile and geopack-
+age is projected onto the WGS 1984 World Mercator (EPSG:3395) coordinate system, while the geojson database 
+is in the WGS 1984 (EPSG:4326) coordinate system. The Zenodo repository was chosen over a subject-specific 
+repository to encourage findability and reuse beyond the field of archaeology, given the cross-disciplinary value 
+of the dataset. The total size of the shapefile and associated files is 144 MB; the geopackage is 33.62 MB; the geoj-
+son database is 78.05 MB. The files can be opened in any GIS software or spatial database. Each data record con-
+tains only a shortened bibliographical reference (name and year), and all full references are stored in an openly 
+accessible Zotero bibliography (https://www.zotero.org/groups/5141113/itiner-e) and attached to the Zenodo 
+repository in bibtex format (.bib). The unchanging version of the dataset as described in this article is stored on 
+Zenodo314 with a canonical citation (https://itiner-e.org/).
+Technical Validation
+The available sources differ significantly between regions of the former Roman Empire due to preservation and 
+research biases (see Methods). Some areas have good preservation of traces of roads in the landscape, while in 
+others it is more obscured due to land use and building activity; some areas received vast amounts of research 
+attention in the form of surveys and excavations, and others have not. The accessibility to the authors of sources 
+and local knowledge from the roughly 40 countries in Europe, Africa and Asia that lie inside the boundaries 
+of the former Roman Empire has also put practical limits on completeness. Some areas concern a significant 
+increase in the number and accuracy of roads (e.g., the Iberian Peninsula, Egypt, Greece), others a significant 
+increase in accuracy (e.g., the southern Levant), and yet others remained more similar to previous digitisations 
+but with added metadata (e.g., some Central European regions). This has resulted in heterogeneities across the 
+dataset in road density, spatial accuracy of road digitisation, and source reliability.
+We evaluate and visualise this incompleteness and heterogeneity of the data by using the terminology and 
+methodology proposed by Oštir et al.316 and Nuninger et al.317 to create a set of maps: road density (Fig. 5a) and 
+number of vertices (Fig. 5b) are combined in a representativity map (Fig. 5c), which is in turn combined with 
+source reliability (Fig. 6b), into a final confidence map (Fig. 6c). By establishing these maps as the basis for cur-
+rent knowledge about Roman roads, it will be possible to address some of these gaps through future projects that 
+will further improve the digitised routes on our map through collaborative efforts.
+Units of analysis. 
+The research area was divided into polygons measuring 0.5° × 0.5° (latitude and longi-
+tude). Polygons overlapping the ocean and seas were clipped to follow the coastlines. Polygons were only included 
+in the confidence maps if they met two criteria: 1) intersecting with at least one road segment; 2) within the 
+boundaries of the Roman Empire. This means polygons containing no road data in our dataset were excluded 
+from the confidence analysis, including desert areas and small islands (e.g., Malta). The results for polygons at the 
+borders of the analysis region (Fig. 5) suffer from edge effects: they receive lower values than would be expected, 
+due either to the polygon that extends beyond the borders of the Empire not covered in this research (Lower 
+Rhine, Upper and Middle Danube) or to small seacoast polygons with few road segments.
+Representativity map. 
+The aim of the representativity map (Fig. 5c) is to visualise and quantify the spatial 
+heterogeneity, resolution, and accuracy of the collected data. Representativity in the current context of the road 
+dataset means two things: a) whether a region contains many roads that likely represent a complete road network 
+(coverage), and b) whether roads are digitised in high detail (spatial resolution). To describe the dataset regard-
+ing coverage and resolution we use road density (m/km2, Fig. 5a) and vertices (number of vertices/km, Fig. 5b). 
+Vertices represent edit points of each road segment in our dataset and in this way directly reflect the level of spa-
+tial resolution with which each road segment was digitised (roads digitised in higher resolution will have more 
+vertices than roads digitised in lower resolution). The data were standardised within the polygons (units of anal-
+ysis) in relation to the global (theoretical) mean value. In this way, we can compare the differences across regions 
+to find areas where the data conforms to the average, is overrepresented, or is underrepresented compared to the 
+global mean value. On the one hand it will be possible to identify areas of high road density and high resolution, 
+which are therefore highly representative of the potentially complete Roman road network. On the other hand 
+it will be possible to identify areas of low road density and low resolution, i.e., areas where the road network is 
+underrepresented in the dataset. We employ these two metrics (road density and vertices) to analyse represent-
+ativity for several reasons. Taking into account only road density would underrepresent areas where lower road 
+
+§ 14
+
+14
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+density is expected (such as mountains, deserts, etc.). On the other hand, considering only vertices would over-
+represent areas with complicated road profiles – such as mountains where roads tend to be more sinuous than on 
+plains. By combining these two metrics it is possible to better capture overall representativity of the dataset and to 
+mitigate effects caused by its heterogeneity.
+Road density.  The mean value used is the global road density computed as the fraction of total road length over 
+the total area of the polygons.
+Global road density = 299,171,310.141 m / 4,819,775 km2  = 62.07 m/km2
+The road density for each polygon is then calculated and the mean expected value (global road density) is 
+subtracted from the values in the polygons.
+Difference in road density = Road density in a polygon – Global road density
+The resulting difference values are then classified into four categories representing the difference of the 
+local road density compared to the global road density calculated in multiples of the global road density 62.07 
+(Table 3). The cut-off values were adapted and modified from the original methodology used by Oštir and 
+Nuninger316,317. A value of ‘0’ represents no difference from the global road density, so the value between 0–1 
+times the global road density are considered as ‘Average’ representativity. Below ‘0’ signifies lower representativ-
+ity than the global road density. The values for ‘Above Average’ and ‘Exceptional’ represent a difference of 1–4 
+times, and more than 4 times higher than the difference from the global road density respectively.
+Vertices.  The values of vertices per road length are normalised in a similar fashion as with the road density, first 
+a global value is calculated:
+Global vertices per road length = 1,031,791 vertices / 299,171.31 km = 3.448 vertices/km
+The values are aggregated for each polygon of analysis and the global value is subtracted from the value of 
+each polygon. This difference is divided into four categories (Table 4), based on the same rule as was done previ-
+ously with the road density categories above.
+Representativity map results.  To compose the final representativity map, the reclassified values of both road 
+density and vertex count (Tables 3 and 4) are added together and divided by two (both categories are given equal 
+weight). The resulting number is rounded down to arrive at the final representativity value used in the repre-
+sentativity map (Fig. 5c, Table 5). E.g., if the road density value is ‘Average’ (30) and vertex count ‘Above Average’ 
+(20), the resulting value is calculated as 30 + 20 = 50, 50/2 = 25, and 25 is rounded to 20 (‘Above Average’). We 
+chose to round the values to the ‘better’ category in order to reflect that at least one of the used metrics is more 
+representative for the description of the data in the affected unit of analysis.
+0
+1 000 Km
+0
+1 000 Km
+Representativity Reclassified
+Low
+ 40
+Average
+ 30
+Above Average
+ 20
+Exceptional
+ 10
+a
+b
+c
+Fig. 5  The representativity map (c) is created by numerically reclassifying and summarizing the (a) road density 
+map and (b) vertex count map.
+
+§ 15
+
+15
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+0
+1 000 Km
+Representativity Reclassified
+Low
+ 40
+Average
+ 30
+Above Average 20
+Exceptional
+ 10
+Reliability
+Reclassified
+Low
+ 3
+High
+ 1
+Medium
+ 2
+0
+1 000 Km
+ 13
+ 11
+ 12
+ 23
+ 21
+ 22
+ 33
+ 31
+ 32
+ 43
+ 41
+ 42
+Low
+High
+Exceptional
+Above Average
+Average
+Low
+Reliability
+Representativity
+a
+b
+c
+Fig. 6  The confidence map is created by numerically reclassifying and summing the (a) representativity and (b) 
+reliability maps. (c) Roman road data overlaid on the confidence map.
+Difference in road density
+Representativity
+Reclassified values
+<0
+Low (also missing values)
+40
+>= 0 <=62.07
+Average
+30
+>62.07 <=248.37
+Above Average
+20
+> 48.37
+Exceptional
+10
+Table 3.  Representativity categories based on differences in road density. ‘0’ represents no difference from the 
+global road density; categories are binned by 1 and 4 multiples of the global road density 62.07.
+
+§ 16
+
+16
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+The representativity map (Figs. 5c; 6a) visualises and quantifies the spatial heterogeneity, resolution, and 
+accuracy of the collected data316,317. Of the 38.93% of the study area that has low representativity, 20.63% con-
+cerns deserts and 6.48% mountainous areas. Future data collection efforts should focus in particular on the 
+remaining 11.82% of low representativity in areas including Northern England, Cornwall, the Upper and Middle 
+Danube, Tuscany and Marche in Italy, Corsica, Sardinia, and central Anatolia.
+Reliability map. 
+The aim of the reliability map (Fig. 6b; Table 6) is to assess the quality of the sources used for 
+the road data collection. This represents a value judgement about the sources used by the researchers responsible 
+for the data collection on a region-by-region basis. Three categories of reliability are defined: high, medium, and 
+low. High reliability represents areas with ample and detailed academic publications, often composed of large 
+national projects (e.g., the Carte archéologique de la Gaule in France) or regional surveys and syntheses providing 
+data in high-resolution spatial accuracy. Medium reliability is reserved for less detailed and lower-resolution 
+sources, which in our case include some of the previous efforts mapping the Roman world (the Barrington Atlas of 
+the Greek and Roman World, Tabula Imperii Romani, and Tabula Imperii Byzantini) whose data were re-digitised 
+and upscaled using additional sources and our methodology described above. Low reliability represents regions 
+with little coverage in past scholarship or with very low resolution of data and therefore low reliability of the dig-
+itised geometry of the roads. In other instances, it represents areas where our own digitisation efforts only used 
+previous large-scale and low-resolution resources (the Barrington Atlas). The reliability categories are reclassified 
+into a numeric code using the following key:
+The high reliability areas in North Africa, the Near East, Asia Minor, and Greece represent some of the more 
+recent detailed regional-focused research projects (e.g., the Desert Networks project in the Eastern Desert of 
+Egypt). The high reliability of Spain is thanks to the previous efforts of the Mercator-e project (https://fabri-
+cadesites.fcsh.unl.pt/mercator-e/). The high reliability of France and the Benelux countries is thanks to research 
+carried out by project collaborators (Philip Verhagen and Toon Bongers). The moderate reliability of Portugal, 
+Britain, Italy and the eastern Balkans is due to employing lower resolution sources, mostly region-based over-
+views. Most low reliability desert areas represent regions with only ‘Hypothetical’ road segments, i.e., segments 
+with very low reliability in the digitised geometry and outdated scholarship. The two large Mediterranean islands 
+– Corsica and Crete – together with the western Balkans and the Upper and Middle Danube region are covered 
+only using the low-resolution maps published in the Barrington Atlas.
+Confidence map. 
+The representativity and reliability maps were subsequently combined to create the con-
+fidence map (Fig. 6c). It is meant as a tool to evaluate confidence and reliability in spatial analysis results that use 
+the data316,317. The representativity and reliability maps are reclassified into numerical values, rasterized, and using 
+map algebra added up to create a simple matrix of summed representativity and reliability.
+The confidence map (Fig. 6c) reveals areas for which open digital data collection should be prioritised: cat-
+egories 33, 42 and 43 (39.51%). Among the more significant missing data gaps in this category are several areas 
+of northern Italy (Tuscany, Marche, and northern Po valley), the western Danube, western Balkans, and Corsica. 
+Difference in vertices/road length
+Representativity
+Reclassified values
+<=0
+Low (also missing values)
+40
+>0 <=3.447
+Average
+30
+>3.447 <=13.788
+Above Average
+20
+>13.788
+Exceptional
+10
+Table 4.  Representativity categories based on differences in vertices/road length. ‘0’ represents no difference 
+from global vertices per road length; categories are binned by 1 and 4 multiples of the global vertices per road 
+length 3.447.
+Representativity
+Reclassified value
+Low (also missing values)
+40
+Average
+30
+Above Average
+20
+Exceptional
+10
+Table 5.  Representativity values used in the final representativity map.
+Reliability
+Reclassified value
+Low
+3
+Medium
+2
+High
+1
+Table 6.  Reliability categories.
+
+§ 17
+
+17
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Other areas in these categories concern deserts or suffer from edge effects (see Units of analysis). Curious is the 
+case of high reliability and low representativity areas mainly in Western Europe (category 41, 7.73%) – some 
+(especially upland) areas exhibit lower digitisation resolution, while in other areas the environmental factors 
+influencing human settlement and movement potential might lower representativity (such as floodplains of the 
+lower Rhine and Landes de Gascogne).
+While developing the methodology, we consulted with area experts to better understand local historical 
+and environmental conditions that shaped the Roman road network. This expert knowledge helped to improve 
+our methodological workflow and our understanding of the Roman road network in its complexity. There is 
+inherent bias in all archaeological and historical data, stemming from human and geomorphological transfor-
+mation processes, accidents of survival, and research biases. Throughout this process we attempted to minimise 
+the potential for errors and omissions that would negatively impact the resulting dataset. The resulting dataset 
+reflects these biases as shown on the confidence map, whilst representing the most comprehensive open digital 
+dataset of Roman roads.
+Usage Notes
+Itiner-e is valuable for future research on ancient mobility and trade, and the long-term development of trans-
+port infrastructure in Europe, the Near East and North Africa. Its spatial resolution means it can be used for 
+both regional and Empire-wide studies. Our confidence map can be used to support future data collection 
+work that can focus on areas of particularly low reliability and representativity to continue to fill in the gaps. 
+Such focused work can expect particular growth in the knowledge about the existence and location of second-
+ary roads. We also present an online platform (https://itiner-e.org) that allows Itiner-e to grow, and to address 
+the incompleteness and heterogeneity revealed by our confidence maps (Fig. 7). The Itiner-e platform allows a 
+scholarly community to add new road data as it becomes available, or to recommend corrections and alternative 
+interpretations of existing road data.
+Data availability
+The dataset is available in an open Zenodo314 repository (https://doi.org/10.5281/zenodo.17122148) and with a 
+canonical citation on the Itiner-e platform (https://itiner-e.org). The Zenodo repository contains the data stored 
+in shapefile format (itinere_roads.shp and associated files), as a geopackage (itinere_roads.gpkg), and as a geojson 
+database (itinere_roads.geojson). In addition, it contains a data field description file (Data field description.docx) 
+and bibliography file (Itiner-e bibliography.bib).
+Code availability
+No customised code was produced to create or analyse this dataset. Specifically, the data was manually 
+digitised with a target spatial resolution of 5–200 m on a GIS platform and stored as a single data record in a 
+vector layer with an associated attribute table. The dataset is available on Zenodo at: https://doi.org/10.5281/
+zenodo.17122148.
+Fig. 7  Screenshot of Itiner-e.org, a linked open data gazetteer for managing, querying, editing and expanding 
+data about ancient roads, including a routing tool for recreating ancient journeys over roads and an immersive 
+3D landscape representation.
+
+§ 18
+
+18
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Received: 3 July 2025; Accepted: 16 October 2025;
+Published: xx xx xxxx
+References
+ 1. Cuntz, O. Die Grundlagen der Peutingerschen Tafel. Hermes 29, 586–596 (1894).
+ 2. Miller, K. Itineraria Romana. Römische Reisewege an Der Hand Der Tabula Peutingeriana Dargestellt. (Strecker und Schröder, 
+Stuttgart, 1916).
+ 3. Cuntz, O. Itineraria Romana, Volumen Prius, Itineraria Antonini Augusti et Burdigalense. (Teubner, Stuttgart, 1990).
+ 4. Löhberg, B. Das ‘Itinerarium Provinciarum Antonini Augusti’: Ein Kaiserzeitliches Straßenverzeichnis Des Römischen Reiches; 
+Überlieferung, Strecken, Kommentare, Karten. (Frank & Timme, Berlin, 2010).
+ 5. Talbert, R. J. A. Rome’s World: The Peutinger Map Reconsidered. (Cambridge University Press, Cambridge, 2010).
+ 6. Salama, P. Les Voies Romaines de l’Afrique Du Nord. (Imprimerie officielle du gouvernement general de l’Algerie, Alger, 1951).
+ 7. Petrović, V. P. Les voies et agglomérations romaines au coeur des Balkans: le cas de la Serbie. (Ausonius éditions, Bordeaux Pessac, 
+2019).
+ 8. Barrington Atlas of the Greek and Roman World. (Princeton University Press, Princeton, 2000).
+ 9. Koder, J. & Hild, F. Tabula Imperii Byzantini 1: Hellas Und Thessalia. (Verlag der Österreichischen Akademie der Wissenschaften, 
+Wien, 1976).
+ 10. Hild, F. & Restle, M. Tabula Imperii Byzantini 2: Kappadokien (Kappadokia, Charsianon, Sebasteia Und Lykandos). (Verlag der 
+Österreichischen Akademie der Wissenschaften, Wien, 1981).
+ 11. Soustal, P. Tabula Imperii Byzantini 3: Nikopolis Und Kephallenia. (Verlag der Österreichischen Akademie der Wissenschaften, 
+Wien, 1981).
+ 12. Belke, K. & Restle, M. Tabula Imperii Byzantini 4: Galatien Und Lykaonien. (Verlag der Österreichischen Akademie der 
+Wissenschaften, Wien, 1984).
+ 13. Hild, F. & Hellenkemper, H. Tabula Imperii Byzantini 5: Kilikien Und Isaurien. (Verlag der Österreichischen Akademie der 
+Wissenschaften, Wien, 1990).
+ 14. Belke, K. & Mersich, N. Tabula Imperii Byzantini 7: Phrygien Und Pisidien. (Verlag der Österreichischen Akademie der 
+Wissenschaften, Wien, 1990).
+ 15. Belke, K. Tabula Imperii Byzantini 9: Paphlagonien Und Honorias. (Verlag der Österreichischen Akademie der Wissenschaften, 
+Wien, 1996).
+ 16. Hellenkemper, H. & Hild, F. Tabula Imperii Byzantini 8: Lykien Und Pamphylien. (Verlag der Österreichischen Akademie der 
+Wissenschaften, Wien, 2004).
+ 17. Dalgaard, C.-J., Kaarsen, N., Olsson, O. & Selaya, P. Roman roads to prosperity: Persistence and non-persistence of public 
+infrastructure. J. Comp. Econ. 50, 896–916 (2022).
+ 18. Flückiger, M., Hornung, E., Larch, M., Ludwig, M. & Mees, A. Roman Transport Network Connectivity and Economic Integration. 
+Rev. Econ. Stud. 89, 774–810 (2022).
+ 19. Chevallier, R. Les Voies Romaines. (Picard, Paris, 1997).
+ 20. French, D. H. The Roman Road-System of Asia Minor. in Aufstieg und Niedergang der römischen Welt 2. Principat, Band 7/2. 
+Halbband Politische Geschichte (Provinzen und Randvölker: Griechischer Balkanraum; Kleinasien) (ed. Temporini, H.) 698–729 (De 
+Gruyter, Berlin, 1980).
+ 21. Heřmánková, P., Kaše, V. & Sobotková, A. LIRE (v1.0.0) [Data set]. Zenodo https://doi.org/10.5281/zenodo.5074774 (2021).
+ 22. Kolb, A. Via ducta – Roman Road Building: An Introduction to Its Significance, the Sources and the State of Research. in Roman 
+roads: New Evidence – New Perspectives (ed. Kolb, A.) 3–21 (De Gruyter, Berlin and Boston, 2019).
+ 23. de Soto, P. Mercator-e Project. Mercator-e Project https://fabricadesites.fcsh.unl.pt/mercator-e/ (2016).
+ 24. ESRI. World Imagery. (2009).
+ 25. Google. Google Satellite.
+ 26. Center for Advanced Spatial Technologies, University of Arkansas & U.S. Geological Survey. Corona Atlas & Referencing System. 
+https://corona.cast.uark.edu/.
+ 27. Matteazzi, M. All the Roads to Patavium: Morphology, Genesis and Development of the Roman Road Network Around Padua. 
+Open Archaeol. 3 (2017).
+ 28. Piganiol, A. Atlas de centuriations romaines de Tunisie. 1:50,000 (Ministère des travaux publics et des transports, Paris, 1959).
+ 29. Dodinet, M., Leblanc, J. & Vallat, J.-P. Etude morphologique de paysages antiques de Syrie. in Structures rurales et sociétés antiques. 
+Actes du colloque de Corfou (14-16 mai 1992) (eds Doukellis, P. & Mendoni, L.) 425–442 (Université de Franche-Comté, Besançon, 
+1994).
+ 30. Digital Elevation - Shuttle Radar Topography Mission (SRTM) Void Filled. https://doi.org/10.5066/F7F76B1X.
+ 31. Euzennat, M. Map 28 Mauretania Tingitana. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 457–466 
+(Princeton University Press, 2000).
+ 32. Akerraz, A. & Rebuffat, R. El Qsar el Kebir et la route interieure de Mauretanie Tingitaine entre Tremuli et Ad Novas. in Histoire et 
+archéologie de l’Afrique du nord, Actes du IVe colloque international, Tome II l’armée et les affaires militaires (ed. Trousset, P.) 367–408 
+(Éditions du CTHS, Paris, 1991).
+ 33. Liman, H. & Rebuffat, R. Une voie romaine frontalière. in Les Espaces Frontalieres dans l’Histoire du Maroc (eds Siraj, A. & Berahab, 
+O.) 13–26 (Université Hassa II, Mohammedia, 1999).
+ 34. Morocco. 1:200:000. (Army Map Service, Washington D.C., 1942).
+ 35. Salama, P. Les voies romaines de Sitifis à Igilgili. Un exemple de politique routière approfondie. Antiq. Afr. 16, 101–134 (1980).
+ 36. Gsell, S. Atlas Archéologique de l’Algérie: Édition Spéciale Des Cartes Au 200.000e. (O. Zeller, Osnabrück, 1973).
+ 37. Schmidt, I., Cagnat, R. & Dessau, H. Corpus Inscriptionum Latinarum VIII: Inscriptiones Africae Latinae, Supplementi Pars III, 
+Inscriptiones Mauretaniae. Miliaria et Instrumentum Domesticum. (G. Reimer, Berlin, 1904).
+ 38. Actes Du Deuxième Colloque International, Le Réseau Routier Dans Le Maghreb Antique et Médieval. (Université de Sousse, Sousse, 
+2016).
+ 39. Algeria. 1:50,000 (Army Map Service, Washington D.C., 1942).
+ 40. Algeria. 1:200,000 (Army Map Service, Washington D.C., 1942).
+ 41. Tunisia. 1:50,000 (Army Map Service, Washington D.C., 1942).
+ 42. Tunisia. 1:100,000 (Army Map Service, Washington D.C., 1942).
+ 43. Tunisia. 1:200,000 (Army Map Service, Washington D.C., 1942).
+ 44. Mattingly, D. J. Tripolitania. (B.T. Batsford Limited, London, 1995).
+ 45. Goodchild, R. G. Tabula Imperii Romani, Map of the Roman Empire, Sheet H.I. 33 Lepcis Magna. (The Society of Antiquaries of 
+London, Oxford, 1954).
+ 46. Goodchild, R. G. Tabula Imperii Romani, Map of the Roman Empire, Sheet H.I. 34 Cyrene. (The Society of Antiquaries of London, 
+Oxford, 1954).
+ 47. Reynolds, J. M., Roueché, C. M., Bodard, G. & Barron, C. Inscriptions of Roman Tripolitania (2021). (2021).
+ 48. Reynolds, J. M., Roueché, C. M. & Bodard, G. Inscriptions of Roman Cyrenaica (2020). (Society for Libyan Studies, 2020).
+
+§ 19
+
+19
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 49. Zocchi, A. The periphery of Lepcis Magna: New data related to the ancient road network and land partition. Libyan Stud 49, 51–79 
+(2018).
+ 50. Abdrbba, M. O. Road Networks in Cyrenaica during the Greek and Roman Periods: Cyrene in Context. Quad. Archeol. Della Libya 
+22, 17–22 (2020).
+ 51. The Archaeology of Fazzān. (The Society for Libyan Studies, Tripoli, 2003).
+ 52. Tripoli. 1:100,000 (Army Map Service, Washington D.C., 1943).
+ 53. Cyrenaica. 1:100,000 (Army Map Service, Washington D.C., 1942).
+ 54. North Africa. 1:250,000 (Army Map Service, Washington D.C., 1959).
+ 55. Bubenzer, O. & Bolten, A. Top down: New satellite data and ground-truth data as base for a reconstruction of ancient caravan 
+routes. Examples from the Western Desert of Egypt. in Desert Road Archaeology (eds Förster, F. & Riemer, H.) vol. 27 61–76 
+(Heinrich-Barth Institut, Köln, 2013).
+ 56. Bernand, A. Map 74 Delta. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 1200–1208 (Princeton 
+University Press, 2000).
+ 57. Müller-Wollermann, R. Map 75 Memphis-Oxyrhynchus. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+1209–1224 (Princeton University Press, 2000).
+ 58. Meredith, D. Tabula Imperii Romani, Map of the Roman Empire, Sheet N.G. 36 Coptos. (The Society of Antiquaries of London, 
+Oxford, 1958).
+ 59. Paprocki, M. Roads in the Deserts of Roman Egypt: Analysis, Atlas, Commentary. (Oxbow Books, Oxford and Philadelphia, 2019).
+ 60. Sidebotham, S. E. & Zitterkopf, R. E. Surveying the via nova Hadriana: the emperor Hadrian’s desert highway in Egypt. Minerva 
+Int. Rev. Anc. Art Archaeol 17, 34–35 (2006).
+ 61. Sidebotham, S. E. & Gates-Foster, J. E. The Archaeological Survey of the Desert Roads between Berenike and the Nile Valley. 
+Expeditions by the University of Michigan and the University of Delaware to the Eastern Desert of Egypt, 1987-2015. (American 
+Schools of Oriental Research, Boston, 2019).
+ 62. Cuvigny, H. et al. (eds.) La route de Myos Hormos: l’ armée romaine dans le désert Oriental d’Égypte. (Institut français d’archéologie 
+orientale, Caire, 2003).
+ 63. Brun, J.-P. & Cuvigny, H. (eds.) Didymoi: une garnison romaine dans le désert oriental d’Égypte: praesidia du désert de Bérénice IV. 
+(Institut français d’archéologie orientale, Le Caire, 2011).
+ 64. Crépy, M., Manière, L. & Redon, B. Roads in the sand: Using data from modern travelers to reconstruct the ancient road networks 
+of Egypt’s Eastern Desert. in The Archaeologies of Roads (ed. Kalaycı, T.) 245–274 (Digital Press at the University of North Dakota, 
+Grand Forks, 2023).
+ 65. Manière, L., Crépy, M. & Redon, B. Building a Model to Reconstruct the Hellenistic and Roman Road Networks of the Eastern 
+Desert of Egypt, a Semi-Empirical Approach Based on Modern Travelers’ Itineraries. J. Comput. Appl. Archaeol. 4, 20–46 (2021).
+ 66. Manière, L., Crépy, M. & Redon, B. Geospatial Data from the “Building a Model to Reconstruct the Hellenistic and Roman Road 
+Networks of the Eastern Desert of Egypt, a Semi-Empirical Approach Based on Modern Travelers’ Itineraries” Paper. J. Open 
+Archaeol. Data 8, 7 (2020).
+ 67. Cuvigny, H. A Survey of Place-Names in the Egyptian Eastern Desert during the Principate according to the Ostraca and the 
+inscriptions. in The Eastern Desert of Egypt during the Greco-Roman Period: Archaeological Reports (eds Brun, J.-P., Faucher, T., 
+Redon, B. & Sidebotham, S. E.) (Collège de France, Paris, 2018).
+ 68. Tsafrir, Y., Di Segni, L. & Green, J. Tabula Imperii Romani Iudaea/Palaestine: Eretz Israel in the Hellenistic, Roman and Byzantine 
+Periods. (The Israel Academy of Sciences and Humanities, Jerusalem, 1994).
+ 69. Isaac, B. & Roll, I. Roman Roads in Judaea I: The Legio-Scythopolis Road. (British Archaeological Reports, Oxford, 1982).
+ 70. Fischer, M., Isaac, B. & Roll, I. Roman Roads in Judaea II: The Jaffa-Jerusalem Roads. (British Archaeological Reports, Oxford, 
+1996).
+ 71. Bauzou, T. La Via Nova en Arabie. Le secteur nord, de Bostra a Philadelphie. in Fouilles de Khirbet es-Samra en Jordanie 1: La voie 
+romaine, Le cimitiere, Les documents épigraphiques (eds Humbert, J.-B. & Desreumaux, A.) 105–255 (Brepols, Turnhout, 1998).
+ 72. Abudanah, F., Tarawneh, M. B., Twaissi, S., Wenner, S. & Al-salameen, A. The via nova traiana between petra and ayn al-qana in 
+arabia petraea. Oxf. J. Archaeol. 35, 389–412 (2016).
+ 73. Abudanah, F., Shqiarat, M. A., al-Salameen, A. & Tarawneh, M. B. Via Nova Traiana between Petra and al-Khirbet al-Samra in 
+Arabia Petraea. Palest. Explor. Q. 153, 5–23 (2021).
+ 74. Ben David, H. & Isaac, B. Six milestone stations and new inscriptions discovered in the Negev along the Petra-Gaza Incense Route. 
+Palest. Explor. Q. 155, 234–247 (2019).
+ 75. Roll, I. Roman Roads to Caesarea Maritima. in Caesarea Maritima: A Retrospective after Two Millenia (eds Raban, A. & Holum, K. 
+G.) 549–558 (Brill, Leiden, New York, Köln, 1996).
+ 76. Ben David, H. All the Roads lead to Jerusalem - Roman Imperial Road Network around Aelia Capitolina. in News in the 
+Archaeology of Jerusalem and its Vicinity (eds et al.) vol. 8 207–2018 (Jerusalem, 2013).
+ 77. Kennedy, W. M. Terra Petraea: The Archaeological Landscape of the Petraean Hinterland from the Hellenistic to the Byzantine Period. 
+(Logos Verlag, Berlin, 2021).
+ 78. Roll, I. Between Damascus and Megiddo: Roads and Transportation in Antiquity across the Northeastern Approaches to the Holy 
+Land. in MAN NEAR A ROMAN ARCH: Studies presented to Prof. Yoram Tsafrir (eds Di Segni, L., Hirshfeld, Y., Patrich, J. & 
+Talgam, R.) 1*-20* (The Israel Exploration Society, Jerusalem, 2009).
+ 79. Bauzou, T. Les voies de communication dans le Hauran a l’époque romaine. in Hauran I: Recherches archéologiques sur la Syrie du 
+sud a l’époque hellénistique et romaine 137–166 (Librairie orientaliste Paul Geuthner, Paris, 1985).
+ 80. Roll, I. Crossing the Negev in the Late Roman Times: the Administrative Development of Palaestina Tertia Salutaris and of its 
+Imperial Road Network. in The Late Roman Army in the Near East from Diocletian to the Arab Conquest. Proceedings of a colloqium 
+held at Potenza, Acerenza and Matera, Italy (May 2005) (eds Lewin, A. S. & Pellegrini, P.) 119–130 (Archaeopress, Oxford, 2007).
+ 81. Kennedy, D. Roman Roads and Routes in North-east Jordan. Levant 29, 71–93 (1997).
+ 82. Conder, C. R. & Kitchener, H. H. Map of Western Palestine in 26 sheets: from surveys conducted for the Committee of the Palestine 
+Exploration Fund. (1889).
+ 83. Levant. 1:50,000 (Service géographique des F.L.L.-M.O., Beyrouth, 1927-1939).
+ 84. Southwestern Asia. 1:250,000 (Army Map Service, Washington D.C., 1960).
+ 85. Thomsen, P. Die römischen Meilensteine der Provinzen Syria, Arabia und Palaestina. Z. Dtsch. Paläst.-Ver. 40, 1–103 (1917).
+ 86. Bauzou, T. Les routes romaines de Syrie. in Archéologie et histoire de la Syrie II, La Syrie de l’époque achéménide a l’avenement de 
+l’Islam (eds Dentzer, J.-M. & Orthmann, W.) 205–222 (Saarbrücker Drückerei und Verlag, Saarbrücken, 1989).
+ 87. Poidebard, A. La Trace Do Rome Dans Le Désert de Syrie. (Librairie Orientaliste Paul Geuthner, Paris, 1934).
+ 88. Mouterde, R. & Poidebard, A. Le Limes de Chalcis: Organisation de La Steppe En Haute Syrie Romaine. (Librairie Orientaliste Paul 
+Geuthner, Paris, 1945).
+ 89. Todt, K.-P. & Vest, B. A. Tabula Imperii Byzantini 15: Syria (Syria Prote, Syria Deutera, Syria Euphratesia). (Verlag der 
+Österreichischen Akademie der Wissenschaften, Wien, 2014).
+ 90. Comfort, A. Roads on the frontier between Rome and Persia: Euphratesia, Osrhoene and Mesopotamia from AD 363 to 602. 
+(University of Exeter, Exeter, 2009).
+ 91. Balty, J.-C. Voies romaines et aqueduc de l’Oronte. Syria 229–239, https://doi.org/10.4000/syria.4925 (2016).
+
+§ 20
+
+20
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 92. Djobadze, W. Archaeological Investigations in the Region West of Antioch On-the-Orontes. (Franz Steiner Verlag, Stuttgart, 1986).
+ 93. Levant. 1:200,000 (Service géographique des F.L.L.-M.O., Beyrouth, 1942-1945).
+ 94. Turkey. 1:100:000 (USSR General Staff of the Armed Forces, n.d.).
+ 95. Bekker-Nielsen, T. The Roads of Ancient Cyprus. (Museum Tusculanum Press, Copenhagen, 2004).
+ 96. Bekker-Nielsen, T. The Road System. in Ancient Akamas I, Settlement and Environment (ed. Fejfer, J.) 87–132 (Aarhus University 
+Press, Aarhus, 1995).
+ 97. Kitchener, H. H. A trigonometrical survey of the island of Cyprus. (1882).
+ 98. Cyprus. 1:50,000 (Army Map Service, Washington D.C., 1943).
+ 99. Cyprus. 1:50,000 (Army Map Service, Washington D.C., 1965).
+ 100. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.1 Republican. (British Institute at Ankara, 
+Ankara, 2012).
+ 101. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.2 Galatia. (British Institute at Ankara, Ankara, 
+2012).
+ 102. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.3 Cappadocia. (British Institute at Ankara, 
+Ankara, 2012).
+ 103. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.4 Pontus et Bithynia (with Northern Galatia). 
+(British Institute at Ankara, Ankara, 2013).
+ 104. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.5 Asia. (British Institute at Ankara, Ankara, 
+2014).
+ 105. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.6 Lycia et Pamphylia. (British Institute at 
+Ankara, Ankara, 2014).
+ 106. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 3 Milestones, Fasc. 3.7 Cilicia, Isauria et Lycaonia (and South-West 
+Galatia). (British Institute at Ankara, Ankara, 2014).
+ 107. French, D. H. Roman Roads and Milestones of Asia Minor, Vol. 4 Roads, Fasc. 4.1 Notes on the Itineraria. (British Institute at Ankara, 
+Ankara, 2016).
+ 108. Belke, K. Tabula Imperii Byzantini 13: Bithynien Und Hellespont. (Verlag der Österreichischen Akademie der Wissenschaften, 
+Wien, 2020).
+ 109. Mitford, T. B. East of Asia Minor: Rome’s Hidden Frontier. (Oxford University Press, Oxford, 2018).
+ 110. Hild, F. Das Byzantinische Strassensystem in Kappadokien. (Verlag der Österreichischen Akademie der Wissenschaften, Wien, 
+1977).
+ 111. Turchetto, J. Per Cappadociae Partem… Iter Feci. Graeco-Roman Routes between Taurus and Halys. (Fabrizio Serra, Pisa and Roma, 
+2018).
+ 112. Bryer, A. & Winfield, D. The Byzantine Monuments and Topography of the Pontos. vol. 20 (Dumbarton Oaks Research Library and 
+Collection, Washington, D.C., 1985).
+ 113. Şahin, S. & Adak, M. Stadiasmus Patarensis: Itinera Romana Provinciae Lyciae. (Ege Yayınları, Istanbul, 2007).
+ 114. Hild, F. Meilensteine, Straßen und das Verkehrsnetz der Provinz Karia. (Verl. der Österr. Akad. der Wiss, Wien, 2014).
+ 115. Meriç, R. Das Hinterland von Ephesos, Archäologisch-Topographische Forschungen Im Kaystros-Tal. (Österreichisches 
+Archäologisches Institut, Wien, 2009).
+ 116. French, D. H. Roman Roads and Milestones of Asia Minor, Fasc. 1: The Pilgrim’s Road. (BAR, Oxford, 1981).
+ 117. Weissova, B. Route of the ‘Pilgrim’s Road’ in North-Western Asia Minor: State of the Art and New Observations. in Connecting the 
+Ancient West and East. Studies Presented to Prof. Gocha R. Tsetskhladze (eds Boardman, J., Hargrave, J., Avram, A. & Podossinov, 
+A.) 779–789 (Peeters Publishers, 2022).
+ 118. Strobel, K. & Gerber, C. Tavium (Büyük Nefes, Provinz Yozgat). Istanbuler Mitteilungen 53, 162–183 (2003).
+ 119. Strobel, K. & Gerber, C. Tavium (Büyük Nefes, Provinz Yozgat) – Bericht über die Kampagnen 2003-2005. Istanbuler Mitteilungen 
+57, 547–621 (2007).
+ 120. Bekker-Nielsen, T. & Czichon, R. M. Ancient Roads and Bridges of the Vezirköprü District. in Landscape Dynamics and Settlement 
+Patterns in Northern Anatolia during the Roman and Byzantine Period (eds Winther-Jacobsen, K. & Summerer, L.) vol. 32 295–306 
+(Franz Steiner Verlag, Stuttgart, 2015).
+ 121. Ludwig, B. Reconstructing the Ancient Route Network in Pergamon’s Surroundings. Land 9, 241 (2020).
+ 122. Ratté, C. Introduction. in The Aphrodisias Regional Survey (eds Ratté, C. & De Staebler, P. D.) 1–39 (Philipp von Zabern, Mainz am 
+Rhein, 2012).
+ 123. Vanhaverbeke, H. & Waelkens, M. The Chora of Sagalassos: The Evolution of the Settlement Pattern from Prehistoric until Recent 
+Times. vol. 5 (Brepols, Turnhout, 2003).
+ 124. Kiepert, R. Karte von Kleinasien. (1902).
+ 125. Deutsche Heereskarte Türkei. 1:200,000 (OKH/Gen St d H, 1943).
+ 126. Brückner, H., Müllenhoff, M., Handl & van der Borg, K. Holocene landscape evolution of the Büyük Menderes Alluvial Plain in the 
+environs of Myous and Priene (Western Anatolia, Turkey). Z. Für Geomorphol. Ann. Geomorphol. Suppl. 127, 47–65 (2002).
+ 127. Brückner, H., Herda, A., Kerschner, M., Müllenhoff, M. & Stock, F. Life cycle of estuarine islands — From the formation to the 
+landlocking of former islands in the environs of Miletos and Ephesos in western Asia Minor (Turkey). J. Archaeol. Sci. Rep. 12, 
+876–894 (2017).
+ 128. Kraft, J. C., Bückner, H., Kayan, I. & Engelmann, H. The geographies of ancient ephesus and the Artemision in Anatolia. 
+Geoarchaeology 22, 121–149 (2007).
+ 129. Brückner, H. Coastal changes in Western Turkey; rapid delta progradation in historical times. Bull. Inst. Océan. Monaco 18, 63–74 
+(1997).
+ 130. Saldana, M. PROCEDURAL MAGNESIA Reconstructing the Urban Topography of Magnesia on the Maeander in 3D. http://
+proceduralmagnesia.com/index.html (2015).
+ 131. Gürsu, I. Pisidia Heritage Trail: Hiking Through the Ancient Sites and Highlands of the Western Taurus Mountains, Turkey. (British 
+Institute at Ankara, London, 2023).
+ 132. Weissova, B. Regional Economy, Settlement Patterns and the Road System in Bithynia (4th Century BC – 6th Century AD). Spatial 
+and Quantitative Analysis I/II. (Freie Universität Berlin, Berlin, 2019).
+ 133. Rennelle, J. A Treatise on the Comparative Geography of Western Asia II. (London, 1831).
+ 134. Cramer, J. A. A Geographical and Historical Description of Asia Minor I. (Oxford, 1832).
+ 135. Texier, C. Asia Mineure. Description Géographique, Historique et Archéologique Des Provinces et Des Villes de La Chersonnèse d’Asie. 
+(Paris, 1862).
+ 136. Perrot, G. Exploration Archéologique de La Galatie et La Bithynie, d’une Partie de La Mysie, de La Phrygie, de La Cappadoce et Du 
+Pont I. (Paris, 1872).
+ 137. Ramsay, W. M. The Historical Geography of Asia Minor. vol. 4 (Amsterdam, 1962).
+ 138. von Diest, W. Von Pergamon Über Den Dindymos Zum Pontus. (Gotha, 1889).
+ 139. von Diest, W. R von Major W. v. Diest. in Neue Forschungen im nordwestlichen Kleinasien (eds von Diest, W. & Anton, M.) 1–40 
+(Gotha, 1895).
+ 140. von Diest, W. Von Tilsit Nach Angora. Forschungsreise Zweier Preußischen Stabsoffiziere Im Frühjahr 1896. (Gotha, 1898).
+
+§ 21
+
+21
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 141. Anton, M. Reise von Premierleutnant M. Anton. in Neue Forschungen im nordwestlichen Kleinasien (eds von Diest, W. & Anton, 
+M.) 41–115 (Gotha, 1895).
+ 142. von der Goltz, C. Anatolische Ausflüge. (Berlin, 1896).
+ 143. Şahin, S. Katalog Der Antiken Inschriften Des Museums von Iznik (Nikaia) II 3. (Dr. Habelt, Bonn, 1987).
+ 144. Doğanci, K. Antik Dönemde Bithynia’dan Geçen Ticari ve Askeri Yollar. in Ömer Çapar’a Armağan (eds Yiğit, T., Kaya, M. A. & 
+Sina, A.) 93–104 (Ankara, 2012).
+ 145. Winfield, D. The Northern Routes Across Anatolia. Anatol. Stud. 27, 151–166 (1977).
+ 146. French, D. H. The Location of Cretia Flaviopolis in Bithynia. Epigr. Anatolica 3, 49–58 (1984).
+ 147. Belke, K. Communications, Roads and Bridges. in Oxford Handbook of Byzantine Studies (eds Jeffreys, E., Haldon, J. & Cormack, 
+R.) 295–308 (Oxford University Press, Oxford, 2008).
+ 148. Belke, K. Verkehrsmittel und Reise- bzw. Transportgeschwindigkeit zu Lande im Byzantinischen Reich. in Handelsgüter und 
+Verkehrswege. Aspekte der Warenversorgung im östlichen Mittelmeerraum (4. – 15. Jahrhundert). Akten des Internationalen 
+Symposions Wien 19. – 22. Oktober 2005 (eds Kislinger, E., Koder, J. & Külzer, A.) 45–58 (Wien, 2010).
+ 149. Avramea, A. Land and Sea Communications, Fourth-Fifteenth Centuries. in The Economic History of Byzantium. From the Seventh 
+through the Fifteenth Century (ed. Laiou, A. E.) vol. 39 57–90 (Dumbarton Oaks, 2002).
+ 150. Foss, C. Map 52 Byzantium. in Barrington Atlas of the Greek and Roman World 848–859 (Princeton University Press, 2000).
+ 151. Dörner, F. K. Bericht Über Eine Reise in Bithynien. (Wien, 1952).
+ 152. Foss, C. Survey of Medieval Castles of Anatolia II. Nicomedia. (British Institute at Ankara, Ankara, 1996).
+ 153. Yalman, B. Nikaia – İznik. (Istanbul, 2000).
+ 154. Ross, A. Ç. Ancient İzmit. Nicomedia. (Istanbul, 2007).
+ 155. Ermiş, Ü. M. İznik ve Çevresi Bizans Devri Mimari Faaliyetinin Değerlendirilmesi. (İstanbul Üniversitesi, Istanbul, 2009).
+ 156. Aybek, S. & Öz, A. K. Ulubat Gölü Çevresi 2008 Yılı Yüzey Araştırmaları. Araşt. Sonuç. Toplantısı 27, 313–328 (2010).
+ 157. Ortaç, M. Bolu İli Yüzey Araştırması 2009. Araşt. Sonuç. Toplantısı 28, 329–348 (2011).
+ 158. Ortaç, M. Bolu ili Yüzey Araştırması 2010: Merkez ve Mudurnu İlçeleri İle Köyleri. Araşt. Sonuç. Toplantısı 29, 129–154 (2012).
+ 159. Öztürk, B. The History of Tieion/Tios (Eastern Bithynia) in the Light of Inscriptions. in Exploring the Hospitable Sea. Proceedings 
+of the International Workshop on the Black Sea Antiquity held in Thessaloniki, 21–23 September 2012 (ed. Manoledakis, M.) 147–164 
+(Oxford, 2013).
+ 160. Inscriptiones Asiae, provinciarum Europae Graecarum, Illyrici Latinae. Pars prior. (Apud Georgium Reimerum, Berolini, 1873).
+ 161. Keil, J. & Wilhelm, A. Monumenta Asiae Minoris Antiqua III, Denkmäler Aus Dem Rauhen Kilikien. (The University Press, 
+Manchester, 1931).
+ 162. Bean, G. E. & Mitford, T. B. Journeys in Rough Cilicia in 1962 and 1963. vol. 85 (Hermann Böhlaus Nachf, Wien, 1965).
+ 163. Bean, G. E. & Mitford, T. B. Journeys in Rough Cilicia 1964–1968. (Hermann Böhlaus Nachf, Wien, 1970).
+ 164. French, D. H. Milestones of Pontus, Galatia, Phrygia and Lycia. Z. Für Papyrol. Epigr. 43, 149–174 (1981).
+ 165. French, D. H. A Severan Milestone in the Antalya Museum. Epigr. Anatolica 7, 84–90 (1986).
+ 166. French, D. H. Sites and Inscriptions from Phrygia, Pisidia and Pamphylia. Epigr. Anatolica 17, 51–68 (1991).
+ 167. French, D. H. Inscriptions in the Antakya and Gaziantep Museums. Epigr. Anatolica 23, 118–123 (1994).
+ 168. Studies in the History and Topography of Lycia and Pisidia, In Memoriam A. S. Hall. (British Institute at Ankara, Ankara, 1994).
+ 169. French, D. H. Roman Roads and Milestones of Asia Minor, Fasc. 2 An Interim Catalogue of Milestones. (British Archaeological 
+Reports, Oxford, 1988).
+ 170. Sayar, M. H. Antike Strassenverbindungen Kilikiens in der römischen Kaiserzeit. in Zu Waser und zu Land. Verkehrswege in der 
+Antiken Welt. Kolloquium zur Historischen Geographie des Altertums 7,1999 (eds Olshausen, E. & Sonnabend, H.) 452–473 (Franz 
+Steiner Verlag, Stuttgart, 2002).
+ 171. Şahin, H. 2013 Progress Report of the Project Corpus Inscriptionum Latinarum XVII/5-3 Miliaria Provinciarum Lyciae-
+Pamphyliae et Ciliciae. ANMED News Bull. Archaeol. Mediterr. Anatolia 12, 184–188 (2014).
+ 172. Şahin, H. Zwei neue Meilensteine aus dem Rauhen Kilikien –Vorarbeiten zum Band Corpus Inscriptionum Latinarum XVII/5, 3, 
+Miliaria Provinciarum Lyciae-Pamphyliae et Ciliciae. Istanbuler Mitteilungen 65, 293–304 (2015).
+ 173. Şahin, H. 2014 Work of the Corpus Inscriptionum Latinarum XVII/5-3 Miliaria Provinciarum Lyciae-Pamphyliae et Ciliciae 
+Project. ANMED News Bull. Archaeol. Mediterr. Anatolia 13, 180–184 (2015).
+ 174. Şahin, H. & Küçükoğlu, S. Corpus Inscriptionum Latinarum XVII/5-3 Miliaria Provinciarum Lyciae-Pamphyliae et Ciliciae Project 
+2015 Studies. ANMED News Bull. Archaeol. Mediterr. Anatolia 14, 183–189 (2016).
+ 175. Külzer, A. Tabula Imperii Byzantini 12: Ostthrakien (Europe). (Verlag der Österreichischen Akademie der Wissenschaften, Wien, 
+2008).
+ 176. Soustal, P. Tabula Imperii Byzantini 11: Makedonien, Südlicher Teil. (Verlag der Österreichischen Akademie der Wissenschaften, 
+Wien, 2022).
+ 177. Tabula Imperii Romani. K34, Naissus Dyrrhachion-Scupi-Serdica-Thessalonike: D’après La Carte International Du Monde Au 
+1:1.000.000, K 34, Sofia. (Slovenska Akademija Znanosti in Umetnosti, Ljubljana, 1976).
+ 178. Avramea, A. & Karanastassi, P. Tabula Imperii Romani. K35, I, Philippi: D’après La Carte International Du Monde Au 1:1.000.000, K 
+35, Istambul. (Académie d’Athènes, thens, 1993).
+ 179. Antoniadis, V. Tabula Imperii Romano, J 34 - Athens, Epirus. (Academy of Athens, Athens, 2016).
+ 180. Wilkes, J. J. Map 21 Dacia-Moesia. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 348–371 (Princeton 
+University Press, 2000).
+ 181. Poulter, A. G. Map 22 Moesia Inferior. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 372–389 (Princeton 
+University Press, 2000).
+ 182. Πικουλας, Γ. Οδικο Δικτυο Και Αμυνα, Απο Την Κορινθο Στο Αργος Και Την Αρκαδια. (Horos H Megalh Bibliothiki, 
+Athens, 1995).
+ 183. Πικουλας, Γ. Το οδικο δικτυο της Λακονικης. (Horos H Megalh Bibliothiki, Athens, 2012).
+ 184. Romano, D. G. City Planning, Centuriation, and Land Division in Roman Corinth: Colonia Laus Iulia Corinthiensis & Colonia 
+Iulia Flavia Augusta Corinthiensis. Corinth 20, 279–301 (2003).
+ 185. Lolos, Y. Land of Sikyon: Archaeology and HIstory of a Greek City-State. (The American School of Classical Studies at Athens, 
+Athens, 2011).
+ 186. Ober, J. Fortress Attica: Defense of the Athenian Land Frontier 404-322 B.C. (Brill, Leiden, 1985).
+ 187. Κορρες, Μ. Αττικη Οδοι: Αρχαιοι Δρομοι Της Αττικης. (Εκδοτικος οικος μελισσα, Αθηνα, 2009).
+ 188. Fachard, S. & Pirisino, D. Routes out of Attica. in Autopsy in Athens: Recent Archaeological Research on Athens and Attica (ed. Miles, 
+M. M.) 139–153 (Oxbow Books, Oxford and Philadelphia, 2015).
+ 189. Decourt, J.-C. & Mottas, F. Voies et milliaires romains de Thessalie. Bull. Corresp. Hell. 121, 311–354 (1997).
+ 190. Fachard, S. La Défense Du Territoire, Étude de La Chora Érétrienne et de Ses Fortifications. (Infolio, 2012).
+ 191. Hatzopoulos, M. D. & Loukopoulou, L. D. Two Studies in Ancient Macedonian Topography. (Research Centre for Greek and Roman 
+Antiquity, National Hellenic Research Foundation, Athens, 1987).
+ 192. Pritchett, W. K. Studies in Ancient Greek Topography, Part 1. (University of California Press, Berkeley, 1965).
+ 193. Pritchett, W. K. Studies in Ancient Greek Topography, Part III (Roads). vol. 22 (University of California Press, Berkeley, 1980).
+ 194. Pritchett, W. K. Studies in Ancient Greek Topography, Part IV (Passes). vol. 28 (University of California Press, Berkeley, 1982).
+
+§ 22
+
+22
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 195. Hammond, N. G. L. The Western Part of the via Egnatia. J. Roman Stud. 64, 185–194 (1974).
+ 196. Hammond, N. G. L. & Hatzopoulos, M. B.- The Via Egnatia in Western Macedonia. Am. J. Anc. Hist. 72, 128–149 (1982).
+ 197. Mottas, F. Les voies de communication antiques de la Thrace égéenne. in Labor omnibus unus: Gerold Walser zum 70. geburstag 
+dargebracht von Freunden, Kollegen und Schülern vol. Heft 60 82–104 (Franz Steiner Verlag, Stuttgart, 1989).
+ 198. Fasolo, M. La Via Egnatia I, Da Apollonia e Dyrrachium Ad Herakleia Lynkestidos. vol. 1 (I.G.E.R., Roma, 2005).
+ 199. Fasolo, M. La via Egnatia nel territorio della Repubblica di Macedonia. in Παλαια Φιλια, Studi di topografia antica in onore di 
+Giovanni Uggeri (eds Marangio, C. & Laudizi, G.) 601–612 (Mario Congedo, Galatina, 2009).
+ 200. von Weiss, F. Carte der Europaeischen Tuerkey nebst einem Theile von Kleinasien in XXI. Blattern. (1829).
+ 201. Barbié du Bocage, J.-D. Carte de la Morée. 1:200,000 (Dépôt général de la guerre, 1852).
+ 202. Kaeppelin, P. Carte da la Grèce. 1:900,000 (Dépôt général de la guerre, 1852).
+ 203. Curtius, E. & Kaupert, J. A. Karten von Attika. 1:12,500 (Dietrich Reimer, Berlin, 1881-1903).
+ 204. Greece. 1:50,000 (USSR General Staff of the Armed Forces, n.d.).
+ 205. Ghilardi, M. et al. Human occupation and geomorphological evolution of the Thessaloniki Plain (Greece) since mid Holocene. J. 
+Archaeol. Sci. 35, 111–125 (2008).
+ 206. Ghilardi, M. et al. Reconstruction of the landscape history around the remnant arch of the Klidhi Roman Bridge, Thessaloniki 
+Plain, North Central Greece. J. Archaeol. Sci. 37, 178–191 (2010).
+ 207. Kraft, J. C., Rapp, G., Szemler, G. J., Tziavos, C. & Kase, E. W. The Pass at Thermopylae, Greece. J. Field Archaeol. 14, 191–198 
+(1987).
+ 208. Vouvalidis, K. et al. Palaeogeographical reconstruction of the battle terrain in Ancient Thermopylae, Greece. Geodin. Acta 23, 
+241–253 (2010).
+ 209. Besonen, M. R., Rapp, G. & Jing, Z. The Lower Acheron River Valley: Ancient Accounts and the Changing Landscape. Hesperia 
+Suppl 32, 199–263 (2003).
+ 210. Chabrol, A., Apostolopoulos, G., Pavlopoulos, K., Fouache, E. & Le Coeur, C. The Holocene evolution of the Kalamas delta 
+(northwestern Greece) derived from geophysical and sedimentological survey. Géomorphologie Relief Process. Environ 18, 45–58 
+(2012).
+ 211. Bowsky, M. W. B. & Niniou-Kindeli, V. On the Road Again: A Trajanic Milestone and the Road Connections of Aptera, Crete. 
+Hesperia J. Am. Sch. Class. Stud. Athens 75, 405–433 (2006).
+ 212. Baldwin Bowsky, M. W. HIGHWAYS AND BYWAYS OF ROMAN HIERAPYTNA (CRETE): FOUR NEW CLAUDIAN ROAD 
+INSCRIPTIONS. Annu. Della Scuola Archeol. Atene E Delle Missioni Ital. Oriente 84, 551–579 (2006).
+ 213. Pendlebury, J. D. S. The Archaeology of Crete: An Introduction. (Methuen, London, 1939).
+ 214. Giorgi, E. & Bogdani, J. Il Territorio Di Phoinike in Caonia Archeologia Del Paesaggio in Albania Meridionale. vol. 1 (Ante Quem, 
+Bologna, 2012).
+ 215. Bescoby, D. J.-. Geoarchaeological Investigation at Roman Butrint. in Roman Butrint: An Assessment (eds Hansen, I. L. & Hodges, 
+R.) 97–118 (Oxbow Books, Oxford and Philadelphia, 2007).
+ 216. Leppard, S. The Roman Bridge of Butrint. in Butrint 4: The Archaeology and Histories of an Ionian Town (eds Hansen, I. L., Hodges, 
+R. & Leppard, S.) 97–104 (Oxbow Books, Oxford, 2013).
+ 217. Albania. 1:50,000 (USSR General Staff of the Armed Forces, n.d.).
+ 218. Korać, M., Pavlović, R. & Mrdjić, N. Viminacium–Remote Sensing and GIS. Arheol. Prir. Nauke 1, 21–36 (2006).
+ 219. Teichner, F. Ulpiana—Iustiniana secunda (Kosovo): Das urbane Zentrum des dardanischen Bergbaubezirks. Ephemer. Napocenis 
+25, 81–94 (2015).
+ 220. Petrović, V. & Filipović, V. Locating the timacum maius station on the roman road lissus-naissus-ratiaria: New archaeological 
+research. Balcanica 47–58, https://doi.org/10.2298/BALC0839047P (2008).
+ 221. Petrović, V. P., Filipović, V. & Luka, K. The roman road naissus - timacum maius – timacum minus – conbustica (combustica) – 
+ratiaria. Ratiaria Semper Floreat 1, 97–142 (2014).
+ 222. von Scheda, J. General-Karte der Europaeischen Turkei und des Konigreiches Griechenland. (1869).
+ 223. Yugoslavia. 1:100,000 (British War Office, 1943-1946).
+ 224. Madžarov, M. Roman Roads in Bulgaria: Contribution to the Development of Roman Road System in Hte Provinces of Moesia and 
+Thrace. (Faber, Veliko Tarnovo, 2009).
+ 225. Larnach, M. J. All roads lead to Constantinople: Exploring the Via Militaris in the medieval Balkans, 600-1204. (The University of 
+Sydney, 2016).
+ 226. Kolev, P. The Road Communications in the Middle Strymon Valley During the Roman and Late Antique Periods. in SANDANSKI 
+AND ITS TERRITORY DURING PREHISTORY, ANTIQUITY AND MIDDLE AGES. CURRENT TRENDS IN ARCHAEOLOGICAL 
+RESEARCH. Proceedings of an International Conference at Sandanski, September 17-20, 2015. (ed. Nankov, E.) vol. 3 144–151 
+(American Research Center in Sofia, Sofia, 2017).
+ 227. Panaite, A. A Changing Landscape: The Organization of the Roman Road Network in Moesia Inferior. in TROESMIS – A 
+CHANGING LANDSCAPE. Romans and the Others in the Lower Danube Region in the First Century BC – Third Century AD, 
+Proceedings of an International Colloquium Tulcea, 7th -10th of October 2015 (ed. Alexandrescu, C.-G.) 151–164 (Editura Mega, 
+Cluj-Napoca, 2016).
+ 228. Țentea, O. et al. Frontiera romană din Dobrogea. O trecere în revistă și o actualizare. Cercet. Arheol. 26, 9–82 (2019).
+ 229. Vespremeanu-Stroe, A. et al. The impact of the Late Holocene coastal changes on the rise and decay of the ancient city of Histria 
+(southern Danube delta). Quat. Int. 293, 245–256 (2013).
+ 230. Karaca, E. Arkeolojik Verilere Göre Doğu Trakya Kuzey Yolu. Belleten 84, 29–42 (2020).
+ 231. Bulgaria. 1:126,000 (Geographical Institute, Sofia, 1934).
+ 232. Bulgaria. 1:100,000 (USSR General Staff of the Armed Forces, n.d.).
+ 233. Fodorean, F.-G. The Topography and the Landscape of Roman Dacia. (Archaeopress, Oxford, 2013).
+ 234. Fodorean, F.-G. The Peutinger Map, the Roman Army and the First Military Roads in Dacia. in Roman Roads: New Evidence - New 
+Perspectives (ed. Kolb, A.) 215–235 (De Gruyter, Berlin and Boston, 2019).
+ 235. Romania. 1:200,000 (König und Kaiser Militargeographisches Institut, 1910).
+ 236. Romania. 1:100,000 (USSR General Staff of the Armed Forces, n.d.).
+ 237. Laurence, R. The Roads of Roman Italy: Mobility and Cultural Change. (Routledge, London, 1999).
+ 238. Crainz, F. & Giuliani, C. F. I due tracciati della via Valeria fra ad Lamnas e Carseoli. ASTib 58, 71–88 (1985).
+ 239. Valenti, M. Osservazioni sul percorso della via Latina tra Aquinum e ad flexum. Terra Dei Volsci 2, 127–144 (1999).
+ 240. Bosio, L. Le Strade Romane Della Venetia e Dell’Histria. (Esedra, Padova, 1997).
+ 241. Page, J. Rivers vs. Roads? A route network model of transport infrastructure in Northern Italy during the Roman period, https://
+doi.org/10.5281/ZENODO.10593574 (2024).
+ 242. Luccardini, R. (ed.) Vie romane in Liguria. (De Ferrari, Genova, 2001).
+ 243. Nouvel, P. & Cramate, C. Le massif du Jura à l’époque romaine. Terre de frontière ou de peuplement? État des données. in Le 
+peuplement de l’Arc jurassien de la Préhistoire au Moyen Âge. Actes des deuxièmes journées archéologiques frontalières de l’Arc 
+jurassien, Delle (F) – Boncourt (CH), 16-18 novembre 2007 (eds Richard, A., Schifferdecker, F., Mazimann, J.-P. & Bélet-Gonda, C.) 
+385–409 (Presses Universitaires de Franche- Comté et Porrentruy, Besançon, 2013).
+ 244. Bender, H. Map 19 Raetia. in (ed. Talbert, R. J. A.) 308–322 (Princeton University Press, 2000).
+
+§ 23
+
+23
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 245. Woolf, G. D. Map 18 Augustonemetum-Vindonissa. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+297–307 (Princeton University Press, 2000).
+ 246. Edlund-Berry, I. E. M. & Small, A. M. Map 45 Tarentum. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+730–753 (Princeton University Press, 2000).
+ 247. Edlund-Berry, I. E. M. & Small, A. M. Map 46 Bruttii. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+754–768 (Princeton University Press, 2000).
+ 248. Zocco, S. Territori e viabilità nella piana brindisina fra età dioclezianea ed età longobarda: ripensare gli studi pregressi. J. Fasti 
+Online (2023).
+ 249. Ceraudo, G. La Via Appia (a sud di Benevento) e il sistema stradale in Puglia tra Pirro e Annibale. in Atti 52° Convegno di Studi 
+sulla Magna Grecia, Taranto 2012 211–245 (Istituto per la Storia e l’Archeologia della Magna Grecia, Taranto, 2015).
+ 250. Renda, G. Il territorio di Caiatia, in Carta archeologica e ricerche in Campania, fasc. 1: Comuni di Alvignano, Baia e Latina, Caiazzo, 
+Castel Campagnano, Castel di Sasso, Dragoni, Piana di Monte Verna, Ruviano. (L’Erma di Bretschneider, Roma, 2004).
+ 251. Renda, G. Il territorio tra il Monte Monaco e il fiume Calore: lettura topografica dei dati archeologici. in Carta archeologica e 
+ricerche in Campania, fasc. 4, Atlante Tematico di Topografia Antica suppl. XV/4 300–306 (L’Erma di Bretschneider, Roma, 2010).
+ 252. Renda, G. Dalla piana campana al Sannio pentro: vie secondarie della media valle del Volturno. in Strade secondarie dell’Italia 
+antica, Roma monumenti territorio, Atlante Tematico di Topografia Antica vol. 31 283–295 (L’Erma di Bretschneider, Roma, 2021).
+ 253. Renda, G. & Izzo, P. The Calore River: settlements and roads in Roman times. in Proceedings of the 1st TIR-FOR Symposium: from 
+territory studies to digital cartography (eds Prevosti, M. & Guitart I Duran, J.) 159–172 (Institut d’Estudis Catalans, Barcelona, 
+2022).
+ 254. Mastino, A. Storia della Sardegna antica. (Il Maestrale, Nuoro, 2005).
+ 255. Lewis, J. Sardinia and the Roman Road System Accessibility before and after the ‘Augustan Revolution’. in Landscapes and the 
+Augustan revolution: the transformation of the western provinces between the republic and the early empire (eds España-
+Chamorro, S. & Moreno Escobar, M. del C.) (Routledge, Abingdon, Oxon, 2025).
+ 256. Laforgue, J., Castellvi, G. & Comps, J.-P. Le tracé général. in Voies romaines du Rhône à l’Èbre: via Domitia et via Augusta (eds 
+Castellvi, G., Comps, J.-P., Kotarba, J. & Pezin, A.) 23–36 (Éditions de la Maison des sciences de l’homme, Paris, 1997).
+ 257. Leveau, P. La centuriation des territoires des cités romaines d’Arles (Arelate) et d’Aix-en-Provence (Aquae Sextiae) Un retour 
+historiographique. Rev. Archéologique Narbonnaise 43, 129–154 (2010).
+ 258. Leveau, P. & Segard, M. Le pastoralisme en Gaule du Sud entre plaine et montagne: de la Crau aux Alpes du Sud. Pallas 64, 99–113 
+(2004).
+ 259. Benoit, F. Le développement de la colonie d’Arles et la centuriation de la Crau. CRAI 156–169 (1965).
+ 260. Passelac, M. La voie d’Aquitaine entre Tolosa (Toulouse, Haute-Garonne) et Carcaso (Carcassonne, Aude): stations et sites de bord 
+de route. Gallia 73, 253–273 (2016).
+ 261. Baret, F. Le réseau des agglomérations antiques dans les cités du Massif central (ier s. av. J.-C.-ve s. apr. J.-C.): Arvernes, Vellaves, 
+Gabales, Rutènes, Cadurques et Lémovices. Gallia 73, 169–212 (2016).
+ 262. Cribellier, C. Les agglomérations du Centre de la Gaule: types d’occupations et évolution du réseau (iiie-vie s. apr. J.-C.). Gallia 74, 
+39–60 (2017).
+ 263. Bayard, D. & Lemaire, P. Les vestiges de l’Antiquité sur les grands tracés linéaires en Picardie. in Quinze ans d’archéologie préventive 
+sur les grands tracés linéaires en Picardie (eds Bayard, D., Buchez, N. & Depaepe, P.) vols 3–4 (Buire-le-sec, 2014).
+ 264. Cloppet, C. Le cadre de vie dans les villae des territoires de Lyon et de Vienne (situation, construction, décoration). in Rus 
+amoenum: Les agréments de la vie rurale en Gaule romaine et dans les régions voisines (ed. Bedon, R.) 297–320 (Presses universitaires 
+de Limoges, Limoges, 2003).
+ 265. Cribellier, C. Le réseau des agglomérations antiques dans les cités du centre de la Gaule. in Archéologie de l’espace urbain (eds 
+Lorans, E. & Rodier, X.) 433–450 (Presses universitaires François-Rabelais, Tours, 2013).
+ 266. Toute l’histoire de Bretagne: des origines à la fin du XXe siècle. (Skol Vreizh, Morlaix, 2003).
+ 267. Nouvel, P. & Venault, S. Les agglomérations du Centre-Est de la Gaule: quel devenir durant l’Antiquité tardive? Gallia 74, 61–89 
+(2017).
+ 268. Provost, M. La Côte-d’Or: Alésia, D’Argencourt à Alise-Sainte-Reine. Vol. 1 Carte Archéologique de La Gaule. (Académie des 
+inscriptions et belles-lettres, Paris, 2009).
+ 269. Taboué, A. Alauna et les voies anciennes du Nord-Est du Cotentin. Ann. Normandie 49, 3–37 (1999).
+ 270. Arias, G. Repertorio de Caminos de La Hispania Romana. (Málaga, 2004).
+ 271. Haley, E. W. Map 24 Asturica-Conimbriga. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 410–427 
+(Princeton University Press, 2000).
+ 272. Keay, S. J., Mathisen, R. W. & Sivan, H. S. Map 25 Hispania Tarraconensis. in Barrington Atlas of the Greek and Roman World (ed. 
+Talbert, R. J. A.) 428–455 (Princeton University Press, 2000).
+ 273. Knapp, R. C. & Stanley, F. H. Map 26 Lusitania-Baetica. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+456–481 (Princeton University Press, 2000).
+ 274. Spann, P. O. Map 27 Hispania Carthaginiensis. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 482–499 
+(Princeton University Press, 2000).
+ 275. De Soto, P. Anàlisi de la xarxa de comunicacions i del transport a la Catalunya romana: estudis de distribució i mobilitat. 
+(Universitat Autònoma de Barcelona, Tarragona, 2010).
+ 276. Magallón Botaya, M. de los Á. La red viaria romana en Aragon. (Diputación General de Aragón, Departamento de Urbanismo, 
+Obras Públicas y Transportes, Zaragoza, 1987).
+ 277. Arasa I Gil, F. & Rosselló Verger, V. M. Les vies romanes del territori Valencià. (Generalitat Valenciana, Conselleria d’Obres 
+Públiques, Urbanisme i Transports, València, 1995).
+ 278. Corso, R. Las Vías Romanas En Andalucía. (Consejería de Obras Públicas y Transportes, 1992).
+ 279. Sillières, P. Les Voies de Communication de l’Hispanie Méridionale. (París, 1990).
+ 280. Mantas, V. G. & Alvarez Martínez, J. M. As vias Romanas da Lusitânia. (Museo Nacional de Arte Romano, Mérida, 2012).
+ 281. Argüelles Álvarez, P. Comunicaciones históricas en la región de Asturias desde tiempos antiguos hasta siglos medievales: el caso 
+del viario romano en el sector transmontano. (Universidad Nacional de Educación a Distancia, 2016).
+ 282. Güimil-Fariña, A. & Parcero-Oubiña, C. “Dotting the joins”: a non-reconstructive use of Least Cost Paths to approach ancient 
+roads. The case of the Roman roads in the NW Iberian Peninsula. J. Archaeol. Sci. 54, 31–44 (2015).
+ 283. Losada Pérez, F. Entre a Cidade e a Aldea estudio arqueohistórico dos ‘aglomerados secundarios’ romanos en Galicia. Brigantium 
+Bol. Mus. Arqueol. E Histórico Coruña 13, 15*348 (2002).
+ 284. Rodríguez Colmenero, A. La red viaria romana del noroeste hispánico implantación, evolución histórica y problemática existente 
+para su recuperación actual. Anas 21–22, 273–293 (2008).
+ 285. Bender, H. Map 12 Mogontiacum-Reginum-Lauriacum. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+198–217 (Princeton University Press, 2000).
+ 286. Kolb, A., Walser, G. & Winkler, G. Miliaria Imperii Romani, Pars Quarta Illyricum et Provinciae Europae Graecae, Fasciculum 
+Primus, Miliaria Provinciarum Raetiae et Norici. vol. 17, pars 4, fasc 1 (De Gruyter, Berlin and New York, 2005).
+ 287. Flügel, C. et al. Roman Coarse Ware from Bavaria, Austria and Northern Italy. Hyperfine Interact. 231–251, https://doi.org/10.1023/
+B:HYPE.0000032026.86222.b0 (2004)
+
+§ 24
+
+24
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+ 288. Kos, P. & Šašel Kos, M. Map 20 Pannonia-Dalmatia. in Barrington Atlas of the Greek and Roman World (ed. Talbert, R. J. A.) 
+323–347 (Princeton University Press, 2000).
+ 289. A Danube Limes Program Régészeti Kutatásai 2008-2011 Között: Jelentés a Danube Limes UNESCO World Heritage Site Pályázat 
+Keretében a PTE-BTK Régészet Tanszékének Kutatócsoportja Által Végzett Kutatásokról. (Pécsi Tudományegyetem Régészet 
+Tanszéke, Pécs, 2011).
+ 290. Máté, Z. Frontiers of the Roman Empire: Ripa Pannonica in Hungary (RPH): Nomination Statement. vol. 2 (National Office of 
+Cultural Heritage, Budapest, 2011).
+ 291. Rupnik, L. & Czajlik, Z. Aerial archaeological survey of the legionary camp and military town at Brigetio. in Aerial archaeology and 
+remote sensing from the Baltic to the Adriatic: selected papers of the annual conference of the Aerial Archaeology Research Group, 
+13th-15th September 2012, Budapest, Hungary (eds Czajlik, Z., Bödőcs, A. & Aerial Archaeology Research Group) 71–122 (Institut 
+of Archaeological Sciences, Faculty of Humanities, Eötvös Loránd University, Budapest, 2013).
+ 292. Borhy, L., Czajlik, Z. & Bödőcs, A. Neue Wege der Erforschung des Siedlungs- und Wegenetzes im römischen Pannonien. in Leben 
+auf dem Lande: ‘Il Monte’ bei San Gimignano: Ein römischer Fundplatz und sein Kontext (ed. Schörner, G.) 331–340 (Phoibos 
+Verlag, Wien, 2013).
+ 293. Teichner, F. Zur Nachhaltigkeit römischer Raumordnung in Pannonien am beispiel einer Siedlungskammer an Marcal und Raab. 
+Obere Donauraum 50 V Bis 50 N Chr 313–335 (2015).
+ 294. Gugl, C., Wallner, M., Hinterleitner, A. & Neubauer, W. The Seat of the Roman Governor at Carnuntum (Pannonia superior). 
+Heritage 4, 3009–3031 (2021).
+ 295. Demey, D. De Romeinse Weg van Boulogne-Sur-Mer Naar Keulen, Provincie Limburg: Een Archeologisch Onderzoek. (RAAP 
+Archeologisch Adviesbureau, Amsterdam, 2003).
+ 296. Luksen-IJtsma, A. De Limesweg in West-Nederland. Inventarisatie, Analyse En Synthese van Archeologisch Onderzoek Naar de 
+Romeinse Weg Tussen Vechten En Katwijk. vol. 40 (Cultuurhistorie, gemeente Utrecht, Utrecht, 2010).
+ 297. Janssens, M. De Romeinse Weg Op de Westoever van de Maas: Van Ittervoort Tot Geysteren. (RAAP Archeologisch Adviesbureau, 
+Amsterdam, 2011).
+ 298. Van der Heijden, P. (ed.) Romeinse Wegen in Nederland. (Matrijs, Utrecht, 2016).
+ 299. Corbiau, M.-H. Les Voies Romaines Par La Wallonie: La Voie Bavay-Trèves. vol. 9 (Service public de Wallonie, Namur, 2017).
+ 300. Bausier, K. & Corbiau, M.-H. Les Voies Romaines Par La Wallonie: La Voie Bavay-Velzeke. vol. 10 (Service public de Wallonie, 
+Namur, 2017).
+ 301. Corbiau, M.-H. Les Voies Romaines Par La Wallonie: La Voie Reims-Cologne. vol. 11 (Service public de Wallonie, Namur, 2017).
+ 302. Corbiau, M.-H. Les Voies Romaines Par La Wallonie: La Voie Metz-Tongres. vol. 12 (Service public de Wallonie, Namur, 2017).
+ 303. Corbiau, M.-H. Les Voies Romaines Par La Wallonie: La Voie Boulogne-Bavay-Tongres-Cologne. (Service public de Wallonie, 
+Namur, 2018).
+ 304. Vermeulen, F. & Antrop, M. Ancient Lines in the Landscape: A Geo-Archaeological Study of Protohistoric and Roman Roads and Field 
+Systems in Northwestern Gaul. (Peeters, Leuven, 2001).
+ 305. Laffite, J.-D., Gama, F., Viller, S., Petitdidier, M.-P. & Georges-Leroy, M. Hiérarchisation Des Réseaux de Voies Romaines?: 
+L’exemple Lorrain. Archéopages 27, 16–27 (2005).
+ 306. Brulet, R. Les Romains en Wallonie. (Racine, Bruxelles, 2008).
+ 307. Delmaire, R., Loridant, F. & Carmelez, J. C. Le Nord, Bavay. Vol. 2. Carte Archéologique de La Gaule. (Académie des inscriptions et 
+belles-lettres, Paris, 2011).
+ 308. Nicolas, D. Les Ardennes. Vol. 8. Carte Archéologique de La Gaule. (Académie des inscriptions et belles-lettres, Paris, 2011).
+ 309. Verbrugghe, G., De Clerq, W. & Van Eetvelde, V. Routes across the Civitas Menapiorum?: Using Least Cost Paths and GIS to Locate 
+the Roman Roads of Sandy Flanders. J. Hist. Geogr. 57, 76–88 (2017).
+ 310. Margary, I. D. Roman Roads in Britain. (Baker, London, 1973).
+ 311. The Viatores. Roman Roads in the South-East Midlands. (Victor Gollancz, 1964).
+ 312. Bishop, M. C. The Secret History of the Roman Roads of Britain. (Pen & Sword Military, Barnsley, South Yorkshire, 2014).
+ 313. Lewis, J. C. 2nd CE defenses around small towns in Roman Britain structured by road network connectivity. J. Roman Archaeol. 35, 
+339–350 (2022).
+ 314. de Soto, P. et al. A High-Resolution Dataset of Roads of the Roman Empire: Itiner-e static version 2024. Zenodo https://doi.
+org/10.5281/zenodo.17122148 (2025).
+ 315. Brughmans, T., de Soto, P., Pažout, A. & Bjerregaard Vahlstrup, P. Itiner-e: the digital atlas of ancient roads. https://itiner-e.org/ 
+(2024).
+ 316. Oštir, K. et al. Confidence Maps: a Tool to Evaluate Archaeological Data’s Relevance in Spatial Analysis. in Layers of Perception. 
+Proceedings of the 35th International Conference on Computer Applications and Quantitative Methods in Archaeology (CAA), Berlin, 
+Germany, April 2-6, 2007 (eds Posluschny, A., Lambers, K. & Herzog, I.) 272–277 (Rudolf Habelt Verlag, Bonn, 2008).
+ 317. Nuninger, L. et al. Models and tools for territorial dynamic studies. in Spatial dynamics of settlement and natural resources: toward 
+an integrated analysis over the long term from Prehistory to Middle Ages, Final Conference – University of Burgundy, Dijon, 23-25 
+june 2008 (eds Gandini, C., Favory, F. & Nuninger, L.) vol. 2370 23–38 (Archaeopress, Oxford, 2012).
+Acknowledgements
+We thank all Itiner-e and Viabundus workshop participants for helpful feedback on the data and its analysis. For 
+support and feedback we thank Aarhus University’s Past Networks team, Social Resilience Lab, Mie Egelund Lind, 
+CORE, Antikmuseet and students in Classical Archaeology. We thank Cory Stade for language editing. This work 
+was supported by Danmarks Frie Forskningsfond (DFF) Sapere Aude research leadership grant (0163-00060B) 
+awarded to T.B. for project MINERVA; the Carlsberg Foundation’s Young Researcher Fellowship (CF21-0382) 
+awarded to T.B. for The Past Social Networks Project; Danish National Research Foundation (DNRF) Centre of 
+Excellence for Urban Network Evolutions (UrbNet) (DNRF119); and the Viator-e project RTI2018-098905-J-I00 
+funded by MCIN/AEI/10.13039/501100011033/ and by FEDER, una manera de hacer Europa awarded to P.S. We 
+would also like to sincerely thank the many other non-author contributors who have accompanied us during the 
+difficult (but rewarding) process of Roman road digitisation.
+Author contributions
+Pau de Soto: conception and design of work; data collection for the Roman West; drafting article. Adam Pažout: 
+design of work; data collection for the Roman East and North Africa; data analysis and interpretation; drafting 
+article. Tom Brughmans: conception and design of work; drafting article. Alvaro Auir: data collection for the 
+Roman West. Toon Bongers: data collection for the Meuse and Scheldt basins; critical revision of article. Jens 
+Emil Bødstrup Christoffersen: data collection for the Balkans; critical revision of article. Maël Crépy: the Eastern 
+Desert compilation of traveller itineraries, model calibration. Mathias Holland Johansen: data collection for 
+
+§ 25
+
+25
+Scientific Data | (2025) 12:1731 | https://doi.org/10.1038/s41597-025-06140-z
+www.nature.com/scientificdata
+www.nature.com/scientificdata/
+Morocco, Algeria and Tunisia; critical revision of article. Joseph Lewis: data collection for Britannia and Sardinia; 
+critical revision of article. Louis Manière: Eastern Desert creation and calibration of the network model. Michele 
+Massa: data collection for Pamphylia; critical revision of article. Louise Matilde Harreby Møller: data collection 
+for Tunisia; critical revision of article. Bérangère Redon: data collection for the Eastern Desert of Egypt in the 
+context of the ERC desert networks; critical revision of article. Giuseppina Renda: data collection for Campania; 
+critical revision of article. Hamdi Şahin: data collection for Rough Cilicia; critical revision of article. Adéla 
+Sobotková: design of work; critical revision of article. Amanda Leighton Spatzek: data cleaning; critical revision 
+of article. Philip Verhagen: data collection for the Dutch part of the Roman frontier; critical revision of article. 
+Barbora Weissova: data collection for Bithynia; critical revision of article.
+Competing interests
+The authors declare no competing interests.
+Additional information
+Correspondence and requests for materials should be addressed to T.B.
+Reprints and permissions information is available at www.nature.com/reprints.
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and 
+institutional affiliations.
+Open Access This article is licensed under a Creative Commons Attribution 4.0 International 
+License, which permits use, sharing, adaptation, distribution and reproduction in any medium or 
+format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Cre-
+ative Commons licence, and indicate if changes were made. The images or other third party material in this 
+article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the 
+material. If material is not included in the article’s Creative Commons licence and your intended use is not per-
+mitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the 
+copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.
+ 
+© The Author(s) 2025
