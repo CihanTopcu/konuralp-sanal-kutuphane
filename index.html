@@ -469,7 +469,10 @@ dialog.dil p{color:var(--fil2);margin:0 0 10px}
 .sn-kapakqr img{width:clamp(140px,15vh,260px);height:auto}
 .sn-kapakqr span{font-family:Cinzel,serif;letter-spacing:.14em;font-size:clamp(12px,1vw,19px);text-align:center;max-width:14em}
 .sn-cikis{position:absolute;top:2vh;left:2vw;z-index:7;background:rgba(11,8,5,.7);border:1px solid var(--altin);color:var(--altin2);font-family:Cinzel,serif;letter-spacing:.14em;padding:10px 16px;cursor:pointer;transition:opacity .5s}
-.sunum.bosta .sn-cikis{opacity:0}
+.sunum.bosta .sn-cikis,.sunum.bosta .sn-muzik{opacity:0}
+.sn-muzik{position:absolute;top:2vh;left:calc(2vw + 9.2em);z-index:7;background:rgba(11,8,5,.7);border:1px solid var(--altin);color:var(--altin2);font-family:Cinzel,serif;letter-spacing:.14em;padding:10px 16px;cursor:pointer;transition:opacity .5s}
+.sn-muzik[aria-pressed=false]{color:var(--fil2);border-color:var(--cizgi)}
+.sn-parca{font-size:clamp(10px,.75vw,14px);color:var(--fil2);opacity:.75;max-width:24vw;line-height:1.35;text-align:right}
 .sn-baslat{position:absolute;inset:0;z-index:8;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#2a1e10,#0b0805 70%)}
 .sn-baslat[hidden]{display:none}
 .sn-baslat h2{font-family:Cinzel,serif;font-size:clamp(40px,6vw,120px);letter-spacing:.14em}
@@ -748,9 +751,10 @@ footer ul{padding-left:1.1em;margin:10px 0}
 <div class="sunum" id="sunum" hidden role="region" aria-label="Sunum modu">
   <div class="sn-katman" id="snA"></div><div class="sn-katman" id="snB"></div>
   <div class="sn-ilerleme" id="snIler"></div>
-  <div class="sn-cubuk"><img class="logo" src="img/logo.png" alt=""><div class="ad">KONURALP TANITIM<small>KONURALP SANAL KÜTÜPHANESİ VE MÜZESİ</small></div><div class="bos"></div><div class="sn-qr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN, SİTEMİZİ GEZİN</span></div><div class="saat" id="snSaat"></div></div>
+  <div class="sn-cubuk"><img class="logo" src="img/logo.png" alt=""><div class="ad">KONURALP TANITIM<small>KONURALP SANAL KÜTÜPHANESİ VE MÜZESİ</small></div><div class="bos"></div><div class="sn-parca" id="snParca"></div><div class="sn-qr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN, SİTEMİZİ GEZİN</span></div><div class="saat" id="snSaat"></div></div>
   <button class="sn-cikis" id="snCik" type="button">✕ ÇIKIŞ</button>
-  <div class="sn-baslat" id="snBaslat"><div><h2>KONURALP</h2><p>Sunum tam ekran açılır ve kendiliğinden döner. Çıkmak için Esc'ye ya da sol üstteki çıkış düğmesine basın.</p><button class="btn" id="snBasla" type="button">▶ SUNUMU BAŞLAT</button></div></div>
+  <button class="sn-muzik" id="snMuzik" type="button" aria-pressed="true">♪ MÜZİK AÇIK</button>
+  <div class="sn-baslat" id="snBaslat"><div><h2>KONURALP</h2><p>Sunum tam ekran açılır ve kendiliğinden döner. Arka planda sakin bir müzik çalar; sol üstteki ♪ düğmesi ya da M tuşu ile kapatılır. Çıkmak için Esc'ye ya da çıkış düğmesine basın.</p><button class="btn" id="snBasla" type="button">▶ SUNUMU BAŞLAT</button></div></div>
 </div>
 
 <dialog class="dil" id="dil" aria-label="Summary in English and German"><div class="ust-d"><div class="sek"><button type="button" data-d="en" aria-pressed="true">English</button><button type="button" data-d="de" aria-pressed="false">Deutsch</button></div><button class="kapat" type="button" aria-label="Close">×</button></div>
@@ -1172,21 +1176,41 @@ function goster(k){
   iler.style.transition="none";iler.style.width="0";void iler.offsetWidth;iler.style.transition=`width ${t}ms linear`;iler.style.width="100%";
   clearTimeout(zam);kalan=t;basT=Date.now();if(!dur)zam=setTimeout(()=>goster(i+1),t);
 }
+const PARCA=[["Desert City","ses/sunum_1.mp3"],["Lost Frontier","ses/sunum_2.mp3"],["Ancient Rite","ses/sunum_3.mp3"],["Unanswered Questions","ses/sunum_4.mp3"]],MSES=.45;
+let muzAcik=localStorage.getItem("snMuzik")!=="0",cal=null,pi=-1,mHata=0;
+const mSira=PARCA.map((_,k)=>k).sort(()=>Math.random()-.5),mBtn=$("#snMuzik"),mYaz=$("#snParca");
+function mGuncelle(){mBtn.textContent=muzAcik?"♪ MÜZİK AÇIK":"♪ MÜZİK KAPALI";mBtn.setAttribute("aria-pressed",String(muzAcik))}
+function solma(a,hedef,ms,son){clearInterval(a._z);const b=a.volume,t0=Date.now();a._z=setInterval(()=>{const k=Math.min(1,(Date.now()-t0)/ms);a.volume=b+(hedef-b)*k;if(k>=1){clearInterval(a._z);son&&son()}},50)}
+function sonraki(){pi=(pi+1)%mSira.length;const[ad,yol]=PARCA[mSira[pi]],a=new Audio(yol),eski=cal;a.volume=0;cal=a;
+  if(eski)solma(eski,0,3000,()=>{eski.pause();eski.removeAttribute("src");eski.load()});
+  a.addEventListener("timeupdate",()=>{if(a===cal&&a.duration&&a.duration-a.currentTime<3.5&&!a._son){a._son=1;sonraki()}});
+  a.addEventListener("playing",()=>{mHata=0});
+  a.addEventListener("error",()=>{if(a===cal&&++mHata<PARCA.length)setTimeout(sonraki,800)});
+  mYaz.textContent="♪ "+ad+" · Kevin MacLeod (incompetech.com) · CC BY 4.0";
+  return a.play().then(()=>solma(a,MSES,3000))}
+function mBasla(){if(!muzAcik||kok.hidden||(cal&&!cal.paused))return;
+  (cal?cal.play().then(()=>solma(cal,MSES,2000)):sonraki()).catch(()=>{mYaz.textContent="🔊 Müzik için ekrana bir kez dokunun"})}
+function mDur(){const a=cal;if(a)solma(a,0,800,()=>a.pause())}
+mGuncelle();
+mBtn.addEventListener("click",e=>{e.stopPropagation();muzAcik=!muzAcik;localStorage.setItem("snMuzik",muzAcik?"1":"0");mGuncelle();if(muzAcik)mBasla();else mDur()});
+kok.addEventListener("pointerdown",e=>{if(e.target!==mBtn)mBasla()});
 async function uyanik(){try{kilit=await navigator.wakeLock?.request("screen")}catch(e){}}
 function bas(tam){
-  $("#snBaslat").hidden=true;L=slaytlar();i=-1;goster(0);saat();
+  $("#snBaslat").hidden=true;L=slaytlar();i=-1;goster(0);saat();mBasla();
   if(tam&&kok.requestFullscreen)kok.requestFullscreen().catch(()=>{});
   uyanik();
 }
 function ac(){kok.hidden=false;document.body.style.overflow="hidden";$("#snBaslat").hidden=false;saat();
   if(/[?&]otomatik/.test(location.search))bas(false);else $("#snBasla").focus()}
-function kapa(){clearTimeout(zam);kok.hidden=true;document.body.style.overflow="";A.innerHTML=B.innerHTML="";A.classList.remove("gor");B.classList.remove("gor");
+function kapa(){clearTimeout(zam);mDur();kok.hidden=true;document.body.style.overflow="";A.innerHTML=B.innerHTML="";A.classList.remove("gor");B.classList.remove("gor");
   if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});try{kilit?.release()}catch(e){};if(location.hash==="#sunum")history.replaceState(null,"",location.pathname+location.search)}
 $("#snBasla").addEventListener("click",()=>bas(true));
 $("#snCik").addEventListener("click",kapa);
 setInterval(()=>{if(!kok.hidden)saat()},15000);
 document.addEventListener("visibilitychange",()=>{if(!kok.hidden&&document.visibilityState==="visible")uyanik()});
 document.addEventListener("keydown",e=>{if(kok.hidden)return;
+  if(e.key==="m"||e.key==="M"){mBtn.click();return}
+  if(e.key!=="Escape")mBasla();
   if(e.key==="Escape"){kapa()}
   else if(e.key==="ArrowRight"){goster(i+1)}
   else if(e.key==="ArrowLeft"){goster(i-1)}
