@@ -380,14 +380,14 @@ dialog.dil p{color:var(--fil2);margin:0 0 10px}
 .sn-foto{position:absolute;inset:0;overflow:hidden}
 .sn-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:var(--ox,50%) var(--oy,50%)}
 .sn-katman.gor .sn-foto img.kb{animation:snKb var(--sure,12s) linear forwards}
-@keyframes snKb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(var(--tx,-1.5%),var(--ty,-1%))}}
+@keyframes snKb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.06) translate(var(--tx,-1%),var(--ty,-.6%))}}
 .sn-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,3,.92) 0%,rgba(8,6,3,.55) 32%,rgba(8,6,3,0) 62%),linear-gradient(90deg,rgba(8,6,3,.5),transparent 55%)}
-.sn-yazi{position:absolute;left:6vw;right:30vw;bottom:15vh}
+.sn-yazi{position:absolute;left:6vw;right:30vw;bottom:calc(max(11vh,76px) + 5vh)}
 .sn-ust{font-family:Cinzel,serif;letter-spacing:.32em;font-size:clamp(14px,1.35vw,26px);color:var(--altin)}
 .sn-bas{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(40px,5.2vw,110px);line-height:1.04;margin:1.2vh 0 1.4vh;text-shadow:0 4px 30px rgba(0,0,0,.6)}
 .sn-alt{font-size:clamp(18px,1.7vw,34px);color:var(--fil2);max-width:52ch;line-height:1.45}
 .sn-kredi{position:absolute;right:2vw;top:2.2vh;font-size:clamp(11px,.8vw,15px);color:rgba(241,233,214,.65);text-align:right;max-width:40vw}
-.sn-metin{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 30%,#33240f 0%,#140e07 65%,#0b0805 100%)}
+.sn-metin{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 30%,#33240f 0%,#140e07 65%,#0b0805 100%)}
 .sn-metin .kutu{width:min(78vw,1500px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:3vh 5vw;align-items:center}
 .sn-metin .yil{font-family:Cinzel,serif;font-size:clamp(60px,9vw,190px);color:var(--altin2);line-height:.9;text-align:right}
 .sn-metin .yil small{display:block;font-size:.2em;letter-spacing:.3em;color:var(--altin);margin-top:1.4vh}
@@ -395,7 +395,7 @@ dialog.dil p{color:var(--fil2);margin:0 0 10px}
 .sn-metin .sag{border-left:1px solid var(--cizgi);padding-left:4vw}
 .sn-metin p{font-size:clamp(22px,2vw,40px);line-height:1.5;color:var(--fil);margin:2vh 0 0}
 .sn-metin .kaynak{font-size:clamp(12px,.9vw,17px);color:var(--fil2);margin-top:2.4vh;opacity:.8}
-.sn-alinti{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#f6eedb 0%,#e6d5ae 70%,#c9b07c 100%);color:#2b2112}
+.sn-alinti{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#f6eedb 0%,#e6d5ae 70%,#c9b07c 100%);color:#2b2112}
 .sn-alinti .kutu{width:min(74vw,1400px);text-align:center}
 .sn-alinti q{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(30px,3.3vw,68px);line-height:1.3;quotes:"“" "”"}
 .sn-alinti .kim{margin-top:4vh;font-family:Cinzel,serif;letter-spacing:.24em;font-size:clamp(16px,1.4vw,28px);color:#7a2e1c}
@@ -409,24 +409,46 @@ dialog.dil p{color:var(--fil2);margin:0 0 10px}
 .sn-kiyas .baslik .sn-bas{font-size:clamp(36px,4vw,86px)}
 .sn-kiyas::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(0deg,rgba(8,6,3,.9),transparent);pointer-events:none}
 .sn-kiyas .baslik{z-index:2}
-.sn-sikke{position:absolute;inset:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5vw;align-items:center;padding:0 7vw;background:radial-gradient(ellipse at 28% 50%,#2c2112 0%,#0b0805 70%)}
+.sn-sikke{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5vw;align-items:center;padding:0 7vw;background:radial-gradient(ellipse at 28% 50%,#2c2112 0%,#0b0805 70%)}
 .sn-sikke .ikili{display:flex;gap:2.4vw}
 .sn-sikke img{width:min(22vw,40vh);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.7))}
-.sn-kisi{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#2a1f12,#0b0805 70%)}
+.sn-kisi{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#2a1f12,#0b0805 70%)}
 .sn-kisi .kutu{width:min(70vw,1300px);text-align:center}
 .sn-kisi .harf{width:clamp(110px,10vw,200px);height:clamp(110px,10vw,200px);margin:0 auto 3vh;border-radius:50%;display:grid;place-items:center;border:2px solid var(--altin);font-family:Cinzel,serif;font-size:clamp(50px,5vw,100px);color:var(--altin2);background:radial-gradient(circle at 35% 30%,#3a2a15,#120d08)}
 .sn-kisi p{font-size:clamp(22px,2vw,40px);line-height:1.5;color:var(--fil2);margin-top:2vh}
-.sn-cubuk{position:absolute;left:0;right:0;bottom:0;height:9vh;min-height:64px;display:flex;align-items:center;gap:2vw;padding:0 2.4vw;background:linear-gradient(0deg,rgba(8,6,3,.96),rgba(8,6,3,.7));border-top:1px solid var(--cizgi);z-index:5}
+.sn-cubuk{position:absolute;left:0;right:0;bottom:0;height:11vh;min-height:76px;display:flex;align-items:center;gap:2vw;padding:0 2.4vw;background:linear-gradient(0deg,rgba(8,6,3,.96),rgba(8,6,3,.7));border-top:1px solid var(--cizgi);z-index:5}
 .sn-cubuk img.logo{height:62%}
 .sn-cubuk .ad{font-family:Cinzel,serif;letter-spacing:.24em;font-size:clamp(14px,1.3vw,26px);color:var(--fil)}
 .sn-cubuk .ad small{display:block;letter-spacing:.12em;font-size:.6em;color:var(--altin)}
 .sn-cubuk .bos{flex:1}
 .sn-cubuk .saat{font-family:Cinzel,serif;text-align:right;font-size:clamp(22px,2vw,40px);color:var(--altin2);line-height:1}
 .sn-cubuk .saat small{display:block;font-size:.42em;letter-spacing:.12em;color:var(--fil2);margin-top:.6vh}
-.sn-ilerleme{position:absolute;left:0;bottom:9vh;height:3px;background:var(--altin);width:0;z-index:6}
-.sn-qr{position:absolute;right:2.4vw;bottom:11.5vh;z-index:6;display:flex;align-items:center;gap:1vw;padding:1vh 1vw;background:rgba(246,240,226,.95);color:#1d1810;border-radius:6px}
-.sn-qr img{width:clamp(80px,8vw,160px);height:auto;display:block}
-.sn-qr span{font-family:Cinzel,serif;font-size:clamp(11px,.9vw,17px);letter-spacing:.12em;line-height:1.5;max-width:11em}
+.sn-ilerleme{position:absolute;left:0;bottom:max(11vh,76px);height:3px;background:var(--altin);width:0;z-index:6}
+.sn-qr{display:flex;align-items:center;gap:1vw;height:86%;padding:.5vh .6vw;background:#f6f0e2;color:#1d1810;border-radius:4px}
+.sn-qr img{height:100%;width:auto;display:block}
+.sn-qr span{font-family:Cinzel,serif;font-size:clamp(10px,.8vw,15px);letter-spacing:.1em;line-height:1.45;max-width:12em}
+.sn-cerceveli{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;grid-template-columns:minmax(0,33fr) minmax(0,67fr);align-items:center;gap:3vw;padding:0 4vw;overflow:hidden}
+.sn-cerceveli .arka{position:absolute;inset:-8%;background:center/cover no-repeat;filter:blur(42px) brightness(.3) saturate(.75)}
+.sn-cerceveli .yazi,.sn-cerceveli .resim{position:relative;z-index:1}
+.sn-cerceveli .resim{display:grid;place-items:center;height:100%}
+.sn-cerceveli figure{margin:0;padding:clamp(8px,.9vw,18px);background:#efe6cf;box-shadow:0 30px 70px rgba(0,0,0,.65);transform:rotate(-.5deg)}
+.sn-cerceveli figure.dik{transform:rotate(.4deg)}
+.sn-cerceveli img{display:block;width:auto;height:auto;max-width:min(56vw,var(--mw,56vw));max-height:min(72vh,var(--mh,72vh))}
+.sn-katman.gor .sn-cerceveli figure{animation:snCer var(--sure,12s) ease-out forwards}
+@keyframes snCer{from{scale:.985}to{scale:1.015}}
+.sn-cerceveli .sn-bas{font-size:clamp(32px,3.4vw,72px)}
+.sn-cerceveli .sn-alt{font-size:clamp(17px,1.5vw,30px)}
+.sn-cerceveli .kredi{margin-top:3vh;font-size:clamp(11px,.8vw,15px);color:rgba(241,233,214,.6)}
+.sn-kiyas2{position:absolute;inset:0 0 max(11vh,76px) 0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3vh;background:radial-gradient(ellipse at 50% 40%,#2a1f12,#0b0805 70%)}
+.sn-kiyas2 .cift{display:flex;gap:3vw;align-items:center;justify-content:center}
+.sn-kiyas2 figure{position:relative;margin:0;padding:clamp(8px,.8vw,16px);background:#efe6cf;box-shadow:0 24px 50px rgba(0,0,0,.6)}
+.sn-kiyas2 img{display:block;width:auto;height:auto;max-width:min(43vw,var(--mw,43vw));max-height:min(58vh,var(--mh,58vh))}
+.sn-kiyas2 figure.e img{filter:sepia(.2)}
+.sn-kiyas2 .et{position:absolute;top:-2.2vh;left:50%;transform:translateX(-50%);font-family:Cinzel,serif;font-size:clamp(16px,1.5vw,30px);letter-spacing:.2em;padding:.5vh 1vw;background:#0b0805;border:1px solid var(--altin);color:var(--altin2);white-space:nowrap}
+.sn-kiyas2 .kredi{font-size:clamp(11px,.8vw,15px);color:rgba(241,233,214,.6)}
+.sn-kapakqr{position:absolute;right:5vw;bottom:calc(max(11vh,76px) + 6vh);display:flex;flex-direction:column;align-items:center;gap:1.2vh;padding:1.6vh;background:#f6f0e2;color:#1d1810;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.sn-kapakqr img{width:clamp(140px,15vh,260px);height:auto}
+.sn-kapakqr span{font-family:Cinzel,serif;letter-spacing:.14em;font-size:clamp(12px,1vw,19px);text-align:center;max-width:14em}
 .sn-cikis{position:absolute;top:2vh;left:2vw;z-index:7;background:rgba(11,8,5,.7);border:1px solid var(--altin);color:var(--altin2);font-family:Cinzel,serif;letter-spacing:.14em;padding:10px 16px;cursor:pointer;transition:opacity .5s}
 .sunum.bosta .sn-cikis{opacity:0}
 .sn-baslat{position:absolute;inset:0;z-index:8;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#2a1e10,#0b0805 70%)}
@@ -706,8 +728,7 @@ footer ul{padding-left:1.1em;margin:10px 0}
 <div class="sunum" id="sunum" hidden role="region" aria-label="Sunum modu">
   <div class="sn-katman" id="snA"></div><div class="sn-katman" id="snB"></div>
   <div class="sn-ilerleme" id="snIler"></div>
-  <div class="sn-qr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN, KONURALP'İN TARİHİNİ KEŞFEDİN</span></div>
-  <div class="sn-cubuk"><img class="logo" src="img/logo.png" alt=""><div class="ad">KONURALP TANITIM<small>KONURALP SANAL KÜTÜPHANESİ VE MÜZESİ</small></div><div class="bos"></div><div class="saat" id="snSaat"></div></div>
+  <div class="sn-cubuk"><img class="logo" src="img/logo.png" alt=""><div class="ad">KONURALP TANITIM<small>KONURALP SANAL KÜTÜPHANESİ VE MÜZESİ</small></div><div class="bos"></div><div class="sn-qr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN, SİTEMİZİ GEZİN</span></div><div class="saat" id="snSaat"></div></div>
   <button class="sn-cikis" id="snCik" type="button">✕ ÇIKIŞ</button>
   <div class="sn-baslat" id="snBaslat"><div><h2>KONURALP</h2><p>Sunum tam ekran açılır ve kendiliğinden döner. Çıkmak için Esc'ye ya da sol üstteki çıkış düğmesine basın.</p><button class="btn" id="snBasla" type="button">▶ SUNUMU BAŞLAT</button></div></div>
 </div>
@@ -1047,8 +1068,9 @@ const sure=t=>Math.min(22000,Math.max(10000,6000+String(t).length*55));
 function slaytlar(){
   const fotolar=[],metinler=[],ozel=[];
   const alb=veri("albumVeri")||[];
-  alb.forEach(([k,b,t])=>fotolar.push({img:`img/alb/${k}.jpg`,ust:"ESKİ ÜSKÜBÜ ALBÜMÜ",bas:b,alt:t,kredi:"Fotoğraf: duzceresimleri.com arşivi, izniyle"}));
-  document.querySelectorAll("#serit figure").forEach(f=>{const img=f.querySelector("img"),b=f.querySelector("b");const kr=f.querySelector("figcaption").textContent.replace(b.textContent,"").trim();fotolar.push({img:img.getAttribute("src"),ust:"KONURALP BUGÜN",bas:b.textContent,alt:"",kredi:kr})});
+  alb.forEach(([k,b,t])=>fotolar.push({tur:"cerceve",img:`img/alb/${k}.jpg`,ust:"ESKİ ÜSKÜBÜ ALBÜMÜ",bas:b,alt:t,kredi:"Fotoğraf: duzceresimleri.com arşivi, izniyle"}));
+  const kr=veri("krediVeri")||{},serit={};document.querySelectorAll("#serit figure").forEach(f=>{const k=(f.querySelector("img").getAttribute("src").match(/img\/([^/]+)\.jpg/)||[])[1];if(k)serit[k]=[f.querySelector("b").textContent,(f.querySelector("figcaption").childNodes[1]?.textContent||"").trim()]});
+  Object.entries(kr).forEach(([k,c])=>{const im=document.querySelector(`img[src="img/${k}.jpg"]`);const bas=serit[k]?.[0]||im?.alt;if(!bas)return;fotolar.push({tur:["mozaik2","medusa_lahit","kybele"].includes(k)?"cerceve":"foto",img:`img/sunum/${k}.jpg`,ust:"KONURALP BUGÜN",bas,alt:serit[k]?.[1]||"",kredi:`Fotoğraf: ${c.yazar}, ${c.lisans}, Wikimedia Commons`})});
   (veri("gezginVeri")||[]).forEach(g=>(g.pasajlar||[]).forEach(p=>{if(p.tr&&p.tr.length<520)ozel.push({tur:"alinti",q:p.tr,kim:g.ad,kimAlt:`${g.yil} · ${p.sayfa}`})}));
   (veri("yuzVeri")||[]).forEach(x=>ozel.push({tur:"kisi",ad:x.ad,rol:`${x.tarih} · ${x.rol}`,metin:kisalt(x.metin,260)}));
   document.querySelectorAll("#bilinmez .hkart").forEach(k=>{const p=k.querySelector("p");metinler.push({tur:"metin",ust:"KONURALP'İN BİLİNMEYEN TARİHİ",yil:k.querySelector(".yil")?.textContent||"",bas:k.querySelector("h3")?.textContent||"",metin:kisalt(p?.textContent,330),kaynak:""})});
@@ -1061,13 +1083,13 @@ function slaytlar(){
     metinler.unshift(...[...bugun,...(bugun.length?yakin.slice(0,1):yakin)].map(x=>({tur:"metin",ust:(x.a*100+x.g===gk?"TARİHTE BUGÜN":`YIL DÖNÜMÜ · ${x.g} ${AY[x.a-1].toLocaleUpperCase("tr")}`),yil:x.y,bas:x.baslik,metin:x.metin,kaynak:x.kaynak})))}
   const rd=veri("radyoVeri")||[],bs=new Date().toISOString().slice(0,10);
   const siradaki=[...rd].filter(x=>x.tarih>=bs).sort((a,b)=>a.tarih<b.tarih?-1:1)[0];
-  if(siradaki){const [y,a,g]=siradaki.tarih.split("-").map(Number);ozel.push({tur:"foto",img:siradaki.kapak||"img/nevzat.jpg",ust:"📻 KONURALP RADYOSU",bas:siradaki.baslik,alt:`${g} ${AY[a-1]} · saat 20.00 · Facebook ve Instagram'da: Konuralp Tanıtım`,kredi:"Görsel yapay zekâ ile hazırlanmıştır; Nevzat Bey hayalî bir spikerdir."})}
+  if(siradaki){const [y,a,g]=siradaki.tarih.split("-").map(Number);ozel.push({tur:"cerceve",img:siradaki.kapak||"img/nevzat.jpg",ust:"📻 KONURALP RADYOSU",bas:siradaki.baslik,alt:`${g} ${AY[a-1]} · saat 20.00 · Facebook ve Instagram'da: Konuralp Tanıtım`,kredi:"Görsel yapay zekâ ile hazırlanmıştır; Nevzat Bey hayalî bir spikerdir."})}
   // karıştır ve harmanla: foto, metin, foto, özel …
   const F=kar(fotolar),M=kar(metinler.slice(2)),O=kar(ozel);const bas=metinler.slice(0,2);const L=[{tur:"kapak"}];let i=0;
   while(F.length||M.length||O.length||bas.length){
-    if(F.length)L.push({tur:"foto",...F.shift()});
+    if(F.length)L.push(F.shift());
     if(bas.length)L.push(bas.shift());else if(M.length&&i%2===0)L.push(M.shift());
-    if(F.length)L.push({tur:"foto",...F.shift()});
+    if(F.length)L.push(F.shift());
     if(O.length)L.push(O.shift());
     i++;if(i%5===0)L.push({tur:"kapak"});
   }
@@ -1076,13 +1098,14 @@ function slaytlar(){
 function html(s){
   const r=()=>(Math.random()*4-2).toFixed(1)+"%";
   switch(s.tur){
-    case "kapak":return {h:`<div class="sn-foto"><img class="kb" src="img/hava2.jpg" alt="" style="--tx:${r()};--ty:${r()}"></div><div class="sn-yazi" style="right:6vw;bottom:24vh"><div class="sn-ust">KİEROS · PRUSİAS AD HYPİUM · ÜSKÜBÜ</div><div class="sn-bas" style="font-family:Cinzel,serif;letter-spacing:.1em">KONURALP</div><div class="sn-alt">Aynı tepede beş bin yıl. Eski fotoğraflar, belgeler ve hikâyelerle Konuralp'in tarihi.</div></div><div class="sn-kredi">Fotoğraf: Ahmt.durak, CC BY-SA 4.0, Wikimedia Commons</div>`,t:12000};
+    case "kapak":return {h:`<div class="sn-foto"><img class="kb" src="img/sunum/hava2.jpg" alt="" style="--tx:${r()};--ty:${r()}"></div><div class="sn-kapakqr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN</span></div><div class="sn-yazi" style="right:30vw"><div class="sn-ust">KİEROS · PRUSİAS AD HYPİUM · ÜSKÜBÜ</div><div class="sn-bas" style="font-family:Cinzel,serif;letter-spacing:.1em">KONURALP</div><div class="sn-alt">Aynı tepede beş bin yıl. Eski fotoğraflar, belgeler ve hikâyelerle Konuralp'in tarihi.</div></div><div class="sn-kredi">Fotoğraf: Ahmt.durak, CC BY-SA 4.0, Wikimedia Commons</div>`,t:12000};
     case "foto":return {h:`<div class="sn-foto"><img class="kb" src="${esc(s.img)}" alt="${esc(s.bas)}" style="--ox:${40+Math.random()*20}%;--oy:${35+Math.random()*30}%;--tx:${r()};--ty:${r()}"></div><div class="sn-yazi"><div class="sn-ust">${esc(s.ust)}</div><div class="sn-bas">${esc(s.bas)}</div>${s.alt?`<div class="sn-alt">${esc(s.alt)}</div>`:""}</div>${s.kredi?`<div class="sn-kredi">${esc(s.kredi)}</div>`:""}`,t:11000};
     case "metin":return {h:`<div class="sn-metin"><div class="kutu"><div class="yil">${esc(s.yil)}<small>${esc(s.ust)}</small></div><div class="sag"><div class="sn-bas">${esc(s.bas)}</div><p>${esc(s.metin)}</p>${s.kaynak?`<div class="kaynak">Kaynak: ${esc(s.kaynak)}</div>`:""}</div></div></div>`,t:sure(s.metin)};
     case "alinti":return {h:`<div class="sn-alinti"><div class="kutu"><div class="sn-ust" style="color:#7a2e1c">GEZGİNLERİN DEFTERİ</div><q style="margin-top:3vh">${esc(s.q)}</q><div class="kim">${esc(s.kim)}<small>${esc(s.kimAlt)}</small></div></div></div>`,t:sure(s.q)};
     case "kisi":{const hf=(String(s.ad).replace(/^(I|II|III|IV)\.?\s+/,"").trim()[0]||"").toLocaleUpperCase("tr");return {h:`<div class="sn-kisi"><div class="kutu"><div class="harf">${esc(hf)}</div><div class="sn-ust">YÜZLER VE ADLAR · ${esc(s.rol)}</div><div class="sn-bas">${esc(s.ad)}</div><p>${esc(s.metin)}</p></div></div>`,t:sure(s.metin)}}
     case "sikke":return {h:`<div class="sn-sikke"><div class="ikili"><img src="${esc(s.on)}" alt="">${s.arka?`<img src="${esc(s.arka)}" alt="">`:""}</div><div><div class="sn-ust">PRUSİAS DARPHANESİ · ${esc(s.yil)}</div><div class="sn-bas">${esc(s.bas)}</div><div class="sn-alt">${esc(s.metin)}</div></div></div><div class="sn-kredi">${esc(s.kredi)}</div>`,t:13000};
-    case "kiyas":return {h:`<div class="sn-kiyas"><figure class="e"><img src="${esc(s.eski)}" alt=""><span class="et">${esc(s.et1)}</span></figure><figure><img src="${esc(s.yeni)}" alt=""><span class="et">${esc(s.et2)}</span></figure><div class="baslik"><div class="sn-ust">ÖNCE / SONRA</div><div class="sn-bas">${esc(s.bas)}</div></div></div><div class="sn-kredi">${esc(s.kredi)}</div>`,t:13000};
+    case "kiyas":return {h:`<div class="sn-kiyas2"><div style="text-align:center"><div class="sn-ust">ÖNCE / SONRA</div><div class="sn-bas" style="font-size:clamp(32px,3.2vw,68px);margin:.6vh 0 2vh">${esc(s.bas)}</div></div><div class="cift"><figure class="e"><img class="ol" src="${esc(s.eski)}" alt=""><span class="et">${esc(s.et1)}</span></figure><figure><img class="ol" src="${esc(s.yeni)}" alt=""><span class="et">${esc(s.et2)}</span></figure></div><div class="kredi">${esc(s.kredi)}</div></div>`,t:13000};
+    case "cerceve":return {h:`<div class="sn-cerceveli"><div class="arka" style="background-image:url('${esc(s.img)}')"></div><div class="yazi"><div class="sn-ust">${esc(s.ust)}</div><div class="sn-bas">${esc(s.bas)}</div>${s.alt?`<div class="sn-alt">${esc(s.alt)}</div>`:""}${s.kredi?`<div class="kredi">${esc(s.kredi)}</div>`:""}</div><div class="resim"><figure><img class="ol" src="${esc(s.img)}" alt="${esc(s.bas)}"></figure></div></div>`,t:11000};
   }
   return {h:"",t:1000};
 }
@@ -1094,8 +1117,9 @@ function goster(k){
   if(!L.length)return;i=(k+L.length)%L.length;if(i===0&&k>0)L=slaytlar();
   const s=L[i],{h,t}=html(s),arka=on===A?B:A;
   arka.style.setProperty("--sure",(t/1000+2)+"s");arka.innerHTML=h;
-  const img=arka.querySelector("img");const gec=()=>{arka.classList.add("gor");on.classList.remove("gor");on=arka;};
-  if(img&&!img.complete){img.onload=img.onerror=gec}else gec();
+  const sinirla=()=>arka.querySelectorAll("img.ol").forEach(im=>{if(im.naturalWidth){im.style.setProperty("--mw",Math.round(im.naturalWidth*1.35)+"px");im.style.setProperty("--mh",Math.round(im.naturalHeight*1.35)+"px");const f=im.closest("figure");if(f&&im.naturalHeight>im.naturalWidth)f.classList.add("dik")}});
+  const resimler=[...arka.querySelectorAll("img")];let gecti=false;const gec=()=>{if(gecti)return;gecti=true;sinirla();arka.classList.add("gor");on.classList.remove("gor");on=arka;};
+  const bekle=resimler.filter(im=>!im.complete);if(!bekle.length)gec();else{let n=bekle.length;bekle.forEach(im=>im.onload=im.onerror=()=>{if(--n<=0)gec()});setTimeout(gec,4000)}
   onyukle(L[(i+1)%L.length]);
   iler.style.transition="none";iler.style.width="0";void iler.offsetWidth;iler.style.transition=`width ${t}ms linear`;iler.style.width="100%";
   clearTimeout(zam);kalan=t;basT=Date.now();if(!dur)zam=setTimeout(()=>goster(i+1),t);
