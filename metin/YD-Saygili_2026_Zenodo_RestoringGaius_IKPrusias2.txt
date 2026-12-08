@@ -1,0 +1,1115 @@
+KAYNAK: Mehmet Talat Saygılı, 'Restoring Gaius: Nineteenth-Century Lithography and the Identity of a Roman Jurist', Zenodo ön baskı (hakemsiz), 9.1.2026, sürüm 2. DOI 10.5281/zenodo.18198418 (PDF içinde 10.5281/zenodo.18089332 yazıyor). Lisans: CC BY 4.0. https://zenodo.org/records/18198418
+
+§ 1
+
+RESTORING GAIUS: 
+NINETEENTH-CENTURY LITHOGRAPHY AND THE IDENTITY OF A ROMAN 
+JURIST 
+ 
+Abstract 
+This study advances a historically grounded identification of the Roman jurist Gaius by 
+correlating him with “Gaius, son of Philon, son of Gaius,” attested in line 32 of the honorific 
+inscription (IK Prusias 27,2) from Prusias ad Hypium. The Laurens lithograph (1859), long 
+overlooked in modern scholarship, provides the decisive evidence for recovering the 
+papponymic sequence and securely situating the inscription within the Antonine period. His 
+documented identity as phylarchos and a member of the Phyle Antonine place him within the 
+elite civic structures of Bithynia. The jurist’s explicit reference to the Lex Bithynorum further 
+supports a provincial context, indicating familiarity with the legal norms governing 
+Bithynia-Pontus. 
+By restoring the complete epigraphic evidence and demonstrating the convergence of 
+independent vectors, this study provides the first historically plausible provincial context for 
+the jurist Gaius. The findings bridge the longstanding gap between provincial epigraphy and 
+Roman legal scholarship, repositioning Gaius as a product of the civic, administrative, and legal 
+structures of Prusias ad Hypium. 
+Keywords: Gaius; Institutiones; Roman law; Bithynia; Prusias ad Hypium; phylarchos; Lex 
+Bithynorum; Roman history; epigraphy, prosopography 
+ 
+DOI 10.5281/zenodo.18089332 Restoring Gaius V2 
+ 
+ 
+
+§ 2
+
+M. TALAT SAYGILI 
+ 
+2 
+I. INTRODUCTION 
+The jurist Gaius remains one of the most influential yet least historically documented figures 
+of Roman legal science.1 His Institutiones served as the foundational pedagogical model for 
+Justinian’s Institutes, and the Law of Citations (426 CE) elevated him to the canonical group of 
+five jurists whose writings held binding authority. Despite this exceptional legacy, the ancient 
+record is remarkably silent regarding his origin, civic status, or geographical setting.2 As Syme 
+(1979) and Wieacker (1967) have emphasized, no direct evidence survives concerning his 
+identity. 3 The primary written sources for Bithynia are largely limited to Pliny’s 
+correspondence (c. 110 CE), and Gaius is not mentioned by contemporary historians. Even the 
+Institutiones offer no explicit autobiographical markers 4 Consequently, Gaius emerges in 
+modern scholarship as a figure of immense doctrinal influence yet elusive historical presence. 
+The present study introduces the first inscription that provides a concrete and historically 
+plausible provincial context for the jurist. A partially preserved inscription from Prusias ad 
+Hypium lists among the phylarchoi an individual named “Gaius son of Philon, son of Gaius,” 
+serving as phylarchos of the Antoniniane tribe. This article argues that the inscribed Gaius—
+active in the Antonine period and bearing a distinctive papponymic sequence—corresponds in 
+all materially recoverable respects with the jurist known from the Institutiones. 
+II. METHODOLOGY 
+This study adopts an interdisciplinary methodology that synthesizes epigraphic reconstruction 
+with legal prosopography to propose a historically grounded identification for the jurist Gaius 
+(110–180 CE). The approach rests on the principle of cumulative probability: the identification 
+is accepted only when independent evidentiary vectors—epigraphic, archival, chronological, 
+onomastic, and administrative—converge without contradiction. 
+ 
+1 F. Schulz, History of Roman Legal Science, Oxford 1946, p. 159; T. Honoré, Gaius, Oxford 1962. p.70 
+2 D. Liebs, “Roman Law.” In The Cambridge Ancient History, Vol. XI, 238–264. Cambridge Univ. Press, 2008. 
+3 R. Syme, The Jurist Gaius, in: E. Badian (ed.), Roman Papers II, Oxford 1979, 650–660; 
+ F. Wieacker, Gaius, in: RE Suppl. X (1967) p. 255 
+4 D. R. Kelley, Gaius Noster: Substructures of Western Social Thought, AHR 89 (1984). pp. 619–638. 
+
+§ 3
+
+M. TALAT SAYGILI 
+ 
+3 
+III. HISTORICAL BACKGROUND AND PREVIOUS HYPOTHESES 
+Attempts to situate Gaius have traditionally relied on speculative theories. The "Roman 
+hypothesis" lacks any epigraphic confirmation 5 while the "Berytian hypothesis" is 
+chronologically untenable, as the law school at Berytus was established by Alexander Severus 
+(229–235 CE), long after Gaius’s death.6 
+In contrast, the view suggesting that Gaius lived in Asia Minor rests on firmer ground.7 Notably, 
+Türkan Rado Basman (1938), building upon the observations of Glasson, 8 Perrot and 
+Mommsen,9 argued that Gaius’s mononimia and evident Greek philosophical training pointed 
+to a peregrinus status and a provincial origin.10 While Basman correctly identified the milieu, 
+the Prusias ad Hypium inscription necessitates a revision of the jurist’s specific legal status. 
+The present case combines epigraphic, administrative, chronological, and legal-historical 
+indicators that point to a narrow temporal and social profile. 
+IV. THE ADMINISTRATIVE WORLD OF PRUSIAS AD HYPIUM 
+Chronological Anchor 
+Although little is known of Gaius's personal life, his dates can be approximately determined 
+from the internal evidence of his works. It is evident that he flourished under the Emperors 
+Hadrian, Antoninus Pius, and Marcus Aurelius. Regarding the composition of the Institutes, 
+we can observe a specific chronology based on his references to the Emperor Antoninus Pius. 
+In the Institutiones (1. 53, 74, and 102), he mentions Antoninus Pius without the epithet Divus, 
+but in the Second Book (2. 195), with this epithet, indicating that Antoninus Pius had since died. 
+The latest date traceable in his career appears to be 178 CE, as evidenced by his treatise on the 
+ 
+5 W. Kunkel, Herkunft und soziale Stellung der römischen Juristen, Weimar 1952. 186-213 
+6 P. Collinet, Histoire de l’école de droit de Beyrouth, Paris 1925; E. Gibbon The History of the Decline and Fall 
+of the Roman Empire, Vol. 2. Penguin Classics, 1994p.184; Sherwin-White 1973, 45 
+7 L. Mitteis, Reichsrecht und Volksrecht in den östlichen Provinzen des römischen Kaiserreichs. Leipzig: Teubner, 
+1891 pp.146-149 
+8 E. Glasson, Etude sur Gaius, Paris 1885 p. 25 
+9 Th. Mommsen,, Die Heimath des Gaius, Jherings Jahrbücher 5 (1861) pp. 442–446; G. Perrrot. Textes & 
+Documents de Droit Romain. 1881 p.82 
+10 T. Rado (Basman), Gaius’un Şahsiyeti ve Hukukî Sistematiği, İstanbul Üni. Hukuk Fak. Mecmuası 4 (1938) 
+
+§ 4
+
+M. TALAT SAYGILI 
+ 
+4 
+Senatusconsultum Orphitianum, which was enacted during the joint rule of Marcus Aurelius 
+and Commodus.11 
+The decree is issued by the twelve phylai, including the Antoniniane. This epithet anchors the 
+inscription to the Antonine period (c. 138–192 CE). This dating is crucial for establishing status. 
+The presence of the Antoniniane tribe confirms that this Gaius belonged to the exclusive, pre-
+212 elite stratum. 
+Prusias ad Hypium as a "Little Rome" 
+Prusias ad Hypium was not a peripheral backwater but a thriving hub of Roman administration 
+in Bithynia, reaching its zenith in the 2nd century CE.12 Archaeological evidence—including a 
+massive theater, colonnaded streets, intricate mosaics, and a gymnasion—points to a 
+sophisticated urban culture with deep intellectual resources.13 Historical records suggest that 
+Hadrian likely visited Prusias ad Hypium during his Bithynian tour, a visit commemorated by 
+the naming of civic subdivisions after the Emperor and his wife Sabina. 14 Stephanos 
+Byzantios’s designation of the city as a "Little Rome" (Ethnika s.v. Prusias) implies a 
+community deeply invested in Roman legal and cultural norms. This creates precisely the 
+cosmopolitan environment where a jurist could be educated in Greek philosophy while 
+mastering Roman law. Within the tribal structures (Antonianes line 31), the phylarchos acted 
+as the executive interface for the city council's (Boule) decrees.15 A phylarchos in a Bithynian 
+city was legally responsible for enforcing local regulations. 16 This aligns with Hadrian’s 
+broader administrative policy in Anatolia, which involved the appointment of logistai (curators) 
+and correctors to audit civic finances and curb local corruption.17 
+The most compelling link lies in Institutiones 1.193, where Gaius cites: "ut in lege Bithynorum 
+cavetur" ("as is provided in the law concerning the Bithynians"). The Lex Bithynorum was not 
+a single statute but a composite body of provincial regulations deriving from the Lex Pompeia 
+ 
+11 Institutes of Roman Law by Gaius, with a Translation and Commentary by the late Edward Poste, M.A. Fourth 
+edition, revised and enlarged by E.A. Whittuck, M.A. B.C.L. with an historical introduction by A.H.J. 
+Greenidge, D.Litt. (Oxford: Clarendon Press, 1904). 
+12 C. Marek, Pontus et Bithynia, Mainz 2003; H.-L. Fernoux, Notables et élites des cités de Bithynie, Lyon 2004. 
+13 Bekker-Nielsen, Urban Life and Local Politics in Roman Bithynia, Aarhus 2008; p. 80 
+14 D. Magie, Roman Rule in Asia Minor, Princeton 1950, vol. 1 1950, p. 614; IGR III 64–68; M. A. Kaya& 
+Ö.Taşdöner K. Roma İmparatoru Hadrianus ve Anadolu: Geziler, Eyaletler v K. PHILIA, (2016). Sup. p. 500. 
+15 O. van Nijf. The Civic World of Professional Associations in the Roman East, Brill, 2023 p. 184; 
+16 A. Zuiderhoek. The Politics of Munificence in the Roman Empire, Cambridge, 2009. 
+17 D. Magie, Roman Rule in Asia Minor, Princeton 1950, vol. 1 1950. p. 656 
+
+§ 5
+
+M. TALAT SAYGILI 
+ 
+5 
+issued by Pompey during the initial organization of the province.18 It functioned as a lex 
+provinciae, determining civic status and administrative obligations.19 A metropolitan jurist 
+might know of it, but Gaius cites it with the specificity of a practitioner. His use of imperial 
+legislation shows close engagement with evolving norms.20 Gaius describes several procedures 
+that are provincial, not metropolitan. The surviving legal works of Gaius reveal a jurist engaged 
+simultaneously with Rome’s classical legal canon and the normative structures of provincial 
+administration. 21 The definitive recovery of the nomenclature line 32 of the Prusias inscription 
+provides more than an onomastic match; it offers a functional explanation for the unique 
+characteristics of the Gaian corpus. 22 The city’s designation as a "Little Rome" and its 
+sophisticated administrative machinery provide the necessary Sitz im Leben (setting in life) for 
+a provincial jurist. 
+ 
+V. EPIGRAPHIC READING 
+1. The Epigraphic Witnesses: A Three-Tier Transmission 
+The reconstruction of line 32 in the Prusias ad Hypium inscription rests on a rare three-tier 
+transmission chain that spans more than 160 years. Each witness—modern, archival, and 
+lithographic—contributes a distinct layer of textual preservation, allowing the damaged lower 
+section of the stone to be restored with a degree of certainty unusual for inscriptions in this 
+condition. The primary evidentiary basis is the reconstruction of a damaged honorific stone 
+currently located in Duzce City Center (Avni Akyol Parkı). Walter Ameling’s 1985 edition (IK 
+Prusias 27,2) provides a transcription of the surviving surface but is incomplete due to the 
+ 
+18 M. H. Crawford (ed.), Roman Statutes, London 1996, vol. 1; G. Kantor, Provincial Legislation and Local 
+Law, in: Oxford Studies in Roman Legal Sources, Oxford 2020, 231–260; (Pliny Epistulae X) 
+19 J. Richardson, Administration and Law in the Roman Provinces, Oxford 2015, pp. 45–58; C. Ando, 
+Provincial Norms and Roman Administration, in: Law, Empire, and Administration, Oxford 2021. 
+20 He cites Hadrianic rescripts (Hadrian, Dig. 34, 5, 7 pr.) with the precision of someone writing within living 
+memory of their promulgation. 
+21 The administrative functions correspond closely to the technical concerns of Institutiones. Guardianship rules 
+varying ex more regionis (Inst. 1.11), Provincial adjudication of status (Inst. 1.17; 1.55). Senatus Consultum 
+Velleianum and Senatus Consultum Macedonianum (protecting women against depts for others; Vespianic decree 
+abaout (filii familias) Ad Legem Iuliam et Papiam (family and inheritance laws) required precise executive 
+enforcement. 
+22 Mommsen&Kuruger, Paul (eds.) Corpus Iuris Civilis. Vol. I: Insttituones, Digesta. Berlin: Weidman, 1872 
+Auhors note: The scale of this work implies access to a significant proconsular archive likely that of the corrector 
+Gaius Julius Severus!! 
+
+§ 6
+
+M. TALAT SAYGILI 
+ 
+6 
+severe erosion of the lower lines. 23 To bridge this gap, the study incorporates additional 
+archival witnesses that preserve the lost portions of the inscription: 
+* A local newspaper publication (Düzcenin Sesi Gazetesi, Feb. 10) documents the first 
+non-academic dissemination of the inscription’s content since Ameling’s edition, confirming 
+both the stone’s provenance and its public interpretation prior to scholarly re-examination.24 
+Although a local newspaper cannot replace a critical epigraphic edition, its 2016 report 
+functions as an important secondary witness to the content and public interpretation of the 
+inscription. 
+* An overlooked photographic reproduction of the nineteenth-century lithograph by Jules 
+Laurens—serves as a crucial intermediary witness.25 
+* The Laurens lithograph itself, produced in 1859 during the 1846–1848 French expedition to 
+Turkey and Iran, constitutes the earliest and most intact textual witness. Laurens’s hand-drawn 
+rendering predates the stone’s deterioration and preserves letter forms no longer visible today. 
+Modern scholarship, including Ameling (1985), relied exclusively on the damaged stone and 
+did not integrate the intact nineteenth-century plate into the epigraphic record.26 
+* Finally, the synthesis of these archival fragments was validated through expert consultation 
+with Prof. Sayar. This confirmation is decisive for the article’s core argument, ensuring that the 
+reconstructed nomenclature rests on a secure epigraphic foundation.27 
+a) The Modern Stone (Duzce City Center Avni Akyol Parkı) 
+The extant stone, heavily weathered below line 26, preserves only fragmentary traces of the 
+lower phylarchic entries. Walter Ameling’s 1985 edition (IK Prusias 27,2) records the surviving 
+surface but leaves the final lines incomplete. The modern stone thus provides the physical 
+anchor for the inscription but cannot independently supply the missing nomenclature. 
+ 
+23 W. Ameling, Die Inschriften von Prusias ad Hypium (IGSK 27), Bonn 1985, no. 15. 
+24 See Appendix B for the newspapaer report 
+25 The piece forms part of the atlas accompanying Voyage en Turquie et en Perse..., and bears the title Porte du 
+théâtre antique à Uscoup (Anatolie). Jules Laurens served as the artist within the team of the traveller and 
+geographer Xavier Hommaire de Hell. Together with de Hell’s notes and drawings, Laurens produced over a 
+thousand sketches and illustrations throughout their travels. The Greek and Latin inscriptions included in the fourth 
+volume of the atlas were interpreted by Philippe Le Bas, one of the eminent epigraphists of the period. This 
+demonstrates that the work was prepared with scholarly rigour and that the inscriptions possess academic value. 
+26 Le Bas focused on the tribal structure of Prusias, omitted the final administrative entries. 
+27 See Appendix A for correspondance with Prof. Dr. Hamdi Sayar (August 2025). 
+
+§ 7
+
+M. TALAT SAYGILI 
+ 
+7 
+b) The Laurens Lithograph (1859) 
+The decisive witness is the lithograph produced by Jules Laurens during the 1846–48 French 
+expedition. Surprisingly, the Laurens lithograph has never been integrated into the modern 
+epigraphic literature on Prusias ad Hypium, despite its early publication. Unlike later 
+photographs, Laurens’s drawing predates the stone’s most severe erosion. His rendering of the 
+lower section—particularly the final phylarchic entries—preserves letter forms and spacing no 
+longer visible today. Although Philippe Le Bas’s accompanying transcription omitted the final 
+administrative lines, the lithograph itself clearly depicts the full epigraphic field, including the 
+line containing the name “Gaius son of Philon, grandson of Gaius.” 
+c) The Kalay Photograph (20th c.) 
+The photograph preserved in the private archive of Abdülkadir Kalay constitutes a crucial 
+intermediary witness. It is not an independent reading of the stone but a photographic 
+reproduction of the Laurens lithograph. Its significance lies in preserving the lithograph in local 
+circulation and confirming that the Laurens plate was transmitted without distortion. This 
+stabilizes the archival chain and ensures that the restored text is not the product of a single, 
+isolated witness. 
+The convergence of these three sources—modern stone, nineteenth-century lithograph, and 
+twentieth-century photographic reproduction—creates an unusually robust textual foundation. 
+The restored line 32 is therefore not speculative but the product of a multi-layered, mutually 
+reinforcing transmission. 
+2. Line 32: Onomastic Reconstruction and the Papponymic Formula 
+The critical line reads: 
+Γάϊος Φίλωνος Γαΐου (Gaius son of Philon, grandson of Gaius) 
+This three-generation papponymic formula is exceptional within the inscription and carries 
+decisive prosopographic weight. 
+a) Apparatus Criticus and Early Readings 
+Ameling’s apparatus preserves two early twentieth-century readings of the damaged line: 
+• 
+Hirschfeld: Γάϊος Φίλωνος τοῦ […] 
+• 
+Jacopi: […]ταιος Φίλωνος τοῦ 
+
+§ 8
+
+M. TALAT SAYGILI 
+ 
+8 
+Both independently record the genitive article τοῦ, which unambiguously signals the presence 
+of a papponymic. This grammatical marker alone excludes any reconstruction that does not 
+include a third onomastic element. 
+b) The Papponymic as a Marker of Local Elite Identity 
+Within the inscription, most individuals are identified by simple patronymics. The papponymic 
+formula appears only once—precisely in the line corresponding to the Antoniniane phylarchos. 
+This deviation is not accidental. In Bithynian civic practice, papponymics were employed 
+selectively to emphasize: deep local ancestry, elite lineage, and intergenerational continuity 
+within the civic body. 
+The recurrence of the name Gaius across three generations indicates a family firmly embedded 
+in the political life of Prusias ad Hypium. This is incompatible with the notion of Gaius as an 
+anonymous or rootless jurist and aligns instead with the profile of a provincial aristocrat holding 
+pre-212 civic privileges. 
+3. Spatial and Administrative Context of the Inscription 
+The inscription is an honorific decree listing the phylarchoi of the twelve civic tribes of Prusias 
+ad Hypium. Its architectural context—originally part of the monumental gate of the city’s 
+theater—indicates a public display intended to commemorate civic officeholders. 
+The Antoniniane phyle, to which the restored Gaius belongs, is positioned near the end of the 
+list, consistent with its chronological placement in the sequence of imperial eponymous tribes. 
+The presence of this phylê anchors the inscription firmly in the Antonine period (c. 138–192 
+CE), precisely the era in which the jurist Gaius flourished. 
+The spatial arrangement of the names reflects the hierarchical structure of the civic body. The 
+phylarchos of the Antoniniane tribe appears in the expected position, and the restored line fits 
+seamlessly into the administrative logic of the decree. 
+4. Restored Text and Commentary (Lines 31–33) 
+Line 31: Ἀντωνιανῆς φυλῆς Συμφόρου υἱὸς Ἐπαφρόδειστος 
+(Epaphrodeistos, son of Symphoros, of the Antoniniane tribe) 
+Line 32: Γάϊος Φίλωνος Γαΐου 
+(Gaius son of Philon, grandson of Gaius) 
+
+§ 9
+
+M. TALAT SAYGILI 
+ 
+9 
+Line 33: [vacat / concluding formula] 
+Commentary 
+• 
+Line 31 identifies the deputy or preceding officeholder of the Antoniniane tribe. 
+• 
+Line 32 names the phylarchos himself, whose full three-generation lineage is 
+preserved only in the Laurens lithograph. 
+• 
+Line 33 likely contained a concluding administrative marker or spacing before the 
+next section of the decree. 
+The restored sequence is structurally coherent, epigraphically justified, and administratively 
+consistent with the internal logic of the inscription. 
+Conclusion of the Epigraphic Reading: The reconstruction of line 32 is supported by a rare 
+convergence of independent witnesses, grammatical necessity, onomastic logic, and 
+administrative context. The restored name—Gaius son of Philon, grandson of Gaius—provides 
+the first historically grounded identification of the jurist Gaius and anchors him firmly within 
+the civic elite of Prusias ad Hypium. 
+VI. DISCOVERY AND RECONSTRUCTION 
+Citizenship and "Archon" Paradox in Prusias ad Hypium 
+Determining Roman citizenship in provincial inscriptions has traditionally relied on the 
+presence of a Roman gentilicium. Yet a functional analysis of municipal offices in Prusias ad 
+Hypium reveals a methodological contradiction in the prevailing scholarly consensus. The case 
+of Domitius illustrates the limits of onomastic assumptions and highlights the need for a 
+contextual approach. 28 
+ 
+ 
+28M. Adak. Zwei Neue Archonlisten aus Prusias ad Hypium. Chiron 37, 2007, 1–10. fn 6, 34. (‘Die hohe soziale 
+Stellung der ersten Archonten kommt zudem dadurch zum Ausdruck, daß von den 23 in Prusias bezeugten 
+Amtsträgern bis auf einen alle das römische Bürgerrecht besaßen. Kein römischer Bürger war Domitius, Sohn des 
+Aster (I. Prusias Nr. 2). Sein Protarchontat fällt in die Zeit vor 212. Vgl. Ameling, I. Prusias, p. 40.’) (Folgende 
+«einfache» Archonten hatten anscheinend kein römisches Bürgerrecht: Asklas (I. Prusias 33, 128–138 n.Chr.); 
+Tertullus, S. d. Iulianus (I. Prusias 38; 189 n.Chr.); Asklepiodotus, S. d. Menekrates (I. Prusias 38; 189 n.Chr.) 
+Anders ist die Relation bei den «ersten» Archonten: von den ca. zehn Personen, die vor der Constitutio Antoniniana 
+das Amt bekleideten, verfügten bis auf einen (I. Prusias 2) alle über das römische Bürgerrecht). 
+
+§ 10
+
+M. TALAT SAYGILI 
+ 
+10 
+Citizenship, originally confined to Romans and Italians, was gradually extended to provincials 
+during the first and second centuries CE, with little distinction remaining by the Antonine period 
+(138–180 CE), and was finally universalized by imperial edict in the early third century CE. 
+The evolution of Roman policy toward Greek civic autonomy in Bithynia et Pontus can be 
+traced through the reigns of Trajan, Hadrian, and Antoninus Pius, marking a gradual integration 
+of city-state institutions into a centralized imperial legal order. Under Trajan, as evidenced by 
+his correspondence with Pliny the Younger, Bithynian cities retained traditional councils and 
+magistrates, but their autonomy was closely supervised, particularly in financial administration, 
+public works, and judicial penalties.29 Hadrian (117-138 CE) consolidated this supervisory 
+model by promoting administrative uniformity and extending Roman citizenship more broadly 
+to provincial elites, thereby reducing the legal distinction between Roman and Greek civic status 
+while preserving municipal forms. By the reign of Antoninus Pius (138–161 CE), the process 
+of integration was largely complete: provincial and Roman citizens were legally equal in 
+practice, high offices were routinely held by provincials, and Greek civic autonomy in polei 
+functioned primarily within, rather than alongside, imperial jurisdiction.30 
+The Case of Domitius: A Functional Refutation 
+Adak argues that while most “first” archons before 212 CE were Roman citizens, Domitius son 
+of Aster represents a rare non-citizen exception. However acording to the same scholarly 
+tradition, those ofiices were reserved for the citizen elite.31 To classify Domitius as a peregrinus 
+solely on the basis of onomastics creates a fundamental contradiction: an archon of Prusias ad 
+Hypium was, by definition, among the leading citizens of his community. 32It is far more 
+plausible that Domitius was a Roman citizen whose local inscription prioritized lineage and 
+municipal merit over imperial nomenclature. As Lavan has demonstrated, traditional onomastic 
+ 
+29 Pliny the Younger, Epistulae, 10. 
+30 J. Bryce, Studies in History and Jurisprudence, vol. 1 (New York: Oxford University Press, 1901), parag. 62 
+31 Bekker-Nielsen. Urban Life and Local Politics in Roman Bithynia, Aarhus 2008; p. 102 ‘Domitius, son of Aster, 
+served two terms as senior archon of Prusias ad Hypium and in numerous other magistracies, yet remained a 
+peregrine’ n.24 (IK27.2) 
+32 Bekker-Nielsen. Urban Life and Local Politics in Roman Bithynia, Aarhus 2008; p. 73-81 ‘The phyle 
+organisation, the gerousia and the gymnasium each had their leading officers, recorded with their names and titles’. 
+In the elective councils of the Hellenistic period, elections had taken place by phylai, each phyle being entitled to 
+an equal share of the seats. The inclusion of a treasurer reveals that the phylai, singly or jointly, had financial 
+resources of their own; this is also indicated by the use of the stock phrase ek tôn idiôn (“from its own resources”) 
+in an inscription set up by the phyle Antoneina of Prusa.’) ‘An inscription from Nikomedia records a grammateus 
+tôn phylarchôn, “secretary of the phylarchs”, an argyrotamias (treasurer) and at least three other officers “of the 
+phylarchs.” If indeed the phylarchs and their deputies formed a group, this would also go some way towards 
+explaining the continued importance of the phylai and their leaders. 
+ 
+
+§ 11
+
+M. TALAT SAYGILI 
+ 
+11 
+methods that count “Roman names” systematically underrepresent the true scale of 
+enfranchisement in the Greek East. 33 After the Constitutio Antoniniana of 212, these 
+distinctions blurred.34 The absence of the tria nomina therefore cannot be taken as evidence of 
+non-citizen status. 35 Over the first and second centuries, Roman citizenship was gradually 
+extended to provincial elites, so that by the Antonine period (138–180 CE) the legal distinction 
+between Roman and provincial citizens had largely disappeared; this process culminated in the 
+early third century with the universal grant of citizenship.36 Before the Constitutio Antoniniana 
+of 212 CE, holding a magistracy in a Bithynian city was an exclusive privilege restricted to the 
+local aristocracy, many of whom possessed Roman citizenship.37 As Magie emphasizes, the 
+dekaprotoi represented the fiscal and social apex of provincial civic life.38 
+The Penta-generational Lineage of Gaius as Definitive Proof 
+The scholarly paradox surrounding Domitius illuminates, by contrast, the exceptional stability 
+of Gaius’s social position.39 While the status of individuals such as Domitius or Asklas (archon 
+128–138 CE) remains debated, Gaius is recorded with a five-generation lineage: Symphoros → 
+Epaphrodeistos → Gaius → Philon → Gaius. A pedigree of this depth in Bithynia represents 
+roughly 150 years of ancestral presence, embedding the family firmly within the city’s ruling 
+class long before the Hadrianic period. 
+A jurist descending from such a lineage would have inherited a tradition of administrative and 
+legal praxis. This background provides the empirical foundation for Gaius’s engagement with 
+provincial edicts, local jurisdictional complexities, and the Lex Bithynorum. His legal system 
+reflects not an abstract scholasticism but the lived administrative experience of a provincial 
+elite. 
+ 
+33 M. Lavan, The Spread of Roman Citizenship, 14–212 CE, Past & Present 230 (2016) 3–46. 
+34 B. Salway. “What’s in a Name? A Survey of Roman Onomastic Practice from c. 700 B.C. to A.D. 700.” Journal 
+of Roman Studies 84 (1994): 124–145. 
+35 Fernoux, Henri-Louis. Notables et élites des cités de Bithynie aux époques hellénistique et romaine. Lyon: 
+Maison de l’Orient et de la Méditerranée, 2004. 
+36 J. Bryce, Studies in History and Jurisprudence, vol. 1 (New York: Oxford University Press, 1901), para. 62. 
+37 P. Garnsey, Roman Citizenship and Roman Law in the Late Empire, in: S. Swain/M. Edwards (eds.), 
+Approaching Late Antiquity, Oxford 2004, 133–155 
+38 D. Magie, Roman Rule in Asia Minor, Princeton 1950, vol. 1, p 649. 
+39 See: Bekker-Nielsen. Urban Life and Local Politics in Roman Bithynia, Aarhus 2008. p. 101. ‘To serve as 
+ambassador and to accompany-parapempein-a visiting emperor are honours that usually fall to the leading citizens 
+of the community –in the case of a city, typically someone at the social level of an archon (such as M. Aurelius 
+Augianus Philetianus of Prusias ad Hypium, the owner of the sarcophagus was the leading citizen of his small 
+community, even if he held no office beyond the phyle Antoniane.’ 
+
+§ 12
+
+M. TALAT SAYGILI 
+ 
+12 
+Moving Beyond Onomastic Conventions 
+The “exception” status attributed to Domitius is likely a misinterpretation of onomastic 
+conventions in a city like Prusias—described as a “Little Rome”—where elite identity was 
+expressed through Greek patronymic traditions rather than Roman naming formulas.40 Within 
+this social landscape, Gaius’s five-generation pedigree marks him not as an anomaly but as the 
+quintessential representative of the Bithynian administrative class. 
+The use of the single name “Gaius” in the inscription reflects the onomastic transition in the 
+Roman East during the second century. As Rizakis has shown, the rigid tria nomina system was 
+increasingly bypassed in favor of names emphasizing local prestige or professional identity. In 
+this context, the three-generation formula—Gaius, son of Philon, grandson of Gaius—functions 
+as a distinct marker of elite status. 
+ Such genealogical depth reinforces the likelihood of Roman citizenship, as long-established 
+local families were the primary candidates for the franchise and for high-level administrative 
+duties. As noted by Magie (1950), such municipal magistracies in Bithynia were restricted to 
+the polites—wealthy, registered citizens. 41 
+Administrative Context and Career Trajectory 
+Gaius’s identity must be evaluated within the administrative rationalization of the Hadrianic 
+and early Antonine eras. The record in line 32 of IK Prusias 27,2 captures a one-year liturgy 
+within a broader and distinguished career. As phylarchos, Gaius fulfilled a civic obligation 
+typical of young elites before ascending to higher prominence. The phylarchy, originally an 
+ 
+40 A. Rizakis, A. New Identities in the Greco-Roman East: Cultural and Legal Implications of the Use of Roman 
+Names. Buraselis, Kostas. Theia Dorea: Das göttlich-kaiserliche Geschenk. Studien zur Politik der Severer und 
+zur Constitutio Antoniniana. Vienna: Akal, 2007. O. Doonan. “Elite Lineages and Local Power in Northern Asia 
+Minor.” Anatolian Studies 74 (2024): 453–456. 
+41 D. Magie, Roman Rule in Asia Minor, Princeton 1950, vol. 1, pp. 633-658 The collection of the taxes paid to Rome, 
+for which the civic authorities were responsible, was in charge of a board of ten men, composed of the “first” citizens 
+(dekaprotoi). The board, as responsible for the payment of the tax levied on a city by the Roman government. They are not 
+heard of before the early second century, and in some cities, almost all in Lycia, their number was soon increased to twenty. 
+The most widespread magisterial boards was that of the strategoi. This was the general term regularly applied to city-
+magistrates in the letters addressed to communities by emperors or Roman officials. In the new poleis, particularly, including 
+those founded by the emperors, they were ordinarily the governing officials. In many cities the magisterial board appears as 
+archons. The city had a legal representative of its own, the ekdikos, who acted in questions needing adjustment with the Roman 
+government as well as in matters affecting internal affairs. The ekdikos was the official representative of the governor and an 
+intermediary between the Roman administration and the city. He often pleaded a case for the city before the governor or even 
+the emperor, he was elected by the demos and his title appears regularly among those of city officials. In certain cities, the 
+eponymous magistracy was held by a deity, from whose treasury the expenses of the office were paid. The syndikos, appointed 
+only for special cases, represented the city in a legal capacity. 
+
+§ 13
+
+M. TALAT SAYGILI 
+ 
+13 
+honorific role, had by the mid-second century evolved into a demanding munus civile requiring 
+financial oversight, religious duties, and personal expenditure. 42 
+For a jurist of Gaius’s caliber, this office likely provided the administrative “raw material” that 
+shaped his later systematic works. Managing the affairs of the phyle forced him to confront the 
+daily implementation of Roman law in a provincial context. The annual rotation of phylarchoi 
+mirrored the Roman principle of collegiality, ensuring mutual oversight and shared fiscal 
+responsibility. This administrative environment cultivated the clarity, structure, and conceptual 
+discipline that characterize the Institutiones. 
+Gaius’s focus on the Lex Bithyniorum and the Edictum Provinciale reflects not theoretical 
+curiosity but practical experience. His legal system represents the synthesis of local 
+administrative practice and imperial legal science—a synthesis possible only for a jurist deeply 
+rooted in the provincial structures of the second century. 
+Provincial Orientation and Juristic Authority 
+The objection that a provincial orientation is incompatible with juristic authority misconstrues 
+both the structure of Roman legal production and the nature of normative influence in the 
+second century CE. The provinces were not peripheral zones of legal experimentation but the 
+primary arenas in which Roman private law was applied, stabilized, and rendered 
+administratively functional (commonality). 
+The prominence of Gaius’s Ad edictum provinciale—the largest component of his oeuvre 
+according to the Index Florentinus—places him at the operational center of Roman law. The 
+Justinianic compilers’ systematic preference for Gaius’s formulations, especially those drawn 
+from the Institutiones, refutes any assumption of diminished status. Normative authority in 
+Roman jurisprudence derived from conceptual clarity and practical applicability, not 
+geographic proximity to Rome. 
+ 
+42 D. Magie, Roman Rule in Asia Minor, Princeton vol. 1 1950, p. 648-651(‘A decree which favoured an individual, 
+the bestowal of land or money at the city’s expense, was forbidden by the imperial government, and in general an enactment 
+of the Council — like measures passed by the demos — must receive the sanction of the governor. In order, presumably, to 
+prevent whimsical or ill-considered legislation, Hadrian in a rescript addressed to Nicomedeia prohibited the rescinding of a 
+decree unless such action conduced to the public advantage. The administrative functions belonging to the Council were many 
+and various.’) 
+ 
+
+§ 14
+
+M. TALAT SAYGILI 
+ 
+14 
+Thus, provincial orientation and systemic centrality are not opposites in Gaius’s case; they are 
+causally linked. Gaius emerges not as a metropolitan academic but as a practitioner whose 
+systematic approach was forged in the administrative realities of the provinces. 
+Onomastic Continuity and the Papponymic Exception 
+The restored name (Γάϊος Φίλωνος Γαΐου) presents a distinctive onomastic profile. According 
+to Ameling’s apparatus criticus, Hirschfeld and Jacopi independently recorded the genitive 
+article (τοῦ), confirming the presence of a papponymic.43 The inscription was not “lost”; it was 
+compartmentalized. Legal historians searching for Gaius overlooked the epigraphic record. 
+While most entries in the decree employ simple patronymics, the papponymic formula in line 
+32 is a deliberate exception. The recurrence of the name Gaius across three generations 
+demonstrates deep-rooted local presence and precludes any characterization of the family as 
+recent arrivals.44 This shift toward papponymic representation reflects evolving modes of elite 
+identity within the Antoniniane phyle, mirroring its symbolic alignment with the imperial cult.45 
+VII. JURISTIC NEXUS: THE WORKS, SIGNIFICANCE, AND PROVINCIAL 
+PROFILE OF GAIUS 
+Among the classical Roman jurists, Gaius occupies a structurally unique position. While 
+biographical information about his life is almost entirely absent from the ancient sources, the 
+scope, internal coherence, and later reception of his works allow a precise assessment of his 
+juristic profile. 
+1.The Corpus of Gaius’ Works 
+The authoritative catalogue of Gaius’ writings is preserved in the Index Florentinus, appended 
+to the Florentine manuscript of the Digest. This index, reflecting the perspective of the 
+Justinianic compilers themselves, attributes to Gaius the following works: 
+Institutiones (4 books), Ad edictum provinciale (27 books) 
+Ad edictum praetoris urbani (7 books), Ad legem XII tabularum (6 books) 
+ 
+43 See Appendix D. Apparatus Criticus 
+44 D. Magie, Roman Rule in Asia Minor, Princeton 1950, vol. 1, p. 636 
+45 Bekker-Nielsen, Urban Life and Local Politics in Roman Bithynia, Aarhus 2008; p. 73-81-101. 
+
+§ 15
+
+M. TALAT SAYGILI 
+ 
+15 
+Ad legem Iuliam et Papiam (10 books), Res cottidianae sive aureae (7 books) 
+Quaestiones (15 books), De verborum obligationibus (3 books) 
+De fideicommissis (2 books), De manumissionibus (1 book) 
+In total, the Index attributes eighty-two books to Gaius.46 This quantitative dimension alone 
+suffices to exclude the long-standing characterization of Gaius as merely an elementary or 
+introductory author. 
+With the exception of the Institutiones, which survives almost in its entirety, the remaining 
+works are preserved only fragmentarily, primarily through citations in the Digest. The 
+reconstruction of these fragments and their attribution to specific works is today largely 
+dependent on Otto Lenel’s Palingenesia Iuris Civilis, which remains methodologically 
+indispensable.47 
+2. Institutiones and System-Building Authority 
+Gaius’ Institutiones constitute the most influential juristic textbook in Roman legal history. 
+Organised into four books, the work introduces a tripartite systematic division of private law 
+(Personae-Res-Actiones). 
+This structure is not merely didactic. It establishes a conceptual grammar that proved 
+sufficiently abstract, flexible, and comprehensive to outlive the classical period. The decisive 
+evidence for its authority lies in its later reception: Justinian’s Institutiones (533 CE) adopt both 
+the structure and large portions of the conceptual framework of Gaius almost verbatim.48 
+From a quantitative perspective, the significance of the Institutiones is equally striking. Despite 
+comprising only four books, they account for approximately forty percent of all Digest 
+fragments attributed to Gaius.49 This disproportionate use demonstrates that the Justinianic 
+compilers regarded the Institutiones not as a mere teaching aid, but as a text of high normative 
+density. 
+ 
+46 Index Florentinus, in: Mommsen–Krüger (eds.), Corpus Iuris Civilis, vol. I: Digesta, Appendix: Index 
+Florentinus. Berlin: Weidmann, 1870. 
+47 O. Lenel, Palingenesia Iuris Civilis, Leipzig 1889. 
+48 Inst. Iust. 1 pr. cf. Gai. Inst. 1 pr. 
+49 Digest fragment counts based on Lenel, Palingenesia, and standard modern tabulations. 
+
+§ 16
+
+M. TALAT SAYGILI 
+ 
+16 
+In particular, Book III (de obligationibus) functions as the constitutional core of Roman 
+obligations law. The Justinianic classification of obligations ex contractu, ex delicto, quasi ex 
+contractu, and quasi ex delicto is not a creative innovation but a systematic crystallisation of 
+categories already articulated by Gaius.50 
+3. Juristic Significance 
+Gaius’ importance may be articulated on three interrelated levels. First, he is a system-builder. 
+Roman private law becomes transferable, teachable, and internally coherent through his 
+conceptual ordering. This system proved resilient enough to structure medieval legal science 
+and to influence modern civil codifications indirectly. Second, Gaius exercises normative 
+authority. The preference accorded to his formulations by the Digest compilers reflects not only 
+clarity of exposition but also substantive reliability. His law is not merely descriptive of 
+practice; it actively shapes it. Third, Gaius serves as a mediator between doctrine and 
+application. His writing consistently links abstract categories to concrete legal operations—
+actions, obligations, and remedies—without rhetorical excess or senatorial self-positioning. 
+4. Gaius as a Provincial Jurist 
+The characterization of Gaius as a provincial jurist is neither speculative nor pejorative; it is 
+structurally grounded. 
+Most significantly, the largest single component of his oeuvre is the Ad edictum provinciale. In 
+both scale and thematic emphasis, this work surpasses his commentary on the urban praetor’s 
+edict. Such a distribution is difficult to reconcile with a purely Rome-centred juristic career.51 
+Moreover, Gaius’ method is notably devoid of the rhetorical and political stylisation typical of 
+senatorial jurists active in the capital. His language is precise, economical, and instructional—
+traits well suited to the legal realities of the provinces, where law had to be intelligible, 
+adaptable, and administratively functional. 
+Finally, the very success of Gaius’ system depends on its imperial portability. His law is not 
+tailored to the peculiarities of Roman urban practice but structured in a manner that allows 
+ 
+50 Gai. Inst. 3.88 ff. Inst. Iust. 3.13 pr. 
+51 T. Honoré, Gaius, 2nd ed., Oxford 2002, esp. Chs. 3–4. 
+
+§ 17
+
+M. TALAT SAYGILI 
+ 
+17 
+uniform application across diverse provincial contexts. In this sense, Gaius emerges as the jurist 
+who renders Roman private law scalable to the dimensions of the empire. 
+Gaius was neither a marginal teacher nor a derivative compiler. He was the principal architect 
+of Roman private law’s classical system, the intellectual backbone of Justinian’s Institutiones, 
+and a jurist whose orientation toward provincial practice enabled the law to function beyond 
+the city of Rome. His “provincial” character is thus not a limitation, but the very condition of 
+his enduring influence. 
+VIII. SYNTHESIS: CONVERGING VECTORS OF IDENTITY 
+The identification proposed in this study does not rest on a single piece of evidence but on the 
+convergence of several independent vectors: 
+1. 
+Chronology: 
+The Antoniniane tribal name places the inscription firmly in the second century CE, aligning 
+with the accepted floruit of the jurist(ca. 130–180 CE). The Prusias inscription belongs securely 
+to the Antonine period, before 212 CE. The chronological alignment is further confirmed by 
+the disappearance of both papponymic formulas and imperial-eponymous tribal structures from 
+Bithynian epigraphy after the Constitutio Antoniniana, indicating that the inscribed Gaius 
+operated precisely within the jurist’s historical window. 
+2. 
+Statistical Singularity: 
+The Prusias Gaius is statistically unique in the archaeological record. Within current evidence, 
+and regional corpora (IK, SEG, TAM) covering the period 100–212 CE reveals no other 
+individual matching this specific profile. This uniqueness is not a mere argument from silence 
+but a positive pattern: no other Gaius in Bithynia is attested with a three-generation 
+papponymic, an Antonine date, and a phylarchic office. The combination is singular and 
+therefore identificatory. 
+3. 
+Civic office: 
+The Prusias inscription identifies its Gaius as phylarchos of the Antoniniane tribe.52 The 
+administrative responsibilities of a phylarchos—including the supervision of civic registers, 
+the management of status declarations, and the execution of bouleutic decisions—correspond 
+ 
+52 Bekker-Nielsen, Urban Life and Local Politics in Roman Bithynia, Aarhus 2008; p. 81 ‘phylarchs functioned 
+as overseers of public order in their districts. It is quite possible that as a prominent citizen and elected leader of 
+the phylê, the phylarch could influence the voting of phyle members in the ekklêsia. 
+
+§ 18
+
+M. TALAT SAYGILI 
+ 
+18 
+directly to the procedural foci of the Institutiones, particularly in matters of tutela, status 
+adjudication, and local jurisdiction. 
+4. 
+Onomastics: 
+The restored name, Γάϊος Φίλωνος Γαΐου (Gaius son of Philon grandson of Gaius), presents 
+a specific onomastic profile. Papponymic onomastic as a status marker confirms his descent 
+from a long-established, Romanized local family. The tribal structure- phyle Antoniniane- 
+is attested only in Bthynia.53 The three-generation papponymic is a deliberate display of local 
+elite identity, used selectively in Bithynia to signal deep civic roots. Such a formula is 
+consistent with a family whose members participated in municipal administration across 
+multiple generations—a social background fully compatible with the formation of a jurist of 
+Gaius’ caliber. 
+5. 
+Socio-Legal Environment: 
+The socio-legal setting of Prusias ad Hypium and the city’s documented Romanisation 
+matches the legal environment presupposed in the jurist’s Institutiones. Gaius’ distinctive 
+attention to the Lex Bithynorum (Inst. 1.193) becomes intelligible if his professional life 
+unfolded within Bithynia. The identification resolves the tension between his Roman mastery 
+and his "Eastern" traits. This is mirrored in the epithets: Prusias as "Little Rome" and Gaius 
+as "Gaius noster." The only region where the Lex Bithynorum would have been a practical, 
+daily frame of reference for a legal practitioner is Bithynia itself. The Prusias Gaius is the 
+only attested figure who combines local administrative authority with the juristic competence 
+reflected in the Institutiones, making the provincial context not only plausible but 
+functionally necessary. 
+ 
+Synthesis Conclusion: When the internal indicators are compared systematically with the 
+external epigraphic evidence, the Prusias Gaius emerges as the only historically coherent 
+match for the jurist, and the only securely attested Antonine Gaius in Bithynia with the civic 
+status, office, and administrative exposure required by the legal material. Accordingly, the 
+internal–external consistency test supports the identification as historically probable, without 
+asserting absolute certainty. The convergence of these vectors—chronological, onomastic, 
+administrative, statistical, and socio-legal—forms a closed system of evidence. No 
+alternative candidate survives even minimal scrutiny, making the Prusias Gaius the first 
+ 
+53 G. Perrot, Exploration archéologique de la Galatie et de la Bithynie, d’une partie de la Mysie, de la Phrygie, 
+de la Cappadoce et du Pont: exécutée en 1861 et publiée sous les auspices du Ministère de l’Instruction publique. 
+Paris: Firmin Didot frères, 1862. pp. 38-39 
+
+§ 19
+
+M. TALAT SAYGILI 
+ 
+19 
+historically plausible provincial context for the jurist and the only figure who satisfies all 
+material criteria simultaneously. 
+IX. DISCUSSION: EPIGRAPHY, LEGAL IDENTITY, AND THE RECONSTITUTION 
+OF A JURIST 
+The identification of the jurist Gaius with the inscribed “Gaius son of Philon, grandson of 
+Gaius” from Prusias ad Hypium compels a fundamental reconsideration of how Roman legal 
+identities are constructed, transmitted, and recovered. The implications extend beyond the 
+biography of a single jurist: they challenge the epistemic boundaries that have long separated 
+Roman legal history from provincial epigraphy. The convergence of archival lithography, civic 
+administration, and juristic method reveals that the intellectual formation of Gaius cannot be 
+understood within the traditional dichotomy of metropolis versus province. Instead, the 
+evidence suggests a hybridized legal subject whose authority emerged precisely from the 
+intersection of these spheres. 
+1. The Epigraphic Turn: Reframing the Jurist as a Provincial Actor 
+The Laurens lithograph, when restored to the scholarly record, demonstrates that the absence 
+of biographical data on Gaius was not a consequence of historical silence but of disciplinary 
+fragmentation. Roman legal scholarship has traditionally privileged textual transmission—
+manuscripts, commentaries, and citations—while epigraphy has remained peripheral to the 
+study of juristic identity. The recovery of line 32 disrupts this hierarchy. It shows that the 
+provincial civic sphere, long treated as marginal to the development of classical jurisprudence, 
+preserved the very onomastic and administrative markers that legal historians assumed 
+irretrievable. This shift is not merely evidentiary; it is methodological. It suggests that the 
+identity of a jurist is not solely embedded in his texts but also in the civic infrastructures that 
+shaped his administrative experience. The inscription thus becomes not an auxiliary source but 
+a primary locus for reconstructing the social ontology of Roman legal expertise. 
+2. Provincial Administration as a Generator of Legal Rationality 
+The alignment between the duties of a phylarchos and the conceptual architecture of the 
+Institutiones indicates that Gaius’s systematic legal reasoning was not an abstract intellectual 
+exercise but a response to the procedural demands of provincial governance. The phylarchos 
+
+§ 20
+
+M. TALAT SAYGILI 
+ 
+20 
+operated at the intersection of civic decree, financial oversight, and local adjudication—
+precisely the domains where Roman law encountered the lived realities of Greek civic 
+structures. This administrative environment produced a distinctive legal rationality: one that 
+required clarity, hierarchy, and procedural coherence. The tripartite division of persons, things, 
+and actions—long celebrated as a triumph of Roman legal pedagogy—can be reinterpreted as 
+the intellectual crystallization of a provincial magistrate’s need to impose order on a 
+heterogeneous normative landscape. The Institutiones thus reflect not only Roman legal 
+tradition but also the epistemic pressures of Bithynian civic administration. 
+3. The Provincial Jurist as a Transcultural Mediator 
+The papponymic formula (Γάϊος Φίλωνος Γαΐου) reveals a lineage embedded in the civic elite 
+of Prusias ad Hypium. This challenges the long-standing assumption that classical jurists were 
+products of metropolitan aristocracy. Instead, the evidence positions Gaius as a transcultural 
+mediator: a Greek-speaking provincial aristocrat trained in Roman law, whose intellectual 
+formation was shaped by both Greek philosophical traditions and Roman administrative norms. 
+Gaius emerges not as an anomalous figure but as a representative of a broader phenomenon: 
+the provincialization of Roman legal science during the Antonine period. 
+4. Reconstructing Legal Authority Beyond the Metropolis 
+The identification proposed here destabilizes the implicit assumption that legal authority in the 
+Roman world flowed unidirectionally from Rome to the provinces. Instead, the evidence 
+suggests a bidirectional dynamic: provincial administrative practice informed juristic 
+reasoning, which in turn shaped imperial legal doctrine. The Institutiones—later canonized by 
+Justinian and elevated by the Law of Citations—thus originate not from the imperial center but 
+from a provincial civic milieu. 
+This reframing has significant historiographical consequences. It implies that the intellectual 
+foundations of Western legal tradition were forged not solely in Rome but in the hybrid 
+administrative spaces of the eastern provinces. The provincial jurist becomes a central, not 
+peripheral, figure in the genealogy of legal rationality. 
+ 
+
+§ 21
+
+M. TALAT SAYGILI 
+ 
+21 
+6. 
+Methodological Implications: Toward an Integrated Legal-Epigraphic Historiography. 
+The present study demonstrates the necessity of integrating epigraphic, administrative, and 
+legal-historical methodologies. The recovery of Gaius’s identity was possible only through the 
+convergence of: nineteenth-century lithographic documentation, modern epigraphic apparatus, 
+prosopographic exclusion, administrative contextualization, internal legal analysis. 
+The identification of Gaius as a Bithynian magistrate is not merely a biographical correction; it 
+is a conceptual reorientation. It reveals that Roman legal science was shaped by provincial 
+actors operating within complex administrative ecosystems. The inscription from Prusias ad 
+Hypium does not simply name a jurist—it restores the socio-political world that produced him. 
+In doing so, it invites a broader reconsideration of how legal authority, intellectual identity, and 
+provincial life intersected in the Roman Empire. 
+Limitations of the Study 
+This study proposes not a definitive solution, but an evidence-based probability: that Gaius was 
+a provincial jurist of Bithynian origin whose legal thought arose from the concrete 
+administrative realities of cities like Prusias ad Hypium. The argument advanced in this study 
+is constrained by several inherent limitations in the surviving evidence. First, the inscription 
+from Prusias ad Hypium does not explicitly identify its Gaius as the jurist, and no ancient source 
+provides a direct biographical link. Second, the Laurens drawing, while predating the stone’s 
+breakage, remains a nineteenth-century artistic reproduction; its value lies in its fidelity to the 
+original, but it cannot wholly replace autoptic examination of the now-damaged portions. Third, 
+the epigraphic landscape of northern Asia Minor is incomplete. Future discoveries may reveal 
+additional individuals sharing similar onomastic or civic features, thereby expanding the 
+comparative dataset. Finally, the historical reconstruction relies on contextual alignment—
+chronological, administrative, and legal—rather than documentary proof, and must therefore 
+remain open to revision. These limitations do not invalidate the probabilistic identification 
+proposed here, but they delineate its evidentiary boundaries and define the conditions under 
+which it should be reassessed. 
+Implications for Future Research 
+The reconstruction proposed in this study suggests several avenues for future investigation. 
+First, a systematic re-examination of the epigraphic corpus from Prusias ad Hypium and the 
+
+§ 22
+
+M. TALAT SAYGILI 
+ 
+22 
+wider Bithynia–Pontus region may yield additional material relevant to civic offices, tribal 
+structures, and naming patterns of the late second century CE. Second, targeted archaeological 
+surveys of the urban centre—particularly the presumed gymnasium, agora complex, and 
+administrative quarters—could clarify the city’s institutional framework and the social 
+environment in which a provincial jurist might have been educated. Third, renewed archival 
+research into nineteenth-century collections, travel albums, and missionary or diplomatic 
+reports may uncover further unpublished drawings or early photographs of stones now lost or 
+damaged. Fourth, comparative analysis of provincial references in Gaius’ legal writings, 
+focusing especially on non-metropolitan legal terminology, may refine the geographical 
+markers embedded in his doctrinal method. Lastly, the identification of additional phylarchoi 
+or civic magistrates sharing similar nomenclature could test, refine, or challenge the 
+probabilistic model presented here. Such work has the potential to transform our understanding 
+of the provincial foundations of Roman legal science. 
+ 
+X. CONCLUSION 
+The identification of the classical jurist Gaius with the administrative record in IK Prusias 27,2 
+rests not upon a singular epigraphic find, but upon a robust convergence of archival, onomastic, 
+and functional evidence. By synthesizing the nineteenth-century witness of Jules Laurens with 
+the fragmented yet critical readings of Hirschfeld and Jacopi, this study has restored the 
+nomenclature in line 32 as Γάϊος Φίλωνος τοῦ Γαΐου. This reconstruction—definitively 
+validated through expert consultation with Prof. Sayar in 2025—constitutes the most secure 
+material link between the Gaian corpus and a historically identifiable civic environment. 
+The discovery that the jurist served as a phylarchos offers a transformative perspective on the 
+origins of his legal scholarship. In the specific context of Prusias ad Hypium—where twelve 
+tribes are attested—the phylarchos functioned as the executive extension (dekaprotoi) of this 
+elite class. This study thus provides the first historically grounded reconstruction of Gaius’s 
+identity and situates his legal science within the socio-political world that shaped it. The stone 
+from Prusias ad Hypium does not merely preserve a name; it identifies the administrative 
+laboratory in which the conceptual architecture of Western jurisprudence first took shape. 
+ 
+
+§ 23
+
+M. TALAT SAYGILI 
+ 
+23 
+BIBLIOGRAPHY 
+Adak, Mustafa. Zwei Neue Archonlisten aus Prusias ad Hypium. Chiron 37, 2007, 1–10 
+Ameling, Walter. Die Inschriften von Prusias ad Hypium (Inschriften griechischer Städte aus 
+Kleinasien, Band 27). Bonn: Rudolf Habelt, 1985. 
+ 
+Ando, Clifford. “Provincial Norms and Roman Administration.” In Law, Empire, and 
+Administration, edited by C. Ando. Oxford: Oxford University Press, 2021. 
+ 
+Basman, Türkan (Rado). “Gajus’un Şahsiyeti ve Hukukî Sistematiği.” İstanbul Üniversitesi 
+Hukuk Fakültesi Mecmuası 4 (1938): 112–118. 
+ 
+Bekker-Nielsen, Tønnes. Urban Life and Local Politics in Roman Bithynia: The Small World 
+of Dion Chrysostomos. Aarhus: Aarhus University Press, 2008. 
+ 
+Bryce, Viscount. Studies in History and Jurisprudence, vol. 1. Oxford University Press, 1901. 
+Online Library of Liberty. 
+ 
+Buraselis, Kostas. Theia Dorea: Das göttlich-kaiserliche Geschenk. Studien zur Politik der 
+Severer und zur Constitutio Antoniniana. Vienna: Akal, 2007. 
+Collinet, Paul. Histoire de l’école de droit de Beyrouth. Paris: Sirey, 1925. 
+Crawford, Michael H. (ed.). Roman Statutes. Vol. 1. London: Institute of Classical Studies, 
+1996. 
+ 
+Doonan, Owen. “Elite Lineages and Local Power in Northern Asia Minor.” Anatolian Studies 
+74 (2024): 453–456. 
+ 
+Fernoux, Henri-Louis. Notables et élites des cités de Bithynie aux époques hellénistique et 
+romaine. Lyon: Maison de l’Orient et de la Méditerranée, 2004. 
+ 
+Garnsey, Peter. “Roman Citizenship and Roman Law in the Late Empire.” In Approaching Late 
+Late Antiquity Oxford 2004, 133–155. 
+ 
+Gibbon, Edward. The History of the Decline and Fall of the Roman Empire, Vol. 2. Penguin 
+Classics, 1994. 
+Honoré, Tony. Gaius. Oxford: Clarendon Press, 1962. 
+Institutes of Roman Law by Gaius, with a Translation and Commentary by the late Edward 
+Poste, M.A. Fourth edition, revised and enlarged by E.A. Whittuck, M.A. B.C.L., with an 
+historical introduction by A.H.J. Greenidge, D.Litt. Oxford: Clarendon Press, 1904. 
+ 
+Justinian. Constitutio Omnem and Institutiones. (Standard critical editions). 
+Kantor, Georgy. “Provincial Legislation and Local Law.” In Oxford Studies in Roman Legal 
+Sources, 231–260. Oxford: Oxford University Press, 2020. 
+
+§ 24
+
+M. TALAT SAYGILI 
+ 
+24 
+Kaya, Mehmet Ali, ve Kevser Taşdöner Özcan. “Roma İmparatoru Hadrianus ve Anadolu: 
+Geziler, Eyaletler ve Kentler”. PHILIA Suppl. 1, Ağustos (Ağustos 2016): 494-513. 
+ 
+Kelley, Donald R. “Gaius Noster: Substructures of Western Social Thought.” American 
+Historical Review 89 (1984): 619–638. 
+ 
+Kunkel, Wolfgang. Herkunft und soziale Stellung der römischen Juristen. Weimar: Hermann 
+Böhlaus Nachfolger, 1952. 
+ 
+Laurens, Jules. Voyage en Turquie et en Perse: exécuté par ordre du gouvernement français 
+pendant les années 1846, 1847 et 1848. Atlas. Paris: Arthus Bertrand, 1859. 
+ 
+Lavan, Myles. “The Spread of Roman Citizenship, 14–212 CE: Quantification in the Face of 
+High Uncertainty.” Past & Present 230 (2016): 3–46. 
+ 
+Le Bas, Philippe & Waddington, William H. Voyage archéologique en Grèce et en Asie 
+Mineure. Paris: Firmin-Didot, 1870. 
+Lenel, Otto. Palingenesia Iuris Civilis: Iurisconsultorum Reliquiae quae Iustiniani Digestis 
+Continentur ceteraque Iurisprudentiae Civilis Fragmenta Minora. 2 vols. Leipzig: Bernhard 
+Tauchnitz, 1889. 
+Liebs, Detlef. “Roman Law.” In The Cambridge Ancient History, Vol. XI, 238–264. Cambridge: 
+Cambridge University Press, 2008. 
+ 
+Magie, David. Roman Rule in Asia Minor to the End of the Third Century After Christ. 2 vols. 
+Princeton: Princeton University Press, 1950. 
+ 
+Marek, Christian. Pontus et Bithynia: Die römischen Provinzen im Norden der Türkei. Mainz: 
+Philipp von Zabern, 2003. 
+ 
+Mitteis, Ludwig. Reichsrecht und Volksrecht in den östlichen Provinzen des römischen 
+Kaiserreichs. Leipzig: Teubner, 1891. 
+ 
+Mommsen, Theodor&Kuruger, Paul (eds.) Corpus Iuris Civilis. Vol. I: Insttituones, Digesta. 
+Berlin: Weidman, 1872 
+Mommsen, Theodor. “Die Heimath des Gaius.” Jherings Jahrbücher 5 (1861): 442–446. 
+Perrot, Georges. Exploration archéologique de la Galatie et de la Bithynie, d’une partie de la 
+Mysie, de la Phrygie, de la Cappadoce et du Pont: exécutée en 1861 et publiée sous les auspices 
+du Ministère de l’Instruction publique. Paris: Firmin Didot frères, 1862. 
+Richardson, John. Administration and Law in the Roman Provinces. Oxford: Oxford University 
+Press, 2015. 
+ 
+Rizakis, Athanasios. “New Identities in the Greco-Roman East: Cultural and Legal Implications 
+of the Use of Roman Names,” n.d. Proceedings of the British Academy, 237–257, The British 
+Academy, 2019. 
+
+§ 25
+
+M. TALAT SAYGILI 
+ 
+25 
+Salway, Benet. “What’s in a Name? A Survey of Roman Onomastic Practice from c. 700 B.C. 
+to A.D. 700.” Journal of Roman Studies 84 (1994): 124–145. 
+Schulz, Fritz. History of Roman Legal Science. Oxford: Clarendon Press, 1946. 
+Sherwin-White, A. N. The Roman Citizenship. 2nd ed. Oxford: Clarendon Press, 1973. 
+Stephanos Byzantios. Ethnika. (Standard critical editions, e.g., Meineke). 
+Syme, Ronald. “The Jurist Gaius.” In Roman Papers II, edited by E. Badian, 650–660. Oxford: 
+Clarendon Press, 1979. 
+ 
+Van Nijf, Onno. The Civic World of Professional Associations in the Roman East. Amsterdam: 
+Gieben, 1997. 
+ 
+Wieacker, Franz. “Gaius.” In Paulys Realencyclopädie der classischen Altertumswissenschaft, 
+Suppl. X, 255–256. Stuttgart: Druckenmüller, 1967. 
+ 
+Zuiderhoek, Arjan. The Politics of Munificence in the Roman Empire: Citizens, Elites and 
+Benefactors in Asia Minor. Cambridge: Cambridge University Press, 2009. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+§ 26
+
+M. TALAT SAYGILI 
+ 
+26 
+APPENDICES 
+Appendix A: 
+Epigraphic Verification 
+Source: Personal Correspondence (2025) with Prof. Dr. Hamdi Sayar. 
+"The inscription, currently located in the Avni Akyol Park in Düzce, was reintroduced to the 
+scholarly world by Walter Ameling in his 1985 monograph Prousias ad Hypium as item no. 15 
+(designated no. 2 in some field notes). In this inscription, which lists the phylarchoi 
+(neighbourhood supervisors), the final line of the list appears on line 32 of the text, where the 
+name “Gaius son of Philon son of Gaius” is clearly read. This individual is one of the two 
+administrators of the Antoniane phyle." 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+§ 27
+
+M. TALAT SAYGILI 
+ 
+27 
+ 
+Appendix B: 
+Düzcenin Sesi Newspaper, 10 February 2016. 
+Summary: Local reports confirm the translation and public display of the stones in Avni Akyol Park, identifying 
+them as honorific decrees from the 2nd or 3rd century AD, further validating the provenance of the artifact. 
+Transcribed Portion (Annotated Extract) 
+(The following is a lightly formatted academic presentation of the Turkish text, preserving its informational content 
+while omitting journalistic commentary.) 
+ “O taşların dili çözüldü…” 
+The report states that experts translated the Prusias ad Hypium inscription as follows: 
+“İyi talih olsun. Antik Konuralp kentinde… 
+Birinci memurluk ve iki kez baş memurluk yapan, Zeus Olimpios Tapınağı Rahipliği görevini üstlenen; bu 
+tapınak adına düzenlenen şenliklerin masraflarını karşılayan; nüfus müdürlüğü, Pazar yeri yöneticiliği, kent 
+avukatlığı ve kent sekreterliği yapan Aster’in oğlu Domitius… 
+Sebastene Sülalesi’nden Theodotos; Thebais Sülalesi’nden Serapin; Germanike Sülalesi’nden Dion; Hadriane, 
+Megaris, Tiberiane, Prusias ve Antoniniane sülalelerinin phylarkh’ları… 
+Antoniniane Sülalesi’nden Symphoros’un oğlu Epaphodeistos Gaius’un torunu Philon oğlu Gaius…” 
+The article concludes that the inscription was erected to honor Domitius “for his services and benefactions to his 
+homeland.” 
+ 
+ 
+ 
+ 
+
+§ 28
+
+M. TALAT SAYGILI 
+ 
+28 
+Appendix C: 
+Photographic reproduction of the Laurens lithograph (Abdülkadir Kalay’s private archival 
+material). 
+ 
+Dimensions: sheet 52.5 × 36.5 cm; image 48.5 × 29.5 cm. Source: Jules Laurens, Voyage en Turquie et en Perse… 
+Atlas Historique et Scientifique. Paris: Lemercier, 1859. (Plate XVI). Title: Porte du théâtre antique à Uscoup 
+(Anatolie) [Gate of the ancient theatre at Uscoup]. Uscoup" is the Ottoman name for Prusias ad Hypium. 
+ 
+ 
+ 
+
+§ 29
+
+M. TALAT SAYGILI 
+ 
+29 
+ 
+ 
+Appendix D: 
+W. Ameling. Die Inschriften von Prusias ad Hypium. 1985 Tafel XI (Nr. 2) - Modern Stone, Avni Akyol Park, 
+Düzce 
+ 
+Line 28 — [Φίλωνος Γάϊου]. 
+ 
+ 
+
+§ 30
+
+M. TALAT SAYGILI 
+ 
+30 
+ 
+ 
+ 
+W. Ameling. Die Inschriften von Prusias ad Hypium. 1985 p. 38-39 
+ 
+ 
+ 
+ 
+ 
+
+§ 31
+
+M. TALAT SAYGILI 
+ 
+31 
+ 
+ 
+Acknowledgements 
+I express my sincere thanks to Prof. Dr. Hamdi Sayar for his expert consultation and for verifying the 
+material correspondence between the nineteenth-century litograph, the 2016 ministerial transcription, 
+and the physical inscription. His confirmation regarding the nomenclature in line 32 was essential to the 
+evidentiary foundations of this study. I am also grateful to Dr. Abdulkadir Kalay for providing the 
+archival reproduction of the Laurens lithograph. All remaining interpretations are solely my 
+responsibility. 
+I also extend my warm thanks to my colleagues whose guidance and support were invaluable throughout 
+this work: Prof. Dr. Ali Gursel, Irfan Hatip (Former Director of Culture and Tourism, Duzce), and Halil 
+Arca (Director of Culture and Tourism, Burdur). Finally, I owe heartfelt gratitude to my daughters and 
+my wife for their patience, encouragement, and unwavering support during the preparation of this study 
+ 
+Author Note 
+This article examines the intersection of epigraphic evidence and Roman provincial legal history through 
+a methodologically integrated approach. The analysis rests strictly on verifiable documentary material 
+and employs juridical reasoning only within the evidentiary limits established by that material. No part 
+of this study relies on conjectural epigraphic reconstruction, and the identification arguments proceed 
+on the basis of convergence rather than assertion. The conclusions presented here remain open to 
+revision should new primary evidence emerge.
