@@ -1,0 +1,367 @@
+§ 1
+GIDA (Gıda Dergisi)
+E-ISSN 1309-6273, ISSN 1300-3070
+Araştırma
+GIDA (2022) 47 (3) 518-530
+doi: 10.15237/gida.GD22022
+
+KONURALP PİRİNCİNİN FİZİKO-KİMYASAL BİLEŞİMİ, FİTO-KİMYASAL ÖZELLİKLERİ, PİŞİRME KARAKTERİSTİKLERİ VE BİYOAKTİF BİLEŞENLERİ
+
+Emine Aydin*
+Düzce Üniversitesi, Ziraat Fakültesi, Tarımsal Biyoteknoloji Bölümü, Konuralp-Düzce, Türkiye
+
+Geliş: 12.02.2022; Kabul: 31.03.2022; Online baskı: 16.05.2022
+
+Aydın, E. (2021). Konuralp pirincinin fiziko-kimyasal bileşeni, fito-kimyasal özellikleri, pişme karakteristikleri ve biyoaktif bileşenleri. GIDA (2022) 47 (3) 518-530 doi: 10.15237/gida.GD22022
+
+ÖZET
+
+Bu çalışma, Türkiye'nin Batı Karadeniz bölgesinde yer alan Düzce ilinin Konuralp bölgesinde geleneksel olarak yetiştirilen bir pirinç çeşidi (Oryza sativa L.) üzerinde yapılmış ilk çalışmadır. Çalışmada Konuralp Pirincinin (KP) fiziko-kimyasal bileşimi, fito-kimyasal özellikleri, pişirme karakteristikleri ve biyoaktif bileşenleri (toplam fenolik madde içeriği ile ABTS•+, CUPRAC, DPPH• ve FRAP yöntemleriyle belirlenen antioksidan aktivite) ile in-vitro biyoalınabilirliği incelenmiştir. Pirincin yaklaşık kimyasal bileşimi şöyle bulunmuştur: nem içeriği %13,89, protein içeriği %6,48, toplam diyet lifi %0,82, enerji değeri 323,44 kcal ve nişasta miktarı %59,64. Öte yandan örneğin fitik asit içeriği 258,69 mg/100g olarak bulunmuştur. KP'nin toplam fenolik madde içeriği 2100 mg GAE/100g olarak belirlenmiştir. En yüksek antioksidan kapasite, ekstrakte edilebilir fenolikler için 12,73 μmol troloks/g, hidrolize edilebilir fenolikler için 62,50 μmol troloks/g ile DPPH• yönteminde bulunmuştur. Antioksidan biyoalınabilirlik %80,19 (ABTS•+), %27,96 (CUPRAC), %20,63 (DPPH•) ve %0,92 (FRAP) olarak bulunmuştur. Fiziko-kimyasal ve fito-kimyasal özellikleri ile yüksek biyoaktif bileşen içeriği nedeniyle, geleneksel olarak üretilen KP'ye daha fazla önem verilmelidir.
+
+Anahtar kelimeler: Antioksidan kapasite, biyoalınabilirlik, kimyasal bileşim, pişirme özellikleri, pirinç, toplam fenolikler
+
+KONURALP PİRİNCİNİN FİZİKO-KİMYASAL BİLEŞENİ, FİTO-KİMYASAL ÖZELLİKLERİ, PİŞME KARAKTERİSTİKLERİ VE BİYOAKTİF BİLEŞENLERİ
+
+ÖZ
+
+Bu çalışma, Türkiye'nin Batı Karadeniz bölgesi Düzce ili Konuralp beldesinde geleneksel olarak yetiştirilen pirinç çeşidi (Oryza sativa L.) üzerinde yapılan ilk araştırmadır. Çalışma kapsamında Konuralp Pirincinin fiziko-kimyasal bileşimi, fito-kimyasal özellikleri, pişirme özellikleri ve biyoaktif bileşenleri (toplam fenolik içerik, ABTS•+, CUPRAC, DPPH• ve FRAP yöntemleriyle belirlenen antioksidan aktivite) ile in-vitro koşullarda biyoalınabilirliği incelenmiştir. Analizler sonucunda Konuralp Pirincinin nem içeriği %13,89, protein içeriği %6,48, toplam diyet lifi %0,82, enerji değeri 323,44 kcal ve nişasta miktarı %59,64 olarak tespit edilmiştir. Öte yandan örneklerin fitik asit içeriği ise 258,69 mg/100g olarak bulunmuştur. Çalışmada Konuralp Pirincinin toplam fenolik madde içeriği
+
+*Yazışmalardan sorumlu yazar: emineaydin@duzce.edu.tr
+Tel: (+90) 380 541 2294
+Faks: (+90) 380 541 2295
+Emine Aydin; ORCID no: 0000-0001-9635-4791
+
+§ 2
+2100 mg GAE/100 g olarak belirlenirken, en yüksek antioksidan kapasite, ekstrakte edilebilir (12,73 μmol trolox/g) ve hidrolize edilebilir fenolikler (62,50 μmol trolox/g) için DPPH• yönteminde bulunmuştur. Antioksidatif biyoalınabilirlik değerleri ise %80,19 (ABTS•+), %27,96 (CUPRAC), %20,63 (DPPH•) ve %0,92 (FRAP) olarak saptanmıştır. Fiziko-kimyasal ve fito-kimyasal özelliklerinin yanı sıra yüksek biyoaktif bileşen içeriğine sahip olan ve geleneksel olarak üretilmeye devam edilen Konuralp Pirinci'ne daha fazla önem verilmelidir.
+
+Anahtar kelimeler: Antioksidan kapasite, biyoalınabilirlik, kimyasal bileşen, pişme özellikleri, pirinç, toplam fenolikler
+
+GİRİŞ
+
+Diğer tahıllardan farklı olarak pirinç, tek yıllık bir tahıldır; sıcak iklim tahılıdır ve su içinde yetiştirilir (Akay, 2020). Pirinç, buğdaygiller ailesine ait değerli bir tohumdur ve dünya nüfusunun %90'ı günlük besin gereksinimlerini karşılamak için pirince dayanmaktadır (Devraj ve ark., 2020). Pirincin çok küçük bir kısmı gıda üretiminde hammadde olarak kullanılırken, büyük bölümü pişirilmiş pirinç olarak tüketilir. İşlenmiş pirinç ürünleri çeltik, esmer pirinç, beyazlatılmış pirinç, pirinç, kırık pirinç, kuru öğütülmüş un, yaş öğütülmüş un ve nişasta gibi çeşitli biçimlerde üretilebilir (Falade ve Christopher, 2015); ayrıca pirinç kabuğu, pirinç kepeği ve pirinç kepeği yağı da gıda sanayisinde hammadde olarak kullanılmaktadır (Akay, 2020).
+
+Pirinç; renksiz olması, yumuşak bir lezzete sahip olması, düşük sodyum içermesi, kolay sindirilebilen karbonhidratlara sahip olması ve hipoalerjenik etkiler göstermesi bakımından kendine özgü bir tahıldır (Gujral ve ark., 2003). Aynı zamanda tiamin, riboflavin, niasin ve diyet lifi açısından iyi bir kaynaktır (FAOSTAT, 2010). Pirinç nişastası yüksek oranda sindirilebilir olduğundan, beslenmeyle ilişkili bir sağlık sorunu olan kan şekeri doygunluğunu artırabilir (Mohan ve ark., 2010). Pirinç, insanın kalori alımına katkıda bulunmasının yanı sıra insan sağlığına yararları kanıtlanmış fenolik bileşenler de içerir (Zhou ve ark., 2003).
+
+Besin değeri açısından, geleneksel pirinç çeşitlerinin yüksek düzeyde antioksidan, fitokimyasal, fitobesin, E vitamini, protein ve bağışıklık sisteminin işleyişi ile çocuklarda hafıza gücünün artırılması için önemli olan diğer besinleri içerdiği bildirilmiştir. Ayrıca zengin antioksidan ve antosiyanin içerikleri sayesinde kanser gibi ciddi hastalıklara karşı destek sağlar (Devraj ve ark., 2020).
+
+Pirinçte kaliteyi tanımlamak çok zordur; çünkü kalite tercihi ülkeden ülkeye, hatta bölgeden bölgeye değişir. Pirincin kalite özellikleri üç ana başlık altında toplanır: fiziksel, kimyasal ve pişme özellikleri. Pirincin bu özellikleri kalıtımın ve çevrenin etkisiyle değişir. Beyazlık, öğütme derecesi, saydamlık, tane boyutları, yabancı madde ve kireçlenme (tebeşirlenme) gibi fiziksel özellikler çevre koşullarına bağlı olarak değişirken; pirincin kimyasal ve pişme özellikleri esas olarak kalıtsal özelliklerine bağlı olarak değişir (Rice Quality, 2014).
+
+Pirinç, yetişme döneminde suya ihtiyaç duyan bir tahıl olduğundan, Osmanlı sancakları içinde en uygun bölge Konuralp nahiyesidir. Bu bölgede pirinç tarımı yaygınlaşmış ve elde edilen pirinç "Sultan'a mahsus" olarak sınıflandırılmıştır. 16. yüzyılda Osmanlı Saray Mutfağı'nda pirinç tüketimi çok yüksekti (Taş, 2017). Bu pirinç çeşidi bugün de yerel halk tarafından küçük bir alanda geleneksel olarak yetiştirilmektedir. Bu çalışmada, Osmanlı Saray Mutfağı'na dayanan Konuralp Pirinci'nin (KP) kalite özellikleri (fiziksel, kimyasal ve pişme) ile toplam fenol, antioksidan kapasite ve biyoalınabilirlik değerlerinin belirlenmesi amaçlanmıştır. Bu sayede geçmişte önemli bir yere sahip olan KP'nin değerinin anlaşılması hedeflenmiştir.
+
+MATERYAL VE YÖNTEM
+
+Materyal
+
+Bu çalışmada kullanılan pirinç örneği, Türkiye'de Düzce'nin Konuralp bölgesinde (40°53′.51″ K ve 31°9′.34″ D) pirinç üreten yerel bir çiftçiden temin edilmiştir. Bu pirinç türü yöresel olarak Kasaba Pirinci olarak adlandırılmaktadır.
+
+§ 3
+## Yöntemler
+
+### Fiziksel özellikler
+
+Fiziksel özelliklerin belirlenmesinde tüm analizlerde zarar görmemiş pirinç taneleri kullanılmıştır. Tahıl ağırlığı genellikle bin tane ağırlığı ile ifade edilir (Wu ve ark., 2018). Pirincin bin tane ağırlığı (TKW), Singh ve ark. (2005) tarafından verilen yönteme göre belirlenmiştir. Bu amaçla işlenmiş (beyazlatılmış) pirinç tanelerinden rastgele sayım yapılmış ve ayrı ayrı tartılmıştır. Bu işlem üç tekrarlı olarak yürütülmüş ve üç tekrarın ortalaması verilmiştir.
+
+Uzunluk (L), genişlik (W) ve uzunluk/genişlik (L/W) oranı, Odenigbo ve ark. (2014) tarafından verilen yönteme göre belirlenmiştir. Buna göre pirinç örneklerinin boyuna ve enine ölçümleri (mm) kumpas kullanılarak alınmıştır. Uzunluk/genişlik (L/W) oranı, pirinç tanelerinin uzunluğunun genişliğine bölünmesiyle hesaplanmıştır.
+
+Bu çalışmada pirincin yığın yoğunluğu (BD), Fan ve ark. (1998) tarafından tanımlanan protokole göre belirlenmiştir. Analize başlamadan önce kırık pirinç taneleri ayrılmıştır. Yığın yoğunluğunu belirlemek için pirinç taneleri belirli bir yükseklikten ve belirli bir hızda, hacmi bilinen bir kaba dökülmüştür. Ardından kaptaki pirinç taneleri tartılmıştır. Bu işlem üç tekrarlı olarak yapılmıştır. Pirinç örneklerinin yığın (kütle) yoğunluğu g/mL cinsinden hesaplanmıştır.
+
+### Konuralp pirincinin pişirme özellikleri
+
+Minimum pişme süresi, Chen ve ark. (2012) tarafından tanımlanan yöntemle, küçük değişiklikler yapılarak belirlenmiştir. 2,0 g bütün pirinç örneği 20 mL damıtık suda kaynatılmıştır. Pişirme sırasında belirli aralıklarla birkaç pirinç tanesi alınmış ve iki cam levha arasında bastırılarak pişme düzeyi belirlenmiştir. Bastırma sonucunda ortada beyaz, pişmemiş bir çizgi olup olmadığı kontrol edilmiştir. Pişmemiş çizgi (beyaz çekirdek) kaybolduğunda, bu süre pirinç tanesinin pişme süresi olarak belirlenmiştir. Bu işlem üç tekrarlı olarak yapılmıştır.
+
+Pişirme suyundaki katı madde kaybı (pişirme kaybı), Oko ve ark. (2012) tarafından tanımlanan yöntemle, küçük değişiklikler yapılarak belirlenmiştir. 2,0 g bütün pirinç tanesi, kaynayan su banyosunda damıtık su ile minimum pişme süresi boyunca pişirilmiştir. Pişen pirinç taneleri süzülerek üzerlerindeki su uzaklaştırılmıştır. Bu pişirme suyu, daha önce sabit tartıma getirilmiş (W1) petri kabına aktarılmıştır (W2). Bu petri kabı, sabit tartıma ulaşıncaya kadar (W3) 98 °C'de etüvde kurutulmuştur. Pişirme suyundaki katı madde miktarı şu şekilde hesaplanmıştır:
+
+Katı madde kaybı = W3 − W1
+
+W1 = Boş petri kabının ağırlığı
+W2 = Boş kap + kuru alikot (W3)
+
+Pişirmeden sonra pirinç tanelerindeki uzama oranı, Oko ve ark. (2012) tarafından belirtilen yönteme göre belirlenmiştir. Öncelikle 2,0 g bütün pirinç tanesi rastgele alınmıştır. Bu pirinç tanelerinin boyutu önce kumpasla ölçülmüştür (L0). Daha sonra pirinç taneleri 20 mL damıtık su ile kaynayan suda minimum pişme süresi boyunca pişirilmiş, pişirme işleminden sonra fazla su süzülmüş ve pişmiş her bir pirinç tanesinin boyutu kumpasla ölçülmüştür (L1).
+
+Uzama oranı = L1 − L0
+
+Pirinç tanelerinin su alma (WA) oranı, Oko ve ark. (2012) tarafından tanımlanan yönteme göre belirlenmiştir. 2,0 g pirinç, 20 mL damıtık suda minimum pişme süresi boyunca pişirilmiş, pirinç taneleri süzülmüş ve üzerindeki su uzaklaştırılmıştır. Pişmiş pirinç taneleri daha sonra dikkatle tartılmıştır. Pirinç tanelerinin WA oranı, pişmiş ağırlığın pişmemiş ağırlığa oranı olarak hesaplanmıştır.
+
+### Konuralp pirincinin kimyasal bileşimi
+
+Pirinç örneklerinin nem (AACC Yöntem No: 44-15A), kül (AACC Yöntem No: 08-01.01), protein (AACC Yöntem No: 46-12) ve yağ (AACC Yöntem No: 30-25.01) değerleri AACC yöntemleri kullanılarak belirlenmiştir (AACC, 2009). Toplam karbonhidrat (CHO) ve enerji değerleri FAO (2003)'e göre belirlenmiş ve Atwater genel faktör sistemi kullanılarak, Denklem (1) ve (2)'ye göre hesaplanmıştır:
+
+Toplam CHO (%) = 100 − [Nem (%) + Kül (%) + Protein (%) + Yağ (%) + TDF (%)] (1)
+
+§ 4
+Enerji (kcal) = (9 x Yağ %) + (4 x Protein %) + (4 x KH %) (2)
+
+Pirinç örneklerinin makro mineral maddelerinden potasyum (K), magnezyum (Mg), fosfor (P), demir (Fe) ve kalsiyum (Ca) ile mikro mineral maddelerinden bakır (Cu), çinko (Zn) ve mangan (Mn) içerikleri ICP-AES (2100 XL; Perkin Elmer Optima, San Jose, Kaliforniya, ABD) kullanılarak belirlenmiştir (TSI, 2007; NMKL, 2007). Emisyon şiddetleri, spektral girişimden arınmış en hassas hatlar için elde edilmiştir. Analizler şu akış hızlarında yapılmıştır: (a) plazma gazı 15 L/dk, (b) yardımcı gaz 1 L/dk ve (c) numune 0,8 mL/dk. Mineral elüatları farklı dalga boylarında izlenmiştir: K için 766,5 nm, Mg için 285,2 nm, P için 214,9 nm, Fe için 238,2 nm, Ca için 317,9 nm, Cu için 327,4 nm, Zn için 206,2 nm ve Mn için 257,6 nm.
+
+Pirincin fitik asit (FA) içeriği, Haug ve Lantzsch (1983)'e göre kolorimetrik bir yöntemle belirlenmiştir. Örneklerdeki FA, HCl çözeltisi (0,2 N) ile ekstrakte edilmiş ve Fe III çözeltisi (amonyum demir (III) sülfat·12 H2O) ile çöktürülmüştür. Absorbans 519 nm'de ölçülmüş ve kör olarak damıtık su kullanılmıştır.
+
+Konuralp pirincinin biyoaktif bileşikleri
+
+Fenolik bileşiklerin ekstraksiyonu: Bu çalışmada pirinç örneklerinin ekstrakte edilebilir ve hidrolize edilebilir fenolikleri, Vitali ve ark. (2009) tarafından bildirilen yöntemle, küçük değişiklikler yapılarak ekstrakte edilmiştir. Kısaca, 20 mL ekstraksiyon çözeltisi (derişik HCl/metanol/su = 1/80/10, h/h/h), 2,0 g öğütülmüş pirinç örneği ile karıştırılmış ve laboratuvar tipi döner çalkalayıcıda (Heidolph Multi Reax-Almanya) oda sıcaklığında 2 saat boyunca 250 rpm'de çalkalanmıştır. Sürenin sonunda ekstreler 20 °C'de 10 dakika boyunca 3500 rpm'de santrifüjlenmiştir (Eppendorf Centrifuge 5430R-ABD). Elde edilen süpernatant, ekstrakte edilebilir fenolikler olarak kullanılmıştır. Hidrolize edilebilir fenolikler için, ekstrakte edilebilir fenolik ekstraksiyonundan sonra kalan kalıntılar 20 mL metanol/derişik H2SO4 (10:1, h/h) karışımıyla birleştirilmiş, 85 °C'deki su banyosuna 20 saat süreyle yerleştirilmiş ve ardından oda sıcaklığında soğutulmuştur. Karışımlar bir santrifüjde (Sigma 3K 30) 4 °C'de 10 dakika boyunca 3500g'de santrifüjlenmiştir. Süpernatantlar (hidrolize edilebilir fenolikler) analizler yapılana kadar -20 °C'de (karanlık koşullarda) saklanmıştır. Her ekstraksiyon üç tekrarlı olarak yapılmıştır.
+
+Toplam fenolik içeriğin belirlenmesi: Ekstrakte edilebilir ve hidrolize edilebilir fenolikler, Xu ve ark. (2009) tarafından tanımlanan Folin-Ciocalteu kolorimetrik yöntemine dayanarak, küçük bir değişiklikle belirlenmiştir. Toplam fenolik içerik (TFİ), ekstrakte edilebilir ve hidrolize edilebilir fenolik içeriklerin toplamı olarak hesaplanmıştır. Örneklerin absorbansı spektrofotometrik olarak 750 nm'de ölçülmüş ve sonuçlar pirinç örneğinin gramı başına miligram gallik asit eşdeğeri (GAE) olarak ifade edilmiştir. Belirleme, her ekstrakt için üç kez yapılmıştır.
+
+Antioksidan kapasite: Bitkisel hammaddelerin bileşiminin karmaşıklığı ve bileşenler arasında olası reaksiyonlar nedeniyle, antioksidan kapasite yalnızca tek bir yöntemle değerlendirilemez (Valadez-Carmona ve ark., 2016). Bu nedenle bu çalışmada pirinç örneğinin antioksidan kapasitesi dört farklı yöntemle incelenmiştir.
+
+ABTS•+: 2,2´-azino-bis(3-etilbenzotiyazolin-6-sülfonik asit) (ABTS•+) katyon radikali renk giderme deneyi, Apak ve ark. (2007)'nın yöntemine göre yürütülmüştür. Mavi-yeşil renkli olgunlaşmış ABTS•+ radikal çözeltisi, %96'lık etanol ile 1:10 oranında seyreltilmiştir. 1,0 mL radikal katyon çözeltisine 4,0 mL etanol eklenmiş ve 734 nm'deki absorbans (UV-1800 spektrofotometre-Shimadzu, Kyoto, Japonya) altıncı dakikanın sonunda okunmuştur. İşlem, bilinmeyen ekstrakt için de tekrarlanmış; 1,0 mL radikal katyon çözeltisi (x) mL antioksidan çözeltisine ve (4,0-x) mL etanole eklenerek altıncı dakikanın sonunda absorbans değerleri kaydedilmiştir. Absorbans farkı, ekstrakt absorbansının reaktif körünün absorbansından çıkarılmasıyla bulunmuştur. Bu fark, doğrusal bir kalibrasyon eğrisi yardımıyla troloks eşdeğeri antioksidan derişimiyle ilişkilendirilmiştir.
+
+§ 5
+CUPRAC: Bakır(II) indirgeme antioksidan kapasitesi (CUPRAC) yöntemi, Apak ve ark. (2004) yöntemine göre gerçekleştirildi. 1,0 mL 1x10-2 M CuCl2 + 1,0 mL 7,5x10-3 M neokuproin + 1,0 mL 1 M NH4Ac + x mL 10-3 M antioksidan nötr çözeltisi + (1-x) mL H2O eklenerek toplam hacim 4,0 mL'ye tamamlandı; son absorbans 450 nm'de ölçüldü (UV-1800 spektrofotometre, Shimadzu, Kyoto, Japonya). Fenolik antioksidanların antioksidan aktivitesi, CUPRAC yönteminde troloks eşdeğeri antioksidan kapasite (TEAC değerleri) olarak hesaplandı.
+
+DPPH•: 1,1-difenil-2-pikrilhidrazil (DPPH•) serbest radikal süpürme analizi, Brand-Williams ve ark. (1995) yönteminin modifiye edilmiş hâline göre gerçekleştirildi. Metanoldeki antioksidan çözeltisinden (0,1 mL), 6x10-5 mol/L'lik metanollü DPPH• çözeltisinin 3,9 mL'sine eklendi. Ekstrakt, çeşitli konsantrasyonlarda reaksiyon karışımına eklendi ve absorbansdaki azalma, reaksiyon bir plato düzeyine ulaşana kadar 0. dakikada, 1. dakikada ve ardından her 5 dakikada bir, körle karşılaştırılarak 517 nm'de ölçüldü (UV-1800 spektrofotometre, Shimadzu, Kyoto, Japonya).
+
+FRAP: Demir(III) indirgeme antioksidan kapasitesi (FRAP) analizi, Benzie ve Strain (1996) tarafından tanımlanan yönteme göre yapıldı. FRAP tayini için taze hazırlanmış FRAP ayracından (37 °C'de inkübe edilmiş) 3,0 mL, 300 µL damıtık su ve 100 µL test örneği (ya da ayraç körü için ekstraksiyon çözücüsü) ile karıştırıldı. Test örnekleri ve kör, 37 °C'de 40 dakika inkübe edildi. İnkübasyon sonunda absorbans hemen 595 nm'de ölçüldü (UV-1800 spektrofotometre, Shimadzu, Kyoto, Japonya). FRAP ayracı, 0,3 mol/L'lik asetat tamponunun (pH 3,6) 25 mL'si, 20 mmol/L FeCl3x6H2O'nun 2,5 mL'si ve 40 mmol/L HCl içindeki 10 mmol/L TPTZ çözeltisinin 2,5 mL'si karıştırılarak hazırlandı. Kalibrasyon eğrisinin hazırlanması için, ekstraksiyon çözücüsünde çözülmüş, 10 ile 100 µmol/L arasında değişen troloks çözeltileri kullanıldı. Nihai sonuç, reaksiyon karışımında 1x10-3 M troloksa eşdeğer indirgeme gücüne sahip bir örneğin konsantrasyonu (µmol troloks/g örnek) olan eşdeğer konsantrasyon (EC) olarak ifade edildi. Bu durumda daha düşük bir değerin daha yüksek antioksidan aktiviteyi gösterdiğine dikkat edilmesi önemlidir.
+
+Konuralp pirincindeki fenolik bileşiklerin ve antioksidanların in-vitro biyoerişilebilirliği: Biyoerişilebilir fenoliklerin tayini için, Bouayed ve ark. (2012) tarafından daha önce tanımlanan, gastrointestinal sistemdeki koşulları taklit eden in-vitro sindirim enzimatik ekstraksiyon yöntemi, küçük değişikliklerle kullanıldı. Kısaca özetlemek gerekirse, 1,0 g öğütülmüş pirinç örneği 10 mL damıtık su ve 0,5 mL pepsin (0,1 mol/L HCl içinde 20 g/L) ile karıştırıldı ve çalkalamalı su banyosunda 37 °C'de 1 saat inkübe edildi. Sürenin sonunda pH 7,2'ye ayarlandı ve böylece mide sindirimi simülasyonu durduruldu. Bağırsak sindirimi simülasyonu ise 2,5 mL safra/pankreatin çözeltisi (0,1 mol/L NaHCO3 içinde 2,0 g/L pankreatin ve 12 g/L safra tuzu) ile 2,5 mL NaCl/KCl (120 mmol/L NaCl ve 5 mmol/L KCl) eklenerek gerçekleştirildi ve çalkalamalı su banyosunda 37 °C'de 2,5 saat inkübe edildi. Örnek 3500 rpm'de 10 dakika santrifüjlendi ve süpernatan (diyalizat), analizler yapılana kadar -18 °C'de saklanan biyoerişilebilir fenoliklerin tayininde kullanıldı. TPC analizi, simüle edilmiş gastrointestinal sindirim sonucunda elde edilen diyalizatta yapıldı. Böylece in vitro sindirimden elde edilen diyalizat örneğinde geri kazanılan TPC içeriği hesaplandı ve biyoerişilebilir fenolikleri temsil etti. Biyoerişilebilirlik yüzdesi de, biyoerişilebilir fenoliklerin sindirim öncesi pirinç örneğindeki TPC'ye oranı olarak hesaplandı (Anson ve ark., 2009).
+
+Simüle edilmiş gastrointestinal sindirim sonucunda elde edilen diyalizat örneğinin biyoerişilebilir antioksidan kapasitesi, ABTS•+, CUPRAC (Apak ve ark., 2007), DPPH• (Brand-Williams ve ark., 1995) ve FRAP analizleriyle (Benzie ve Strain, 1996) belirlendi. Sonuçlar fenolik içerik için mg GAE/g, antioksidan kapasite için µmol TE/g olarak verildi. Böylece in-vitro sindirimden elde edilen diyalizat örneğinde geri kazanılan antioksidan kapasite hesaplandı ve biyoerişilebilir antioksidan kapasiteyi temsil etti (Anson ve ark., 2009).
+
+§ 6
+## Konuralp Pirincinin fiziksel özellikleri
+
+Çalışmada kullanılan yerel pirinç örneklerinin fiziksel özellikleri Tablo 1'de verilmiştir. Bin tane ağırlığı (BTA), tahıl verimini tahmin etmede önemli bir etken olan bir kalite özelliği olarak kabul edilir; iklim koşullarının yanı sıra genetik etkenlerden de etkilenir (Taser, 2011). Kalıtım ve ekolojik etkenler BTA'yı etkileyen iki önemli unsurdur. Bu çalışmada yapılan ölçümler sonucunda pirincin ortalama BTA'sı 27,40±0,08 g bulunmuştur. Yazman (2014), Baldo ve Osmancık pirinçlerinin ortalama BTA miktarını sırasıyla 24,85 g ve 20,61 g olarak belirlemiştir. Bu çalışmada pirinç örneklerinin BTA'sı (27,40 g) bu değerlerden yüksek bulunmuştur. Bunun nedeni, bu çalışmada incelenen çeşidin diğer çalışmalardaki çeşitlerden daha iri olmasıdır.
+
+Tablo 1. Konuralp pirincinin fiziksel özellikleri
+
+Pirinç (Oryza sativa L.)
+BTA (g): 27,40±0,08
+U (mm): 0,30±0,01
+G (mm): 0,66±0,02
+U/G: 2,19±0,11
+HA (g/mL): 0,86±0,22
+
+* Sonuçlar 10 tekrarın ortalaması olarak verilmiştir. BTA: Bin Tane Ağırlığı, U: Uzunluk, G: Genişlik, U/G: Uzunluk/Genişlik, HA: Hacim Ağırlığı
+
+Bu çalışmada pirinç çeşidinin uzunluk, genişlik ve U/G oranları sırasıyla 0,30±0,01 mm, 0,66±0,02 mm ve 2,19±0,11 olarak belirlenmiştir (Tablo 1). Bu çalışmada incelenen pirinç çeşidi, TFC (2010) sınıflandırmasında uzunluğu 6,0≤ - ≤6,7 ve U/G oranı 2≤ - ≤3 olan C tipi uzun taneli pirinç olarak sınıflandırılmaktadır. U/G oranı, pirincin şeklini değerlendirmek için kullanılır (Yazman ve ark., 2020a). Kısa ve iri taneler normal kabul edilirken uzun ve ince taneler daha kırılgandır; bu nedenle tane boyutu ve şekli (U/G) bir kalite özelliği olarak değerlendirilir (Taser, 2011).
+
+Singh ve ark. (2005), 23 çeşit pirinç için hacim ağırlığının en yüksek 0,88 g/mL ile en düşük 0,77 g/mL arasında değiştiğini bildirmiştir. Bu çalışmada incelenen pirinç örneğinin HA değeri (Tablo 1'de gösterilen 0,86 g/mL) onların çalışmasıyla karşılaştırıldığında sonuçların benzer olduğu görülmüştür. Sonuç olarak, fizikokimyasal özelliklerdeki bazı farklılıklar, pirinç örneklerinin kendine özgü ayırt edici özelliği ve bölgesel farklılıklarla ilişkili olabilir. Uzunluk, genişlik ve U/G oranındaki farklılık, çeşitten çeşide değişen boyut, şekil ve nem içeriği farkından kaynaklanıyor olabilir (Devraj, 2020).
+
+## Konuralp pirincinin pişirme özellikleri
+
+Pirinç genellikle pişirildikten hemen sonra tüketilir; bu nedenle pişirme özellikleri önemlidir. Bu açıdan bakıldığında tüketiciler pirincin pişme süresinin kısa olmasını tercih eder. Pirinç tanesinin pişme süresi genellikle, tanedeki nişastanın %90'ında opak merkezin kaybolmasıyla belirlenir (Dipti ve ark., 2003). Bu çalışmada pirinç örneğinde optimum pişme süresi 15 ile 20 dakika arasında belirlenmiştir. Benzer bir çalışmada Koca ve Anıl (1997), pirinç örneklerinde optimum pişme süresinin 19 ile 24,5 dakika arasında değiştiğini bildirmiştir. Türkiye'de tüketiciler tarafından daha çok tercih edilen Osmancık ve Baldo pirinç çeşitlerinin minimum pişme süreleri ise sırasıyla 16,81 ve 16,11 dakika olarak bildirilmiştir. Başka bir çalışmada Koca ve Anıl (2001), protein miktarı ile pişme süresi arasında önemli ve pozitif bir ilişki bulunduğunu bildirmiştir. Konuralp pirincinde (KP) su alma oranı (SA), uzama oranı ve katı madde kaybı Şekil 1'de gösterilmiştir.
+
+Şekil 1. Konuralp pirincinin pişirme özellikleri
+Su alma: %2,98
+Uzama oranı: 0,46
+Katı madde kaybı: %0,12
+
+Yüksek SA oranı, pişirme özellikleri açısından önemli bir kalite ölçütüdür. Su alma, su tutma kapasitesi, su bağlama veya
+
+§ 7
+yeniden su emme (rehidrasyon) yeteneği de aynı ölçütleri açıklamak için kullanılabilir. Konuralp pirincinin (KR) su emme (WA) miktarı %2,98 olarak bulunmuştur (Şekil 1). Baldo ve Osmancık pirinç örneklerinin ortalama su emme oranı 1,89 olarak bulunmuştur (Yazman, 2014). Su emmedeki bu farklılık, pirinç örneklerinde nişasta kristal yapısının kaybına bağlı olabilir.
+
+Bu çalışmada pirinç uzama oranı 0,46±0,05 olarak bulunmuştur. Akay (2020) tarafından bildirilen bir çalışmada uzama oranı Baldo ve Osmancık pirinç çeşitlerinde sırasıyla %1,77 ve %1,99 olarak bulunmuştur. Pigmentleri ve besin bileşenlerini içeren dış tabakanın, tane uzamasından ziyade hacimsel yayılmayı desteklemesi, uzama oranında azalmaya neden olabilir (Devraj ve ark., 2020).
+
+Pirinçte pişirme sırasındaki katı madde kaybı, pirincin pişirme kalitesinin önemli bir göstergesidir ve pişirme suyuna geçen katı madde miktarını gösterir. Şekil 1'den KR örneğinde katı madde kaybının %0,12 olduğu görülmüştür. Osmancık ve Baldo pirinç tipleri için katı madde kaybı oranının belirlendiği çalışmalarda değerler sırasıyla %3,90-5,16 (Yazman ve ark., 2020a) ve %3,92-4,81 (Yazman ve ark., 2020b) olarak bulunmuştur. Daha düşük katı madde kaybı oranı, aynı zamanda daha yüksek su emme oranına da işaret edebilir.
+
+Konuralp pirincinin kimyasal özellikleri
+
+KR'nin kimyasal bileşimi analiz edilmiş ve Tablo 2'de sunulmuştur. KR'nin nem içeriği %13,89 olarak bulunmuştur. Pirincin nem içeriği; yetiştirme koşulları, depolama koşulları ve süresi, ürünün paketli ya da açıkta satılıp satılmaması (Yazman, 2014) ve farklı hasat mevsimleri gibi birçok faktörden etkilenir. Türk Gıda Kodeksi Pirinç Tebliği'nde (TGK, 2010) pirincin nem içeriğinin en fazla %14,5 olabileceği belirtilmiştir. Analiz sonucunda, bu çalışmada incelenen pirincin nem içeriğinin yasal sınırlar içinde olduğu belirlenmiştir.
+
+Gıda örneklerindeki kül içeriği, temel mineral düzeyinin belirlenmesinde önemli rol oynar (Devraj, 2020). Tablo 2'den, %0,43 olan kül içeriğinin, Yazman (2014) tarafından yapılan çalışmada Osmancık pirincinde (%0,42) ve Baldo pirincinde (%0,41) bulunan kül miktarına benzer olduğu görülmüştür. Gözlenen küçük farklılıkların, çeltik örneğinin pirinç haline işlenirken uygulanan farklı çeltik soyma dereceleri nedeniyle kepek miktarının az ya da çok olmasından kaynaklandığı düşünülmektedir (Yazman ve ark., 2020a).
+
+Tablo 2. Konuralp pirincinin kimyasal bileşimi
+
+Kimyasal Bileşim — Pirinç (Oryza sativa L.)
+Nem (%) — 13,89±0,10
+Kül (%) — 0,43±0,30
+Protein* (%) — 7,48±0,34
+Yağ (%) — 0,50±0,14
+Toplam Diyet Lifi (%) — 0,82±0,02
+Nişasta (g/100g) — 59,64±2,24
+Fitik asit (mg/100g) — 252,69±3,72
+Karbonhidrat (%) — 74,76±0,42
+Enerji (kcal) — 323,44±0,28
+
+*Kuru maddede hesaplanmıştır (N x 5,70)
+*Sonuçlar 3 tekrarın ortalaması olarak verilmiştir.
+
+Bu çalışmada KR'nin protein içeriği %7,48 olarak belirlenmiştir (Tablo 2). Bu sonuç, Baldo ve Osmancık çeşitlerinde pirinç protein içeriğini sırasıyla %7,98 ve %7,55 olarak belirleyen Yazman'ın (2014) bulgularına benzerdir. Bunun aksine Donduran (2014), çeltik çeşitlerinin ham protein oranlarının %5,64 ile %8,86 arasında değiştiğini bildirmiştir. Dolayısıyla protein içeriğinin çeşide ve çevre koşullarına bağlı olarak farklılık gösterebileceği göz önünde bulundurulmalıdır.
+
+Bu çalışmada KR örneğinin yağ içeriği %0,50 olarak bulunmuştur. Ayrıca Altındağ ve ark. (2015) pirincin yağ içeriğini %0,69 olarak belirlemiştir. Bu çalışmalarda saptanan düşük yağ oranları, öğütme aşamasıyla ilişkili olabilir.
+
+KR'nin karbonhidrat içeriği %74,76 olarak bulunmuştur (Tablo 2). Kraithong ve ark. (2019), Organik Beyaz, Kahverengi Yasemin, Renkli ve Kırmızı Yasemin olmak üzere dört farklı pirinç çeşidiyle çalışmış ve bu pirinç çeşitlerinin karbonhidrat değerlerini sırasıyla %85,58, %78,19, %77,06 ve %78,07 olarak belirlemiştir. Başka bir çalışmada, Reddy ve
+
+§ 8
+al. (2017), çiğ ve cilalı pirincin karbonhidrat içeriğini karşılaştırmıştır. Pirincin karbonhidrat içeriğini sırasıyla %74,67 ve %82,13 olarak belirlemişlerdir; bu değerler mevcut çalışmayla benzerlik göstermektedir. Mevcut çalışmada KR örneğinin enerji değeri 323,44 kcal olarak hesaplanmıştır (Tablo 2). Benzer bir sonuç, aromatik bir pirinç çeşidinde enerji miktarını 348,79 kcal/g olarak hesaplayan Verma ve Srivastav (2017) tarafından bulunmuştur.
+
+Elbashir (2005), Amerika, Pakistan, Tayland, Mısır ve Sudan'dan temin edilen pirinç örneklerinin lif içeriklerini sırasıyla %0,48, %0,22, %0,35, %0,32 ve %0,30 olarak bulmuştur. Daha önce belirtildiği gibi Kraithong ve ark. (2019) çalışmasında dört farklı pirinç unu türü incelenmiştir: Organik Beyaz, Kahverengi Yasemin, Renkli ve Kırmızı Yasemin çeşitleri. Araştırmacılar, pirinç örneklerindeki ham lif miktarlarının sırasıyla %0,81, %0,91, %1,66 ve %1,35 olarak belirlendiğini bildirmiştir. Buna göre mevcut çalışmadaki diyet lifi içeriği (%0,82) (Tablo 2), organik beyaz pirincin lif içeriğine benzer bulunmuştur.
+
+KR'nin nişasta içeriği %59,64 olarak bulunmuştur (Tablo 2). Elbashir (2005), Amerika, Pakistan, Tayland, Mısır ve Sudan'dan temin edilen pirinç örneklerinin nişasta içeriklerinin %64,22, %64,27, %63,16, %63,57 ve %59,82 olduğunu bildirmiştir. Sudan'dan temin edilen pirinçteki nişasta miktarı (%59,82), mevcut çalışmadaki KR'nin nişasta içeriğine (%59,64) benzerdir.
+
+Fitik asit, tahıllarda bulunan önemli bir besin karşıtı bileşendir ve mineral emiliminin önemli bir engelleyicisi olarak kabul edilir (Bilgicli, 2002). Mevcut çalışmada KR'nin fitik asit içeriği 258,69 mg/100 g olarak bulunmuştur. KR'nin fitik asit içeriği, fitik asit içeriğini 200,25-204,92 mg/100 g arasında belirleyen Vunain ve ark. (2020) tarafından bildirilen sonuçlarla benzerdir.
+
+Konuralp pirincindeki mineral bileşenler
+
+Pirinç örneğinin mineral bileşenleri Tablo 3'te gösterilmiştir. KR'de makro mineraller K (1524 ± 59 mg/kg), P (1042 ± 57 mg/kg), Ca (441 ± 3 mg/kg) ve Mg (234 ± 1 mg/kg) olarak bulunmuştur. Mikro mineraller ise Zn (19,2 ± 0,9 mg/kg), Fe (13,8 ± 0,6 mg/kg), Mn (4,41 ± 0,01 mg/kg) ve Cu (2,24 ± 0,01 mg/kg) olarak saptanmıştır.
+
+Tablo 3. Konuralp pirincinin mineral bileşenleri
+Makro Mineral (mg/kg): K 1524±59; P 1042±57; Ca 441±3; Mg 234±1
+Mikro Mineral (mg/kg): Zn 19,20±0,09; Fe 13,80±0,6; Mn 4,41±0,01; Cu 2,24±0,01
+* Sonuçlar 3 tekrarın ortalaması olarak verilmiştir.
+
+Reddy ve ark. (2017) tarafından yürütülen bir çalışmada, çiğ ve cilalı pirinçte sırasıyla K (1606,6 ve 566,1 mg/kg), P (2062,1 ve 718,5 mg/kg), Ca (136,2 ve 53,6 mg/kg), Mg (377,2 ve 106,6 mg/kg), Zn (53,9 ve 24,6 mg/kg), Fe (88,8 ve 26,2 mg/kg), Mn (38,8 ve 20,1 mg/kg) ve Cu (33,4 ve 26,2 mg/kg) saptanmıştır. Elde edilen sonuçlara göre bazı mineral maddelerin miktarının literatürden daha düşük olduğu belirlenmiştir. Bunun nedeninin, pirincin işlenmesi sırasında uygulanan farklı kabuk soyma işlemlerinden kaynaklandığı düşünülmektedir. Mineral madde bileşimi açısından pirinçte başlıca P, Mg ve Ca minerallerinin bulunduğu bildirilmiştir (Rivero-Huguet ve ark., 2006). Gıda ve İlaç Dairesi'ne (FDA) göre makro minerallerin günlük alım miktarı K, P, Ca ve Mg için sırasıyla 4700, 1250, 1300 ve 420 mg olmalıdır. Bu miktar, mikro elementler Zn, Fe, Mn ve Cu için sırasıyla 11, 18, 2,3 ve 0,9 mg olmalıdır (FDA, 2019). Bu miktarlar göz önüne alındığında, mevcut çalışmada kullanılan pirincin
+
+§ 9
+Pirinçte bulunan fenolik bileşikler önemli antioksidan aktiviteye sahiptir ve bu durum pirincin işlevsel bir gıda olma potansiyeline katkıda bulunmuştur (Rao ve ark., 2020). Fenolik içerikler ve fenolik biyoerişilebilirlik değerleri analiz edilmiş ve Tablo 4'te sunulmuştur. Sonuçlara göre özütlenebilir fenolikler, hidrolize olabilir fenolikler ve toplam fenolik madde (TPC) sırasıyla 92,26, 2008,33 ve 2100 mg GAE/100 g olarak bulunmuştur.
+
+Tablo 4. Konuralp pirincinin toplam fenolikleri ve biyoyararlanımı
+
+Pirinç (Oryza sativa L.)
+Özütlenebilir fenolikler*: 92,26 ± 3,66
+Hidrolize olabilir fenolikler*: 2008,33 ± 1,17
+Toplam fenolikler*: 2100 ± 1,13
+Biyoyararlanılabilir fenolikler*: 296,05 ± 3,89
+Biyoyararlanım (%): 14,09 ± 2,92
+*mg GAE/100 g
+* Sonuçlar 3 tekrarın ortalaması olarak verilmiştir.
+
+Adom ve Liu (2002), pirinç tanelerindeki fenoliklerin büyük bölümünün (%62) hidrolize olabilir formda bulunduğunu bildirmiştir. Bu bağlamda, sunulan çalışmanın sonuçları hidrolize olabilir fenolik düzeyinin özütlenebilir fenoliklerinkinden yüksek olduğunu göstermiştir. Yılmaz (2019), Osmancık pirincinin toplam fenolik içeriğinin (334,54 μg GAE/g) Baldo pirincininkinden (301,16 μg GAE/g) daha yüksek olduğunu bildirmiştir. Çalışmalar, çeltiğin pirinç hâline işlenmesi sırasında fenolik maddelerin %70 ila 90'ının kepek tabakasıyla birlikte ayrıldığını göstermiştir. Ayrıca, açık renkli perikarp çeşitlerinde fenolik madde miktarının daha düşük olduğu ve fenolik madde miktarının çeltiğin türü, laboratuvar koşulları ve numune hazırlama koşulları gibi birçok etkenden etkilenebileceği bildirilmiştir (Zhou ve ark., 2003). Fenolik içeriğin biyoerişilebilirliği %14,10 olarak gözlenmiştir (Tablo 4). Gıdanın işlenmesi ve depolanması, gıdadaki flavonoid ve fenolik asit içeriğini etkiler.
+
+Antioksidan kapasiteler ve antioksidanların in-vitro biyoerişilebilirliği
+
+Gıdalarda bulunan antioksidan maddeler, "yükseltgenebilir substratlardan daha düşük derişimlerde bulunan ve substratların yükseltgenmesini önleyen ya da geciktiren maddeler" olarak tanımlanır (Becker ve ark., 2004). Bu çalışmada pirinç örneklerinin antioksidan kapasitesini belirlemek için dört farklı yöntem (ABTS•+, CUPRAC, DPPH• ve FRAP) kullanılmıştır.
+
+Devraj ve ark. (2020) tarafından bildirildiği üzere, geleneksel pirinç çeşitleri antioksidan özellikler bakımından zengindir. Pirinç örneğinde, özütlenebilir fenolik bileşiklerin Troloks eşdeğeri (TE) cinsinden antioksidan kapasitesi (ABTS•+) 17,23 ± 0,61 μmol troloks/g olmuştur (Şekil 2). Hidrolize olabilir fenoliklerin ABTS•+ değeri ise 36,33 ± 2,40 μmol troloks/g bulunmuştur. Sonuç olarak, hidrolize olabilir fenollerin ABTS•+ antioksidan kapasitesi, özütlenebilir fenollerin ABTS•+ değerlerinin yaklaşık iki katı olmuştur.
+
+CUPRAC yönteminin sonuçlarına göre, özütlenebilir ve hidrolize olabilir fenollerin antioksidan kapasite değerleri sırasıyla 3,01 ± 0,10 ve 4,39 ± 1,39 μmol troloks/g olmuştur (Şekil 2).
+
+Pirinç örneğinde, özütlenebilir fenoliklerin DPPH• antioksidan kapasitesi 12,73 ± 0,31 μmol troloks/g (Şekil 2) bulunurken, hidrolize olabilir fenollerinki 62,50 ± 0,39 μmol troloks/g bulunmuştur. Bu sonuçlara göre, hidrolize olabilir fenollerin DPPH• antioksidan kapasitesi, özütlenebilir fenollerinkinden yaklaşık 5 kat yüksek bulunmuştur. Donduran (2014), yüksek antioksidan kapasiteye sahip Edirne çeltik çeşidinin toplam DPPH• miktarının 424,20 EC/IC50 (kuru madde) olduğunu bildirmiştir.
+
+Daha önceki bazı çalışmalarda antioksidan kapasite sonuçları pirinç çeşitleri arasında farklılık göstermiştir. Bu farklılığın pirinç çeşidi, hasat dönemi, yetiştirildiği toprak tipi, çimlenme, tanenin işlenmesi ve parlatılması yöntemleri ile laboratuvardaki hazırlık süresi ve depolama süresi gibi bir dizi etkene bağlı olarak değişebileceği akılda tutulmalıdır (Zhou ve ark., 2003).
+
+§ 10
+Konuralp Pirincinin Yaklaşık Kimyasal İçeriği ve Biyoaktif Bileşikleri
+
+527
+
+Şekil 2. Konuralp Pirincinin özütlenebilir ve hidrolize olabilen antioksidan kapasiteleri ile antioksidatif biyoerişilebilirliği
+
+Sunulan çalışmada, özütlenebilir fenolik bileşiklerin FRAP antioksidan kapasitesi 10,07 ± 0,41 μmol trolox/g, hidrolize olabilen fenollerin kapasitesi ise 21,51 ± 0,32 μmol trolox/g olarak bulunmuştur (Şekil 2). Hidrolize olabilen fenoliklerin FRAP antioksidan kapasitesi, özütlenebilir fenoliklerinkinin yaklaşık iki katı olarak bulunmuştur (Şekil 2). Benzer şekilde, önceki in vitro çalışmalarda da hidrolize olabilen fenoliklerin, özütlenebilir fenoliklere kıyasla anlamlı derecede daha yüksek antioksidan kapasiteye sahip olduğu belirlenmiştir (Chandrasekara ve Shahidi, 2011).
+
+SONUÇLAR
+
+Yapılan literatür taramaları sonucunda, Osmanlı Saray Mutfağına dayanan ve geleneksel olarak Konuralp-Düzce yöresinde yetiştirilen Oryza sativa L. türü pirincin fizikokimyasal bileşimi, besinsel özellikleri ve pişirme özellikleri (nitelikleri) üzerine bir çalışma bulunmadığı belirlenmiş ve bu nedenle bu çalışma bunu gerçekleştirmek üzere oluşturulmuştur. Geleneksel olarak yetiştirilen pirinç örneğinin; fizikokimyasal, fitokimyasal ve pişirme özellikleri bakımından Türkiye'de en çok tercih edilen pirinç çeşitleri olan Osmancık ve Baldo ile rekabet edebilecek değerlere sahip olduğu belirlenmiştir. Bu bağlamda, pirinç örneklerinin bin tane ağırlığı (TKW), Baldo ve Osmancık pirinçlerinden daha yüksek bulunmuştur. Ayrıca mevcut çalışmadan elde edilen sonuçlar, bu çalışmada kullanılan pirincin günlük makro ve mikro element ihtiyacının önemli bir bölümünü karşıladığını göstermektedir. Bunun yanında, bu çalışmanın sonuçları, bu geleneksel pirinç çeşidinin yararlı bir antioksidan kaynağı olarak kullanılmasına yönelik güçlü bir bilimsel kanıt olabilir. Unutulmak üzere olan ve çiftçiler tarafından yalnızca kendi ihtiyaçlarını karşılamak amacıyla üretilen bu pirinç, son on yılda yerel yönetimin girişimleri sayesinde yeniden hatırlanmıştır. Sonuç olarak, bu bölgede geleneksel olarak yetiştirilen ve kimyasal, besinsel ve antioksidatif özelliklerinin in vitro biyoerişilebilirliği bugüne kadar belirlenmemiş olan Konuralp Pirinci hakkında bilimsel veriler elde edilmiştir. Elde edilen verilerin üreticiler, tüketiciler ve sektör için yararlı olacağı düşünülmektedir.
+
+TEŞEKKÜR
+
+Yazar, danışmanlığı için Prof. Dr. Duygu GÖKMEN'e teşekkür eder.
+
+ÇIKAR ÇATIŞMASI
+
+Yazar, bu makalede bildirilen çalışmayı etkilemiş olabilecek bilinen herhangi bir rekabetçi finansal çıkar ya da kişisel ilişki bulunmadığını beyan eder.
+
+§ 11
+FİNANSMAN
+
+Bu çalışma, Düzce Üniversitesi Bilimsel Araştırma Fonu (BAP) tarafından desteklenmiştir, Türkiye [Proje Numarası: 2016.11.05.418].
+
+KAYNAKLAR
+
+AACC (2009). International Approved Methods of Analysis, 11th ed. AACC International Press, St. Paul, MN, USA.
+
+Adom, K.K., Liu, R.H. (2002). Antioxidant capacity of grains. Journal of Agricultural and Food Chemistry, 50, 6182-6187. doi:10.1021/jf0205099.
+
+Akay, H. (2020). Determination of physical, chemical and cooking properties of some paddy varieties. Anadolu Journal of Agricultural Science, 35, 438-445. doi:10.7161/omuanajas.789227.
+
+Altindag, G., Certel, M., Erem, F., Konak, Ü.İ. (2015). Quality characteristics of gluten-free cookies made of buckwheat, corn, and rice flour with/without transglutaminase. Food Science and Technology International, 21(3), 213-20. doi:10.1177/1082013214525428.
+
+Anson, N.M., Selinheimo, E., Havenaar Aura, A.M., Mattila, I., Lehtinen, P., Bast, A., Poutanen, K., Haenen, G.R.M.M. (2009). Bioprocessing of wheat bran improves in vitro bioaccessibility and colonic metabolism of phenolic compounds. Journal of Agricural and Food Chemistry, 57, 6148-6155. doi:10.1021/jf900492h.
+
+Apak, R., Güçlü, K., Demirata, B., Özyürek, M., Çelik, E.S., Bektaşoğlu, B.K., Berker, İ., Özyurt, D. (2007). Comparative evaluation of total antioxidant capacity assays applied to phenolic compounds and the CUPRAC assay. Molecules, 12, 1496-1547. doi:10.3390/12071496.
+
+Apak, R., Güçlü, K., Özyürek, M., Karademir, S.E. (2004). Novel total antioxidant capacity index for dietary polyphenols, vitamin C and E using their cupric ion reducing capability in the presence of neocuproine: CUPRAC method. Journal of Agriculture and Food Chemistry, 52, 7970-7981. doi: 10.1021/jf048741x.
+
+Becker, E.M., Nissen, L.S., Skibsted, L.H. (2004). Antioxidant evaluation protocols: Food quality or health effects. European Food Research Technology, 219, 561–571. doi:10.1007/s00217-004-1012-4.
+
+Benzie, I.F.F., Strain, J.J. (1996). The ferric reducing ability of plasma (FRAP) as a measure of antioxidant power: the FRAP assay. Analytical Biochemistry, 239, 70–76. doi:10.1006/ABIO.1996.0292.
+
+Bilgicli, N. (2002). The importance of phytic acid from the point of nutrition and the production methods of the food with reduced phytic acid content. S.Ü. Ziraat Fakültesi Dergisi 16 (30), 79-83. (Türkçe, İngilizce özetli).
+
+Bouayed, J., Deußer, H., Hoffmann, L., Bohn, T. (2012). Bioaccessible and dialysable polyphenols in selected apple varieties following in vitro digestion vs. their native patterns. Food Chemistry, 131, 1466–1472. doi:10.1016/j.foodchem.2011.10.030.
+
+Brand-Williams, W., Cavalier, M.E., Berset, C. (1995). Use of free radical method to evaluate antioxidant capacity. Food Science and Technology, 28(1), 25-30. doi:10.1016/S0023-6438(95)80008-5.
+
+Chandrasekara, A., Shahidi, F. (2011). Bioactivities and antiradical properties of millet grains and hulls. Journal of Agricultural and Food Chemistry, 59(17), 9563–9571. doi:10.1021/jf201849d.
+
+Chen, H.H., Chen, Y.K., Chang, H.C. (2012). Evaluation of physico-chemical properties of plasma-treated brown rice. Food Chemistry, 135 (1), 74–79. doi:10.1016/j.foodchem.2012.04.092.
+
+Devraj, L., Panoth, A., Natarajan, V. (2020). Study on physicochemical, phytochemical, and antioxidant properties of selected traditional and white rice varieties. Journal of Food Process Engineering, 43, e13330. doi:10.1111/jfpe.13330.
+
+Dipti, S.S., Bari, M.N., Kabir, K.A. (2003). Grain quality characteristics of some beruin rice varieties of Bangladesh. Pakistan Journal of Nutrition, 2, 242-245. doi:10.3923/pjn.2003.242.245.
+
+Donduran, D.Ö. (2014). Quality and bioactive properties of some rice cultivars processed in our country. Yüksek Lisans Tezi, Çanakkale Onsekiz Mart Üniversitesi Fen Bilimleri Enstitüsü, 51 s. (Türkçe).
+
+§ 12
+Elbashir, L.T.M. (2005). Uzun ve Kısa Pirinç (Oryza sativa) Tanelerinin Fizikokimyasal Özellikleri ve Pişirme Kalitesi. Hartum Üniversitesi Ziraat Fakültesi, https://www.osti.gov/etdeweb/servlets/purl/20655574.
+
+Falade, K.O., Christopher, A.S. (2015). Altı Nijerya pirinç çeşidinin un ve nişastalarının fiziksel, fonksiyonel, jelatinleşme ve termal özellikleri, Food Hydrocolloids, 44, 478-490. doi:10.1016/j.foodhyd.2014.10.005.
+
+Fan, J., Siebenmorgen, T.J., Gartman, T.R., Gardisser, D.R. (1998). Uzun ve orta taneli pirinç çeşitlerinin hacim yoğunluğunun hasat ve şartlandırma nem içeriklerinden etkilenmesi. Cereal Chemistry, 75(2), 254–258. doi:10.1094/CCHEM.1998.75.2.254.
+
+FAO (2003). Gıda enerjisi: analiz yöntemleri ve dönüşüm faktörleri. Teknik çalıştay raporu. FAO Gıda ve Beslenme Raporu No. 77, Roma, İtalya.
+
+FAOSTAT (2010). Pirinç üretimi. Erişim adresi: http://faostat.fao.org. Erişim tarihi: 27 Şubat 2015.
+
+FDA (2019). Gıda ve İlaç İdaresi. https://www.fda.gov/downloads/Food/GuidanceRegulation/GuidanceDocumentsRegulatoryInformation/LabelingNutrition/UCM513817.pdf. Erişim tarihi: 05 Mart 2019.
+
+Gujral, H.S., Guardiola, I., Carbonell, J.V., Rosell, C.M. (2003). Siklodekstrinazın pirinç unundan yapılan hamurun reolojisi ve ekmek kalitesi üzerindeki etkisi. Journal of Agricultural and Food Chemistry, 51, 3814-3818. doi:10.1021/jf034112w.
+
+Haug, W., Lantzsch, H.J. (1983). Tahıl ve tahıl ürünlerinde fitatın hızlı tayini için hassas yöntem. Journal of the Science of Food and Agriculture, 34(12), 1423-1426. doi:10.1002/jsfa.2740341217.
+
+Koca, A.F., Anıl, M. (1997). Samsun ekolojik koşullarında yetiştirilen pirinç çeşitlerinin kalite özellikleri. Ondokuz Mayıs Üniversitesi Ziraat Fakültesi Dergisi, 12(2), 61-71.
+
+Koca, A.F., Anıl, M. (2001). Pirinçte kalite özellikleri ve değerlendirilmesi. Ondokuz Mayıs Üniversitesi Ziraat Fakültesi Dergisi, 16(1), 103-108.
+
+Kraithong, S., Lee, S., Rawdkuen, S. (2019). Kırmızı Jasmine pirinci ikamesinin pirinç unu özellikleri ve erişte kalitesi üzerindeki etkisi. Food Science and Biotechnology, 28(1), 25-34. doi:10.1007/s10068-018-0452-8.
+
+Mohan, V., Radhika, G., Vijayalakshm, P., Sudha, V. (2010). Hindistan'daki diyabet ve kardiyovasküler hastalık salgını, en azından kısmen, aşırı rafine tahıl (pirinç) tüketimiyle açıklanabilir mi? Indian Journal of Medicinal Research, 131, 369–372.
+
+NMKL (2007). İz elementler: As, Cd, Hg, Pb ve diğer elementler. Basınçlı yakma sonrası ICP-MS ile tayin. Newsletter for the nordic committee on food analysis, NordVal International, Yöntem No. 186.
+
+Odenigbo, A.M., Ngadi, M., Ejebe, C., Woin, N., Ndindeng, S.A. (2014). TOX 3145 işlenmiş pirincinin fizikokimyasal, pişirme özellikleri ve dokusal özellikleri. Journal of Food Research, 3(2), 82. doi:10.5539/jfr.v3n2p82.
+
+Oko, N.A.O., Ubi, B.E., Dambaba, N. (2012). Pirincin pişirme kalitesi ve fizikokimyasal özellikleri: Ebonyi Eyaleti'ndeki seçilmiş yerel ve yeni tanıtılan pirinç çeşitlerinin karşılaştırmalı analizi. Food and Public Health, 2(1), 43-49. doi:10.5923/J.FPH.20120201.09.
+
+Rao, S., Santhakumar, A.B., Chinkwo, K., Snell, P., Oli, P., Blanchard, C.L. (2020). Pirincin fenolik bileşikleri ve bunların yetiştirme koşullarındaki değişkenliğe tepkisi. Cereal Chemistry, 97, 1045-1055. doi:10.1002/cche.10327.
+
+Reddy, C.K., Kimi, L., Haripriya, S., Kang, N. (2017). Parlatmanın pigmentli pirincin besin bileşimi, fizikokimyasal özellikleri, mineral bileşimi ve antioksidan özellikleri üzerindeki etkileri. Rice Science, 24(5), 241-252. doi:10.1016/j.rsci.2017.05.002.
+
+Pirinç Kalitesi (2014). www.betuco.be/rijst/Rice%20Quality.pdf. (Erişim tarihi: 20 Mart 2019)
+
+Rivero-Huguet, M., Huertas, R., Francini, L., Vila, L., Darre, E. (2006). Uruguay pirincinde As, Ca, Cd, Co, Cr, Cu, Fe, Hg, K, Mg, Mn, Mo, Na, Ni, Pb ve Zn derişimleri, şu yöntemle belirlenmiştir:
+
+§ 13
+atomik absorpsiyon spektrometrisi. Atomic Spectroscopy, 27, 48-55. https://ojs.latu.org.uy/index.php/INNOTEC/article/view/79
+
+Singh, N., Kaur, L., Sodhi, N.S., Sekhon, K.S. (2005). Farklı Hint pirinç çeşitlerinden elde edilen işlenmiş pirincin fizikokimyasal, pişirme ve doku özellikleri. Food Chemistry, 89, 253–259. doi:10.1016/j.foodchem.2004.02.032.
+
+Taser, E. (2011). Karacadağ yerel pirinç çeşitlerinin bazı ıslah çeşitleriyle Güneydoğu Anadolu Bölgesi ekolojisinde tarımsal ve kalite özellikleri bakımından karşılaştırılması. Yüksek Lisans Tezi, Dicle Üniversitesi Fen Bilimleri Enstitüsü, 57 s. (Türkçe)
+
+Taş, K.Z. (2017). Osmanlı'nın Arka Bahçesi Bolu Sancağı. T.C. Turizm Bakanlığı Sertifika No: 33400. Post Yayın Dağıtım, ss. 256-269.
+
+TFC (2010). Türk Gıda Kodeksi Pirinç Tebliği. No: 2010/60.
+
+TSI (2007). Türk Standardları Enstitüsü, Metalik elementlerin tayini - TS 3660, Ankara, Türkiye (Türkçe).
+
+Valadez-Carmona, L., Cortez-García, R.M., Plazola-Jacinto, C.P., Necoechea Mondragón, H., Ortiz-Moreno, A. (2016). Mikrodalga ile kurutma ve fırında kurutmanın hindistan cevizi kabuğunun (Cocos nucifera L.) su aktivitesi, rengi, fenolik bileşik içeriği ve antioksidan kapasitesi üzerine etkisi. Journal of Food Science and Technology, 53 (9), 3495-3501. doi:10.1007/s13197-016-2324-7.
+
+Verma, D.K., Srivastav, P.P. (2017). Aromatik ve aromatik olmayan Hint pirincinin besin bileşimi, mineral içeriği ve yağ asitleri analizleri. Rice Science, 24(1), 21–31. doi:10.1016/j.rsci.2016.05.005c.
+
+Vitali, D., Vedrina Dragojević, I., Šebečic, B. (2009). Bütün hammaddelerin ve diyet liflerinin eklenmesinin bisküvilerin seçilmiş besinsel ve işlevsel özellikleri üzerine etkileri. Food Chemistry, 114, 1462–1469. doi:10.1016/j.foodchem.2008.11.032.
+
+Vunain, E., Chirambo, F., Sajidu, S., Mguntha, T.T. (2020). Malavi'de yaygın olarak tüketilen üç beyaz tahılın besin bileşimi, mineral bileşimi ve fitik asit içeriği. Malawi Journal of Science and Technology, 12 (1), 87-108.
+
+Wu, W., Zhou, L., Chen, J., Qiu, Z., He, Y. (2018). GainTKW: Android platformuna dayalı bin tane ağırlığı ölçüm sistemi. Agronomy, 8, 178 doi:10.3390/agronomy8090178.
+
+Xu, J.G., Tian, C.R., Hu, Q.P., Luo, J.Y., Wang, X.D., Tian, X.D. (2009). Yulafta (Avena nuda L.) ıslatma ve çimlenme sırasında fenolik bileşiklerin ve antioksidan kapasitenin dinamik değişimi. Journal of Agricultural and Food Chemistry, 57: 10392-10398. doi:10.1021/jf902778j.
+
+Yazman, M.M. (2014). Pirinçte hileli ürünlerin kalite özelliklerine göre belirlenmesi ve Türk Gıda Kodeksi'ne uygunluğu. Yüksek Lisans Tezi, Harran Üniversitesi Fen Bilimleri Enstitüsü, 106 s.
+
+Yazman, M.M., Köten, M., Atlı, A. (2020a). Piyasada Osmancık çeşidi adıyla satılan pirinçlerin kalite özelliklerinin orijinal Osmancık çeşidiyle karşılaştırılması. Journal of the Institute of Science and Technology, 10(4), 2583-2594. doi:10.21597/jist.692863.
+
+Yazman, M.M., Köten, M., Atlı, A. (2020b). Marketten satın alınan Baldo çeşitlerinin kalite özelliklerinin orijinal tohumluk Baldo çeşidiyle karşılaştırılması. Gıda, 45(4), 721-735. doi:10.15237/gida.GD20014.
+
+Yılmaz, V.A. (2019). Çeşitli tahıl ürünlerinin biyoaktif bileşikleri ve antioksidan kapasitelerinin incelenmesi. Gaziosmanpaşa Üniversitesi Ziraat Fakültesi Dergisi, 36(1), 10-22. doi:10.13002/jafag4544.
+
+Zhou, Z., Robarda, K., Helliwell, S., Blanchard, C. (2003). Pirinçte fenolik asitlerin dağılımı. Food Chemistry, 87, 401-406. doi:10.1016/j.foodchem.2003.12.015.

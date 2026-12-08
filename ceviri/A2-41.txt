@@ -1,0 +1,402 @@
+§ 1
+Roma Dünyasının Yurttaşlık Kimliği
+
+2022, Cilt 14, No. 3, s. 308–327
+RUDN Dünya Tarihi Dergisi
+Rusya Halkların Dostluğu Üniversitesi Bülteni. Seri: Genel Tarih
+
+Yurttaşlık Kimliği ve Roma Dünyası
+
+Bilimsel makale
+
+"Vatan sevgisi" ve Latin ve Grek yazıtlarının söyleminde yurttaşlık kimliği
+
+A.V. Mahlayuk
+N.İ. Lobaçevski Nijni Novgorod Devlet Araştırma Üniversitesi, 603950, Rusya, Nijni Novgorod, Gagarin Cad. 23
+
+Özet. Bu çalışmada, Grek ve Latin epigrafisi malzemesi üzerinden, "vatan sevgisi" kavramıyla (philopatria, amor patriae ve türevleri) bağlantılı yurttaşlık ideolojisinin başlıca özellikleri ele alınmaktadır. İlgili kategoriler, çoğu kez duygusal bir tonla, evergetes (hayırsever) olarak öne çıkan kent seçkinlerinin erdemlerini ve davranış güdülerini nitelemek için yaygın biçimde kullanılmıştır. Yazıtların sözcüksel ve bağlamsal çözümlemesi, Grek kentlerinin yurttaşlık yurtseverliğinin Roma yönetimine ve hüküm süren imparatorlara duyulan siyasi bağlılıkla gayet uyum içinde bulunduğunu göstermektedir. Hem Grek hem de Latin yazıtlarında, açıkça ya da örtük biçimde, imparatorluk bağlamı mevcuttur. İlklerinde bu bağlam, imparatorlara ve Roma'ya duyulan "sevgiyi" belirten unvan adlarıyla (φιλόκαισαρ, φιλοσέβαστος, φιλορώμαιος) özellikle vurgulanır. Batı eyaletlerinde ve İtalya'da ise bu tür doğrudan göstergelere belli ki pek gerek yoktu. Roma yurttaşlarından oluşan kent topluluklarında, Cicero'nun tanımladığı biçimde iki vatana ait olma duygusunun sürdüğünü varsaymak için her türlü gerekçe vardır: ortak vatan olarak Roma'ya (communis patria / patria civitatis [iuris]) ve doğa ile yer bakımından vatana (patria naturae / loci patria). Diğer yönlerden ise Grek ve Latin yazıtlarının söyleminin karşılaştırılması, Roma imparatorluğu kentlerinin süregelen yurttaşlık-topluluk (polis) niteliğinin belirlediği temel değer tutumlarında doğrudan paralellikler ve örtüşmeler ortaya koymaktadır.
+
+© Mahlayuk A.V., 2022
+Bu eser Creative Commons Atıf 4.0 Uluslararası Lisansı kapsamında lisanslanmıştır.
+
+§ 2
+Makhlaiuk A.V. RUDN Üniversitesi Bülteni. Seri: Genel Tarih. 2022. Cilt 14. Sayı 3. s. 308–327
+
+Roma dünyasının yurttaşlık kimliği
+
+Anahtar sözcükler: yurttaşlık kimliği, yurtseverlik, yurttaşlık, evergetizm, philopatria, amor patriae, Yunan ve Latin epigrafisi
+
+Makalenin geçmişi: Yayın kuruluna ulaştığı tarih: 03.03.2022. Yayımlanmak üzere kabul tarihi: 30.03.2022
+
+Atıf için: Makhlaiuk A.V. Latin ve Yunan yazıtlarının söyleminde "vatan sevgisi" ve yurttaşlık kimliği // RUDN Üniversitesi Bülteni. Seri: Genel Tarih. 2022. Cilt 14. Sayı 3. s. 308–327. https://doi.org/10.22363/2312-8127-2022-14-3-308-327
+
+Teşekkür: Çalışma, Rusya Temel Araştırmalar Vakfı'nın (RFFI) 20-09-00099 numaralı "Antik çağın federal ve imparatorluk devletlerinde, klasik sonrası dönemde yurttaşlık kurumu: hukuki temeller, uygulamalar, söylemler" projesi kapsamındaki hibe desteğiyle gerçekleştirilmiştir.
+
+"Vatan sevgisi" ve Latin ile Yunan yazıtlarının söyleminde yurttaşlık kimliği
+
+A. V. Makhlaiuk ✉
+N. I. Lobachevsky Nizhny Novgorod Ulusal Araştırma Devlet Üniversitesi, Gagarin Cad. 23, Nizhny Novgorod, Rusya, 603950
+✉ makhl@imomi.unn.ru
+
+Özet. Makale, Yunan ve Latin epigrafisine dayanarak, "vatan sevgisi" kavramıyla (philopatria, amor patriae ve türevleri) ilişkili yurttaşlık ideolojisinin temel özelliklerini incelemektedir. Çoğu kez duygusal bir tonu olan bu kategoriler, evergetes olarak faaliyet gösteren kent elitlerinin erdemlerini ve davranış güdülerini nitelemek için geniş ölçüde kullanılmıştır. Yazıtların sözcüksel ve bağlamsal çözümlemesi, Yunan kentlerinin yurttaşlık yurtseverliğinin Roma yönetimine ve hüküm süren imparatorlara duyulan siyasi bağlılıkla gayet iyi bir arada bulunduğunu göstermektedir. Hem Yunanca hem de Latince yazıtlarda açık ya da örtük bir imparatorluk bağlamı vardır. Yunanca yazıtlarda bu bağlam, imparatorlara ve Roma'ya duyulan "sevgiyi" belirten unvan niteliğindeki adlarla (φιλόκαισαρ, φιλοσέβαστος, φιλορώμαιος) özellikle vurgulanır. Batı eyaletlerinde ve İtalya'da ise bu tür doğrudan göndermelere belli ki özel bir ihtiyaç yoktu. Orada, Roma yurttaşlarından oluşan kent topluluklarında, Cicero'nun tanımladığı biçimde iki vatana ait olma duygusunun sürdüğünü düşünmek makuldür: ortak vatan / hukuki (yurttaşlık) vatanı olarak Roma (communis patria / patria civitatis [iuris]) ve doğa ve yer bakımından vatan (patria naturae / loci patria). Bununla birlikte, diğer bakımlardan Yunanca ve Latince yazıtların söylemlerinin karşılaştırılması, Roma İmparatorluğu kentlerinin kalıcı olan yurttaşlık-cemaat (polis) niteliği sayesinde, temel değer yönelimlerinde doğrudan paralellikler ve örtüşmeler olduğunu ortaya koymaktadır.
+
+Anahtar sözcükler: yurttaşlık kimliği, yurtseverlik, yurttaşlık, evergetizm, philopatria, amor patriae, Yunan ve Latin epigrafisi
+
+Makalenin geçmişi: Yayın kuruluna ulaştığı tarih: 03.03.2022. Yayımlanmak üzere kabul tarihi: 30.03.2022.
+
+Atıf için: Makhlaiuk AV. "Love for the Fatherland" and civil Identity in the discourse of Latin and Greek inscriptions. RUDN Journal of World History. 2022;14(3):308–327. https://doi.org/10.22363/2312-8127-2022-14-3-308-327
+
+§ 3
+Giriş
+
+Yunan-Roma dünyasında ilk yüzyıllarda vatandaşlık kurumunun incelenmesindeki karakteristik eğilimlerden biri, vurgunun giderek bu kurumun biçimsel-hukuki yönlerinden, kentsel yurttaş topluluklarının (civitates ve poleis) yaşamının, bu toplulukların siyasi kültürünün ve vatandaşlarının kimliğinin bir dünya devleti bağlamında dayandığı somut pratiklere (ritüeller dahil), ideolojiye ve geleneklere kaymasıdır. Çağdaş araştırmaların gösterdiği gibi, bu yurttaşlık hayatı ve yurttaşlık kimliği, belirli değerlerle ve erdemlerle, her şeyden önce cemaat topluluğuna ait olma duygusuyla ve doğum yerine bağlılıkla ayrılmaz biçimde bağlantılıydı. Bunlar en çok yerel düzeyde ortaya çıkıyor, dolayısıyla Roma dünyasının farklı bölgelerinde kendine özgü nitelikler taşıyordu; ama aynı zamanda polis-üstü imparatorluk yapıları ve gerçeklikleriyle (Roma vatandaşlığı, imparatorluk iktidarı vb.) belirli bir biçimde ilişki içindeydi. Principatus döneminde, imparatorluğun hem Batı'sındaki hem Doğu'sundaki kentlerde, bu değer tutumları tam da yerel düzeyde, kent soylularının evergetizmi olarak bilinen olguda ifadesini buldu. İlk yüzyıllarda en parlak dönemine ulaşan bu olgu, çok sayıda epigrafik metne yansımıştır; bunlar başta taşa kazınmış onur kararnameleri ile kent hayırseverlerinin onuruna dikilen heykellerin kaideleri üzerindeki yazıtlardır. Bu metinler, ilgili retorik kalıplarla, unvanlarla ve çeşitli sıfatlarla son derece doludur; bunlar bir araya geldiğinde, O. van Nijf'in speculum principis kavramına benzetmeyle "civic mirrors" — "yurttaşın aynaları" — dediği şeyi oluşturur [10. s. 234; karş.: 11. s. 248–249]. Yani kent seçkinlerinin temsilcilerinin, hemşehrilerinin gözünde uygun biçimde görünmek isteyerek sahip olması gereken bir tür ideal nitelikler bütünüdür.
+
+§ 4
+Epigrafik metinlere bakılırsa, bu değerler sisteminin temel kategorilerinden biri tam da Vergilius'un her şeyi yenen bir güç olarak andığı o "vatan sevgisi ve ölçüsüz şan arzusu" — amor patriae laudumque immensa cupido — idi (Aen. VI.823)⁵. Onur kararnamelerinin yazarları ve muhatapları işi en azından öyle göstermek istiyordu: birçok zengin kentliyi cömert hayır işlerine iten, işte bu duygulardı. Yunanca kullanımda bunlara philopatria ve philotimia gibi kavramlar karşılık geliyordu.
+
+Bu makalede, Roma ve Yunan türünden "vatan sevgisi"nin, yani günümüz diliyle yurtseverliğin epigrafik anıtlarda temsil edilen biçimlerini karşılaştırmakla yetineceğiz; bu sevgi antik yurttaşlığın omurgasını oluşturduğu söylenebilir. Böyle bir karşılaştırma yalnızca dünya görüşü ve uygulamalardaki benzerlikleri değil, Roma devletinin Latince konuşan Batısı ile Yunanca konuşan Doğusu arasındaki farkları da ortaya çıkarabilir; ayrıca geleneksel yurttaşlık ideolojisine ve davranış kalıplarına, kent topluluklarının milattan sonraki ilk yüzyıllarda içinde yaşadığı imparatorluk koşullarının kattığı özgül unsurları da gösterebilir⁶. İmparatorluğun batı kesimi bakımından söz konusu olan, "yerel", kentsel yurtseverliktir; yani Cicero'nun ünlü bir pasajda Roma'ya, "ortak vatan"a (communis patriae) karşı koyduğu o küçük vatana duyulan sevgi: "…belediyelerin (municipium) tüm üyelerinin… iki vatanı vardır: biri doğuma göre, öbürü yurttaşlığa göre… biri yer bakımından vatandır, öbürü hukuk bakımından…" (Cic. Leg. II.5). Roma dünyasının Yunan kesiminde ise bu, polis üzerinde yoğunlaşan "alt düzey" bir yurtseverlikti; bütün olarak Hellen kültürel kimliğine ait olan "daha yüksek" yurtseverlikten farklıydı [15. s. 30–32].
+
+Şunu söylemek gerekir: Roma İmparatorluğu'ndaki kentlere ve kent yurttaşlığı sorunlarına (özellikle imparatorluğun doğu yarısına) ilişkin pek çok araştırma olmasına rağmen, Yunanca ve Latince epigrafide yurttaşlık ve yurtseverlik söylemini doğrudan karşılaştıran çalışmalar azdır⁷. İmparatorluğun batı kısmına ilişkin malzeme, ilk olarak P. Le Roux'nun makalesinde [18] derlenip çözümlenmiştir; ancak Le Roux, Latince ve Yunanca yazıtlardaki ilgili retoriğin karşılaştırılması üzerinde yalnızca kısaca durmuştur. Ayrıca ilgilendiğimiz amor kategorisini ele alan E. Forbis'in monografisi [19] vardır…
+
+⁵ amor patriae ifadesi Aen. XI.892'de de kullanılmıştır; bkz. Tac. Ann. XV.49.3: amor rei publicae. Eş anlamlı caritas patriae birleşimi de kullanılır (örneğin Cic. Fam. X.10.2; Phil. II.60; Liv. II.2).
+
+⁶ Bu sürecin bazı yönlerini daha önce edebî kaynaklar üzerinden bir dizi çalışmamızda ele aldık. Bkz.: [12; 13; 14].
+
+⁷ Bazı çalışmalara ne yazık ki ulaşamadım: [16; 17]; ancak bunlarda, anlayabildiğim kadarıyla, Yunanca ve Latince epigrafik malzemenin karşılaştırılması özel bir amaç olarak konmamıştır.
+
+§ 5
+patriae, İtalya yazıtlarına yansıyan belediye soylularının diğer erdemleri arasında yer alır. Ayrıca J. Montagne'ın Kuzey Afrika eyaletlerinin yazıtlarındaki "vatanseverlik" söylemine ayrılmış yüksek lisans tezine de işaret edilebilir [20]. Bu çalışmalarda sunulan epigrafik dosyalar, onur kararnamelerinde kullanılan, patria ve amor kategorileriyle (ve bunların türev ve eş anlamlılarıyla) bağlantılı sıfat ve unvanların çeşitliliğini ve değişkenliğini göstermektedir; bu sıfat ve unvanlar topluluğa ait olma duygusunu ve bireyin onunla özdeşleşme biçimini ifade etmiştir.
+
+Yunan malzemesine gelince, ilgili sorunsal, az ya da çok ayrıntıyla pek çok çalışmada ele alınmaktadır; bunların başında Hellen polislerindeki evergetlerin aldığı onurları inceleyen, bu arada ilgili "onur dilini" (honorific language) çözümleyen çalışmalar gelir. Özellikle Ch. Eckhardt'ın [21] ve F. Canali De Rossi'nin [22] monografileri, A. Heller ile O. Van Nijf'in editörlüğünü yaptığı toplu eser [23], üç Polonyalı yazarın monografisi [24] ve bilhassa A. Heller'in Küçük Asya kentlerindeki hayırseverlerin onur unvanlarına dair yakın tarihli çalışması [25]8 ile H. Veligianni [26], N. Giannakopoulos [27] ve O. Van Nijf'in [10; 28] makaleleri sayılabilir. Ne var ki toplanan malzemenin genişliğine ve yazarların dile getirdiği birçok isabetli gözleme rağmen, bu çalışmalar imparatorluk dönemi kent elitlerinin yurttaşlık vatanseverliğine ilişkin olarak, Roma ve Yunan söylemlerini tutarlı biçimde karşılaştırmamaktadır.
+
+Elbette bu türden geniş kapsamlı bir görevi tek bir makalenin sınırlı hacmi içinde çözmek mümkün değildir. Bu nedenle, yurttaşlık-vatanseverlik söyleminin genel özgüllüğünü ve bazı makro-bölgesel özelliklerini yakalamak için, Latince ve Yunanca epigrafik metinlerdeki ilgili sözcük kullanımından yalnızca birkaç, ama yeterince belirleyici örnekle yetineceğiz.
+
+Philopatrides
+
+Yunan malzemesine dönerken, "vatan, yurt" anlamındaki πάτρις kavramının imparatorluk dönemi Yunanca epigrafik metinlerinde çok yaygın olduğunu ve çoğu kez "en tatlı" anlamına gelen γλυκυτάτη sıfatıyla kullanıldığını belirtmek gerekir9. Kentlerin evergetleri hayır işlerini çoğunlukla tam da bu sıfatla vatana adarlar [21. S. 160]. Bu ifade
+
+8 Bu esere yalnızca şu kitap tanıtımı aracılığıyla aşinayım: Fabrice Delrieux (http://www.archaeolinks.com/histara/cr.php?cr=3946&lang=it).
+
+9 Örneğin: SEG XXXVII, 1186 (Kremna); IGR IV, 790 (Apameia); TAM II, 408; 414 (Patara); 681; 682 (Kadyanda); V.2, 946; 948 (Thyateira); MAMA IV, 124 (Metropolis); I.Smyrna 637; I.Iasos 618; I.Magnesia 180; I.Ephes. 435; 522; 525 vb. Latin epigrafyasında böyle bir sıfat kaydedilmemiştir, ancak anlamca yakın başka sıfatlar kullanılır (aşağıya bakınız).
+
+§ 6
+Bu ifade, Homeros'taki οὐδὲν γλύκιον ἧς πατρίδος, yani "vatandan tatlı hiçbir şey yoktur" (Hom. Od. IX.34) sözüne açıkça gönderme yapar ve memleketine duyulan özel bir duygusal bağlılığı ortaya koyar; bu bağlılığı akrabalık ve aile duygularıyla aynı sıraya yerleştirir [8. S. 342, dn. 146; 29. S. 213]. Nitekim bilindiği gibi, mezar yazıtlarında en yakın akrabalar da çoğu zaman aynı sıfatla anılır. Ne var ki, anlayabildiğim kadarıyla bu sıfat hiçbir zaman polis için kullanılmamıştır. Bunun nedeni, anavatanın kan bağıyla sıkı biçimde ilişkilendirilmesi, kentin (yurttaşlar topluluğunun) ise daha çok toplumsal-siyasal bir birlik olarak algılanması olsa gerektir. Yine de, özellikle hizmetleri geçen hayırseverlere verilen ve özünde onlarla topluluk arasında sanki bir akrabalık bağı varmış izlenimi yaratmayı amaçlayan, "kentin (ya da halkın) oğlu (veya kızı)" anlamına gelen υἱὸς (veya θυγάτηρ) τῆς πόλεως (veya τοῦ δήμου) biçiminde bir onur unvanı vardı. Bu arada onurlandıran merci olarak çoğu zaman polis ya da patris karşımıza çıkar; yani yalnızca kurumlar (meclis ve halk topluluğu) değil, bütün yurttaş topluluğu söz konusudur [31. S. 69]; bu anlamda "vatan" polisle özdeştir.
+
+"Anavatan sevgisi"ni en doğru biçimde ifade eden φιλοπατρία sözcüğü, Yunanca epigrafide görülmez. Oysa Latince epigrafide, ileride göreceğimiz gibi, amor patriae ve eşanlamlı ifadeler çok yaygındır. Buna karşılık Yunanca yazıtlarda "vatanını seven" anlamındaki φιλόπατρις sözcüğü çok sık (600'den fazla kez [28. S. 360]) hem onur unvanı hem de kişisel nitelik belirtmek için kullanılır; erkekler kadar kadınlar için de geçer; özellikle de bu kişilerin doğdukları kentin yararına yaptıkları çeşitli hizmetlerle (görevlerin ve litürjilerin yerine getirilmesi, yapı inşası, oyunların, şenliklerin ve dağıtımların düzenlenmesi, elçiliklere katılma vb.) bağlantılı olarak anılırlar. Bazen φιλόπατρις yerine anlamca yakın adlar kullanılır: φιλόδημος, yani "halkın dostu / halkı seven" (örneğin SEG 45, 1262), φιλόπολις, yani "polisi seven" (örneğin Aphrodisias 32; 33; 99; 100; 306; 310; I.Ephes. 116; IMT Olympene 2698; IK Prusa ad Olympum 17; IK Prusias ad Hypium 50) ya da "hemşehrilerini seven" anlamında φιλοπολείτης (MAMA VIII, 484).
+
+Hayırseverlere verilen öteki onur unvanları gibi, φιλόπατρις adı da halk topluluğunun isteğiyle verilebilirdi; topluluk iradesini alkışlarla (aklamasyon) dile getirirdi [32. S. 215]. Bu alkışlar bazen Lukianos'ta anılanlar gibi kendiliğinden haykırışlar biçiminde olurdu (Lucian. Per. 15; burada Proteus, mecliste atılan haykırışlarla doğrudan "vatanını seven tek insan" ilan edilir: ἕνα
+
+§ 7
+φιλόπατριν) ve Khariton'un romanında da (Chaireas et Kallirhoe. 1.1.11–12) [33; 34] görülür; ya da daha resmî biçimlerde ortaya çıkar. Örneğin MS III–IV. yüzyıllara ait bir Mısır papirüsünde, toplanan halkın yerel bir magistrat için haykırdığı alkışlar kayda geçirilmiştir: Magistrat, başka şeylerin yanı sıra φιλοπολίτης, yani "hemşehrilerini seven" diye anılır (P.Oxy. I.41; bu belge için bkz. [35]). Her hâlükârda bu tür uygulamalar, kent topluluklarında belirli demokratik geleneklerin sürdüğünü ve yerel ileri gelenlerin sıradan hemşehrilerinin görüşüne belli ölçüde bağımlı olduğunu gösterir [7. P. 71].
+
+Bununla birlikte, evergetlerin kendileri için de vatan sevgisi dahil kendi erdemlerini vurgulamak önemliydi. Bu bakımdan, Trajan döneminde Sicilya'da prokurator olarak görev yapan Gaius Iulius Demosthenes'in ünlü yazıtı (SEG XXVIII, 1462) örnek niteliğindedir. Yazıtta Demosthenes, Lykia'daki memleketi Oinoanda'nın gayretli bir yurtseveri olarak karşımıza çıkar. Geniş kapsamlı (117 satır) ve iyi korunmuş metinde, Demosthenes'in yeni bir şenliği, yani "Demostheneia" adlı mousikē agonunu, kendi harcamasıyla ve İmparator Hadrianus'un onayıyla kurduğu bildirilir. Hadrianus'un Oinoandalılara yazdığı ve Demosthenes'e kefil olan mektup yazıtın başında verilir; devamında oyunların kuralları ve düzeni, ödül miktarları vb. ayrıntılı biçimde anlatılır. Yeniliğin başlatıcısı olan Demosthenes ise (birinci tekil kişiyle) "en erken gençliğinden beri en güzel vatanını sevdiğini" vurgular: [ἀπὸ] πρώτης ἡλικίας τὴν γλυκυθητάτην μου πατρίδα πεφιληκώς (satır 8). Kararnamenin kendi metninde ise "en seçkin vatandaşımız… olağanüstü yüce gönüllü, hem vatanında hem de eyalette itibarıyla, soyuyla ve karakteriyle öne çıkan bir adam" (ὁ κράτιστος πολείτης ἡμῶν ἀνὴρ μεγαλοφονέστατος πρωτεύων τῇ τε ἀξίᾳ καὶ τῷ γένει καὶ τῷ ἤθει οὐ μόνον τῆς πα[τρίδος] ἀλλὰ καὶ τοῦ ἔθνους) diye övülür (satır 49–50) ve "vatanına karşı kesintisiz sevgisi, şimdiki cömertliği, eşsiz yüce gönüllülüğü ve imparatorlara bağlılığı nedeniyle" (ἐπί τε τῇ διηνεκεῖ πρὸς τὴν πατρίδα εὐνοίᾳ καὶ τῇ νῦν φιλοτειμίᾳ καὶ ἀνυπερβλήτῳ μεγαλοψθχίᾳ καὶ πρὸς τοὺς Σεβαστοὺ[ς εὐσεβε]ίᾳ) onurlandırılır (satır 54–55).
+
+Bu türden dikkate değer bir başka örnek, Lykia'daki küçük Rhodiapolis kentinden, MS II. yüzyılın ilk yarısında yaşamış, İmparatorluğun en zengin kişilerinden biri olan Opramoas'tır. Opramoas hemşehrilerini türlü iyiliklere boğmuştur; bunlar, mezarının duvarlarını kaplayan yazıtlarda sıralanır ve onurlandırma kararnamelerini, imparatorların ve eyalet valilerinin teşekkür mektuplarını içerir (TAM II.3, 905). Kendi vatanının (ἰδίᾳ τῇ αὐτοῦ πατρίδι) ve eyaletin diğer kentlerinin yararına yaptığı her türlü girişimin (para dağıtımları, oyunların ve şenliklerin düzenlenmesi, kentin süslenmesi vb.) toplam değeri hesaplanmıştır…
+
+§ 8
+Toplamı bir buçuk milyon sestersten fazladır. Opramoas, hem kendi polisinde hem de Likya Birliği'nde görevleri parlak biçimde yerine getirmiş, her türlü erdemle ve eğitimle (παιδεία) donanmış biri olarak, yazıtlardan birinde söylendiği gibi, "vatanına duyduğu kutsal bağlılıktan" — διὰ τὴν πατρίδα σου εὐσέβειαν — hareket etmiştir (IV A, v. 10).
+
+Sunulan bu kanıtlarla bağlantılı olarak üç noktayı belirtelim. Birincisi, doğduğu kente ve hemşehrilerine duyulan sevgi, soylu ve cömert bir yurttaştan beklenen ideal nitelikler arasında önemli bir yer tutar. İkincisi, bu sevgi, vatanseverlik duygularının polisin yanı sıra yöneldiği bir nesne hâline gelen eyalet ya da polisler arası birlik çerçevesindeki şöhret ve faaliyetle birleşebilir. Üçüncüsü, bu sevgi, polis ileri gelenlerinin evergetizmini himaye eden imparatora duyulan bağlılıkla ayrılmaz biçimde iç içedir.
+
+Açıktır ki Hellenlerin yurttaşlık vatanseverliği Roma yönetimiyle bilinçli iş birliğini hiçbir şekilde dışlamıyor, hatta bazı durumlarda bunu varsayıyordu. Bu türden en erken tanıklıklardan biri, Lesbos'taki Mitilene'de Büyük Pompeius, Theophanes ve Potamon onuruna dikilen üç sütunlu bir anıtın üzerindeki yazıttır. Roma komutanının doğu seferlerine eşlik eden, hizmetleri karşılığında Roma yurttaşlığına ve praefectus fabrum unvanına layık görülen tarihçi Theophanes (Strab. XIII.2.3; Plut. Pomp. 76.6–9; Cic. Pro Arch. 10.24; Val. Max. VIII.14.3), anıttaki yazıtta "vatanını seven, kurtarıcı, evergetes ve vatanın ikinci kurucusu" (φιλοπάτριδι / Θεοφάνῃ τῷ σώτηρι καὶ ε̣ὐεργέτᾳ καὶ κτίστᾳ δευτέρῳ τᾶς πάτριδος) olarak anılır (IG XII, 2, 163 = IGR IV, 55; Syll.3 753).
+
+İmparatorluk döneminde ise φιλόπατρις, onur sahibinin kişisel — ve oldukça geleneksel — erdemlerinin övgüsünün yanı sıra,15 kural olarak imparatora ve Roma'ya karşı tutumu gösteren karakteristik unvan nitelemeleriyle birleşir [26. P. 76]. Nitekim Perge'deki bir yazıtta Apollonios oğlu Epikdras'ın oğlu Demetrios, εὐσεβὴς φιλόκαισαρ καὶ φιλόπατρις πανάρετος υἱὸς τῆς πόλεως — "dindar, kayser'i ve vatanı seven, bütün erdemlerle donanmış, polisin oğlu" olarak adlandırılır (IK Perge 56; krş. 60; 63); Stratonikeia'dan bir onur yazıtının muhatabı ise φιλόπατρις καὶ φιλοσέβαστος καὶ φιλορώμαιος, υἱὸς τῆς πόλεως — "vatanı seven, Augustus'u seven, Roma'yı seven, polisin oğlu" diye anılır (I.Stratonicea 189; krş. 123; 187).
+
+Bu tür evergetler arasında, Roma'ya ve imparatorlara bağlılığı uygun unvanlarla vurgulanan özel bir örnek, Kos adasında doğan, imparator Claudius'un özel hekimi, köklü bir aileden gelen Gaius Stertinius Xenophon'dur. Roma hizmetinde askerî tribünlük ve zanaatkârlar praefectusluğu görevlerinde bulunmuş, imparatorun Britanya zaferi sırasında askerî nişanlarla ödüllendirilmiştir (Syll.3
+
+15 Krş. örneğin: ἀνὴρ ἀγαθὸς καὶ πάσῃ κεκοσμημέμος ἀρετῇ καὶ φιλόδοξος (I.Keramos 14); ἄνδρα ἀγαθὸν καὶ φιλόπατρον πάσῃ κεκοσμημέμον ἀρετῇ καὶ πίστει (I.Tral. 8).
+
+§ 9
+804; I.Cos. EV 219; karş.: Suet. Claud. 25.1; Plin. NH. XXIX.5.8). Kos yazıtları, onun Neron döneminde vatanına döndükten sonra yerel toplumla ve yurttaşlık faaliyetleriyle bütünleştiğini göstermektedir. Bunlardan birinde, imparatorların, şifa tanrılarının ve diğer tanrıların ömür boyu rahibi olarak görev yapan Ksenofon, εὐεργέτας τᾶς πατρίδος καὶ ἱερεὺς διὰ βίου ("vatanın hayırseveri ve ömür boyu rahip") olarak geçmektedir. Asklepios'a, Caesar Augustus'a, Hygieia'ya ve Epione'ye adanmış bir diğerinde ise φιλορώμαιος [[φιλονέρων]] φιλόκαισαρ φιλοσέβαστος φιλόπατρις δάμου υἱὸς εὐσεβὴς εὐεργέτας τᾶς πατρίδος ἥρως, yani kelimesi kelimesine "Roma'yı seven, Neron'u seven, Caesar'ı seven, Augustus'u seven, vatanı seven, demosun oğlu, dindar, vatanın hayırseveri, kahraman" olarak anılmaktadır [40. P. 93–94; yazıt yayınlarına göndermeler ve ayrıntılı çözümleme ile]. Başka yazıtlarda ise φιλοκλαύδιος olarak da adlandırılmaktadır (I.Cos. EV 219; 249). Böyle bir adlandırma, belki de imparatorluk iktidarına bir bütün olarak duyulan bağlılığın yanı sıra, söz konusu hükümdara kişisel olarak duyulan sadakat duygusuna işaret etmektedir [40. P. 103]. Bu tür onur unvanları, anlaşılan o ki, kent yönetimleri tarafından imparatorlarla özel bağları olan hemşehrilere bahşedilmekteydi [40. P. 105–106; φιλ- biçimleyicisinin imparator adlarıyla birleşiminin diğer örneklerinin incelenmesiyle].
+
+İmparatora duyulan sevgiyi belirten sıfatların geçtiği yazıtlar, vatan sevgisini belirtenler kadar çoktur; ve bütün bu terimler, yurtseverliğin yurttaşlık görevi ya da dinsel yükümlülükler alanından çok bir duygu (philia) meselesi olduğunu, siyasi ilişkilerin kendilerinin de bu "sevginin" ürünü olarak göründüğünü göstermektedir [28. P. 360]. Bu nedenle F. Gasco'ya katılmak gerekir: Böyle bir "yurtseverlik" yalnızca evergetizm eylemlerini doğurmakla kalmamış, bu eylemlerin kendileri de kendine özgü simgesel ve maddi içerikleri sayesinde büyük ölçüde yurtseverliği üretmiştir [41. P. 179]. Şunu da ekleyelim: Bu Yunan yurtseverliği (en azından yazıtlarla temsil edilen kamusal söylemde, ve onun görsel ifadesi hâline gelen mimari ve heykel anıtlarda [42]), ilk bakışta belirsiz ve çelişkili bir nitelik kazanmıştır: Doğduğu kentin yurtseveri olmak, aynı zamanda imparatorluk iktidarına ve Roma'ya bağlılığı göstermek demekti; tersine, bu bağlılığı göstermek de vatan sevgisiyle hiçbir şekilde çelişmiyordu.
+
+Dikkat çekicidir ki, iyiliklerin ve erdemlerin uygulanmasının muhatabı olarak "polis" ya da "demos"tan daha sık biçimde tam da "vatan" (πάτρις) belirtilmektedir.
+
+16 Bu yazıt dosyasının, Ksenofon'un kariyerinin ve aile bağlarının ayrıntılı çözümlemesi için bkz.: [40. P. 66 ff.].
+
+17 Yazıtta bu imparatorun adı silinmiştir, çünkü o "belleğin lanetlenmesine" (damnatio memoriae) uğratılmıştır.
+
+§ 10
+Bir hayırseverin yalnızca philotimia'sını (onur sevgisini) değil, her şeyden önce philopatria'sını (yurt sevgisini) da vurgulamak için örneğin T. Flavius Domitianus Nestor'un yazıtında şöyle denir: "vatanı için agoranomos görevini sık sık şanla yerine getirmiş… vatanı süslemiş, yapıların denetçisi olmuş ve vatanını seven [kişi]" ([ἀ]γορανομή[σ]αντα πολλάκις τῇ πατρίδι ἐνδόξως… κοσμήσαντα τὴν πατρίδα καὶ ἐργεπιστάτην καὶ φιλόπολιν) (IK Prusias ad Hypium 46). Efes'te, Asia başrahibi ve Augustus'un neokoru olan retor Aurelius Athenaios, "erdemi, ayrıca vatanımızı savunmada gösterdiği sağduyu ve gayret nedeniyle" onurlandırıldı: Αὐρ(ήλιον) Ἀθήναιον ἀρχιερέα Ἀσίας καὶ νεωκόρον τοῦ Σεβαστοῦ τὸν ῥήτορα, ἀρετῆς ἕνεκα καὶ τῆς περὶ τὰς συνηγορίας τῆς πατρίδος ἡμῶν εὐνοίας τε καὶ προθυμίας (I.Ephes. 3057). Vatana ya da polise yararlı olmak (χρήσιμος τῇ πατρίδι / πόλει) da hayırseverlere onur verilmesinin nedenleri arasında sıkça belirtilir (örneğin: MAMA VIII, 520; I.Mylasa 142; I.Selge 20a).
+
+İlginçtir ki "yurt sevgisi" yalnızca yurttaşlık ve "evrensel insani" erdemlerle değil, tamamen kadınlara özgü erdemlerle de birlikte anılırdı. Örneğin Likya'daki Ksanthos'un yüksek mevkili ileri gelenlerinden C. Licinius Flavius Iason'un eşi, meclis ve halkın onur kararnamesinde φιλόπατριν, φίλανδρον, φιλότεκνον καὶ πάσῃ κατὰ γυναῖκας ἀρετῇ κεκοσμημένην, yani "vatanını, kocasını, çocuklarını seven ve kadınlara özgü tüm erdemlerle süslenmiş" diye adlandırılır (F.Xanph. VII, 70). Thyateira'da vatanın (πάτρις) adına, kentin Tykhe'sinin rahibesi Aurelia Hermonassa için bir heykel dikilmiş ve üzerindeki yazıtta kendisi "ağırbaşlı, kocasını ve vatanını seven" diye nitelenmiştir — τὴν σώφρονα καὶ φίλανδρον καὶ φιλόπατριν (TAM V.2, 957). Kocası gibi kendisi de philopatris olan Aurelia Xenoniana Maidata, "kocasına sevgisi, ağırbaşlılığı ve çocuk sevgisi nedeniyle" (ἐπί τε φιλ[αν]δρίᾳ καὶ σωφροσύνῃ καὶ φιλοτεκ[νί]ᾳ) çok sayıda onura layık görüldü (I.Selge 15). Kos'tan gelen, yayımlanmamış ve parçalı bir yazıtta, halkın kararıyla ödüllendirilen hayırsever bir kadından söz edilir; kadın "dindar, kahraman, vatanını seven" (εὐσεβῆ ἡρωίδα φιλόπατριν) olarak anılır. K. Burasselis'e göre bu adlandırmalar, imparatorlara duyulan sevgiyi belirten unvanların verilebilmesi gibi, halk oylamasıyla resmen bahşedilmiş onursal unvanlardır [40. P. 106].
+
+Her halükârda, vatanın refahını ve kendi iktidarlarını güvence altına almak için kentlerin ileri gelenleri Roma makamlarını gözeterek davranmak zorundaydı; çünkü artık söz konusu polisin İmparatorluk kentleri hiyerarşisindeki statüsü de, ayrıcalıklarının kapsamı da doğrudan bu makamlara bağlıydı. Böyle bir ilişkiler sisteminde Roma'ya yönelik siyasi sadakat (bu, diğer şeylerin yanı sıra Roma vatandaşlığının edinilmesiyle de ifade ediliyordu) ve hüküm süren princepslere yönelik kişisel sadakat (imparatorluk kültünde gösterilen), polis yurtseverliğiyle çelişmediği gibi, tersine, Roma İmparatorluğu'nda var olan imkânlar çerçevesinde onun gerçekleşmesinin zorunlu koşuluydu. Hiç de rastlantı değil ki
+
+§ 11
+Onurlandırıcı yazıtların söyleminde, Roma'ya ve imparatorlara duyulan bağlılığı ve vatanseverliği anlatan kavramlar çoğu zaman birlikte görülür: φιλόπατρις ve φιλόπολις olmak, φιλοσέβαστος καὶ φιλορώμαιος olmak demekti.
+
+Amantissimi patriae
+
+Latin epigrafyasının tanıklıklarına doğrudan geçmeden önce birkaç önemli noktayı belirtmek gerekir. Birincisi, amor patriae ifadesi batı eyaletlerinin hepsinde görülmez. Bu ifade esas olarak İtalya'da ve Kuzey Afrika'da (her şeyden önce prokonsüler eyalette; Numidya'da ise örnek yoktur [20. P. 341]) geçer; Narbonensis Galyası'nda ya da İspanya eyaletlerinde kullanılmamıştır, ancak patria kavramı buradaki yazıtlarda ara sıra yer alır. Roma kentinin hiçbir zaman "vatan" olarak adlandırılmaması dikkat çekicidir. Bütün bunlar, imparatorluğun batı kesiminde ilgili söylemin Yunan bölgelerindeki kadar yaygın olmadığını gösterir. Yine de günümüze ulaşan Latince yazıtların metinleri, Yunancalarla pek çok doğrudan paralellik taşır. Ayrıca patria kavramı Batı'da, kendi kültü olan tanrılaştırılmış bir soyutlama olarak da ortaya çıkmış olabilir. Her halükârda, Severuslar dönemine ait, Latium'daki Formiae'den gelen bir yazıtta, bu kolonin patronu olan, 199 yılındaki konsül Aufidius Fronto'nun eşi, clarissima femina Cassia Cornelia Prisca'dan "Augusta'nın (muhtemelen Iulia Domna) ve Vatan'ın rahibesi" — sacerdos Augustae et patriae — olarak söz edilir (AE 1971, 79). Prokonsüler Afrika'dan, Vatan'ın Genius'unun (Genius Patriae) rahibine ait olan bir mezar yazıtı da bilinmektedir; bu kişi 103 yıl yaşamış, bunun 53 yılında bu rahiplik görevini sürdürmüştür (ILAlg. 1, 540).
+
+Ayrıca şunu da belirtmek gerekir: vatana, hemşehrilere ve doğduğu civitas'a karşı duyulan tutumu dile getiren Latince sözcük dağarcığı ve kalıplar, Yunancadakilerden daha az etkileyici değildir; çeşitli bağlamlarda kullanılırlar ve imparatorluğun batısındaki kent soylularının bu yurttaşlık ideolojisinin hiç de küçümsenmeyecek inceliklerini ortaya koyarlar. P. Le Roux'nun derlediği ilgili kullanım örnekleri, bu birleşimlerin duygusal anlatım gücünü göstermektedir [18. P. 145–146, kaynak göndermeleriyle]. Bunların arasında, Yunanca metinlerde olduğu gibi, anahtar yeri amor (Yunanca philia'nın karşılığı) kavramı ve türevleri tutar; özellikle de doğrudan Yunanca φιλόπατρις'e karşılık gelen, yaygın biçimde kullanılan amator patriae sözcük grubu öne çıkar. Bu "sevgi", sık rastlanan eşdeğeri "bağlılık" (adfectio) gibi18, yalnızca vatana değil, topluluğa ve hemşehrilere de yöneliktir (amator patriae ac ciuium suorum, in patriam et municipes suos amor,
+
+18 Eş anlamlı bir başka kavram, hemşehrilere ve vatana karşı gösterilen benevolentia — "iyi niyet"tir (AE 1945, 81 = CIL XI, 6337 = ILS 1422).
+
+§ 12
+Vatana ve yurttaşlara duyulan sevgi (amor in ciues et in patriam, bonitatas, erga rem publicam amor, in rem publicam et ciues amor, in amorem ciuitatis suae, ob singularem in rem publicam amorem, erga amorem patriae et civium), Yunanca yazıtlarda φιλόπολις, φιλοπολίτης ve φιλόδημος kavramlarıyla ifade edilen duyguya benzer biçimde dile getirilir.
+
+Bunun yanında hem amor hem de adfectio, etkileyici sıfatlarla nitelenir: "olağanüstü" (ob eximium amorem in patriam, ob eximium amorem circa patriam), "seçkin" (ob insignem amorem in patriam), "eşsiz" (singularis in cives et patriam amor; incomparabilis in uniuersos ciues atfectio), "cömert" (largus), "değişmez, içten" (simplex), "büyük" (ob tanto amore (sic) quam erga patriam nostram), "defalarca gösterilmiş ve sınanmış" (multiplex et probata in patriam et ciues adfectio). Vatanın kendisinin de "en sevgili" diye anılması dikkat çekicidir. Örneğin imparatorluk azatlısı Publius Aelius Onesimus vasiyetinde mal varlığından 200 bin sesterti civitati Nacolensium patriae meae amantissimae, yani "en sevgili vatanım Nikolea kentine" ayırmış ve ona borcunun daha fazla olduğunu belirtmiştir (CIL III, 6998=ILS 7196; Hadrianus dönemi, Asia eyaleti). Bu sıfat nadir olsa da Yunanca γλυκυτάτη'nin doğrudan karşılığıdır.
+
+Yunanca yazıtlarda olduğu gibi, kentin kendi yurtseverleri de (hayırseverler ve/veya patronlar/patronesler) vatana karşı gösterilen çeşitli erdemlerin taşıyıcıları olarak sunulur. Örneğin MS 1. yüzyılın sonunda Mısır valiliğine kadar yükselen G. Tettius Africanus, Asisium'da kendisine adanan yazıtta piissimus munificentissimus erga patriam, yani "vatanına karşı en dindar ve görevlerini en cömertçe yerine getiren" diye anılır (CIL XI, 5382). İmparatorluk mahkemesinde görevli (praepositus sacrarum cognitionum) yüksek rütbeli imparatorluk azatlısı Aurelius Alexander, yazıtta vir optimus et innocentissimus erga patriam honorificentissimus, yani "en iyi, vatanına karşı en dürüst ve en saygılı kişi" olarak adlandırılır (AE 1935, 20). Adı korunmamış bir başka hayırsever de patrono abst<i>nentissimo civi pr<a>estantissimo, amatori civium simplicissim(o), yani "en bencil olmayan patron, üstün yurttaş, hemşehrilerini içtenlikle seven kişi" diye onurlandırılır (CIL IX, 2243). Vatan sevgisinin kendisinin de üstünlük derecesiyle nitelenebilmesi dikkat çekicidir: bir dizi onur yazıtında muhatap amantissimus patriae, yani "vatanını en çok seven / vatanına en bağlı kişi" diye anılır. Bunun örnekleri arasında MS 2. yüzyıla ait Ariminum yazıtı (CIL XI, 386=ILS 6659) ile Aquileia'dan, primipilus, adli işlerden sorumlu quattuorvir ve quinquennalis olan Aulus Caecilius Acastinus onuruna çıkarılan kararname vardır; bu kararnamede Acastinus rei p(ublicae) suae amantissimus, yani "kendi topluluğuna en bağlı" ve ayrıca optimus et rarissimus civis, yani "en iyi ve eşine az rastlanır yurttaş" olarak anılır (CIL V, 903).
+
+§ 13
+Cömert bir hayırsever de "en sevgili hemşehri" olabiliyordu. Örneğin Tegianum topluluğunun küratörü olan, decurionlar meclisine alınan atlı sınıfından Veratius Severianus, görkemli gladyatör oyunları düzenlediği için civis amantissimus olarak bir heykelle onurlandırılmıştı. Yazıtta vurgulandığı üzere, Cenina rahiplerinin ayrıcalığına sahip olduğundan onurlu görevlerden ve yükümlülüklerden kolayca muaf tutulabilecekken, "vatan sevgisini bunun üstünde tutarak" (praeposito amore patriae) edillik görevini övgüye değer biçimde yerine getirmişti (CIL X, 3704=ILS 5054). Benzer biçimde, adı korunmamış olan Amiternum patronu da, parlak biçimde düzenlediği oyunlarla vatanını onurlandırdığı ve hemşehrilerini bütün görevlerde samimi bir sevgi duygusuyla desteklemekten hiç vazgeçmediği için onurlandırılmıştı (patriam suam ho[noravit] ipsosque cives sincera amoris adfect[ione] officis om]nibus fovere non desinat) (CIL IX, 4208). Anagnia patronu Tib. Claudius Crescentianus ise, görevleri cömertçe ve gayretle yerine getirdiği (quod is in honoribus enixe adque inpenssime (sic!) in omnibus patriae suae largiter functus sit) için, "hemşehrilerine ve vatanına duyduğu sınırsız bağlılıktan dolayı" (ob nimiam eius erga municipes patriamque adfectionem) bir heykele layık görülmüştür; kendisine ayrıca "en sevgili, en faal ve en değerli patron" (amantissimo sui ac praestantissimo… dignissimo patrono) denmiştir (CIL X, 5919=ILS 6263).
+
+Şunu söylemek gerekir ki soylu yurttaşlar ve toplulukların hamileri yalnızca barış zamanında cömert hayırseverler olarak öne çıkmıyor, askerî tehlike durumunda da sorumluluğun yükünü üstlenmeye hazır oluyorlardı. Bunun kanıtı, Mauretania Caesariensis'ten gelen ve 25 Mart 260 tarihli bir mezar anıtı yazıtıdır. Yazıt, Auzia kolonisinin meclisi tarafından, askerî birliklere komuta eden ve eyaletin patronu olan Q. Gargilius Martialis'e19, hemşehrilerine duyduğu olağanüstü sevgi ve vatanına duyduğu eşsiz bağlılık nedeniyle, ayrıca onun cesareti ve uyanıklığı sayesinde asi Mauruslar'ın önderi Faraxen'in adamlarıyla birlikte yakalanıp öldürülmesi nedeniyle yapılmıştır (ob insignem in ciues amorem et singularem erga patriam adfectionem et quod eius uirtute et uigilantia Faraxen rebellis cum satellitibus suis fuerit captus et interfectus (CIL VIII, 9047=ILS 2767=AE 1987, 1059).
+
+Belki de en eksiksiz ve etkileyici "yurttaşlık-vatanseverlik" nitelemeleri kümesi, Antoninus Pius dönemine tarihlenen uzun (35 satırdan fazla) bir yazıtta yer alır. Yazıt, şehir quaestoru (quaestor urbanus) olan L. Fabius Severus onuruna dikilen, Tergeste'den (günümüzde Trieste) bir heykel kaidesi üzerindedir (CIL V, 532=ILS 6680). Yazıtta alıntılanan metnin dediği gibi, o
+
+19 O, muhtemelen Severus Alexander'ın biyografisinin ve tarım ile tıp üzerine eserlerin yazarıyla aynı kişidir (SHA. Alex. Sev. 37.9; Prob. 2.7; Serv. Ad Georg. 4.147; Cassiod. Inst. 1.28.5).
+
+§ 14
+bir kararname ile, gençliğinden beri vatanına yararlı olmak, onu hem itibarı hem belagatiyle yüceltmek için çalıştı; şehir hazinesine hiçbir yük bindirmeden hizmet etti, iş gördü ve başarıya ulaştı; öyle ki henüz çok genç yaşta olmasına rağmen olgun ve üstün eserleri ve işleriyle hem vatanını hem de hepimizi kendisine bağladı. Bu kıymetli adamın erdeminde şaşırtıcı olan, her gün yaptığı iyiliklerde ve vatanını korumakta kendi kendisini aşmasıdır. Topluluğumuzu öyle bir dindarlık ve bağlılıkla kucakladı, en küçük ve en büyük çıkarları için öyle uyanık davrandı ve üstünlüğünü öyle her yönüyle gösterdi ki, yalnızca bize değil, komşu topluluklara da şunu açıkça göstermek istediği anlaşıldı: Kendisi yalnızca vatanının iyiliği için doğmuştur ve yurttaşlık uğraşlarını… ve senatörlük itibarını, her şeyden önce vatanını hem süslü hem de her türlü haksızlığa karşı korunmuş ve savunulmuş kılmak için arzulamıştır.
+
+Bu retorik bakımdan gösterişli pasajlarda, görüldüğü gibi, genç yurttaşın eğitimli oluşuna (eloquentia ve civilia studia) açık bir öncelik verilmiştir. Bu, soylu insanın ayırt edici özelliğidir (yukarıda Likyalı Opramoas'ın paideia'sı ve Enoanda'lı Demosthenes'in nitelikleriyle karşılaştırınız). Böyle biri hem doğduğu şehre her yönden hizmet etmeye hem de senatörlük kariyerine girmeye çalışır; yani küçük vatana duyulan sevgiyi, Roma'ya bir bütün olarak devlete hizmetle birleştirir. Bu son husus, yazıtın sonunda açıkça duyulur; orada kahramanın babası, "bizim için ve imparatorluk için böyle bir yurttaşı dünyaya getirdiği ve yetiştirdiği" için övülür.
+
+Sonuç
+
+Bu türden övgü metinlerini, İtalya'yı ve oldukça çeşitli yapıdaki
+
+§ 15
+eyaletler. Yine de onun ana temasına dikkat etmemek mümkün değil: Vatan sevgisi ve küçük vatandaki hemşehrilere duyulan etkin sevgi dahil olmak üzere yurttaşlık erdemleri, imparatorluk çapındaki bağlama oturur. Tergeste yazıtında bu bağlam doğrudan belirtilir. Yukarıda ele alınan diğer bazı Latince metinlerde ise daha çok, onur verilenlerin imparatorluk hizmetinde yaptıkları görev kariyerine yapılan göndermelerde örtük olarak bulunur. Aynı imparatorluk bağlamı Yunanca yazıtlarda da vardır; orada imparatorlara ve Roma'ya duyulan "sevgiyi" gösteren unvan nitelemeleriyle (φιλόκαισαρ, φιλοσέβαστος, φιλορώμαιος) özellikle vurgulanır. Batı eyaletlerinde ve İtalya'da (bilindiği gibi buralar imparatorluk kültünün doğudakinden daha ılımlı biçimlerde görüldüğü yerlerdir) bu tür doğrudan göndermelere belli ki özel bir gereksinim yoktu. Roma yurttaşlarından oluşan kent topluluklarında, Cicero'nun tanımladığı biçimde iki vatana aidiyet duygusunun korunduğunu varsaymak için her türlü gerekçe var gibi görünüyor: ortak vatan / hukuki yurttaşlık vatanı olarak Roma'ya (communis patria / patria civitatis [iuris]) ve doğa ile yer bakımından vatana (patria naturae / loci patria). Diğer yönlerden bakıldığında ise Yunanca ve Latince yazıtların söyleminin karşılaştırılması, temel değer yönelimlerinde doğrudan paralellikler ve örtüşmeler ortaya koyar; bunlar Roma İmparatorluğu kentlerinin süregelen yurttaş-topluluk (polis) niteliğinden kaynaklanır.
+
+Kaynakça
+
+1. Mahlayuk A.V. Roma İmparatorluğu'nda yurttaşlık kurumu: çağdaş tarih yazımının bir incelemesi // Antik dünyada ekonomi, hukuk, iktidar. V.İ. Kuzişin'in anısına / sorumlu editörler S.Yu. Saprıkin, İ.A. Gvozdeva. St. Petersburg: Aleteya, 2021. s. 626–657.
+2. Cecchet L. Introduction. Greek and Roman Citizenship: State of Research and Open Questions // Citizens in the Graeco-Roman World. Aspects of Citizenship from the Archaic Period to AD 212 / ed. L. Cecchet, A. Busetto. Leiden; Boston: Brill, 2017. s. 1–30.
+3. Atkins J.D. Citizenship and Civic Virtue // Roman Political Thought / ed. J.D. Atkins. Cambridge: Cambridge University Press, 2018. s. 63–90.
+4. Moatti Cl. Occidere pro patria: quelques réflexions sur le patriotisme // Anabasis. 2010. Cilt 12. s. 137–147.
+5. Speidel M.A. Pro patria mori… La doctrine du patriotisme romain dans l'armée impériale // Cahiers Glotz. 2010. Cilt 21. s. 139–154.
+6. Ando C. Local Citizenship and Civic Participation in the Western Provinces of the Roman Empire // Civic Identity and Civic Participation in Late Antiquity and the Early Middle Ages / ed. C. Brélaz, E. Rose. Turnhout: Brepols, 2021. s. 39–63.
+7. Brélaz C. Democracy, Citizenship(s), and 'Patriotism': Civic Practices and Discourses in the Greek Cities under Roman Rule // Civic Identity and Civic Participation in Late Antiquity and the Early Middle Ages / ed. C. Brélaz, E. Rose. Turnhout: Brepols, 2021. s. 65–90.
+8. Veyne P. Panem et circenses: l'évergétisme devant les sciences humaines // Annales E.S.C. 1969. Cilt 14. s. 785–825.
+9. Veyne P. Le pain et le cirque: Sociologie historique d'un pluralisme politique. Paris: Seuil, 1976.
+
+§ 16
+10. Van Nijf O. Civic Mirrors: Honorific Inscriptions and the Politics of Prestige // Social Status and Prestige in the Graeco-Roman World / ed. A. Kuhn. Stuttgart: Steiner Verlag, 2015. P. 233–246.
+
+11. Wörrle M. Vom tugendsamen Jungling zum 'gestresten' Euergeten. Uberlegungen zum Burgerbild hellenistischer Ehrendekrete // Stadtbild und Bürgerbild im Hellenismus. Kolloquium, München 24–26 Juni 1993 / Hrsg. M. Wörrle, P. Zanker. München: C.H. Beck, 1995. S. 241–250.
+
+12. Mahlayuk A.V. İmparatorluk Döneminde Roma Yurtseverliği ve Kültürel Kimlik // Lobaçevski Nijni Novgorod Üniversitesi Bülteni. 2014. No. 1 (1). S. 288–299.
+
+13. Mahlayuk A.V. Pax Romana Bağlamında Yunan Yurtseverliği: Polis Gelenekleri ve İmparatorluk Gerçekleri // Mnemon. 2018. Sayı 18.2. S. 116–141.
+
+14. Mahlayuk A.V. Roma İmparatorluğu Döneminde İkinci Sofistik, Tarihsel Bellek ve Yunan Yurtseverliği // Homo omnium horarum: A.V. Podosinov'un 70. yaşı onuruna makaleler derlemesi / yay. haz. A.V. Belousov ve E.V. İlyuşeçkina. Moskova: Dmitri Pojarski Üniversitesi Yayınevi, 2020. S. 370–401.
+
+15. Crowley J. Greek Patriotism // Handbook of Patriotism / ed. Mitja Sardoč. Cham: Springer, 2020. P. 29–46.
+
+16. Giardina A. Amor Civicus. Formule e immagini dell'evergetismo Romano nella tradizione epigrafica // La terza età dell'epigrafia. Colloquio AIEGL-Borghesi 86, Bologna ottobre 1986 / Ed. A. Donati. Faenza: Fratelli Lega, 1988. P. 67–85.
+
+17. Gascó F. Euergetes philopatris // Modelos ideales y practicas de vida en la antigüedad clasica / ed. E. Falque, F. Gascó. Sevilla: Universidad Internacional Menéndez Pelayo, 1993. P. 181–195.
+
+18. Le Roux P. L'amor patriae dans les cites sous l'empire romain // Idéologies et valeurs civiques dans le monde romain: hommage à Claude Lepelley [actes d'un colloque tenu à Paris les 25 et 26 septembre 2001] / ed. H. Inglebert. Paris: Picard, 2002. P. 143–161.
+
+19. Forbis E. Municipal Virtues in the Roman Empire: The Evidence of Italian Honorary Inscriptions. Stuttgart; Leipzig: Teubner, 1996 (De Gruyter tarafından yeniden basılmıştır, 2012).
+
+20. Montagne G. Amator civitatis: les notables municipaux en Numidie romaine (IIème — IVème siècle). Yüksek lisans tezi (master 2). Pau ve Adour Bölgesi Üniversitesi, 2013 (çok iyi derece ile).
+
+21. Eckhard S. Honoratioren, Griechen, Polisbürger: Kollektive Identitäten innerhalb der Oberschicht des kaiserzeitlichen Kleinasien. Göttingen: Vandenhoeck & Ruprecht, 2002.
+
+22. Canali De Rossi F. Filius publicus, υἱὸς τῆς πόλεως e titoli affini in inscrizioni greche di età impériale. Roma, 2007.
+
+23. The Politics of Honour in the Greek Cities of the Roman Empire / ed. A. Heller, O. Van Nijf. Leiden; Boston: Brill, 2017.
+
+24. Siekierka P., Stebnicka K., Wolicki A. Women and the Polis: Public Honorific Inscriptions for Women in the Greek Cities from the Late Classical to the Roman Period. Vol. 1. Berlin; Boston: Brill, 2021.
+
+25. Heller A. L'âge d'or des bienfaiteurs. Titres honorifiques et sociétés civiques dans l'Asie Mineure d'époque romaine (Ier s. av. J.-C. — IIIe s. apr. J.-C.). Genève: Droz, 2020.
+
+26. Veligianni Chr. Philos und philos-Komposita in den griechischen Inschriften der Kaiserzeit // Aspects of Friendship in the Graeco-Roman World (Proceedings of a conference held at the Seminar für Alte Geschichte, Heidelberg, on 10–11 June, 2000) / ed. M. Peachin. Portsmouth: Journal of Roman Archaeology L.L.C., 2001. S. 63–80.
+
+27. Giannakopoulos N. Remarks on the Honorary Titles υἱός βουλής, υἱός δήμου and υἱός πόλεως in Roman Asia Minor // Pathways to Power: Civic Elites in the Eastern Part of the Roman Empire. Proceedings of the International Workshop held at Athens Scuola Archeologica
+
+§ 17
+Makhlaiuk A. V. RUDN Dünya Tarihi Dergisi, 2022;14(3):308–327
+
+324
+Roma dünyasının sivil kimliği
+
+İtalyan Atina Okulu'nda Aralık 2005'te düzenlenen toplantı / yay. haz. A.D. Rizakis, F. Camia. Atina: İtalyan Atina Arkeoloji Okulu, 2008. s. 251–268.
+
+28. Van Nijf O. Duygusal Siyaset: İmparatorluk Dönemi Yunan Kentinde Duygusal Rejim // Duyguları Açığa Çıkarmak II: Yunan ve Roma'da Duygular. Metinler, Görüntüler, Maddi Kültür / yay. haz. A. Chaniotis, P. Ducrey. Stuttgart: Steiner Verlag, 2013. s. 351–368.
+
+29. Pleket H.W. Roma İmparatorluğu'nda Küçük Asya Kentlerinde Siyasal Kültür ve Siyasal Pratik // Eskiçağda Siyasal Kuram ve Pratik / yay. haz. W. Schuller. Darmstadt: Wissenschaftliche Buchgesellschaft, 1998. s. 204–216.
+
+30. Corbier M. Akrabalık Sözcük Dağarcığının Kamusal Kullanımları // L'Africa Romana. VII. Çalışma Toplantısı Bildirileri (Sassari, 15–17 Aralık 1989) / yay. haz. A. Mastino. Sassari, 1990. s. 817–854.
+
+31. Fernoux H.-L. Demos ve kent: İmparatorluk döneminde Küçük Asya'da topluluklar ve halk meclisleri. Rennes: Presses universitaires de Rennes, 2011.
+
+32. Robert L. Hellenica. Cilt XIII. Aphrodisias'tan Lykos'a. Epigrafi, nümismatik ve eski eserler derlemesi. Paris: Adrien-Maisonneuve, 1965.
+
+33. Oppeneer T. Chariton, Prusalı Dion ve John Chrysostomos'ta Meclis Siyaseti ve Onur Retoriği // Historia. 2018. Cilt 67. Sayı 2. s. 223–243.
+
+34. Kuhn C.T. Greko-Romen Doğusunun Siyasal Kültüründe Duygusallık: Alkışların (Aklamaların) Rolü // Duyguları Açığa Çıkarmak: Yunan Dünyasında Duyguların İncelenmesi İçin Kaynaklar ve Yöntemler / yay. haz. A. Chaniotis. Stuttgart: Franz Steiner, 2012. s. 295–316.
+
+35. Kruse T. Yargıç ve Okyanus: Roma Mısırı'nda Kent Toplantılarında Aklamalar ve Törenselleşmiş İletişim // Greko-Romen Dünyasında Ritüeller ve İletişim / yay. haz. E. Stavrianopoulou. Liège: Antik Yunan Dininin Uluslararası Araştırma Merkezi, 2006. s. 297–315.
+
+36. Mitchell S. Roma Dönemi Küçük Asya'sında Şenlikler, Oyunlar ve Kent Yaşamı // Journal of Roman Studies. 1990. Cilt 80. s. 183–193.
+
+37. Wörrle M. İmparatorluk Çağı Küçük Asya'sında Kent ve Şenlik: Oinoanda'daki Bir Agonistik Vakıf Üzerine İncelemeler. Münih: C.H. Beck, 1988.
+
+38. Rogers G.M. Oinoandalı Demosthenes ve Evergetizm Modelleri // Journal of Roman Studies. 1991. Cilt 81. s. 91–100.
+
+39. Kokkinia C. Rhodiapolis'teki Opramoas Yazıtı. Likya'da Evergetizm ve Toplumsal Seçkinler. Bonn: Habelt, 2000.
+
+40. Buraselis K. Helenizm ile Roma Arasında Kos. Kos'un MÖ İkinci Yüzyılın Ortalarından Geç Antikçağa Siyasal, Kurumsal ve Toplumsal Tarihi Üzerine İncelemeler. Philadelphia: American Philosophical Society, 2000.
+
+41. Gascó F. Doğu İmparatorluğunda Evergetizm ve Yurttaşlık Bilinci // Habis. 1995. Cilt 26. s. 177–186.
+
+42. van Nijf O.M. Roma Dönemi Termessos'unda Kamusal Mekân ve Siyasal Kültür // Klasik Çağ Sonrası Yunan Kentinde Siyasal Kültür / yay. haz. O.M. van Nijf ve R. Alston, C.G. Williamson'ın katkısıyla. Leuven; Paris; Walpole, MA, 2011. s. 215–242.
+
+Kaynakça
+
+1. Makhlaiuk AV. Roma İmparatorluğu'nda yurttaşlık kurumu: çağdaş tarih yazımının bir incelemesi. İçinde: Eskiçağ dünyasında ekonomi, hukuk, iktidar. V.I. Kuzişçin'in anısına. Saprykin SYu, Gvozdeva IA, yay. haz. St. Petersburg, 2021, s. 626–657. (Rusça).
+
+2. Cecchet L. Giriş. Yunan ve Roma Yurttaşlığı: Araştırmanın Durumu ve Açık Sorular. İçinde: Greko-Romen Dünyasında Yurttaşlar. Arkaik Dönemden MS 212'ye Yurttaşlığın Yönleri. L. Cecchet, A. Busetto (yay. haz.). Leiden; Boston, 2017, s. 1–30.
+
+3. Atkins JD. Yurttaşlık ve Yurttaşlık Erdemi. İçinde: Roma Siyasal Düşüncesi. J.D. Atkins (yay. haz.). Cambridge, 2018, s. 63–90.
+
+§ 18
+4. Moatti Cl. Occidere pro patria: quelques réflexions sur le patriotism. Anabasis. 2010;(12):137–147.
+
+5. Speidel MA. Pro patria mori… La doctrine du patriotisme romain dans l'armée impériale. Cahiers Glotz. 2010;(21):139–154.
+
+6. Ando C. Local Citizenship and Civic Participation in the Western Provinces of the Roman Empire. İçinde: Civic Identity and Civic Participation in Late Antiquity and the Early Middle Ages. C. Brélaz, E. Rose (yay. haz.). Turnhout, 2021, s. 39–63.
+
+7. Brélaz C. Democracy, Citizenship(s), and 'Patriotism': Civic Practices and Discourses in the Greek Cities under Roman Rule. İçinde: Civic Identity and Civic Participation in Late Antiquity and the Early Middle Ages. C. Brélaz, E. Rose (yay. haz.). Turnhout, 2021, s. 65–90.
+
+8. Veyne P. Panem et circenses: l'évergétisme devant les sciences humaines. Annales E.S.C. 1969;(14):785–825.
+
+9. Veyne P. Le pain et le cirque: Sociologie historique d'un pluralisme politique. Paris, 1976.
+
+10. Van Nijf O. Civic Mirrors: Honorific Inscriptions and the Politics of Prestige. İçinde: Social Status and Prestige in the Graeco-Roman World. A. Kuhn (yay. haz.). Stuttgart, 2015, s. 233–246.
+
+11. Wörrle M. Vom tugendsamen Jüngling zum 'gestressten' Euergeten. Überlegungen zum Bürgerbild hellenistischer Ehrendekrete. İçinde: Stadtbild und Bürgerbild im Hellenismus. Kolloquium, München 24.–26. Juni 1993. M. Wörrle, P. Zanker (yay. haz.). München, 1995, s. 241–250.
+
+12. Mahlayuk A.V. İmparatorluk Döneminde Roma Vatanseverliği ve Kültürel Kimlik [Rimskij patriotizm i kul'turnaya identichnost' v epohu Imperii]. N.I. Lobaçevski Nijni Novgorod Üniversitesi Bülteni. 2014;1(1):288–299. (Rusça).
+
+13. Mahlayuk A.V. Pax Romana Bağlamında Yunan Vatanseverliği: Polis Gelenekleri ve İmparatorluk Gerçekleri [Grecheskij patriotizm v kontekste pax Romana: polisnye tradicii i imperskie realii]. Mnemon. 2018;18(2):116–141. (Rusça).
+
+14. Mahlayuk A.V. Roma İmparatorluğu Döneminde İkinci Sofistik, Tarihsel Bellek ve Yunan Vatanseverliği [Vtoraya sofistika, istoricheskaya pamyat' i grecheskij patriotizm v epohu Rimskoj imperii]. İçinde: Homo omnium horarum: A.V. Podosinov'un 70. yaşı onuruna makaleler derlemesi. Belousov A.V., Ilyushechkina E.V. (yay. haz.). Moskova, 2020, s. 370–401. (Rusça).
+
+15. Crowley J. Greek Patriotism. İçinde: Handbook of Patriotism. Mitja Sardoč (yay. haz.). Cham, 2020, s. 29–46.
+
+16. Giardina A. Amor Civicus. Formule e immagini dell'evergetismo Romano nella tradizione epigrafica. İçinde: La terza età dell'epigrafia. Colloquio AIEGL-Borghesi 86, Bologna ottobre 1986. A. Donati (yay. haz.). Faenza, 1988, s. 67–85.
+
+17. Gascó F. Euergetes philopatris. İçinde: Modelos ideales y prácticas de vida en la antigüedad clásica. E. Falque, F. Gascó (yay. haz.). Sevilla, 1993, s. 181–195.
+
+18. Le Roux P. L'amor patriae dans les cités sous l'empire romain. İçinde: Idéologies et valeurs civiques dans le monde romain: hommage à Claude Lepelley [Paris'te 25–26 Eylül 2001'de düzenlenen kolokyumun bildirileri]. H. Inglebert (yay. haz.). Paris, 2002, s. 143–161.
+
+19. Forbis E. Municipal Virtues in the Roman Empire: The Evidence of Italian Honorary Inscriptions. Stuttgart; Leipzig, 1996 (De Gruyter, 2012 tıpkıbasım).
+
+20. Montagne G. Amator civitatis: les notables municipaux en Numidie romaine (IIème — IVème siècle). Yüksek lisans tezi (master 2). Pau ve Adour Bölgesi Üniversitesi, 2013 (pekiyi derece ile).
+
+21. Eckhard S. Honoratioren, Griechen, Polisbürger: Kollektive Identitäten innerhalb der Oberschicht des kaiserzeitlichen Kleinasien. Göttingen, 2002.
+
+22. Canali De Rossi F. Filius publicus, υἱὸς τῆς πόλεως e titoli affini in iscrizioni greche di età imperiale. Roma, 2007.
+
+23. The Politics of Honour in the Greek Cities of the Roman Empire. A. Heller, O. Van Nijf (yay. haz.). Leiden; Boston, 2017.
+
+§ 19
+24. Siekierka P., Stebnicka K., Wolicki A. Kadınlar ve Polis: Geç Klasik Dönemden Roma Dönemine Yunan Kentlerinde Kadınlar İçin Dikilen Kamusal Onur Yazıtları. Cilt 1. Berlin; Boston, 2021.
+
+25. Heller A. Hayırseverlerin Altın Çağı. Roma Dönemi Küçük Asya'sında Onur Unvanları ve Kent Toplumları (İ.Ö. 1. yüzyıl – İ.S. 3. yüzyıl). Cenevre, 2020.
+
+26. Veligianni Chr. İmparatorluk Dönemi Yunanca Yazıtlarında Philos ve Philos Bileşikleri. İçinde: Yunan-Roma Dünyasında Dostluğun Veçheleri (Heidelberg'deki Antik Tarih Semineri'nde 10–11 Haziran 2000'de düzenlenen konferansın bildirileri). M. Peachin (yay.). Portsmouth, 2001, s. 63–80.
+
+27. Giannakopoulos N. Roma Dönemi Küçük Asya'sında υἱός βουλής, υἱός δήμου ve υἱός πόλεως Onur Unvanları Üzerine Notlar. İçinde: İktidara Giden Yollar: Roma İmparatorluğu'nun Doğusunda Kent Seçkinleri. Aralık 2005'te Atina İtalyan Arkeoloji Okulu'nda düzenlenen uluslararası çalıştayın bildirileri. A.D. Rizakis, F. Camia (yay.). Atina, 2008, s. 251–268.
+
+28. Van Nijf O. Duygusal Siyaset: İmparatorluk Dönemi Yunan Kentinde Duygusal Rejim. İçinde: Duyguları Açığa Çıkarmak II: Yunan ve Roma'da Duygular. Metinler, Görüntüler, Maddi Kültür. A. Chaniotis, P. Ducrey (yay.). Stuttgart, 2013, s. 351–368.
+
+29. Pleket HW. Roma İmparatorluğu'nda Küçük Asya Kentlerinde Siyasal Kültür ve Siyasal Uygulama. İçinde: Antik Çağda Siyasal Kuram ve Uygulama. W. Schuller (yay.). Darmstadt, 1998, s. 204–216.
+
+30. Corbier M. Akrabalık Sözcüğünün Kamusal Kullanımları. İçinde: L'Africa Romana. VII. Çalışma Toplantısı Bildirileri (Sassari, 15–17 Aralık 1989). A. Mastino (yay.). Sassari, 1990, s. 817–854.
+
+31. Fernoux H.-L. Demos ve Kent: İmparatorluk Döneminde Küçük Asya'da Topluluklar ve Halk Meclisleri. Rennes, 2011.
+
+32. Robert L. Hellenica. Cilt XIII. Aphrodisias'tan Lykos'a. Epigrafi, Nümismatik ve Eski Eserler Derlemesi. Paris, 1965.
+
+33. Oppeneer T. Chariton, Prusalı Dion ve Ioannes Chrysostomos'ta Meclis Siyaseti ve Onur Retoriği. Historia. 2018;67(2):223–243.
+
+34. Kuhn CT. Yunan-Roma Doğusunun Siyasal Kültüründe Duygusallık: Alkışlamaların (Akklamasyonların) Rolü. İçinde: Duyguları Açığa Çıkarmak: Yunan Dünyasında Duyguların Çalışılması İçin Kaynaklar ve Yöntemler. A. Chaniotis (yay.). Stuttgart, 2012, s. 295–316.
+
+35. Kruse T. Magistrat ve Okyanus: Roma Mısır'ında Kent Toplantılarında Alkışlamalar ve Törenselleşmiş İletişim. İçinde: Yunan-Roma Dünyasında Ritüeller ve İletişim. E. Stavrianopoulou (yay.). Liège, 2006, s. 297–315.
+
+36. Mitchell S. Roma Dönemi Küçük Asya'sında Şenlikler, Oyunlar ve Kent Yaşamı. Journal of Roman Studies. 1990;(80):183–193.
+
+37. Wörrle M. İmparatorluk Döneminde Küçük Asya'da Kent ve Şenlik: Oinoanda'dan Bir Agonistik Bağış Üzerine İncelemeler. München, 1988.
+
+38. Rogers G.M. Oinoandalı Demosthenes ve Evergetizm Modelleri. Journal of Roman Studies. 1991;(81):91–100.
+
+39. Kokkinia C. Rhodiapolis'teki Opramoas Yazıtı. Likya'da Evergetizm ve Toplumsal Seçkinler. Bonn, 2000.
+
+40. Buraselis K. Helenizm ile Roma Arasında Kos. İ.Ö. İkinci Yüzyılın Ortalarından Geç Antik Çağa Kos'un Siyasal, Kurumsal ve Toplumsal Tarihi Üzerine İncelemeler. Philadelphia, 2000.
+
+41. Gascó F. Roma İmparatorluğu'nun Doğu Kesiminde Evergetizm ve Yurttaşlık Bilinci. Habis. 1995;(26):177–186.
+
+42. van Nijf O.M. Kamusal Mekân ve Roma Dönemi Termessos'unun Siyasal Kültürü. İçinde: Klasik Çağ Sonrası Yunan Kentinde Siyasal Kültür. O.M. van Nijf ve R. Alston (yay.). Leuven; Paris; Walpole, MA, 2011, s. 215–242.
+
+§ 20
+Mahlayuk A.V. RUDN Bülteni. Seri: Genel Tarih. 2022. C. 14. No. 3. s. 308–327
+
+Kısaltmalar
+
+AE — L'Année épigraphique. Paris, 1888 –…
+
+CIL — Corpus Inscriptionum Latinarum, consilio et auctoritate Academiae litterarum regiae Borussicae editum. Berolini, 1863– …
+
+F.Xanth. — Balland A. Fouilles de Xanthos VII. Inscriptions d'époque impériale du Létôon. Paris, 1981
+
+ILAlg — Inscriptions latines de l'Algérie / Recuelles par S. Gsell; publ. par H.-G. Pflaum. T. 1. Paris, 1957
+
+ILS — Dessau H. Inscriptiones Latinae Selectae. Berolini, 1892–1916 (2. baskı 1954–1955)
+
+I.Cos. EV — Segre M. Iscrizioni di Cos. Vol. I–III. Roma, 1993–2007
+
+I.Ephes. — Wankel H., Merkelbach R. et al. Die Inschriften von Ephesos. Bde I–VII. Bonn, 1979–1984
+
+I.Iasos — Blümel W. Die Inschriften von Iasos. Bonn, 1985
+
+I.Magnesia — Kern O. Die Inschriften von Magnesia am Maeander. Berlin, 1900
+
+I.Mylasa — Blümel W. Die Inschriften von Mylasa. Bd. I. Inschriften der Stadt; Bd. II. Inschriften aus der Umgebung der Stadt. Bonn, 1987–1988
+
+I.Selge — Nollé J., Schindler F. Die Inschriften von Selge. Bonn, 1991
+
+I.Smyrna — Petzl G. Die Inschriften von Smyrna. Bde I–II 1/2. Bonn, 1982–1990
+
+I.Stratonicea — Şahin M.Ç. Die Inschriften von Stratonikeia. Bde I–II 1/2. Bonn, 1981–2010
+
+I.Tral. — Poljakov Fj.B. Die Inschriften von Tralleis und Nysa, I. Die Inschriften von Tralleis. Bonn, 1989
+
+IG — Inscriptiones Graecae. Berlin 1873–…
+
+IGR — Inscriptiones Graecae ad res Romanas pertinentes. Paris, 1906–1927
+
+IK Perge — Şahin S. Die Inschriften von Perge. Bonn, 2004
+
+IK Prusa ad Olympum — Corsten Th. Die Inschriften von Prusa ad Olympum. Bde I–II. Bonn, 1991–1993
+
+IK Prusias ad Hypium — Ameling W. Die Inschriften von Prusias ad Hypium. Bonn, 1985
+
+IMT Olympene — Inschriften Mysia & Troas / Ed. M. Barth and J. Stauber. Leopold Wenger Institut. Universität München. Version of 25.8.1993 (Ibycus). Packard Humanities Institute CD #7, 1996.
+
+MAMA — Monumenta Asiae Minoris Antiqua. Vol. I–XI. London, 1928–2013
+
+P. Oxy. — The Oxyrhynchus papyri / Ed. B.P. Grenfell, A.S. Hunt et al. London, 1898– …
+
+SEG — Supplementum Epigraphicum Graecum. Leiden, 1923–…
+
+Syll.3 — Dittenberger W. Sylloge inscriptionum Graecarum. 3a ed. Leipzig, 1915–1924
+
+TAM — Tituli Asiae Minoris. Vindobonae, 1901 –…
+
+Yazar hakkında bilgi:
+
+Mahlayuk Aleksandr Valentinoviç — tarih bilimleri doktoru, profesör, N.İ. Lobaçevski Ulusal Araştırma Nijni Novgorod Devlet Üniversitesi Uluslararası İlişkiler ve Dünya Tarihi Enstitüsü Eskiçağ ve Ortaçağ Tarihi Kürsüsü başkanı, e-posta: makhl@imomi.unn.ru. ORCID: 0000-0002-7758-2374
+
+Information about the author:
+
+Mahlayuk Aleksandr Valentinoviç — Tarih Bilimleri Doktoru, Profesör, N.İ. Lobaçevski Ulusal Araştırma Nijni Novgorod Devlet Üniversitesi Uluslararası İlişkiler ve Dünya Tarihi Enstitüsü Eskiçağ ve Ortaçağ Tarihi Kürsüsü Başkanı, e-posta: makhl@imomi.unn.ru. ORCID: 0000-0002-7758-2374

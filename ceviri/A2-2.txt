@@ -1,0 +1,75 @@
+§ 1
+II 19 111
+
+1 Alida
+2 Acmonia
+3 Thyatira
+4 Pergamos
+5 Centonia
+6 Aulatatopolis
+7 Apollonia
+8 Aynı şekilde Aglasiae
+9 Ateus
+10 Nacolea
+11 Colleon
+12 Sigoron
+13 Orathei
+14 Aibasta
+15 Tautus
+16 Tonia
+17 Pigilia
+18 Miziaco
+19 Iuliopolis
+
+1 Alyda, basılı nüshalarda; Aludda, Tabula'da; Ptolemaios'ta (Ptol.) bir başka yazım. 2 Tabula'da Agniunia. 3 B ve basılı nüshalarda Tyatira. 7 Apollonia: Porchcron'a göre "Rhyndacus yanında". 8 B'de Aglasie. 9 Ateus: Georgios Monakhos, Bekker neşri, Theophanes'ten sonra, s. 889: "Ateus"; Porchcron'a göre Kedrenos ve Kuropalates'te bir kaledir. 10 Nacolea, Tabula'da da böyle geçer; Ptolemaios'ta ve başkalarında Nakoleia. 11 Tabula'da Cocleo. 12 Sigoron: Sozomenos'a göre Nisibis'ten çok uzak olmayan, Mezopotamya'da bir dağdır (Porchcron). 13 Orathei: Stephanos'a göre Küçük Mysia'daki bir kenttir. 15 Tautus: Porchcron'a göre belki Taurus. 16 Tabula'da Tonea; Ptolemaios'ta belki Etonia. 17 Tabula'da Pegella. 18 Tabula'da Mizago. 19 A'da iulipulis, Antoninus'ta (Ant.) Iuliopolim, Hierokles'te Iuliopolis, Tabula'da Iuliopoli.
+
+§ 2
+1\. Padastada
+2\. Pablis
+3\. Bacchaton
+4\. Trigomidia
+5\. Midio
+6\. Antoniapolis
+7\. Potomi Cepora
+8\. Mandris
+9\. Claudipolis
+10\. Druso pros Ipeo
+11\. Dimitrio
+12\. Plateas
+13\. Nicomedia
+14\. Livissa
+15\. Chalcedon
+
+1 Dadastada yayımlanmış nüshalarda; Dabastana Ant.'ta, Dadastan Hieros.'ta, Dadastana Tab.'da ve diğerlerinde. 2 Dablis yayımlanmış nüshalarda, Ant. ve Tab.'daki gibi. 3 bacathon A'da; Tab.'da [okunamadı]. 4 Tricomia Tab.'da; Ptol.'de [okunamadı]. 5 Mideo Tab.'da; Ptol.'de [okunamadı]. 6 Antoniopolis Tab.'da. 7 Potomia Cepora Tab.'da; Marc. Heracl.'de [okunamadı]. 8 Manoris Tab.'da; Steph.'te Frigya'nın bir kenti olarak geçer(?); bir piskopos anılır. 9 claudopolis A'da; Ptol.'de Bithynia'nın Klaudiopolis'i. 10 Druso Persipeo yayımlanmış nüshalarda; bu, Prusias ad Hypium'dur (Ptol.'de Προύσα πρὸς Ὕπιον). Tabula, onun yerine Demetriu yakınında Dusepro'yu verir. Solympum kenti, yukarıda anılan Prusadolympum'dan çok uzaktır; bk. 109, 15. 11 dimitreo B'de ve yayımlanmış nüshalarda; Etemetriu Tab.'da. 12 platheas A'da; Lateas Tab.'da. 13 Nicomedia V 9'da, Ant.'ta ve Tab.'da; yayımlanmış nüshalarda Nicomediae. 14 Livissa Tab.'da da; yayımlanmış nüshalarda Libissa, V 9'da Lipissa. 15 chalcidon A'da, V 9'daki gibi. Calcedonia Tab.'da.
+
+§ 3
+Bu farklı ülkelerin içinden birçok nehir geçer; bunlar şunlardır:
+
+Miranius
+Tinnes
+Piramus
+Cithios
+Cygnos
+Thermodon
+Alis
+Iris
+Amissus
+Vilius
+Licus
+Artemon
+Illeron
+Mille
+Ageum
+Polemonion
+Cariuntis
+Scaphie
+Puritis
+
+3 miramus B. 5 Pyramus yayımcılarda. 6 Cetius Plin., Kestios ırmağı Strab. 7 cignos A, diğerlerinde Cydnus. 9 Halis yayımcılarda; doğrusu Halys. 12 Bilis Plin., Bilaios ırmakları Steph., Byleum ırmağı Tab. 13 laeus B, Lycus yayımcılarda, Lygum ırmağı Tab. 17 agetim B, Agetion yayımcılarda. 18 polomoniou B yayımcılarda, Polemonion kalesi Plin. Ptol. ve diğerleri. 19 Cariuntis: bkz. 78 1H. 21 Puritis: Phyrites (Pyrrites, Pirrites) Plin.
+
+§ 4
+Siisciro, Davero.
+
+Bithynia'nın üstünde, Nikomedia'ya ait bölgeden sonra hemen Asya, Avrupa'dan ayrılır.
+
+20. Asya, doğuda Dimirika Hindistanı'nın geçilmez çölüyle sınırlanarak tamamlanır; bu çölün ötesini yalnızca Tanrımız bilir. Güney tarafında ise Asya'nın sınırı, daha büyük olan üçüncü Hindistan'a, Thermatika'ya ve Elam'a değen Okyanus'tur; bu Okyanus Persler'e, Araplar'a ve Aşağı Mısır'a da dokunur. Kuzey tarafında ise Asya'nın sınırı Serik Okyanusu'dur; Baktriya Hindistanı, Hazar, Congra ve Reita bu sınır boyunca uzanır ve okyanus kıyısı boyunca Rimpheos dağları yer alır.

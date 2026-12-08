@@ -1,0 +1,301 @@
+§ 1
+Anadolu Araştırmaları
+Anatolian Research
+AnAr, 26, 125–142
+DOI: 10.26650/anar.2022.1080451
+Araştırma Makalesi
+
+Dostluk ve Rekabet: Libanius'un Söylev ve Mektupları Işığında Constantinopolis ve Nikomedia'da Yerel İlişkiler ve Kültürel Çevre
+
+Onur Sadık Karakuş
+İstanbul Üniversitesi, Sosyal Bilimler Enstitüsü, Eskiçağ Tarihi Anabilimdalı, İstanbul, Türkiye
+ORCID: 0000-0001-6169-266X
+
+Sorumlu yazar: Onur Sadık Karakuş, İstanbul Üniversitesi, Sosyal Bilimler Enstitüsü, Eskiçağ Tarihi Anabilimdalı, Beyazıd/Vezneciler, İstanbul, Türkiye
+E-posta: onurskarakus@gmail.com
+
+Başvuru: 28.02.2022
+Revizyon Talebi: 21.04.2022
+Son Revizyon: 06.05.2022
+Kabul: 04.07.2022
+
+Atıf: Karakus, O.S. (2022). Dostluk ve rekabet: Libanius'un söylev ve mektupları ışığında Constantinopolis ve Nikomedia'da yerel ilişkiler ve kültürel çevre. Anadolu Araştırmaları-Anatolian Research, 26, 125–142.
+https://doi.org/10.26650/anar.2022.1080451
+
+ÖZET
+
+Roma İmparatorluğu'nun Marmara kıyısındaki en büyük iki kenti olan Nikomedia ve Constantinopolis, 3. ve 4. yüzyıllarda çok zengin ve gelişmiş metropolisler olarak dikkat çekmiştir. Ardıl başkentler olan bu iki kent, kültürel ortamlarıyla da dönemin aristokratlarını, bilginlerini, hatiplerini ve devlet adamlarını kendine çekmiştir. Her iki kentte de yaşamış olan Antakyalı sofist Libanius, bu kentler hakkında çok değerli bilgiler vermektedir. Libanius'un söylev ve mektupları, bu iki büyük kentteki dostluk ilişkileri, yerel rekabetler ve hizipler, okullar, eğitmenler, sosyal ağlar ve imparatorların yerel politikaları gibi son derece ilgi çekici konularda oldukça ayrıntılı bilgi sunmaktadır. Libanius'u merkeze alan bu çalışma, 4. yüzyılda Constantinopolis ve Nikomedia'daki yerel ilişkileri, sosyokültürel ortamı ve bu kentler arasındaki farklılıkları göstermeyi amaçlamaktadır. Ayrıca, Nikomedia'daki yıkıcı depremlere kadar, imparatorların yeni ikametgâhı olan Constantinopolis ile rekabet etmesine olanak tanıyan kültürel ortamın katkı sağlayan etmenleri de ele alınmıştır.
+
+Anahtar sözcükler: Libanius, Constantinopolis, Nikomedia, Roma İmparatorluğu, Sofistler
+
+Bu çalışma Creative Commons Atıf-GayriTicari 4.0 Uluslararası Lisansı ile lisanslanmıştır.
+
+§ 2
+4. yüzyıl, pek çok dönüşümün yaşandığı, bazı kentlerin gelişirken bazılarının gerilediği, sert dinsel tartışmaların ve kültürel değişimlerin görüldüğü, oldukça dikkat çekici bir yüzyıldır. Bu dönemde Hıristiyanlık, görmezden gelinen ve cezalandırılan bir din olmaktan çıkarak siyasal egemenlik ve kültürel kabul görerek giderek Roma İmparatorluğu'nun daha güçlü ve başlıca dinlerinden biri hâline geldi (Liebeschuetz, 2006, s.472 vd.; Nesselrath, 2013, s.3-7). Sonuçta Roma İmparatorluğu'nun 4. yüzyılın başında yaşadığı değişim ve dönüşümler yeni bir çağın başlangıcına işaret etmiştir (Macmullen, 2003, s.465-495). 4. yüzyılda batı kentlerinin durumu belirsiz olsa da, doğu kentlerinin önemli bir bölümü canlılığını korudu. Üstelik bu dönemde Constantinopolis ve Nikomedia, siyasal önemleri nedeniyle diğerlerinin önüne geçti. Nikomedia'nın Diocletianus döneminde fiilen imparatorluk ikametgâhı hâline gelmesi, Constantinus I döneminde Byzantion'un Constantinopolis adıyla yeniden kurulması ve 330'da yeni imparatorluk ikametgâhı ilan edilmesi gibi olaylar sayesinde (Dagron, 1974, s.32-33), bu bölge 4. yüzyılın en önemli toplumsal ve ekonomik merkezlerinden biri oldu.¹
+
+3. yüzyılın ortasından 4. yüzyılın başına kadar Roma İmparatorluğu pek çok sorunla (iç savaşlar, Got ve barbar akınları, ekonomik krizler, dinsel çatışmalar vb.) boğuştu ve çeşitli kalıcı değişimler yaşadı. Öte yandan bu dönemin hatipleri eski önemlerini korudu; dahası kent yaşamının önemli aktörleri olarak da dikkat çektiler. Retorik eğitiminin temel bileşeninin klasik Yunan-Roma kültürüne ve edebiyatına dayandığı bilindiğinden, retorik öğretmenleri paideia'nın ve geleneksel kültürün aktarıcıları olarak da kilit bir role sahipti (Cameron, 1993, s.154).
+
+İmparator Diocletianus döneminde, zamanın ünlü isimlerinden Caecilius Firmianus Lactantius ve gramatikos Fabius, retorik ve Latince dersleri vermek üzere Nikomedia'ya davet edildi (Foss, 1996, s.5). İmparator Constantinus I, Byzantion kentini Constantinopolis adıyla yeni imparatorluk ikametgâhı yaptıktan sonra bu kent, Roma İmparatorluğu'nun küçük bir temsili hâline geldi. Bu bakımdan, ilk çeyreğinden itibaren
+
+¹ Constantinopolis, İmparator I. Theodosius'un ölümüne doğru imparatorların neredeyse kalıcı ikametgâhı hâline geldi. Bkz. Seeck, 1964, s.251 vd.; Dagron, 1974, s.78-86.
+
+kentlerindeki yerel ilişkiler ve sosyokültürel ortamı ve kentler arasındaki farklılıkları göstermeyi amaçlamaktadır. Ayrıca Nikomedia'da meydana gelen oldukça yıkıcı depremlere kadar Nikomedia'nın İmparatorların yeni ikametgâhı olan Constantinopolis'le rekabet edebilmesine olanak veren kültürel ortamın sağlayıcı etkenleri de tartışılmıştır.
+
+Anahtar Kelimeler: Libanius, Constantinopolis, Nikomedia, Roma İmparatorluğu, Sofistler
+
+§ 3
+4. yüzyılın sonlarında, Marmara Denizi kıyısındaki bu iki şehrin İmparatorluk genelinde ekonomik ve idari merkezler olarak tanınması, birçok ünlü bilgin ve siyasetçinin bu şehirlerde yaşaması için bir güdü oluşturmuştur.
+
+4. yüzyılda Prusias'lı Himerius, Decimus Ausonius, Themistius, Ammianus Marcellinus, Kayseri'li Basileios ve Nazianzos'lu Gregorios gibi onlarca önemli aydın bulunuyordu ve bu bakımdan çeşitli bir dinî ve entelektüel yelpaze söz konusuydu. Bu dönemde Suriye'deki Antiokheia'dan Yunan sofist Libanios da çok ünlü ve yetenekli bir sofist olarak dikkat çekmiş ve hayatının önemli bir bölümünü yeni başkent Konstantinopolis'te ve Nikomedia'da geçirmiştir. Otobiyografisi olan βίος ἢ περὶ τῆς ἑαυτοῦ τύχης (Or. 1), bölgedeki kültürel yapı ve dostluk ağları hakkında çok değerli bilgiler sunar (Festugière, 1965, ss. 623-634).
+
+314'te Orontes kıyısındaki Antiokheia'da yerel bir soylu ailenin üyesi olarak dünyaya gelen Libanios, başta Askalonlu Ulpianus olmak üzere çeşitli sofistlerden iyi bir retorik eğitimi aldıktan sonra memleketinden ayrıldı. 24 yaşında, Prohairesios, Arap Diophantos ve Epiphanios gibi ünlü retorların bulunduğu Atina'ya gitti ve eğitimini 340'a kadar orada sürdürdü (Eunap. 16.1; Weißenberger, 1999, ss. 130-132; Bradbury, 2004, ss. 3-6)². 340'ta Atina'dan ayrılarak iki yıl boyunca Konstantinopolis'te ders vermeye başladı; bu şehirdeki çalışmalarına herhangi bir plan yapmadan başladığı bilinmektedir. Libanios'a göre Konstantinopolis'teki ilk deneyimi, Atina'daki deneyimi kadar mutlu geçmiştir. Henüz Atina'da yaşarken, Herakleia Pontika'daki dostu Crispinus'u ziyaret etmek için bir yolculuk yapmış ve böylece, İmparatorluğun dört bir yanından Konstantinopolis'e göç etmiş birçok ünlü bilgin tarafından övgüyle karşılandığı Konstantinopolis'e gelmişti; bu anlamda şehirle ilk teması oldukça olumlu başlamıştır (Lib. Or. 1. 30). Libanios, Konstantinopolis'e varışından sonra Herakleialı Crispinus'u ziyaret etmek için Boğaz'ı geçtiğini, Khalkedon ve Astakos üzerinden ve eski büyüklüğüne kıyasla küçük görünen üçüncü bir şehirden geçtiğini aktarır.³ Bu küçük şehirde Crispinus'un kayınpederi tarafından iyi ağırlandıktan sonra Libanios ve yol arkadaşları (kölesi ve yazmanları) Herakleia'ya gitti, Crispinus ile görüştü ve ardından geri döndü.
+
+² Libanios Atina'ya gelmeden önce, orada çeşitli okullarda ders veren sofistler, öğrenciler yüzünden çıkabilecek bir anlaşmazlığı önlemek için öğrencileri aralarında paylaşmak üzere sözde bir anlaşma yapmışlardı. Bu "gayriresmî" anlaşmaya göre Küçük Asya şehirlerinden gelen öğrenciler Prohairesios'un okuluna devam edecek, Arabistan ve Suriye'den gelen öğrenciler ise Diophantos'un yönetiminde kalacaktı. Libanios, Atina'nın en saygın sofisti olan Epiphanios'un öğrencisi olmak istedi, ancak Diophantos'un kıdemli öğrencilerinin baskısı nedeniyle Diophantos'un okuluna katılmak zorunda kaldı. Bkz. Lieu ve Montserrat, 1996, ss. 155-156.
+
+³ Lib. Or. 1. 30: "…Pontos'un boğazını geçip, eskiden İo'nun inek kılığında geçtiği söylenen yerden, Khalkedon'dan ve Astakia'dan, bir de üçüncü, bir başka şehirden geçerek; eski büyüklüğüne kıyasla küçük, ama her büyüklükten daha büyük bir şeye sahip olan…"; Libanios'un izlediği yol ve adı verilmeyen şehrin Herakleia Pontika'ya yakınlığı göz önüne alındığında, "üçüncü şehir" olarak tanımlanan yerleşim Prusias ad Hypium şehri olmalıdır. Norman, 1992, s. 155.
+
+§ 4
+Libanius'un Konstantinopolis limanından Atina'ya dönmesi gerekiyordu (Lib. Or. 1. 30). Limanda karşılaştığı Lakedaimonlu gramer öğretmeni Nikokles, Libanius'a Konstantinopolis'te kalmasını ve zengin soylu ailelerin çocuklarına hocalık yapmasını önerdi. Ayrıca ona, başkasının yetkisi altında bulunmak yerine kendi sorumluluğunu üstlenmesini, kendisi için kırk öğrenci ve bir sınıf bulacağını söyleyerek şiddetle tavsiye etti (Lib. Or. 1. 31). Libanius'a göre Nikokles'in teklifindeki asıl amaç, Libanius ile iş birliği yaparak Kyzikoslu bir sofistin başarısına karşı koyma arzusuydu. Kyzikoslu sofist, iddiaya göre Nikokles'in hatırı sayılır desteğiyle Konstantinopolis vatandaşı olmuş, sonradan Nikokles'in rakibi haline gelmişti (Lib. Or. 1. 31). Sonunda Libanius bu öneri üzerine Konstantinopolis'te ders vermeye başladı ve okulunu, üst sınıftan Sicilyalı Dionysios'un desteğiyle orada açtı (Lib. Or. 1. 32-36). Durmaksızın büyüyen Konstantinopolis, retorik öğretmenlerinin kariyerinde büyük ilerlemeler sağlayabilecek ve daha fazla kazanç olanağı sunan cazip bir kentti.
+
+Libanius'un otobiyografisinden anlaşıldığı üzere, bu yıllarda birçok soylu ve zengin aile de Konstantinopolis'e yerleşmeye başlamıştı; bu nedenle onların çocukları için iyi okullara ve nitelikli öğretmenlere büyük bir ihtiyaç vardı (Lib. Or. 1. 26-30). Konstantinopolis'in yeniden kuruluşu kuşkusuz bu kente yeni bir bürokrat, tüccar ve âlim kitlesini, bir de onların ailelerini çekmişti. Bunun sonucunda yüzlerce zengin Romalı aile Konstantinopolis'e ve çevre yerleşimlere gelmiş olmalıdır. Libanius'un Konstantinopolis'te seksenden fazla öğrenciye ders verdiği ve oldukça gözde olduğu anlaşılmaktadır; bu çocukların hatırı sayılır bir bölümünün, Konstantinopolis'e yeni gelmiş soylu ailelere mensup olduğunu söylemek mümkündür. Libanius'un okulunun giderlerinin, öğrencilerin ailelerinin ödediği kayıt ücretleriyle karşılandığı da bilinmektedir (Wiemer, 2014, s. 190).
+
+Sardeisli Eunapios'a göre Libanius, Konstantinopolis'teki ikinci yılının sonunda, Alexander'ın yerine prokonsül (provinciae Europae) atanan Ulpius Limenius'un skandal niteliğindeki bir suçlaması üzerine ayrılmaya karar verdi (Wintjes, 2005, s. 89). Peki Libanius, otobiyografisinde bu suçlamayı nasıl ayrıntılandırıyor ve açıklamaya çalışıyor? Söz konusu konuşmadan okuyabildiğimiz kadarıyla, Bemarchius Konstantinopolis'te bulunmadığı sırada öğrencileri kendi istekleriyle Libanius'un okuluna katıldı ve bu durum Bemarchius, onu destekleyen sofistler ve Libanius arasında gerginliğe yol açtı. Bemarchius ve destekçileri (ve ona inanan Limenius) sonunda Libanius'u büyücülükle iftira ederek itibarsızlaştırmaya çalıştı (PLRE I, Bemarchius; Cribiore, 2013, s. 47-48; Becker, 2013, s. 503). Libanius'un hedefi olduğu bu iftiranın ardından
+
+§ 5
+beraat ettirilmiş olsa da, 342/343'te Konstantinopolis'te Nicaea yanlısı grup ile Ariusçu Hıristiyanlar'ın neden olduğu isyanı desteklemekle de suçlanarak tutuklandı. Libanios'u tutuklatanların Bemarchios ve takipçileri olduğu düşünülmektedir; zira bu yalancı tanıklardan biri, Bemarchios'un Giritli grammateus'uydu (Nesselrath, 2012, s.15).
+
+Bemarchios'un Libanios'a karşı sert tutumunun asıl nedeni kuşkusuz, Konstantinopolis'teki retorik kürsüsündeki görevini ve bu yolla elde ettiği geliri kaybetme korkusudur (Lib. Or. 1.31). Libanios'a göre, o zamana kadar yalnızca at yarışları ya da tiyatro gösterileriyle ilgilenen Konstantinopolis halkı, Libanios'tan sonra retoriğe ilgi duymaya başlamış ve İmparator II. Constantius tarafından onun Konstantinopolis'te kalmasını emreden bir ferman hazırlanmıştır (Lib. Or. 1. 38). Bu gelişmeler göz önüne alındığında, sofist Bemarchios'un Libanios'a karşı çıkışı çok daha iyi anlaşılmaktadır. Van Hoof, bu görüşün eleştiriye açık olduğunu ileri sürer. Ona göre, oğlancılık ve büyücülük, Eunapios'un eserinde Libanios ile ilgili olarak ima ettiği ve Libanios'un Konstantinopolis'ten ayrılmasına yol açtığı düşünülen "skandal iddialar"dır. Eunapios tarafsız bir eser kaleme almadığı için, böyle bir suçlamanın Konstantinopolis'teki rakip sofistlerin uydurma bir iddiası olabileceği ihtimalini küçümsediğini düşünür. Libanios'un yargılanmamış olması ve başka bir şehre öğretmenlik yapmaya gitmesi, bu iddianın gerçeklikten uzak olduğunu göstermektedir (Van Hoof, 2014, s.29-31). Sonuç olarak Libanios, Bemarchios'un ve valisi Limenios'un suçlamaları ile yaşanan olaylar yüzünden Konstantinopolis'ten ayrılmış, ancak Bemarchios ile girdiği retorik düellosunda galip gelmesi sayesinde itibarını da artırmıştır (Nesselrath, 2012, s.15).
+
+Bithynia'ya yolculuk ve yeni bir kariyerin başlangıcı
+
+Libanios, bütün bu hoş olmayan olayların yıpratıcı etkisi üzerine 342/343'te Bithynia'ya gitti ve şehir meclisinin daveti üzerine bir yıl boyunca ders verdiği Nicaea'ya ulaştı (Lib. Or. 1.48; Nesselrath, 2012, s.16). Nicaea'dan sonra, "hayatımın baharı" diye nitelediği 344-349 yılları arasında 5 yıl kaldığı Nicomedia'ya geldi ve burada dilbilgisi ve retorik öğretmenliğine devam etti (Lib. Or. 1. 51; Eunap. 16.1.521; Cribiore, 2015, s.27-28; Wintjies, 2005, s.90). Nicomedia şehir meclisinin Libanios'a Nicaea'nın davetinden önce de bir teklifte bulunduğu, ancak onun bunu reddettiği anlaşılmaktadır; fakat izleyen aylarda Konstantinopolis'ten ayrılmak istediği söylentisi yayılınca Nicaea'nın davetine olumlu yanıt vermiştir (Lib. Or. 1.48; Wintjes, 2005, s.89). Libanios bu süreci şöyle anlatır:
+
+§ 6
+“... Nikomedya'da daha iyi bir konuma geçmem için de bir davet almıştım; kendini beğenmişlikle dolu bir şehri, belagatin dadısı olan bir şehirle değiştirecektim. (Ulpius Limenius) gönderdiği yazılarla beni oraya gitmekten de alıkoymaya çalıştı, ancak tümüyle başarılı olamadı. Oraya, Dionysos'un şehri İznik üzerinden vardım. İznik halkı başkentten ayrıldığımı öğrenince elçiler gönderip beni oraya davet etti; kararlarında her türlü övgü dolu ifadeye yer vermişlerdi. Ben de Dionysos'a saygılarımı sunup onlarla gittim ve öğrencilerimle, çalışmalarımla yeniden meşgul olmuştum ki, bu kez başka bir kararla Demeter'in şehri Nikomedya'ya çağrıldım; Bithynia valisi onların isteğini lütfen kabul etmişti… (Lib. Or. 1.48; Çeviri: Norman, 1992)”
+
+Libanius'un Nikomedya'daki yılları çok verimli başladı; yakın dostu Herakleialı Crispinus'un ziyareti sırasında, çok büyük ve önemli eserlerden oluşan bir kütüphaneyi armağan olarak aldı. Nikomedya'da sosyal çevresini hayli genişletti, İznikli Aristaenetus ile tanıştı ve onunla çok iyi bir dostluk kurdu (Wintjies, 2005, s.92). Libanius, bu yüzyılın tanınmış isimlerinden bazılarını Nikomedya'da yetiştirdi: bu isimlerden biri, İznik İnancı'nın destekçisi ve "Kapadokya kilise babaları"ndan biri olan Kayseri Piskoposu Basileios, Kapadokya'ya döndükten sonra yurdundaki öğrencileri eski hocası Libanius'un okuluna katılmaya teşvik etti (Lib. Or. 1.53).8 Görünen o ki Libanius Nikomedya'ya geldiğinde yalnızca ekonomik olarak değil kültürel olarak da gelişmiş bir şehirle karşılaştı ve Konstantinopolis'teki sert rekabet ve gerginliğin aksine rahat ve dostane bir ortamda çalışma fırsatı buldu. Ayrıca şehirdeki ilgi ve merak o kadar büyüktü ki hamamlar dahil birçok yerde ders verdi; neredeyse bütün Nikomedya onun okulu hâline geldi ve neredeyse her Nikomedyalı onun giriş konuşmalarından birkaç cümleyi ezberleyebiliyordu (Lib. Or. 1.55). Kendi sözleriyle, Demeter'in gözetimi altında Nikomedya'da geçirdiği beş yıllık dönemi, hem bedensel sağlık hem de ruhsal huzur bakımından tüm diğer deneyimlerinden üstün olarak tanımladı (Lib. Or. 1.51). Diocletianus döneminde şehri Roma İmparatorluğu'nun başkenti yapmak üzere yoğun bayındırlık çalışmaları yapıldı ve eğitim olanakları artırıldı. Ancak I. Constantinus döneminde yeni bir imparatorluk ikametgâhı belirlenince Nikomedya, Diocletianus zamanında kazandığı siyasi statüyü yitirdi. Fakat görünüşte elverişsiz olan bu durum sayesinde Nikomedya, bir başkent kadar cazip ve zengin, ama bir başkentin aksine bürokratik ve siyasi ortamdan uzak bir şehir hâline geldi. Lactantius, ünlü apolojetik eseri de mortibus persecutorum'da, Diocletianus döneminde şehirde yürütülen yapı inşa faaliyetleri hakkında değerli bilgiler verir. İmparator Diocletianus'un hüküm sürdüğü dönemde Nikomedya'nın yalnızca Küçük Asya'nın değil, Roma İmparatorluğu'nun da en görkemli şehri yapılması istenmiştir. Diocletianus, şehri "Ebedî Şehir" Roma'ya denk yeni bir idari, ekonomik ve kültürel merkez yapmaya çalıştı ve bu nedenle çok sayıda gösterişli yapı inşa etti.
+
+8 Dördüncü yüzyılın bir başka ünlü kilise babası olan Nazianzoslu Gregorios, Hristiyan sofist Prohaeresius'u ve pagan filozof Themistius'u övmüş ve desteklemiştir. Ayrıntılı bilgi için bkz. McGuckin, 2001, s.60-61; Heather ve Moncur, 2001, s.5.
+
+§ 7
+Oradaki yapılar arasında halka açık salonlar (basilikalar), bir circus, bir darphane, bir askerî silah atölyesi ile İmparatoriçe ve kızı için saraylar bulunuyordu.
+
+Bununla birlikte Libanius'un Nikomedia'da geçirdiği yıllar tamamen kusursuz değildi; Nikomedia halkının bir süre ona sırt çevirdiği bir dönem oldu. Bunun başlıca nedeni, Libanius'un kentte yaşanan ölümcül bir olayla ilgili iftiraya uğraması ve öğrencileri ancak çeşitli hediyelerle okula geri çekebilmesiydi. Libanius'un Nikomedia'da bir hocanın karısının ölümünden sorumlu tutulması, bir rakip tarafından yaratılmış bir iftira olmalıdır. Büyük olasılıkla bu kişi, karısı ölen ve Nikomedia'nın önceki retorik öğretmeni olan kişiydi (bk. Lib. Or. 1. 62-67; Lieu ve Montserrat, 1996, s. 158). Bu olay dışında Libanius'un Nikomedia'da başka bir sorunu olmadı ve Nikomedia ile Konstantinopolis'in refahını karşılaştırırken çok dikkat çekici bir yorum yaptı. Ona göre, "Refah, Konstantinopolis'te gösteri sanatlarının zevklerinde, Nikomedia'da ise öğrenimin meyvelerinde ortaya çıkar; Nikomedialılar sahip olmadıklarını nasıl elde edeceklerini bilirlerdi, Konstantinopolis'tekiler ise sahip olduklarını korumaya yetecek kadar akıllı değildi" (Lib. Or. 1. 52). Libanius'un Konstantinopolis'te gördüğü kentsel gelişme, klasik kentleşme tarzının aksine, çoğunlukla Hıristiyanlığı da merkeze alıyordu.10 Bithynia bölgesinin görece geleneksel ya da klasik kent yapısı, Libanius'un Nikomedia'yı hoş bulmasının bir başka nedeni olmalıdır. Üç kez neokoros unvanı alan eski eyalet başkenti Nikomedia, Pagan kültlerin ve İmparator kültünün güçlü olduğu bir yerdi. Ayrıca diğer tanrı ve tanrıçalara ait pek çok tapınak da vardı (Marek, 2003, s. 71; Burrell, 2004, ss. 147-165; Bekker-Nielsen, 2008, s. 83). Nikomedia'daki arkeolojik araştırmalar, İmparator kültünün ve agonistik oyunların Tetrarklar döneminde de çok yaygın olduğunu ortaya koymaktadır (Şare-Ağtürk, 2020, ss. 112-113). Ancak dindar bir Pagan olan Libanius'un değerlendirmesini kendi deneyimlerine dayanarak yaptığı gözden kaçırılmamalıdır. Bu bakımdan, Libanius'un yukarıdaki sözlerinin duygusal bir temeli olduğu açıktır; çünkü otobiyografisinin Bithynia'ya ilişkin bölümü neredeyse Hıristiyan olmayan bir bölgenin tasviridir.
+
+Bir başka Pagan filozof ve hatip olan Paphlagonialı Themistius, Nikomedia'yı ve halkını her bakımdan çekici olarak betimler. Nikomedialılara hitaben yaptığı, 340'lı yıllara tarihlenen konuşmasında kentin hamamlar, tiyatrolar, yarış alanları ve sayısız cazibe merkeziyle çevrili olduğunu belirtmiştir. Bütün bu yapılar muhtemelen 4. yüzyılın ortasında çok canlı ve çekiciydi. Themistius'a göre ise Nikomedia'nın çekiciliği
+
+9 Lactantius'tan alıntı çevrilmiştir: "… Buna bir de sonsuz bir inşa tutkusu eklenmişti; işçilerin, ustaların ve arabaların, yapılacak işler için gerekli olan her şeyin sağlanması konusunda eyaletlerden yapılan zorla toplama da bundan aşağı kalmıyordu. Burada basilikalar, burada bir circus, burada bir darphane, burada bir silah atölyesi, burada karısı için bir saray, burada kızı için bir saray…" (Lactant. 7.8-9). Çukurbağ Arkeoloji Projesi'nin araştırma sonuçları, kentte Diocletianus ve Tetrarklar dönemine tarihlenen bazı yapı komplekslerini, eşsiz kabartmaları, heykelleri ve önemli sanat eserlerini de ortaya çıkarmıştır.
+
+§ 8
+Nicomedia'yı Libanius için, tıpkı Themistius için olduğu gibi çekici kılan, onun büyüleyici yapılarından çok Nikomedeialıların soylu ve kalıtsal çekiciliğiydi (Them. Or. 24. 306; Vanderspoel, 1995, s.47). Bu bakımdan Libanius için Nicomedia'yı çekici kılan şey, kentin insanlarıydı. Nikomedeialıların her zaman paideia ile ilgilendikleri açıktır.
+
+Constantinopolis'e dönüş: yeni bir başlangıç mı, geçmişin tekrarı mı?
+
+Nikaia'da ve özellikle Nicomedia'da oldukça verimli ve huzurlu yıllar geçiren Libanius, retorik kürsüsünü almak üzere 349'da Constantinopolis'e döndü. Başkentte imparator II. Constantius ve imparatorluk bürokrasisinin mensupları da dahil olmak üzere çeşitli görevliler ve valiler tarafından onurlandırıldı ve 353 yazına ya da 354'ün ilk aylarına kadar orada çalıştı (Van Hoof, 2014, s.18-20; Bradbury, 2004, s.7). Bu dönemde Constantinopolis, imparatorluktaki kültürel ve dinî dönüşümün yakından hissedildiği birçok unsurla çevriliydi ve klasik Roma kentlerinden çeşitli yönlerden farklılaşan bir yerleşime dönüşmüştü. Themistius gibi ünlü filozof ve hatiplerin bu dönemde başkentte bulunduğu bilinmektedir (PLRE I, Themistius 1; Heather ve Moncur, 2001, s.43-44; Cribiore, 2007, s.62). 324-330 yılları arasında, Constantinopolis'te zaten var olan ve özellikle Severus döneminde inşa edilmiş birçok yapı onarıldı, genişletildi ya da yeniden yapıldı. Bu politika I. Constantinus'un ölümünden sonra da aynen sürdürüldü. Hipodrom, hamam, forum, saray, bazilika vb. bu dönemde genişletilen, tamamlanan ya da yeni inşa edilen yapılar arasındadır (Malalas, 319-320; Dagron, 1974, s.88-89; Bassett, 2004, s.22-33). Yapı inşa faaliyetlerine ek olarak Constantinopolis, sanatçılar, aydınlar, filozoflar ve eğitimciler için cazip bir kent hâline getirilmeye çalışıldı ve birçok sanatçı, iyi eğitimli aristokrat ve hatip kente geldi. Constantinopolis'teki bütün bu gelişmeye rağmen, Libanius'un Bithynia'daki yıllarında deneyimlediği canlılığın ve kültürel ortamın Constantinopolis'te henüz oluşmadığı ya da Libanius'un gözlemlerine yansımadığı anlaşılmaktadır. Nitekim Constantinus hanedanı dönemi, Constantinopolis'in başkent olması yolunda büyük bir gelişim sürecinin de başlangıcıydı; çünkü ünlü kiliselerin, sarayların, forumların, sarnıçların, kent surlarının ve daha birçok anıtsal yapının henüz inşa edilmemişti.
+
+Libanius'un Constantinopolis'teki ikinci öğretmenlik deneyimi, ilkinden önemli farklılıklar taşıyordu. İlk deneyiminin aksine Libanius, sıradan bir hatip olarak değil, bütün masrafları fiskus tarafından karşılanan, iki retorik kürsüsünden birine atanmak üzere Constantinopolis'e davet edilmişti (Wiemer, 2014, s.191). Bu dönemde II. Constantius, Roma'daki senatoyla yaşanan uyumsuzluklar ve idari sorunlar nedeniyle Constantinopolis'te yeni bir senato da kurdu (Dagron, 1974, s.119-146; Moser, 2018, s.189)11. Ancak Libanius'un Constantinopolis'te retorik kürsüsünün başında bulunduğu sırada bile yazlarını
+
+11 Yeni senatörlerin seçimi ve senatonun faaliyete geçmesi 357'den sonra hız kazandı. Bkz. Dagron, 1974, s.127-130.
+
+§ 9
+Bithynia'da, özellikle Nicomedia ve çevresinde (Lib. Or. 1.77)12. Libanius'un 349'da Nicomedia'dan ayrılmak istemediğini, oradaki dingin ortamdan yoksun kalmaktan korktuğunu, ancak imparatorun emri üzerine Constantinopolis'e gitmek zorunda kaldığını biliyoruz. Libanius Nicomedia'da mutlu olsa da, ona göre kendi çağının en büyük üç şehri şunlardı: 1. Roma, 2. Constantinopolis ve 3. Antiokheia (Wiemer, 2014, s.213). Constantinopolis'in bu dönemde en önemli ticaret ağlarından birinin merkezi hâline geldiği, Diocletianus döneminde Nicomedia merkezli olan Karadeniz-Ege bağlantısının Constantinopolis'e kaydığı anlaşılmaktadır. Libanius'un çağdaşı Himerius, kentin ticari konumunu şöyle tarif eder:
+
+"Uyandırdığın hayranlıkta Romulus'un kentini tek başına geride bıraktın; büyüklüğünü öylesine bir güzellikle birleştirdin ki, [Roma] sakinlerinin senin güzelliğine denk getirebilecekleri hiçbir şey yok. Tüccar gemileri her yerden ve bütün limanlardan sana doğru yol alır; surlarına ulaşmak için bir Tiber'e ihtiyaç duymazlar; doğrudan denizden yanaşır, halatlarını hemen surlarına bağlarlar … (Him. Or. 62.5; Çeviri: Panella, 2007, s.47)."
+
+Nazianzoslu Gregorios da Constantinopolis'i kentlerin birincisi olarak tanımlamıştır (Dagron, 1974, s.56). Constantinopolis, Constantinus hanedanı döneminde birçok bakımdan çok çekici ve gelişmiş bir kent olmaya başlasa da, Nicomedia kültürel zenginliğini büyük ölçüde korumaya devam etti. Örneğin İmparator I. Constantinus yaşamının son günlerini Nicomedia'daki sarayda geçirmiştir (Origo Const. 35). Iulianus da imparator olmadan önce 338 ya da 339 yıllarında ve 344-345 ya da 348/349 yıllarında Nicomedia'da yaşamış, burada Mardonius'un ve Hıristiyan sofist Hecebolius'un öğrencisi olmuştur.13 Bu yıllarda Yeni Platoncu filozof ve mucize yaratıcısı Efesli Maximus'un derslerine de katıldığı bilinmektedir (Eunap. 7.1; PLRE I, Maximus 21; Foss, 1996, s.5; Nesselrath, 2013, s.22). Libanius'a göre Nicomedialı sofistler Alcimus ve Basileus'un da yerel okulları vardı (Lib. Epist. B113; PLRE I, Alcimus)14. Bu isimlere ek olarak, özellikle Libanius sayesinde Antiokheia'dan gelen öğrenciler olmak üzere, Küçük Asya kentlerinden Bithynia'ya gelen çok sayıda öğrenci vardı (Lib. Epist. B126). Bazı Bithynialıların da Bithynia kentlerinden diğer sofistik merkezlere gittiği bilinmektedir (Panella, 2007, ss.1-2, 11).
+
+Hem Nicomedia'da hem Constantinopolis'te çok hareketli yıllar geçiren Libanius, 353'te Athenai'deki bazı olayların haberini ve kentte, birinin (muhtemelen Strategius Musonianus'un) tuttuğu üç Paphlagonialı haydudun bir Mısırlı öğretmene işkence ettiği haberini duyunca, kenti terk etmeye zorlanarak Constantinopolis'ten ayrıldı (PLRE I, Diophantus 2?)
+
+§ 10
+(Lib. Or. 1. 84-85; Norman, 2000, s. xii)15. Libanios sonunda memleketi Antiokheia'ya döndü ve yaşamının sonuna kadar orada öğretmenlik yapmayı sürdürdü. Libanios'tan sonra filozof Themistios, hem öğretmenliği hem de hitabet yeteneğiyle Konstantinopolis'in şehir yaşamında giderek öne çıktı. Libanios, memleketi Antiokheia'ya döndükten sonra Konstantinopolis felsefe kürsüsünün başındaki Themistios ile mevcut olumlu ilişkisini korudu ve onunla yazışmayı sürdürdü (Heather ve Moncur, 2001, ss. 11-14; Cribiore, 2007, s. 62). Libanios'un Themistios ile yazışmaları, onun Konstantinopolis'teki gelişmeleri de izlediğini ve Themistios'u desteklediğini göstermektedir.16 Libanios, mektuplar aracılığıyla Konstantinopolis'ten ve imparatorluğun komşu bölgelerinden Honoratus ve Modestus gibi görevlilerle, Silanus gibi bilginlerle ilişkilerini sürdürdü17.
+
+Prusias'lı Himerios ile İlişkiler
+
+4. yüzyılda yaşadığı bilinen, Bithynia'daki Prusias'lı sofist Himerios da Roma İmparatorluğu'nun önemli entelektüellerinden biriydi (Becker, 2013, s. 496). Souda'daki bilgilere göre, retor Ameinias'ın oğlu olan ve İmparator Iulianus'un himayesinde bulunan Himerios, çocukluğunu ve eğitimini Prusias'ta geçirdi, ardından Atina'da öğretmenlik yaptı; burada, İmparator Constans döneminde (337-350) Atina'da son derece popüler olan Hristiyan hatip ve bilgin Prohairesios ile rekabet etti (Souda, s.v. Ἱμέριος; Sozom. 6.17; PLRE I, Himerius 2; Völker, 2003, ss. 3-4; Panella, 2007, s. 1). Eunapios'a göre Himerios'un Prohairesios'a karşı çıkmasının asıl nedeni, bu kişinin pagan İmparator Iulianus'a karşı olmasıydı (Eunap. 14.1). Bu bilgi, Himerios-Iulianus ilişkisinin, patron ile entelektüel çevre arasındaki klasik anlamdaki ilişkiyle büyük bir benzerlik gösterdiğini düşündürmektedir. Souda'da, Iulianus'un Libanios'u, Prohairesios'a karşı muhalefetinin de etkisiyle hayranlıkla övdüğü belirtilir; ancak Libanios'un Himerios gibi bir tutum içinde olmadığı, genel olarak siyasetten uzak durduğu ve Hristiyanlara karşı hoşgörülü olduğu anlaşılmaktadır (Himerios için bkz. Panella, 2007, s. 2).18 Himerios, 343-352 arasında Konstantinopolis'te öğretmenlik yaptı, Iulianus'un ölümünden sonra Bithynia'dan ayrıldı ve başka şehirleri ziyaret etti.19 Konstantinopolis'te öğretmenlik yaptığı sırada Nikomedeia'ya gitti;
+
+15 Eunapios'a göre Libanios, ne Konstantinopolis'ten ne de Nikomedeia'dan kendi isteğiyle ayrılmış, büyücülük suçlamaları nedeniyle her iki şehirden de sürülmüştür. Bkz. Eunap. 16.1.521.
+
+16 Libanios ile Themistios 350'den beri yakın bir dostluk içindeydi ve Konstantinopolis'te hekim Olympios ile filozof Themistokles'in de eşlik ettiği çeşitli buluşmalar olmuştur. Bkz. Cribiore, 2007, s. 63.
+
+17 Honoratus (PLRE I, Honoratus 2) için mektuplara bkz. Lib. Epist. B65-68; Modestus (PLRE I, Modestus 2) için bkz. Lib. Epist. B68-75; hukuk öğretmeni Silanus (PLRE I, Silanus 1) için bkz. Lib. Epist. B162.
+
+18 Souda s.v. Λιβάνιος; Scholl, 1994, s. 110; Libanios bu yıllarda Hristiyanlara karşı hoşgörüsüyle tanınsa da yaşlılığında Antiokheia'da ateşli bir pagan haline geldiği anlaşılmaktadır. Bkz. PLRE I, Libanius 1, s. 506; Prohairesios da Antiokheia'da Askalonlu Ulpianos'tan eğitim almıştı ve Libanios'un gençliğinde Antiokheia'da Prohairesios ile tanışmış olması (en azından onun farkında olması) mümkündür, Panella, 1990, ss. 84-85.
+
+19 Barnes, 1987, s. 212; Iulianus'un ölümünden sonra Hristiyan gruplar, Iulianus'a bağlılığı nedeniyle Lakedaimonlu Nikokles'e de saldırdı. Bu anlamda Iulianus'tan sonra Konstantinopolis şehri paganlar için tehlikeli bir şehir olmaya başladı. Bkz. Lib. Epist. B151.
+
+§ 11
+Bithynia valisi Pompeianus'un davetiyle oraya gitti ve Libanius ile orada buluştu (Barnes, 1987, s.212). Prohaeresius'un ölümünün ardından Atina'ya döndü (Panella, 1990, s.98).
+
+Libanius ile Himerius çağdaştı ve kariyerleri pek çok bakımdan benzerdi (Barnes, 1987, s.210). Bu iki ismin kariyerleri incelendiğinde, Atina'dan Konstantinopolis'e uzanan yolculuğun benzer biçimde ilerlediği görülür (Wintjes, 2006, ss.231-241). İkisi de hemen hemen aynı yıllarda Atina'da ve Konstantinopolis'teydi; ayrıca vali Pompeianus'un20 Nikomedia'da düzenlediği bir retorik yarışmasında bir araya geldiler (Wintjes, 2006, s.232). Bununla birlikte Libanius'un 742 numaralı mektubu incelendiğinde, meslektaşı Himerius'a pek dostça yaklaşmadığı ve ona yönelik birtakım eleştiriler taşıdığı dikkat çeker (Cribiore, 2014, s.64; Rihle, 1989, s.451; Wintjes, 2006, ss.236-237). Becker'in vurguladığı gibi, ikisi arasında edebi üslup bakımından bir fark vardır: Himerius, geleneksel üslubu sürdüren Libanius'a kıyasla daha modern ve yeni bir üsluba sahiptir (Becker, 2013, s.497). Himerius'un, bir süre sonra Libanius'un ayrıldığı şehirlerde çalışmaya başlaması, bu iki isim arasında dolaylı ve "görünmez" bir rekabetin bulunabileceğini düşündürmektedir.
+
+İznik'li Aristaenetus ile Nikomedia'daki Depremler
+
+Libanius'un hitabeleri ve mektupları, bölgenin sosyo-kültürel yapısını hatırlatan ancak adları yeterince bilinmeyen çeşitli isimler hakkında da değerli bilgiler sunar. Örneğin Libanius'un Konstantinopolis'teki ilk günlerinde ona destek olan Lakedaimonlu Nicocles ile Sicilyalı Dionysius, ya da Libanius'un Konstantinopolis'teki ikinci döneminde baş rakip sofist Bemarchius ve filozof Themistius bu isimler arasında gösterilebilir. Bithynia bölgesinde bu isimlerin en iyi bilineni şüphesiz Aristaenetus'tur (PLRE I, Aristaenetus 1). 358'de Pietatis piskoposluk bölgelerini (yani Pontica'yı) vicarius olarak yöneten İznik'li Aristaenetus, Bithynia bölgesiyle ilgili birtakım faaliyetlerde bulunmuştur (Amm. Marc. 17.7.6; Watts, 2014, s.42). Libanius'un mektuplarında Aristaenetus'un düzenlediği ve desteklediği gösterilerden söz edilmesi, pagan geleneğin bir bölümünün Bithynia'da uzun süre sonra bile canlı tutulduğunu gösterir. Libanius, Aristaenetus ile Nikomedia'daki öğrenimi sırasında tanışmıştır ve kendi sözleriyle bu dostluk, şehirdeki bütün diğer dostlukların önüne geçmiştir21. Aristaenetus'un bölgedeki pagan sofistleri de desteklediği ve geleneksel Grek-Roma kültürünü Bithynia şehirlerinde yaşatmaya çalıştığı söylenebilir.
+
+Libanius'un mektuplarından birinde, Aristaenetus'un Bithynia'da düzenlediği hayvan dövüşü gösterilerinden haberdar olduğu ve Syriarkhes olan kuzeni Antiokheia'da benzer bir etkinlik düzenlemek istediği için Aristaenetus'tan dağlarından bir ayı istediği bilinmektedir.
+
+20 Vali Pompeianus hakkındaki bilgilerimiz de sınırlıdır ve 343-348 yılları arasında Bithynia valisi olduğu düşünülmektedir. Bkz. PLRE I, Pompeianus 3.
+
+21 Libanius'un Nikomedia'daki arkadaşları genellikle yerel ya da bölgesel yöneticilerdi; Konstantinopolis'te ise çoğunlukla filozoflar ve bilginlerdi.
+
+§ 12
+Bithynia'dan Antiokheia'ya gönderilecek (Lib. Epist. B176, 1-4). 358 yazında Aristaenetus, imparatorluk tarafından armağan edilen atları da araba yarışları için Antiokheia'ya gönderdi (Lib. Epist. B178, 1-5). Aristaenetus, hem Bithynia'da hem de Küçük Asya'nın diğer bazı kentlerinde kamusal etkinlikleri yoğun biçimde destekledi. Ne var ki 28 Ağustos 358'de meydana gelen büyük bir deprem Bithynia'yı derinden etkiledi (Guidoboni – Comastri – Traina, 1994, s. 255-259). Bu depremde, Nikomedia Piskoposu Cecropius de dahil olmak üzere pek çok Nikomedialı hayatını kaybetti (Barnes, 2011, s. 140). Libanius'a göre Aristaenetus da aynı akıbete uğradı. Aristaenetus'un ölümünden sonra memleketi Nikaia'ya götürüldüğünü ve orada gömüldüğünü de biliyoruz (Lib. Epist. B114). Libanius, Aristaenetus'un Bithynia'daki çalışmalarını şöyle özetler ve över:
+
+…Öyleyse artık eşinin yasını bir kenara bırak ve bu olağanüstü adamla görüş. Ona yönetmesini öğütlemene gerek yok; çünkü o yönetimde deneyimlidir (tanıdığım herkesten daha deneyimli), hitabet becerisini de kentlerin kurtuluşu için kullanır. Kent işlerini hangi yollarla düzelttiğini gördüğünde, onu övmeye ve bütün Bithynia'yı, yaşadıklarını tek bir koro hâlinde ilahilerle anan insanlar topluluğuna dönüştürmeye özen göster (Lib. Epist. B114.2, Bradbury'nin 2004 tarihli çevirisinden).
+
+Depremin yol açtığı zarar bu ölümlerle sınırlı kalmadı; Nikomedia'nın neredeyse tamamını yıktı. Pietatis piskoposluk bölgesinin idari başkentinin 358 depremine kadar büyük olasılıkla Nikomedia olduğu, ancak deprem yüzünden Nikomedia'nın bu unvanı da yitirdiği düşünülmektedir. Libanius, Nikomedia'yı harabe hâlinde görünce kent için bir ağıt olan Μονωδία επὶ Νικομηδεία'yı (Lib. Or. 61) yazdı. Oldukça uzun bir söylev olan bu ağıtta, Nikomedia kentinin yıkılan yapılarına ilişkin şu satırlar epey dikkat çekicidir:
+
+"Ey en güzel kent [Nikomedia]… Caddeler nerede? Stoalar nerede? Bulvarlar nerede? Çeşmeler nerede? Agoralar nerede? Retorik-Felsefe okulları [Mouseia] nerede? Temenos nerede? O servet nerede? Gençler nerede? Yaşlılar nerede? Kharitelerin ve Nymphaların yıkandığı, tamamlayan imparatorun [Diocletianus] adını taşıyan ve başlı başına bir kente denk gelen en büyük hamam nerede? Halk Meclisi [Demos] şimdi nerede? Kent Konseyi [Boule] nerede? Kadınlar nerede? Çocuklar nerede? Saray [Basileion] nerede? Babil surlarından daha sağlam olan hipodrom nerede? Hiçbir şey ayakta kalmadı, hiçbir şey sağ çıkmadı. Hepsi tek bir enkazda birbirine karıştı… (Lib. Or. 61. 17-18; yazarın çevirisi)"
+
+Dokunaklı ve çok etkileyici bir üslupla yazılmış olan Μονωδία επὶ Νικομηδεία, Nikomedia'nın pek çok kişinin hayatını yitirdiği, tüm yapıların yıkıldığı ya da ağır hasar gördüğü bir harabeye dönüştüğünü gösterir. M. Whitby'ye göre, "358 depreminden sonra Nikomedia, eski refahına bir daha kavuşamadı; çünkü ihtiyacı…
+
+§ 13
+Yeni nüfus ve yapılar için gereken kaynaklar, yeni imparatorluk ikametgâhı olan Konstantinopolis'teki büyük gelişmelerle çakışıyordu" (Whitby, 2006, s.456). Konstantinopolis'teki inşaatın sürmesi, Nikomedia'nın yeniden inşa edilememesi ya da onarılamaması üzerinde dolaylı bir etki yapmış olabilir. Hem deprem korkusu hem de şehrin yeniden inşa edilememesi, şehrin yeni nüfus çekmemesine yol açtı. Aynı yıl Nikomedia'da bir sinod toplantısı planlanmıştı; ancak deprem riski nedeniyle dinî bir toplantıya ev sahipliği yapmanın tehlikeli olacağı düşünüldü (Belke, 2020, s.803; Kaçar, 2015, s.104). II. Constantius, 11 Aralık 359'da Konstantinopolis'te ilk kez bir praefectus urbi atayarak Bithynia'yı da etkileyen bir karar daha aldı; çünkü Konstantinopolis praefectus urbi'sinin istinaf yetkisi, Avrupa'nın en yakın üç eyaletini (Europa, Rhodope ve Haemimontus) ve Batı Küçük Asya'nın Bithynia'nın da aralarında bulunduğu altı eyaletini kapsıyordu (Dagron, 1974, s.226 vd.; Moser, 2018, s.214).
+
+Bu yıllarda meydana gelen depremler Bithynia şehirlerinde ağır hasara yol açmaya devam etti. 358'deki çok yıkıcı bir depremden sonra Bithynia yeniden büyük bir yıkıma uğradı. Libanius bu durumu şu cümleyle anlatır: "...Güzel Nikaia yerle bir oldu, en güzel şehrimiz [Nikomedia] sarsıldı ve gelecek konusunda hiçbir güveni kalmadı" (Lib. Or. 18.293, Norman çevirisi, 1992; ayrıca bkz. Matthews, 1989, s.392; Guidoboni – Comastri – Traina, 1994, s.262; Van Nuffelen, 2006, s.657-661). Konstantin hanedanının son üyesi Iulianus, imparator olmasından kısa süre sonra Bithynia'yı vuran depremin (2 Aralık 362) ardından Nikomedia şehrine yardım etti. Ammianus Marcellinus, İmparator Iulianus'un bir zamanlar ebedî şehre [Roma'ya] denk sayılan Nikomedia'ya geldiğinde gözyaşlarına boğulduğunu ve şehrin acıklı durumuna tanık olduğunu anlatır (Amm. Marc. 22, 9, 3-5).
+
+Nikomedia'nın kaderi artık eskisi gibi değildi. Birkaç yıl arayla meydana gelen depremler yüzünden siyasi önemini, kültürel ortamını, eğitimli nüfusunu ve anıtsal yapılarını neredeyse tamamen yitiren Nikomedia'nın, 4. yüzyılın sonlarında tümüyle Konstantinopolis şehrine bağlı bir şehir hâline geldiği kesindir.
+
+Burada şu soru sorulabilir: Nikomedia, Libanius'un ima ettiği gibi Hristiyanlığın baskın olmadığı ve bütün entelektüel grupların uyum içinde çalıştığı bir şehir miydi? Bithynia, Hristiyanlık tarihi boyunca olağanüstü bir yere ve ayrıca çok yoğun bir Hristiyan nüfusa sahipti. Diocletianus Nikomedia'yı imparatorluk ikametgâhı olarak seçtiğinde, şehir zaten Bithynia'nın piskoposluk merkeziydi. Şehirde hem kült birlikleri hem de çok sayıda Hristiyan vardı; ayrıca 1. Nikaia Konsili'nde bir metropolitlik merkeziydi (Schneider, 1954, s.419-420). Nikomedia'daki Hristiyanlar, Genç Plinius'un mektuplarından (Plin. Epist. x. 96-97) beri biliniyordu. 4. yüzyılın ortalarında da oldukça görünür hâle geldiler, ancak Nikomedia'nın kamusal işlerinde ve siyasi hayatında hâlâ pagan olanlar ön plandaydı. Nikomedia'da Hristiyan seçkinler ve entelektüeller henüz yoktu (ya da zayıftı). Eusebius ve Cecropius gibi yerel piskoposların önderlik ettiği bir Hristiyan kitlesi vardı. Ayrıca Eusebius'un
+
+§ 14
+Caesarea'lı Kilise Tarihçisi (Eusebius), Nikomedia Hıristiyanlarının çoğunluk olmadığına dolaylı biçimde işaret eder (Eus. HE, 9. 9. 18). Bu anlamda Hıristiyanların Nikomedia'da baskın olduğunu söylemek zordur.
+
+Libanius'un çağdaşı olan filozof Themistius'un Nikomedialılara hitaben yaptığı konuşma, kentteki rekabet hakkında oldukça istisnai bilgiler verir. Themistius'a göre kentte Nikomedialıları etkilemeye çalışan üç grup vardı: bir kısmı halkı yerel dille büyülüyor, diğerleri ise Suriye'den ve Lübnan'dan getirilen şarkılar – cümleler – ile büyülüyordu. Panella'ya göre bu pasaj, Nikomedia'da pagan, Hıristiyan ve Iamblikhosçu Yeni Platoncu sofistlerin bulunduğunu ve aralarındaki rekabeti göstermektedir (Panella, 2000, s.128-129, dn.1). Paganlar ve Hıristiyanlar dışında üçüncü bir grubun bulunması da dikkat çekicidir. Nitekim Nikomedia'da Iulianus'u eğittiği bilinen Maximus adlı filozofun bir Yeni Platoncu ve mucize yaratıcı (thaumaturgos) olduğu bilinmektedir (Eunap. 7.1; Souda s.v. Μάξιμος). Ayrıca 300'lerde Nikomedia'da başka Yeni Platoncu filozoflar ve öğrencileri de bulunuyordu (Lactantius, Div. inst. 5.2.3-4; Vanderspoel, 1995, s.33, dn.13). Bundan, Nikomedia'da dinî ve entelektüel gruplar arasında (düşmanca olmayan) bir rekabetin de bulunduğu açıktır; ancak bu rekabet kesinlikle Konstantinopolis'tekiler kadar sert değildi.
+
+Sonuç
+
+İmparatorların Hıristiyanlığı benimsemesi ve desteklemesi pagan inançların eski popülerliğini ve etkisini yitirmesine yol açmış olsa da, 4. yüzyılın ortasında bu iki din arasında hâlâ neredeyse dengeli bir durumun bulunduğu söylenebilir. Hıristiyanlığın pek çok bakımdan pagan kültürün üzerine kurulmuş olması ve hâlâ çok sayıda pagan entelektüel ile aristokratın bulunması keskin bir kopuşu engelledi. Bithynia'daki Hıristiyan din adamlarının bile paideia geleneğinden kopmadığını, hatta birçoğunun kariyerine bu kültürün bir parçası olarak başladığını biliyoruz.
+
+Libanius'un nutuklarında ve mektuplarında en önemli ayrıntı, pagan sofistlerin ve Hıristiyan piskoposların Bithynia'da rahat bir çalışma ortamı bulmuş olmasıdır. Hıristiyanlığın güçlü olduğu Konstantinopolis'in yoğun bürokratik ortamı ve elbette diğer sofistler ve görevlilerle yaşadığı sorunlar, Libanius'un eğitim vermek için Bithynia kentlerini seçmesine yol açtı. Konstantinopolis'in yeni imperial ikametgâh ve birçok zengin ailenin ev sahibi olması, kenti önemli Hıristiyan din adamlarını çektiği kadar, servetini “paylaşmak istemeyen” filozoflar, sofistler ve diğer bilginler için de çok çekici bir yer hâline getirmişti. Bu cazibe, Konstantinopolis'te büyük bir kutuplaşmaya ve “sofistik” bir karmaşaya da yol açtı. Pagan sofistler arasındaki kutuplaşma Atina'da ve Konstantinopolis'te doruğa ulaştı. Ancak Hıristiyan ve pagan sofistler arasındaki rekabet, yüzyılın ortalarının entelektüel dünyasında henüz yoğunlaşmamıştı (ya da yalnızca mesleki bir rekabetti).
+
+§ 15
+4. yüzyıl. Bu tür bir kutuplaşma, Iulianus'un pagan dostu politikaları nedeniyle sonrasında patlak verdi. Her halükârda, 4. yüzyılda Konstantinopolis aynı zamanda bir kültür merkezi hâline geldi. Libanios'un pagan dostları Nikokles, Dionysios ve Themistios (ve Bemarchios ile Himerios gibi rakipler), Konstantinopolis'teki entelektüel gelişmelere ve pagan-klasik kültüre katkıda bulunanlardan yalnızca birkaçıydı.
+
+Marmara Denizi'nin karşı yakasındaki Nikomedia ise bu dönemde rekabetin ve kutuplaşmanın çok daha az olduğu bir kentti. Konstantinopolis'e yakınlığı nedeniyle kent elitleri için de popüler bir varış noktasıydı ve köklü kültürel ve kentsel zenginliği sayesinde çok verimli bir çalışma ortamı sunuyordu. Libanios'un (ve Himerios'un) mektupları ve söylevleri, valisi Pompeianus ile vikarius Aristaenetus'un pagan olduğunu ve eski gelenekleri sürdürdüğünü göstermektedir. Şüphesiz bu isimler ve Nikomedia halkı, Nikomedia'da ve çevresinde özgür ve verimli bir ortamın sağlayıcılarıydı. Libanios'un yakın dostu Aristaenetus'un pagan ve Bithynia kökenli olduğunu, Hristiyan piskoposlar güç kazanırken laik kurumların ve eğitimin destekçisi olduğunu söylemek mümkündür.
+
+Diocletianus döneminden itibaren imparatorluk ikametgâhının bulunduğu kent, aynı zamanda imparatorun dinî politikalarından en çok etkilenen kentti. Diocletianus döneminde başlayıp Galerius'un hükümdarlığının sonuna kadar süren Hristiyan zulmünün, Nikomedia'da pagan kültürü kısmen koruduğu söylenebilir. Hem İmparator Iulianus'un hem de Themistios ile Libanios'un Nikomedia'ya yönelik tutumları ve göndermeleri, bu kentte paganları kendine çeken bir ortamın var olduğunu açıkça göstermektedir. Ayrıca Libanios'un mektupları, başta pagan yöneticiler ve bilginler olmak üzere geniş bir dostluk ağının bulunduğunu ve bu kişilerin pek çok olay ve gelişmeden birbirlerini mektuplar aracılığıyla haberdar ettiklerini göstermektedir.
+
+Sonuç olarak, 4. yüzyılın ortalarında Marmara Denizi kıyısındaki iki büyük kentin, yani pagan unsurlar barındıran Hristiyan bir kent olan Konstantinopolis ile pagan kültürün hâlâ baskın olduğu Nikomedia'nın varlığı, hem benzerliklerine hem de farklılıklarına dikkat çekmiştir.
+
+Libanios'un Bithynia'da bulunduğu yıllarda eski önemini ve entelektüel ortamını hâlâ koruyan Nikomedia, 358-368 arasındaki depremlerden ağır hasar gördü ve bu nedenle eski önemini ve canlılığını yitirdi. 4. yüzyılın sonundan itibaren Nikomedia, giderek Konstantinopolis'in doğu art bölgesinde (hinterlandında) bir yerleşim yerine dönüştü.
+
+Hakem Değerlendirmesi: Dış bağımsız hakem değerlendirmesinden geçmiştir.
+Çıkar Çatışması: Yazar çıkar çatışması beyan etmemiştir.
+Finansal Destek: Yazar, bu çalışmanın herhangi bir mali destek almadığını beyan etmiştir.
+Teşekkür: Doktora tez projem için 2214-a Yurt Dışı Araştırma Burs Programı kapsamında sağladığı mali destek nedeniyle TÜBİTAK Bilim İnsanı Destek Programları Başkanlığı'na (BİDEB) teşekkür ederim.
+
+§ 16
+Kaynakça
+
+Barnes, T. D. (1987). Himerius and the Fourth Century, CPh. 82(3). 206-225.
+
+Barnes, T. D. (2011). Athanasius and Constantius. Theology and Politics in the Constantinian Empire. Cambridge: Harvard University Press.
+
+Bassett, S. (2004). The Urban Image of Late Antique Constantinople, Cambridge: Cambridge University Press.
+
+Becker, M. (2013). Eunapios aus Sardes: Biographien über Philosophen und Sophisten; Einleitung, Übersetzung, Kommentar, Stuttgart: Franz Steiner Verlag.
+
+Bekker-Nielsen, T. (2008). Urban Life and Local Politics in Roman Bithynia: The Small World of Dion Chrysostomos, Aarhus: Aarhus University Press.
+
+Belke, K. (2020). Tabula Imperii Byzantini: Bithynien und Hellespont (TIB). Band. XIII, Wien: Verlag der Österreichischen Akademie der Wissenschaften.
+
+Bowie, E. (2022). Greek High Culture in Hellenistic and Early Imperial Bithynia, Mnemosyne, 75, 73-112.
+
+Bradbury, S. (2004). Selected Letters of Libanius from the Age of Constantius and Julian, Liverpool: Liverpool University Press.
+
+Burrell, B. (2004). Neokoroi. Greek Cities and Roman Emperors, Leiden-Boston: Brill Press.
+
+Cameron, A. (1993). The Later Roman Empire AD 284-430, London: Fontana Press.
+
+Cribiore, R. (2007). The School of Libanius in Late Antique Antioch, Princeton: Princeton University Press.
+
+Cribiore, R. (2013). Libanius the Sophist. Rhetorich, Reality and Religion in the Fourth Century, New York: Cornell University Press, Ithaca.
+
+Cribiore, R. (2014). The Rhetorical Context: Traditions and Opportunities, Libanius: a Critical Introduction, ed. L. Van Hoof, (59-78). Cambridge: Cambridge University Press.
+
+Cribiore, R. (2015). Between City and School: Selected Orations of Libanius, Liverpool: Liverpool University Press.
+
+Dagron, G., (1974). Naissance d'une capitale. Constantinople et ses institutions de 330 à 451, Paris: Presses Universitaires de France.
+
+Doukellis, P. N. (1995). Libanios et la Terre: Discours et Idéologie Politique, Institut Français d'Archéologie du Proche-Orient, Beyrouth.
+
+Festugière, A.J. (1965). L'Autobiographie de Libanius, Revue des Études Grecques Vol. 78, No. 371/373 (Juillet-Décembre). 623-634.
+
+Foss, C. (1996). Survey of Medieval Castles of Anatolia II: Nicomedia, Ankara: The British Institute of Archaeology of Ankara Press.
+
+Guidoboni, E, Comastri, A., Traina, G. (1994). Catalogue of Ancient Earthquakes in the Mediterranean Area up to the 10th Century, Rome: Istituto nazionale di geofisica.
+
+Heather, P. and D. Moncur (2001). Politics, Philosophy, and Empire in the Fourth Century. Select Orations of Themistius, Liverpool: Liverpool University Press.
+
+Jones, A. H. M. et al. (1971). The Prosopography of Later Roman Empire, Vol.1. AD 260-395 (PLRE I). New York: Cambridge University Press.
+
+Kaçar, T. (2015). Geç Antikçağ'da Hıristiyanlık, İstanbul: Arkeoloji ve Sanat Yay.
+
+Lenski, N. (2016). Constantine and the Cities, Philadelphia: University of Pennsylvania Press.
+
+§ 17
+Liebeschuetz, W. (2006). Transformation and Decline: Are the Two Really Incompatible?, Die Stadt in der Spätantike – Niedergang oder Wandel?, eds. J.-U. Krause, C. Witschel, (463-483). Stuttgart: Franz Steiner Verlag.
+
+Lieu, S. ve D. Montserrat (1996). From Constantine to Julian: Pagan and Byzantine Views, Routledge New York: Press, London.
+
+Macmullen, R. (2003). Cultural and Political Changes in the 4th and 5th Centuries, Historia: Zeitschrift für Alte Geschichte 52(4). 465-495.
+
+Marek, C. (2003). Pontus et Bithynia. Die römischen Provinzen im Norden Kleinasiens, Mainz am Rhein: Philipp von Zabern Verlag.
+
+Matthews, J. (1989). The Roman Empire of Ammianus, London: Duckworth Press.
+
+McGuckin, J. A. (2001). St. Gregory of Nazianzus: An Intellectual Biography, St. New York: Vladimir's Seminary Press.
+
+Moser, M. (2018). Emperor and Senators in the Reign of Constantius II, Cambridge: Cambridge University Press.
+
+Nesselrath, H.-G. (2012). Libanios, Zeuge einer schwindenden Welt, Stuttgart: Anton Hiersemann Verlag.
+
+Nesselrath, T. (2013). Kaiser Julian und die Repaganisierung des Reiches, Jahrbuch für Antike und Christentum 9, Münster: Aschendorf Verlag.
+
+Norman, A. F. (1992). Libanius: Autobiography and Selected Letters, Oxford: Harvard University Press.
+
+Norman, A. F. (2000). Antioch as a Centre of Hellenic Culture as Observed by Libanius, Liverpool: Liverpool University Press.
+
+Panella, R. J. (1990). Greek Philosopher and Sophists in the Fourth Century A.D., Leeds: Francis Cairns Press.
+
+Panella, R. J. (2000). The Private Orations of Themistius, Los Angeles, University of California Press.
+
+Panella, R. J. (2007). Man and the Word: The Orations of Himerius, Los Angeles: University of California Press.
+
+Rihle A. (1989). Greek and Latin Literature of the Roman Empire: From Augustus to Justinian, Trans.by M. Malzahn, London and New York: Routledge Press.
+
+Şare-Ağtürk, T. (2018). "A New Tetrarchic Relief from Nicomedia: Embracing Emperors." AJA, 122(3), 411–426.
+
+Şare-Ağtürk, T. (2020). The Self-Image of a New Imperial Capital City on the Tetrarchic Reliefs of Nicomedia. In Imperial Residence and Site of Councils—The Metropolitan Region of Nicaea / Nicomedia. AMS 96, (eds.) A. Lichtenberger, T. Şare-Ağtürk, E. Winter, and K. Zimmermann, Münster. 107–116.
+
+Schneider, A. M. (1954). Bithynien, Reallexikon für Antike und Christentum (RAC). Band II, (416-422). Stuttgart: Hiersemann Verlag.
+
+Scholl, R. (1994). Historische Beiträge zu den julianischen Reden des Libanios, Stuttgart: Steiner Verlag.
+
+Seeck, O. (1964). Regesten der Kaiser und Päpste für die Jahre 311 bis 476 N. Chr., Stuttgt: J. B. Metzler.
+
+Van Hoof, L. (2011). "Libanius and EU presidency. Career moves in the Autobiography", Libanios, le Premier Humaniste, eds. O. Lagacherie, P-L, Malosse, (193-206). Alexandria: Edizioni dell'Orso.
+
+Van Hoof, L. (2014). Libanius' Life and life, Libanius: a Critical Introduction, ed. L. Van Hoof, (7-38). Cambridge University Press, Cambridge.
+
+§ 18
+Van Nuffelen, P. (2006). Earthquakes in A.D. 363-368 and the Date of Libanius, Oratio 18, The Classical Quarterly, 56(2). 657-661.
+
+Vanderspoel, J. (1995). Themistius and the Imperial Court: Oratory, Civic Duty, and Paideia from Constantius to Theodosius, The University of Michigan Press, Ann Arbor.
+
+Völker, H. (2003). Himerios Reden und Fragmente. Einführung, Übersetzung und Kommentar, Dr. Ludwig Reichert Verlag, Weisbaden.
+
+Watts, E. (2014). The historical context: the rhetoric of suffering in Libanius' Monodies, Letters and Autobiography, Libanius: a Critical Introduction, ed. L. Van Hoof, (39-58). Cambridge: Cambridge University Press.
+
+Weißenberger, M. (1999). Libanios, Der Neue Pauly (DNP). Band 7 Lef-Men, eds. H. Cancik et al., J. B. Metzler Verlag, Stuttgart, Weimar, 130-132.
+
+Whitby, M. (2006). Factions, Bishops, Violance and Urban Decline, Die Stadt in der Spätantike – Niedergang oder Wandel?, eds. J.-U. Krause, C. Witschel, Franz Steiner Verlag, Stuttgart, 441-461.
+
+Wiemer, H. U. (2014). "Emperors and empire in Libanius", Libanius: a Critical Introduction, ed. L. Van Hoof, Cambridge: Cambridge University Press. 187-219.
+
+Wintjes, J. (2005). Das Leben des Libanius, Marie Leidorf Verlag, Rohden.
+
+Wintjes, J. (2006). Libanius and Himerius, Topoi. Orient-Occident Suppl. 7. 231-241.
+
+Woods, D. (2006). Libanius, Bemarchius, and the Mausoleum of Constantine I, Studies in Latin Literature and Roman History, 13. 428-439.

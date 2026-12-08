@@ -1,0 +1,440 @@
+§ 1
+Colloquium Anatolicum 2025 / 24
+
+Roma Kentinden Hıristiyan Kasabasına: Prusias ad Hypium'un Kentsel Dönüşümüne Dair Bir İnceleme
+
+Onur Sadık Karakuş
+
+DOI: 10.58488/collan.1736530
+
+Anahtar Kelimeler: Geç Antik Çağ, Prusias, Bithynia, Hıristiyanlık, Kentsel Yaşam
+
+Özet: Milattan sonra 3. yüzyıldan itibaren Prusias ad Hypium (Prousias), önceki kentsel karakterini kademeli olarak yitirmeye başlamış ve Geç Roma ile Erken Bizans dönemlerinde yeni bir kent formuna dönüşmüştür. Bu dönüşüm sürecinde, kamusal yapılar giderek dini yapılara yerini bırakmış, yerel elit sınıf ise giderek artan biçimde piskoposluk hiyerarşisinin üyeleriyle yer değiştirmiştir. Bu çalışma, Prusias'ın sosyal yapısının, yurttaşlık odaklı idari yapıya ve phyle örgütlenmelerinin etkili olduğu bir Roma şehircilik modelinden, dini otoritenin merkezi role yükseldiği bir Hıristiyan toplumuna nasıl dönüştüğünü incelemektedir. Ayrıca çalışma, Prusias'ın Hıristiyanlık dönemini güncel arkeolojik ve epigrafik veriler ışığında yeniden değerlendirerek, kentin tarihine dair önceki araştırmalarda yeterince ele alınmamış yönlerini de ilk defa ortaya çıkarmaktadır.
+
+Hakeme Gönderilme Tarihi: 28.08.2025; Kabul Tarihi: 02.10.2025
+
+Onur Sadık Karakuş, Düzce Üniversitesi, Fen-Edebiyat Fakültesi, Tarih Bölümü, 81620, Düzce / Türkiye. E-posta: onurskarakus@gmail.com; ORCID No: 0000-0001-6169-266X.
+
+Araştırma Makalesi
+
+§ 2
+Giriş
+
+Konuralp ilçesinin çeşitli mahallelerine yayılan ve Düzce'nin yaklaşık 8 km kuzeyinde yer alan Prusias ad Hypium, günümüz Düzce şehir merkezini karakterize eden bataklık ve düz araziye kıyasla nispeten yüksekçe bir yamaçta yer alır (Rollas 1967: 7).1 Kentin büyük tiyatrosunun bulunduğu engebeli bölgenin hemen çevresinde yerleşim alanlarının bulunması, kentin en önemli dinî ve kamusal yapılarından bazılarının kalıntılarının tespit edilmesini güçleştirmektedir.
+
+Kentin avantajlı coğrafi konumu, Hypius Nehri'nin kolları ile diğer küçük derelerin oluşturduğu nehir vadisi aracılığıyla Karadeniz kıyısına bağlanmasından anlaşılmaktadır. Öyle ki kentin emporionu olan Dia/Diopolis'in (=Düzce/Akçakoca), ticari liman niteliği taşıyan yerleşimlerle denizaşırı ticaret yapabildiği bilinmektedir (aşağıya bakınız). Emporiona giden yola yakın, Akçakoca/Dadalı köyündeki bir yazıta dayanarak, bölgede Leada/Leadeis olarak bilinen bir kırsal yerleşimin de bulunduğu tahmin edilmektedir (Kolb 2003: 115). D. Braund, kentin Karadeniz dünyasının büyük bölümünü kapsayan bir yol ağı üzerinden (hem liman bağlantısıyla denizden hem de Claudiopolis ile Nikomedia arasındaki konumuyla karadan) mal geçişinden yararlanmak için iyi bir konumda olduğunu ileri sürmektedir (Braund 2005: s.117). Bu anlamda Prusias kentinin toprakları kıyılardan içeride yer almakla birlikte, tamamen iç bölgede bir yerleşim değildi. Aksine, kentten Hypius ve Sangarius nehirlerine ve Karadeniz'e erişim oldukça kolaydı. Kısacası kent avantajlı bir konuma sahiptir.
+
+Kentte yapılan ilk incelemeler, bilimsel nitelikte olmasa da, 19. yüzyılın ilk çeyreğinde gezginler tarafından başlatılmıştır. Türk araştırmacıların çalışmaları ise 20. yüzyılın başlarına uzanır. Prusias ad Hypium kentinin bulunduğu Konuralp'te 20. yüzyılın başındaki en önemli arkeolojik buluntu, 1931'de tiyatronun yaklaşık 250-300 m güneyinde, bir tarla sınırı ile dar bir yol arasındaki küçük bir çayırda bulunan büyük Tyche (Lat. Fortuna) heykelidir.2 S. Eyice, keşfinden sonra İstanbul Arkeoloji Müzeleri'ne taşınan ve bugün de orada sergilenen bu heykelin Konuralp ilçesinin 12 km kuzeyinde bulunduğunu belirtir (Eyice 1974: 3). Ayrıca 20. yüzyılın başlarında bazı kişilerce yürütülen define arama faaliyetleri sonucunda küçük bir mermer heykelin, çeşitli küpelerin ve sikkelerin antikacılara satıldığı da bilinmektedir (Çığır 6 1939: 29).
+
+1 Kentin muhtemelen terk edilmesinin ardından "Eski Bahçe" ve "Eski Bağ" gibi adlarla anıldığı, daha sonra ise Üskübü olarak adlandırıldığı anlaşılmaktadır.
+
+2 Heykelin kaçak bir kazı sonucunda parçalara ayrıldığına dair yerel haberlerin üzerine, dönemin Bolu valisi Ali Sakip Bey ile yerel eğitim müdürü Hilmi Bey'in çabalarıyla heykel ve kaidesi ortaya çıkarılmış, diğer parçalarla birlikte büyük ölçüde tamamlanmıştır (Çığır 6, 1939: 27-29).
+
+§ 3
+Romen Kentinden Hristiyan Kasabasına: Prusias ad Hypium'un Kentsel Dönüşümü Üzerine Bir Vaka Çalışması
+
+Kentteki en erken bilimsel araştırmayı arkeolog İ. K. Kökten 1948-1950 yılları arasında gerçekleştirmiştir (Kökten 1951: 201-214). Kentte 1948 ile 1960 arasında yürütülen ilk arkeolojik çalışmalar ise İstanbul Arkeoloji Müzeleri Müdürü Rüstem Duyuran ve ekibine aittir. Lütfi Tuğrul, Muzaffer Ertoran ve Ergun Ataçeri'nin de aralarında bulunduğu ekibin yürüttüğü kazılara ek olarak, bölgedeki arkeolojik buluntular ve epigrafik belgeler Konuralp İlkokulu'nun bahçesinde toplanmış ve yerel müzeye getirilmeye çalışılmıştır (AAMI 10, 23; Alkım 1960: 237).3 Kaynaklarda 1948'de tiyatro sahnesine ait kalıntıların açığa çıkarıldığından da söz edilir (Dörner 1957: 1131; Zeyrek, Baran Çelik 2005: 26). Bu çalışmalar sırasında ve İstanbul Arkeoloji Müzesi'nin 1998'deki kurtarma kazısında da birkaç yer mozaiği bulunmuştur (Rollas 1967: 10). 2013 yılında Prusias ad Hypium'da arkeolojik kazılar yeniden başlatılmış (yalnızca tiyatro alanıyla sınırlı olarak) ve kazılar bugün de etkin biçimde sürmektedir. 2013'ten bu yana yapılan son kazılar, Prusias ad Hypium'un Geç Antikçağ boyunca kesintisiz iskânına ve dönüşümüne ışık tutan yeni mimari ve epigrafik kanıtlar ortaya koymuştur. Kentte ve yakın çevresinde bulunan buluntuların önemli bir bölümü Roma İmparatorluk Dönemi'ne ve Erken-Orta Bizans dönemlerine tarihlendirilmiştir (Okan, Bulut 2019: 165-188; Okan, Bilir 2020: 333-355; Okan vd. 2022: 33-66).
+
+Son yıllarda kentlerin dönüşümü giderek öne çıkan bir araştırma alanı hâline gelmiştir. Nikaia, Pergamon, Sardes, Amorium, Germa ve Euchaita gibi farklı büyüklükteki kentler üzerine önemli çalışmalar yapılmış olsa da Prusias kenti hakkındaki bilgimiz ve bu kente dair modern araştırmalar büyük ölçüde Roma egemenliği dönemiyle sınırlı kalmıştır (bkz. Zavagno 2021: 83-109). Bu çalışma, Prusias'ın toplumsal yapısının, yurttaşlık odaklı bir yönetim sistemine dayanan Roma kent modelinden, dinî otoritenin artan etkisiyle belirginleşen bir Hristiyan topluma nasıl dönüştüğünü incelemektedir. Ayrıca bu çalışma, daha önce gözden kaçmış ya da yeterince bilinmeyen Hristiyanlıkla ilişkili kanıtları Prusias'ın kentsel ve toplumsal dönüşümünün analizinin merkezine yerleştiren ilk kapsamlı girişimlerden biridir.
+
+Prusias ad Hypium'un parçalı tarihini yeniden kurmak
+
+Prusias ad Hypium'un kurucuları, Herakleia Pontika'nın da kurucuları olan Megaralılardır ve bu iki kentin kuruluş süreci hiç kuşkusuz birbiriyle bağlantılıdır (Robert 1980: 62; Fernoux 2004: 394).4 Bu bakımdan bazı araştırmacılar Argonautika destanını bölgenin kentleşme süreci bağlamında ele almaktadır (Chirica 1998:
+
+3 Bu kapsamda tiyatro temizlenmiş, hamamların altındaki alan kazılmış, bugün At Kapısı olarak bilinen antik kapı ile üzerindeki devşirme (spolia) yazıtlı lento onarılmıştır (Alkım 1962: 237).
+4 Zeyrek ve Baran Çelik'e göre Prusias ad Hypium, Panhellenion birliğine kabul edilmek amacıyla Herakles'i kurucusu olarak göstermiştir (Zeyrek, Baran Çelik 2005: 86).
+
+§ 4
+729). Heraklealıların, yakındaki nehir nedeniyle kente Cierus adını verdikleri de bilinmektedir (Photius, 224.32.1); daha sonra yaklaşık MÖ 185'te Bithynia Kralı I. Prusias tarafından "Hypius'un yanındaki Prusias" (Προυσίας πρὸς [τὸν] Ὕπιον) olarak yeniden adlandırılmıştır (Paganoni 2019: 141). Hem Cierus hem de sonradan Prusias, yani Hypius yakınındaki bir kent olarak adlandırılan bu yerleşim, sulak bir coğrafyada yer alması nedeniyle hidronimlerle adlandırılmıştır (Lebreton 2021: 179-80).
+
+Prusias ad Hypium kentinin Roma öncesi tarihi genel olarak ayrıntılı biçimde bilinmese de, kentin Roma İmparatorluk Dönemi büyük ölçüde sikkeler ve yazıtlar aracılığıyla açıklanabilmektedir. Roma İmparatorluk Dönemi'nde varlıklı bir kent olduğu, Hellenistik ve Roma Cumhuriyet dönemlerinde ise önemsiz ve muhtemelen küçük bir yerleşim olduğu açıktır.
+
+Kentin tarihinde büyük olaylar yaşanmamış olsa da, hem 2. yüzyılda hem de 3. yüzyılın ilk yarısında birkaç imparator tarafından ziyaret edilmiş olması, bu kentin tarihi açısından çok önemli bir olaydır. Bunlardan ilki Hadrianus'un (MS 117-138) Bithynia kentlerine ve Prusias ad Hypium'a yaptığı ziyaretti; bu ziyaret kentin tiyatro sahne binasının inşasıyla sonuçlanmıştır. İmparator Hadrianus bu ziyaret sırasında kentte önemli düzenlemeler yapmış ve çeşitli hayırsever faaliyetleri desteklemiştir.
+
+Sonraki birkaç on yılda kent, Roma İmparatorluğu ve politikalarıyla çok daha yakın temas içine girmiştir. Kentteki dikkat çekici bir yazıt, İmparator Commodus'un (MS 180-192) ölümünden sonra damnatio memoriae kararı çıkarıldığını ortaya koymaktadır; bu kararın Prusias ad Hypium'da da uygulandığına, yazıtın ilgili bölümlerinin kazınmasıyla ilgili kanıtlar işaret etmektedir. 3. yüzyılın ilk yarısında kent tanık olmuştur…
+
+5 Ayrıca Antoninus Pius dönemine ait, Hypios ve Cierus nehirlerini karşılıklı betimleyen sikkeye bakınız. https://rpc.ashmus.ox.ac.uk/coins/4/11182 (Erişim: 20.01.2025)
+
+6 … Bithynialıların kralı Prusias, etkin biri olup birçok iş başarmış, bunların arasında Heraklealılara ait Cierus kentini de savaşla egemenliği altına almış ve Cierus yerine ona Prusias adını vermiştir. (Memnon, 15, 27. 1); Ptolemaios'un Coğrafya'sında (5.1.13) kent, Hypios Nehri kıyısındaki Prusa olarak anılır (Προῦσα πρὸς τῷ Ὑπίῳ ποταμῷ).
+
+7 Tiyatro sahnesi üzerindeki yazıtın çevirisine dayanan M. Adak, tiyatro sahne binasının Hadrianus döneminde inşa edildiğini ve kentin önde gelenlerinden Iulius Proclus'un bu yapının inşa masraflarını karşılamayı kabul ettiğini öne sürmektedir. Ayrıntılar için bkz. (Adak 2021: 89-102).
+
+8 Aşağıya bakınız. Ayrıca A. Héron de Villefosse tarafından 1913'te yayımlanan bronz bir el çanı ve üzerindeki yazıt, muhtemelen yine MS 2. yüzyılda, tiyatrodaki agonistik oyunlar ve etkinliklerde kullanılmak üzere Thebais ve Sebastene phylai'si tarafından yaptırılmıştır. (de Villefosse 1913: 11-25; IPrusias 149). "Thebais phylesi ve Sebastene phylesi"; (Collections invisibles 2017: 37).
+
+9 Karakuş 2017: EB. 101'e ilişkin bazı düzeltme ve eklemeler: «Hayırlı olsun [talih]! / 〚[…]〛 / 〚[…]〛 / 〚[…]〛 / Augustus, Yeni Helios, Eusebes, Eutyches, Germanicus, Sarmaticus, Britannicus Maximus / […]». Yazıtın üst kısmında okunabilen, alt kısmında kırık olan 2-4. satırlar sonradan kazınmış göründüğünden, bu yazıtın damnatio memoriae'ye uğradığı anlaşılmaktadır. Kentteki, aynı unvanları (yani Germanicus, Sarmaticus ve Britannicus Maximus) kullanan bir başka yazıtla (I.Prusias 38) önemli benzerlikler taşıması nedeniyle Commodus'a ait olduğu da belirlenmiştir. (Kienast vd., 2017: 142); ayrıca Prusias ad Hypium'daki bu yazıtta onun ilk kez Neos Helios olarak görüldüğü anlaşılmaktadır. Damnatio memoriae'nin kapsamlı bir değerlendirmesi için bkz. (Bönisch-Meyer, Witschel 2014: 148ff).
+
+§ 5
+Bu dönemde Part seferleri sırasında imparatorların ve Roma lejyonlarının Severus Hanedanı'na ait geçişleri ve konaklamaları söz konusuydu. Severus Hanedanı imparatorlarının bölge kentlerinden geçişi, kentteki yazıt sayısında bir artışa yol açmıştır (Karakuş 2018: 21-30).
+
+M. Aurelius Augianus Philetianus'un eşi tarafından dikilen onur yazıtı, Philetianus'un İmparator Caracalla'ya eşlik etmesinin yanı sıra pek çok görevi ve makamı başarıyla tamamladığını göstermektedir ("efendimiz, en kutsal imparator M. Aurelius Antoninus'u ... uğurlayan") (I.Prusias 50).10 Bir başka kişi olan M. Domitius Candidus, benzer bir görevi yerine getirdiği için kentteki tüm phylarchlar tarafından onurlandırılmıştır ("kutsal yollarda birçok kez uğurlayan") (Dörner 1952: No.4; I.Prusias 6); bu tür örnekler çoğaltılabilir (Schwarz, Stauner 2007: 1-35).
+
+Bu dönemde kentte, doğrudan ya da dolaylı olarak imparatorları onurlandıran çok sayıda yazıtın ve çeşitli sikkelerin basıldığı da görülmektedir. İmparator Septimius Severus'un atlı olarak düşmanı yendiği betimi11 ya da "ΙϹ ΕΩΝΑ ΤΟΥϹ [ΚΥΡΙΟΥϹ] ΠΡΟΥϹΙΕΩΝ" yazılı, İmparator Septimius Severus ile oğulları Caracalla ve Geta'yı gösteren sikke de bu bağlamda dikkat çekici sikke türleridir.12
+
+Kent Gotlar tarafından doğrudan istila edilmemiş olsa da, üçüncü yüzyılda Propontis'in doğu kıyısına yönelik Got saldırılarının ardından güvenlik önlemi olarak surlar inşa etmeye başlamıştır (Volk 2020: 114). J. Nollé, bazı Bithynia kentlerinin sikkelerinin arka yüzünde surlar bulunmakla birlikte, bu surların ilgili tarihlerde henüz ayakta olmadığını, halka bir güvenlik duygusu vermeyi amaçladığını belirtir (Nollé 2006: 271-287). Bu bakımdan, Gallienus döneminden (MS 253-268) bir sikkenin arka yüzündeki sur kapısı betimi de bu yorum bağlamında değerlendirilebilir; Prusias ad Hypium'daki surların büyük olasılıkla en erken Gallienus döneminde başlatıldığı düşünülmektedir (TIB 9: 265).13 Prusias ad Hypium kentindeki sur kalıntıları incelendiğinde, surların kentin kamusal ve dinî yapılarını korumak amacıyla inşa edilmeye başlandığı açıkça görülmektedir. C. Volk'un belirttiği gibi, kuzeybatı Anadolu kentleri düşman sayılabilecek herhangi bir grupla karşılaşmadıkları için Roma egemenliği altında kendilerini güvende hissetmiştir. Bu nedenle askerî bir varlığa gerek duyulmamıştır (Volk 2020: 115). Surların bazı bölümlerinde (bkz. Res. 1) spolia olarak kullanılmış Roma dönemi yazıtları, surların Bizans egemenliğinde Roma onur yazıtları ve kamu yapılarına ait parçalar spolia olarak kullanılarak onarıldığını ya da güçlendirildiğini göstermektedir (Pallis 2019: 59-76).
+
+10 Bu dönemde, arka yüzünde İmparator Caracalla'nın bir sunak üzerinde adak sunduğu betimlenen sikkeler de basılmıştır.
+
+13 Karş. A. Dalyancı-Berns de İznik (Nicaea) örneğini anar ve kentin üzerinde sur betimi bulunan sikkelerinin yeni bir evreye geçişi simgelediğini yazar (Dalyancı-Berns 2020: 78).
+
+§ 6
+Gallienus döneminde kentte sikke basımının sona ermesinin ardından, Prusias ad Hypium tiyatrosunun batı kesiminde yer alan bir geç antik çağ atölyesinin batı duvarının dışında bulunan, İmparator Flavius Arcadius dönemine ait, VIRTVS EXERCITI (ordunun cesareti) yazıtlı seriden, MS 395 ile 401/2 arasında basılmış bir follis, kentin tarihsel seyrini anlamak bakımından değerli bir kanıt sunmaktadır (karş. Okan, Bilir 2020: res. 6). Bu sikke, bugüne kadar tespit edilen ilk Geç Roma dönemi sikkesidir. MS 4. yüzyılın ikinci yarısından itibaren tiyatrolar ve tiyatro oyunları Hıristiyanlar tarafından ağır biçimde eleştirilmiştir; ancak bu kanıt, 4. yüzyılın sonunda tiyatronun içinde ve çevresinde hâlâ ekonomik ve toplumsal bir canlılığın bulunduğunu göstermektedir (Saradi-Mendolovici 1988: 377-379). Bu bakımdan kentin henüz toplumsal olarak tamamen gerilemediği söylenebilir. Benzer biçimde, erken Bizans dönemi kilisesinin kalıntıları
+
+§ 7
+2024 sonlarında tiyatronun önünde ve bitişiğinde ortaya çıkarılan bir su boru hattı sistemi, tiyatronun ve yakın çevresinin Hıristiyan döneminde de merkezi önemini koruduğunu göstermektedir.15 Hatta yakın tarihli bir çalışma, aslen Prusias ad Hypium tiyatrosunda kullanıldığı düşünülen el çanının, sonradan kentteki bir kilisede kullanılmak üzere yeniden değerlendirildiğini ileri sürmektedir (Amoroso vd. 2025).
+
+Ancak M. Julius Gavinius Sacerdos'un onarımı için bağışta bulunduğu Prusias ad Hypium'daki "Domitius Hamamı"nın onarımına MS 3. yüzyılın hemen başında başlanmış gibi görünmektedir; fakat 4. yüzyılda ve sonrasında devşirme malzeme olarak (örneğin Bizans döneminde kent surlarının güçlendirilmesinde, kilise inşasında vb.) kullanılmış ve günümüze ulaşmamıştır.16 Kentin en erken yapılarından biri olan ve inşası Tiberius Claudius Nestor tarafından desteklenen gymnasion da muhtemelen aynı akıbete uğramıştır (I.Prusias 42). Bakirtzis'e göre Hıristiyanlık merkezi bir role yükseldikçe, surlarla çevrili kentlerde özellikle "istenmeyen pagan kurumlar ve unsurlar" yapı malzemesi olarak kullanılmıştır (Bakirtzis 2024: 274). Mevcut arkeolojik veriler ışığında, Hıristiyanlaşmanın kentteki mevcut yapıları ne ölçüde kullanım dışı bıraktığını belirlemek zordur. Bununla birlikte, çeşitli onarım ve değişiklikler geçirdiği anlaşılan sütunlu cadde ve tiyatro gibi bazı kamusal yapıların bir süre daha kullanılmaya devam ettiğini düşünmek makuldür. Bu tür kamusal yapıların, Didyma, Priene, Aphrodisias ve Aizanoi dahil birçok Roma kentinde uzun süre kullanımda kaldığı da iyi belgelenmiştir (Jacobs 2014: 6472).
+
+Geç Antik Çağ'da süreklilik gösteren bazı unsurlar da vardır. Prusias ad Hypium kentinin sınırlarında bulunan ve Roma İmparatorluk dönemine tarihlenen, hukuki görevlerle ilgili yazıtların (yani syndikos (I.Prusias 2-6, 10, 48), ekdikos (I.Prusias 2-3, 6) ve proegoros (I.Prusias 10, 47)) sayısının oldukça yüksek olduğu iyi bilinmektedir. Yerel elit arasında Tiberius Claudius Piso, hukuk alanında özellikle uzmanlaşmış, Roma'da iuridicus makamına kadar yükselmiş ve böylece kentin hukuki öneminin altını çizmiştir (I.Prusias 47). Hatta Prusias'ın, Roma İmparatorluğu'nun batı ve Afrika eyaletlerindeki bazı kentler gibi bir mahkeme kenti olabileceği ve kente birkaç kez mahkeme seyahatleri yapılmış olabileceği ileri sürülmüştür (Haensch 1997: 288). Bu
+
+15 Bkz. "Ancient infrastructure, church unveiled at Konuralp Theater", Hürriyet Daily News, 2 Kasım 2024. Ayrıca tiyatro alanında çeşitli pişirme kapları, kemik buluntular ve benzeri eşyalar ele geçmiştir; bu da tiyatronun, ikincil ya da farklı bir işlevle de olsa, Geç Antik Çağ'da belli bir canlılığını sürdürdüğünü göstermektedir (Okan, Aydın 2021: 1-20).
+
+16 Hayırlı olsun; Augustusların rahibini, vatanseveri ve onur düşkününü, iki kez arkhon olmuş, ilk arkhon, rahip ve Olympios Zeus'un agonothetesi olan, iki kez khiliarkhosun babası ve timetes olan, oğlu adına üç ay boyunca görkemli biçimde agoranomos olarak görev yapan, kendi agoranomluğu için de Domitius Hamamı'nın onarımı (analepsis) için para veren, en büyük ve en kutsal imparatorları ve kutsal ordularını birçok kez uğurlayan, vatanı adına elçilik yapan, rahipliği karşılığında agoranın onarımı için elli bin denarius bağışlayan, prodos [geçit/tören alayı] vesilesiyle dağıtım yapan, yeni su kanalının (holkos) yapımına katkıda bulunan ve diğer cömertlik ve hizmetleri (liturgia) vatanı için ihtişamla yerine getiren Markos Ioulios Gaouinios Sakerdos'u, en parlak kentin kararıyla, Olympios oğlu Olympios amcası için (dikmiştir) (I.Prusias 20). Bir başka olasılık da bağışlanan paranın kent surlarının inşası için kullanılmış olması ve hamamın onarılamamış olmasıdır.
+
+§ 8
+Bu anlamda, bölgedeki hukuk alanındaki uzmanlaşma dikkat çekicidir. Geç Antik Çağ'a ait bir mezar steli, Prusias yurttaşı Sergius adlı bir kişinin kentte noter olarak görev yapan bir symbolaiographos (Yunanca: συμβολαιογράφος; Latince: tabellio) olduğunu kaydeder.17 H. Saradi-Mendolovici, yazıtta συμβολαιογράφος olarak geçen bu makamın başlıca işlevinin özel sözleşmeleri kaydetmek ve noter olarak hareket etmek olduğunu, ancak 4. yüzyılda ve sonrasında bu görevlilerin kilise yönetiminde de noterlik işleriyle ilgilendiklerini belirtir (Saradi-Mendolovici 2009: 524). Bu bakımdan, kentin tarihinde hukuk alanında bir uzmanlaşmanın gerçekleştiği ve bunun Roma döneminden Geç Antik Çağ'a kadar sürdüğü anlaşılmaktadır.
+
+Prusias ad Hypium kentindeki en önemli olgular, Hristiyanlığın ve din görevlileri sınıfının kurumsallaşması ile yerel elitin ortadan kalkmasıdır (aşağıya bakınız). Bunların birbiriyle doğrudan ilişkili olup olmadığı tartışmalı olsa da, kentte Hristiyanlığın yükselişi ile yerel elitlerin kente yatırım yapma konusundaki isteksizliği aynı döneme rastlar. Altıncı yüzyılın tamamına ve yedinci yüzyılın ilk yarısına ait epigrafik belgeler, arkeolojik buluntular ve antik kaynaklar kentin tarihinde bir karanlık döneme girer; bunun nedeni kuşkusuz, başkent Konstantinopolis'i bile tehdit eden Sasani ve ardından Emevi Arap saldırılarıdır (Haldon 2024: 156-176). Bu dönemde kent, çoğunlukla tiyatro ve çevresine doğru küçülerek savunma konumunu güçlendirmiş olmalıdır. Prusias kenti için, Geç Antik Çağ'a kadar uzanan dönüşümü "Bizans kale-kenti" terimiyle kabul etmek mümkündür (Theop. AM 6271; ayrıca bkz. Bakirtzis 2024: 272 vd.). Altıncı yüzyılda komşu Bithynia kentlerinde imparatorluk bütçesiyle finanse edilen çeşitli kamu yapılarının inşa edildiği bilinse de, mevcut kanıtlara dayanarak Prusias kenti için böyle bir bilgi bulunmamaktadır (Saradi 2006: 334). Gerileme ve ciddi ekonomik durgunluk yalnızca Prusias'ı etkilemedi; bir zamanlar Prusias ad Hypium'dan daha iyi tanınan Lykia ya da Pamphylia'nın saygın kentleri, örneğin Aphrodisias, Miletos, Priene, Patara vb. de küçülme ve nüfus kaybı süreçlerinden geçti (Brandes 1989: 93-101; Zavagno 2021: 86). Nitekim komşu kent Nikomedeia da 8. yüzyıldan sonra belirgin bir gerileme yaşadı ve kentsel gelişim bakımından oldukça zayıfladı (Foss 1996: 17).
+
+Prusias ("Prousias" / "Plousias" gibi başka biçimleriyle de anılır18), son kez 1206'da Khoniates'in Historia'sında anılır; okçuluğu ve savaşçılığıyla ünlü bir kent hâline gelmiş, İmparatorluğun parçalanmasının yarattığı kaotik dönemde savunma görevini üstlenmiş ve Laskaris – Komnenos
+
+§ 9
+(Khoniates: 351-352).19 Benzer bir durum komşu kent Herakleia'yı da etkilemiştir (Öztürk 2022: 329). Prusias kenti, Roma İmparatorluk Dönemi'nde soyluları sayesinde prestijli bir statü kazanmaya çalışmış olsa da bu durum uzun sürmemiş; sonunda Orta Çağ'da giderek azalan bir ivmeyle bir sınır kalesine dönüşmüş ve belirgin biçimde nüfusunu yitirmiştir.
+
+Phyle örgütlenmelerinin çözülmesi
+
+Prusias ad Hypium kenti; çiftçilik, bahçecilik, çobanlık ya da zanaatkârlık gibi orta ve alt sınıfların faaliyet alanlarında ekonomik açıdan görece zayıf olsa da, ticari hayat ile senatörlük/askerî kariyere sahip Romalı soylu ailelerin hayırseverliği sayesinde gelişmiştir (Karakuş 2020: 222 vd.). L. Robert (ve daha sonra B. Levick) de kentin gelişimini kereste ticaretine borçlu olduğunu ileri sürmüştür (Robert 1980: 68 vd.; Levick 2004: 185); ancak kereste ticaretini kesin olarak destekleyecek hiçbir epigrafik bilgi yoktur, bu ticarette ya da üretimde yer alan zanaatkârlara dair de elimizde bir bilgi bulunmamaktadır. Yine de kentin emporiumu olan Dia'nın kentin zenginliğine katkıda bulunduğuna şüphe yoktur. Kentin en erken sikkelerinden bazılarında da kent tanrıçası Tyche, elinde bir geminin dümenini tutarken betimlenmiştir.20 Septimius Severus döneminde Augusta Plautilla için basılan bir sikkenin arka yüzünde ise tahtta oturan Tyche'nin yanında yüzen bir nehir tanrısı görülür.21 Bunlar da kentin nehir ve denizle bağlantısını göstermektedir. MS 212 sonrasına tarihlenen bir yazıtta, M. Aurelius Chrysenius Damatrius, Dia emporionunun gelirini artırdığı ve kentin (yani Prusias ad Hypium'un) projelerine ve yapılarının inşasına katkıda bulunduğu için onurlandırılmıştır (I.Prusias 29). Yazıtın son iki satırındaki "emporionda yaşayanlar ve Hypios kıyısındaki Prusiaslılar" ifadesi, Prusiaslıların Roma İmparatorluk Dönemi'nde emporionları aracılığıyla dış pazarlara açılarak gelirlerini artırdıklarını ve tıpkı emporion sakinleri gibi Damatrius'un girişimlerinden memnun olduklarını göstermektedir (ayrıca bkz. Ruffing 2006: 134). Bu bilgiye ek olarak, Karadeniz'deki çeşitli liman kentlerinde Prusias kökenli çeşitli emporosların bilinmesi de deniz ticaretinin önemli bir gelir kaynağı olduğunun kanıtıdır (Arrian. Peripl. XIII, 2; Elaios: TIB IX, 193, Lilaios: TIB IX, 248, Dia: TIB IX, 189-190). Brandes, Karadeniz bölgesinde tahıl ve mal değiş tokuşunun 8. yüzyıla kadar sürdüğünü ve Prusias kentinin bir tür ticaret ve vergi toplama merkezi olarak da işlev gördüğünü ileri sürmektedir (Brandes 1989: 157). Ancak şu an için ne ticari mühürler ne de epigrafik ya da arkeolojik
+
+19 Başlangıçta Nikaia İmparatorluğu'nun egemenliği altında olan kent birkaç kez el değiştirmiştir; ancak David Komnenos'un son seferi sırasında Prusias (Plousias) kenti ağır hasar görmüş ve nüfusunun bir kısmı esir alınmıştır (Khoniates, 641).
+
+20 https://rpc.ashmus.ox.ac.uk/coins/2/683 (Erişim: 25.01.2025)
+
+21 https://rpc.ashmus.ox.ac.uk/type/6808 (Erişim: 25.01.2025)
+
+§ 10
+Bu görüşü destekleyecek bulgular bulunmadığından görüş varsayımsal kalmaktadır; ancak bölgedeki örneklerle uyumludur.
+
+Geç Antik Çağ'ın başlarında Batı Bithynia ve Trakya gibi bölgelerde çeşitli küçük kırsal yerleşimler imparatorluk etkisi altında yeni kentsel merkezlere dönüşmüş olsa da Prusias ad Hypium çevresinde böyle bir dönüşüm yaşanmamıştır. Şüphesiz bu durum, bölgede nüfus artışının ve ekonomik refahın durağan kalmasına katkıda bulunmuştur. Aynı şekilde imparatorluk arazileri genellikle Sangarios (Sakarya) Nehri'nin batısında daha yaygındı (Rizos, Sayar 2017: 85-100).
+
+Prusias'ın, ekonomik güçleri ve aile bağları sayesinde toplumsal yapıda etkili bir konumda bulunan zengin aileleri, bu etkinliği büyük ölçüde phylai adı verilen kabile örgütlenmeleri aracılığıyla sağlamışlardır. Phylai'nin Prusias ad Hypium kentinde örgütlenmesinin nedenleri arasında şunlar vardır: Yunan dünyasına duyduğu ilgiden ötürü graeculus da denen Hadrianus'un Akdeniz ve Anadolu kentlerini geleneksel Yunan unsurlarıyla imparatorluğa bütünleştirme hevesi (SHA, Hadrian 1.5); Hadrianus döneminde (MS 117-138) meydana gelen büyük depremin ardından imparatorun bölgeyi ziyareti; genç Plinius'un bir mektubunda görüldüğü üzere lex Pompeia'nın olanak verdiği vatandaşlık geçişlerinin yol açtığı demografik dengesizlikler ve düzensizlik (Plin. epist. X.114).
+
+Ayrıca J. Touloumakos ve S. Mortensen gibi araştırmacılar, Hadrianus döneminde kentsel özerkliği zayıf olan kentlerin özerkliğini güçlendirmek için çeşitli adımlar atıldığını vurgulamaktadır (Touloumakos 1971: 46; Mortensen 2004: 231). Bu görüş, Hadrianus'un Anadolu kentlerindeki politikalarını anlamak bakımından da ilgi çekicidir ve Prusias ad Hypium'da büyük ölçüde zengin ailelerin denetiminde olan phyle yapısının gelişimi için bir zemin sunar. Bu bakımdan Traianus-Hadrianus dönemindeki phyle örgütlenmesi, kent nüfusunun temsilinde ve yerel dinamiklerin denetiminde önemli bir gelişme olmuştur.
+
+Yerel seçkinlerin, kentsel temsilin sürekliliğini sağlamak üzere phylai aracılığıyla güçlendirildiği (ya da bunun tersinin geçerli olduğu) anlaşılmaktadır. Prusias ad Hypium ve Claudiopolis gibi Doğu Bithynia kentlerindeki yerel seçkinler, phylai'nin kent dokusundaki belirgin varlığına karşı dikkat çekici bir duyarlılık göstermiştir; buna karşılık Cius ve Prusa ad Olympum gibi kentlerde phylai neredeyse fark edilemeyen örgütsel yapılar hâline gelmişti. Bu durum, phylai'nin kentsel temsil aracı olarak cazibesinin ağırlıklı olarak Bithynia kentleriyle ya da bölgede Roma kimliğini öne çıkarmaya istekli bazı ailelerle sınırlı kaldığını düşündürmektedir (Marek 2002: 31-50). Yazıtlarda φύλαρχοι olarak görülen phylai liderliği, başka bir yazıtta da "… οἱ] τῆς ἀρχῆς [αὐτου(?)] ᾑ[ρη]μένοι [φύλ]α̣ρχοι" biçiminde vurgulanmıştır; bu da phyle içindeki liderliğin seçimle belirlendiği bilinen olguyu göstermektedir (I.Prusias 4).
+
+Prusias ad Hypium ve Claudiopolis'in phylai adları da büyük ölçüde "Roma" hükümdarlarının adlarını yansıtmaktadır. Nitekim Prusias ad Hypium'daki on iki phylenin yalnızca dördü (yani Thebais, Dionysias, Prusias ve Megaris) geleneksel ya da Roma öncesi adlar taşımaktadır (Fernoux 2004:
+
+§ 11
+67). Kentteki on iki phyle şunlardır: Thebais (=Θηβαίς); Megaris (=Μεγαρίς); Dionysias (=Διονυσιάς); Prusias (=Προυσιάς); Iuliane (=Ἰουλιανῆ) (Lat. Julius); Sebastene (=Σεβαστηνῆ) (Lat. Augustus); Germanike (=Γερμανικῆ) (Lat. Germanicus); Tiberiane (=Τιβεριανῆ) (Lat. Tiberius); Hadriane (=Ἁδριανῆ) (Lat. Hadrianus); Sabiniane (=Σαβεινιανῆ) (Lat. Sabina); Antoniane (=Ἀντωνιανῆ) (Lat. Antoninus [Caracalla için mi?] (bk. Brelaz 2013: 392)); Faustiniane (=Φαυστινιανῆ) (Lat. Faustina) (Karakuş 2020: 222).
+
+Çeşitli epigrafik buluntulardan, komşu bölge kentlerinde (Galatia, Phrygia ve Lydia gibi) phylaiların kentsel temsil ve yerel kimlikler bağlamında Prusias ad Hypium'dakilere kıyasla daha yaygın kullanıldığı anlaşılmaktadır (bk. Petzl 2019). Örneğin Ancyra'daki stadyum ile Phrygia'daki Hierapolis ve Aizanoi tiyatrolarının oturma düzeni phylaların adlarına göre planlanmıştır. Oysa Prusias ad Hypium'da ve diğer Bithynia kentlerinde durum böyle değildir (Kolb 1974: 255-270). Prusias'ın Roma dönemi phyle örgütlenmesinin yerel elitler tarafından sürdürüldüğü, halk tarafından ise benimsenmediği anlaşılmaktadır. Phylai Roma egemenliğinin bir yansıması olarak kullanıldığından, üçüncü yüzyılın sonlarına doğru keskin bir kopuşla ortadan kalkmaya başlamıştır. Geç Antik Çağ'a ait çeşitli yazıtlar bulunmuş olsa da Hristiyanlıktan sonra phylaiların kentlilik aidiyetinin ya da kimliğin bir aracı olma işlevini yitirdiği, yahut yalnızca yerel elitlerin onları çeşitli ayrıcalıklar elde etmenin bir yolu olarak gördüğü ölçüde bu işlevi sürdürdüğü görülmektedir. Diocletianus döneminin politikaları ile I. Constantinus'un hayata geçirdiği kapsamlı yapısal reformlar da, yerel elitler phylaların masraflarını üstlenmek istemediğinden, bu yapının sürekliliğinin kaybolmasına katkıda bulunmuş olmalıdır (Karakuş 2024: 248-258).
+
+Prusias ad Hypium kentinde epigrafik alışkanlık, yerel elitler ve phyle örgütlenmeleri neredeyse iç içedir; bütün bunları, hatta agonlar, tiyatro gösterileri ve diğer eğlenceler gibi daha birçok şeyin canlılığını bir arada tutan yerel elitlerdi. Yazıtlarda neredeyse hiç görünmeyen, düşük ve sabit gelirli Prusiaslılar ise phylaiyı bir kentlilik kimliği aracı olarak tam anlamıyla benimsemedikleri gibi, gelirlerini artırabilecekleri iş alanlarına yönelerek ayakta kalmayı da başaramadılar.
+
+Yerel elitlerin giderek ortadan kalkması, kuşkusuz üçüncü yüzyıl krizi ve bir ayrıcalık göstergesi olarak Roma vatandaşlığının değerini yitirmesi gibi daha geniş gelişmelerin sonucuydu; bunlar yalnızca Prusias ad Hypium'a özgü etkenler değildir. Kentsel elitlerin kültürel dönüşümü ve ekonomik gerilemesi, Roma dünyası genelinde kamusal alanın çözülmesinde önemli rol oynamıştır (Saradi 2006: 45). Bu noktada, Prusias'ta gözlenen ekonomik durgunluk ve gerilemenin, yerel elitlerin görünürlüğünün azalmasıyla birlikte, büyük ölçüde şunlardan etkilenmiş olabileceğini belirtmek gerekir:
+
+22 Dorylaion'lu Artemisias phylasından Aurelius Diogenes'in ya da aynı kentten Serapias phylasından Aurelius Asklepiakos ve ailesinin phyle adlarını kentlilik kimliği bağlamında kullanması, phylaiların, Bithynia'dakilerin aksine, (en azından bazı kentlerde) yerel elitin ötesinde de tanındığı varsayımını güçlendirmektedir (Akyürek-Şahin, Uzunoğlu 2020: No.5, 7; ayrıca bk. Kunnert 2012: 134-135).
+
+§ 12
+Gotların ve üçüncü yüzyılda kuzey Karadeniz bölgesine yerleşen diğer kuzey kavimlerinin faaliyetleri, bölgedeki ticareti ve güvenliği ciddi biçimde altüst etti (Kettenhofen 1992: 291-313; Bleckmann 1992: passim; Goltz 2008: 449-464; Schwarcz 2020: 389-402). Prusias ad Hypium'un refahının yerel pazarlardan çok denizaşırı ticarete dayandığı göz önünde bulundurulursa, bu ticaret ağlarının çöküşü hem elit sınıfta hem de onunla yakından bağlantılı kent yapısında derin bir kırılmaya yol açmış olmalıdır.
+
+Dördüncü yüzyıldan itibaren kent hakkındaki bilgimiz azalmaya başlamıştır; yazıt üretme alışkanlığındaki gerileme de bunda etkilidir. Ayrıca 388 tarihli Codex Theodosianus XII. 119'daki bir madde, Prusias kentinde zorunlu kamu hizmetlerine duyulan ilginin nasıl azaldığını göstermektedir: "Bithynia'daki Claudiopolis, Prusias, Tottaus ve Doris kentlerinin ve kamu posta istasyonlarının dekurionlarının, kaçarak zorunlu kamu hizmetlerinden kurtulmaya çalıştıklarını öğrendik; bunların önce fermanlarla çağrılarak kendi belediyelerinin hizmetine ve doğdukları belediyelere dönmelerini emrediyoruz… (Cod. Theod. XII. 119. Çev. Clyde Pharr.)"
+
+Hristiyan Etkisi Altında Kentsel Değişim
+
+İsa'nın havarilerinden Petrus'un "Pontus, Galatia, Kapadokya, Bithynia ve Asya'ya dağılmış, Tanrı'nın seçilmiş konuklarına" diye başlayan mektubu, birinci yüzyılda Bithynia'da Hristiyan cemaatlerinin varlığının ilk örneği olarak gösterilebilir (1 Petrus 1.1). Hristiyanlığın Prusias kentinde ne zaman başladığını belirlemek zordur; birkaç yazıt dışında kentteki ilk Hristiyanlara dair kanıtlar da aynı ölçüde sınırlıdır. Aynı şekilde, Prusias'taki Hristiyanlık üzerine özel olarak yapılmış bir çalışma da bulunmamaktadır.
+
+F. K. Dörner tarafından keşfedilen bir yazıt bu bağlamda özellikle değerlidir (bkz. Şekil 2). Erken dönem Hristiyan yazıtının 6-9. satırlarında geçen κὲ ἔνθα Εὐτύχις ὁ παπᾶς ("ve burada papaz Eutykhis") ifadesi, mezar stelinin kent içindeki erken dönem bir Hristiyan din görevlisine ait olabileceğini güçlü biçimde düşündürmektedir (Dörner 1952: 26, no. 36; I.Prusias 124. karş. Mitchell 1982:
+
+Şekil 2. Erken dönem Hristiyan mezar yazıtı; (Dörner 1952: No. 36).
+
+§ 13
+112). οὐδὶς ἀθάνατος ("hiç kimse ölümsüz değildir") ifadesi de erken dönem Hristiyanlar arasında (büyük ölçüde MS 3. ile 5. yüzyıllar arasında) sıkça kullanılan bir göndermedir (Simon 1936: 188-206). Bu erken tarihli yazıt dışında, Prusias'ta erken dönem Hristiyan varlığına dair, komşu Bithynia kentlerinde, örneğin Claudiopolis, Nicaea ya da Nicomedia'da görülene benzer açık bir kanıt sunmak oldukça güçtür (bkz. Brennecke 2020: 122 vd.; Johnson 1995: No. 3.10, 3.14-15; I. Klaudiupolis 44 ve 177).
+
+Kent için en büyük güçlük, Hristiyanlaşmasına değinen kaynakların son derece sınırlı sayıda olmasıdır. Bu bakımdan Prusias'taki Hristiyanlığın varlığı, başlıca çeşitli konsiller ve kilise kayıtları aracılığıyla izlenebilmektedir. Georgius adlı bir episkopos 325'te İznik Konsili'ne katılmıştır (Concilium Nicaenum Primum XXX, 198). 451'de Khalkedon Konsili'ne episkopos Olympius ve rahip Modestus katılmıştır (Price, Gaddis 2005: 99).
+
+Prusias Hristiyanları, 680'deki Üçüncü Konstantinopolis Konsili'nde piskopos Dometius tarafından temsil edilmiştir. Adının, Roma İmparatorluk Dönemi'nde kentin en saygın ailelerinden biri olan Domitiusların gentilicium'una yakın olması, soy bakımından bir bağlantı olabileceğini düşündürmektedir (PmbZ 1356, Δομέτιος). Benzer bir isim sürekliliği Nicaea'daki Cassiuslar ailesinde de görülür. Nicomedia'dan, Geç Antik Çağ'ın başlarına tarihlenen bir mezar yazıtında, [τ]ῶν περ[ικ]λεῶν Κασσ[ί]ων ("ünlü Cassiuslardan") olarak tanımlanan bir kişinin diaconus olarak görev yaptığı okunmaktadır. Bu ifade, adı geçen Hristiyan din adamının Cassius'un soyundan geldiği biçiminde yorumlanmıştır. Bu durum, yerel elit ailelerin mensuplarının çeşitli makamlarda yıllarca yaşamlarını sürdürdüklerini açıkça göstermektedir (TAM IV 1. 368; Corsten 2016: 206-207). Hristiyanlaşma kuşkusuz toplumsal ve idari hayatın tümünün sona ermesi anlamına gelmiyordu; nitekim L. Zavagno'nun da açıkladığı gibi, Geç Antik Çağ'da başlayan yeni kentleşme anlayışında imparatorluğun idari yeniden yapılanması ve kentlerin kendi kaynakları da kentlerin dönüşümünü etkilemiştir (Zavagno 2021: 86).
+
+Sonraki yıllarda kentte yalnızca çeşitli din adamlarının adları bilinmektedir: 7. yüzyılda Prusias episkoposu Georgius (PmbZ 2079, Γεώργιος), θεοφιλέστατος ἐπίσκοπος ("en tanrısever piskopos") olarak anılan Petrus ve diaconus Paulus, Geç Antik Çağ Prusias'ının Hristiyan din adamları arasındadır (IPrusias 130, 131) (bkz. Res. 3). 787'de Prusias kenti, II. İznik Konsili'nde din adamları sınıfını temsil etmek üzere Prusias hegumenosu ve arkimandriti Bardas'ı (ἡγούμενος καὶ ἀρχιμανδρίτης Προυσιάδος)23 göndermiştir (Mansi 1901, XIII 156 B-C; Darrouzès 1992: 91; Mansi 1901, XII 998 – XIII 486; XII 998A; XIII 369D).
+
+§ 14
+Prusias ruhbanının konsillere katılmaya devam etmesinin yanı sıra, asıl önemli nokta, 8. yüzyıla gelindiğinde Prusias kentindeki Hıristiyanların kendilerini Prusias'ın kırsal topraklarında örgütlemiş ve manastır toplulukları oluşturmuş olduklarının anlaşılabilmesidir. 10. yüzyılın başında, tanınmış bir din adamı olan Michael Maleinos bölgeye geldi ve Prusias'ın güneyinde, gölün (günümüzde Efteni Gölü) yakınındaki bir tepede Xerolimne (Ξηρολίμνη, "kuru göl") Manastırı'nı kurdu (Darrouzès 1992: 92; Berger 2006: 37; Janin 2022: 115-118). İlginçtir ki bugün bile göl, kuru bir göl ya da bataklık izlenimi vermektedir. Daha sonra, akrabası olan keşiş (monachus) Agapios, elli rahibin yaşadığı bu manastırın başına geçti (PmbZ 22315, Ἀγάπιος).
+
+Prusias kentinin tarihinin son dönemlerine doğru, ruhban dışında neredeyse hiçbir yerel aktör görülmez. Bizans dünyasında önemli bir dinsel mesele haline gelen ikonoklazm döneminde, Prusias piskoposu Paulus 824'te şehit edildi ve sonradan azizler arasına katıldı (Synax. Const. 518,4-19; PmbZ 5853, Παῦλος). Prusias piskoposuna ilişkin yazılı kaynaklardaki son kayıt, 869'daki IV. Konstantinopolis Konsili'nde görülür. Prusias episkoposu Constantinus, kenti bu konsilde temsil etti (Mansi 1901, XVI 144E. 159D).
+
+9.-11. yüzyıllardan üç piskopos daha bilinmektedir. Üç farklı piskoposluk mühründen ikisinin (biri Leo(n),24 diğeri Nikolaos'a25 ait) ön yüzünde çocuk İsa'yla birlikte Meryem'in, yani theotokos'un tasviri bulunur; diğerinin ön yüzünde ise
+
+24 Leo(n), 9. yüzyılın sonu ya da 10. yüzyılın başında, muhtemelen 879 civarında Prusias piskoposluğu yapmıştır. Doaks. BZS. 1955. 4655; TIB 9 264–266.
+25 Nikolaos, 11. yüzyılda Prusias piskoposuydu ve kentin bilinen son piskoposudur. Doaks. BZS. 1955. 4666-4667.
+
+Şekil 3. Prusias Azizi (Paulus?), İstanbul Arkeoloji Müzeleri, (Env. No: 6545) (Gerstel, Lauffenburger 2011: No. XX.1)
+
+§ 15
+11. yüzyılda yaşamış Basileios'a ait mühürde, sağ eliyle kurtuluş işareti yapan ve sol elinde bir İncil tutan Hagios Basileios betimlenmiştir (Doaks. BZS. 1955: 4655; Doaks. BZS. 1955: 1.4636; Doaks. BZS. 1955: 4666-4667; bk. Şekil 4). Bu az sayıdaki mühür, kentte geriye kalan son kentsel grupları göstermektedir. Kısacası kent, Roma dönemine ait toplumsal yapısından neredeyse hiçbir şey korumamıştır.26 Bilindiği üzere 9. yüzyıla gelindiğinde polis ve kurumları işleyen bir yapı olarak resmen varlığını yitirmişti; ancak kent kurumlarının izlerinin bir kurum olarak kilise içinde sürdüğü bilinmektedir. Nitekim Geç Antik Çağ'da kiliseye katılmak, çoğu zaman bir kentin yurttaşı olmaya çok benzer benzetmelerle anlatılırdı (bk. Rapp 2014: 155-163).
+
+Düzce'nin Konuralp semtinde, farklı zamanlarda, İznikmid (Nicomedia) kökenli bir ustanın yaptığı, Hristiyan dinî figürlerini içeren toplam üç duvar çinisi süslemesi bulunmuştur. Bunlardan biri 1960'ta İstanbul Arkeoloji Müzeleri tarafından edinilmiş, diğer ikisi ise 1955-56'da Paris'teki Louvre Müzesi'ne ve Baltimore'daki Walters Sanat Müzesi'ne satılmıştır (Gerstel, Lauffenburger 2001: 243, 279; Meryem ile Çocuk İsa'yı gösteren çini için bk. Şekil 5). Bu eserlerin, 1960'larda Konuralp'te planlanan bir hastanenin inşaat çalışmaları sırasında ortaya çıkarıldığı bilinmektedir. Bu
+
+26 Komşu kent Herakleia Pontika'da ise MS 9.-10. yüzyıla kadar hâlâ idari ve kamusal işlerle uğraşan bir dizi kişi bulunmaktadır (Öztürk 2022: 324).
+
+Şekil 4. Prusias Piskoposu Aziz Basileios'un mührü (Doaks. BZS.1955.1.4636)
+
+Şekil 5. Meryem ile Çocuk İsa, Louvre Müzesi, Paris (Env. No: AC 83); (Gerstel, Lauffenburger 2011: No.B1)
+
+§ 16
+bağlamda, alanda Geç Antik Çağ–Erken Bizans dönemine ait bir kilise yapısının daha önce bulunmuş olması mümkündür (Gerstel 2017: 174). Ayrıca bu çini işleri, kentte Orta Bizans dönemi dinî mimarisinin varlığına dair kanıt sunmaktadır.
+
+Sonuç
+
+Prusias'ın tarihsel dinamikleri ve bölgede Hıristiyanlığın gelişimi, hâlâ az bilinen konulardır. Özellikle 4. yüzyıla ve sonraki dönemlere ilişkin parçalı ve sınırlı bilgiler, bu makale kapsamında ilk kez bütüncül bir biçimde ele alınmıştır. Prusias kenti, Nikomedeia ve Nikaia gibi önemli Bithynia kentlerinin yanında, özellikle zengin aileleri sayesinde görünürlük kazanabilmiştir; ancak kırılgan ekonomik ve toplumsal yapısı nedeniyle Roma İmparatorluğu'ndaki tüm gelişmelerden önemli ölçüde etkilenmiştir. Kentin Geç Antik Çağ'daki yapısı incelendiğinde, geleneksel kent dokusunun çözülmesinin ve din adamlarının kent üzerindeki etkisinin artışının açıkça gözlemlenebildiği güçlü bir örnek oluşturmaktadır.
+
+Hıristiyanlık, din adamları ve kilise etrafında şekillenen yeni bir otorite biçimi olarak, daha önce eski phyle yapılarının sağladığı toplumsal bütünlüğü dönüştürmüş ya da parçalamış olabilir; bu yapılar da halk tarafından değil, yerel seçkinler tarafından değer verilip sürdürülmekteydi. Bununla birlikte, Roma vatandaşlığının değerini yitirmesi, ekonomik sorunlar ve imparatorların Hıristiyanlığı benimsemesi, zayıf phyle örgütlenmesinin artık sürdürülmediği bir ortam yaratmıştır. Ayrıca yerel seçkinlerin, hatta 4. yüzyıl dekurionlarının kamusal yükümlülükleri yerine getirme konusundaki isteksizliği, Prusias'ın zayıflamasını ve kamusal yaşamdaki dengenin bozulmasını hızlandırmıştır.
+
+Kentte dikkat çekici bir özellik, Geç Antik Çağ'a tarihlenen bir yazıtın, Prusias'ın Roma döneminde öne çıkan hukuki işlerdeki itibarını sürdürdüğünü göstermesidir. Hem dünyevi hem de kilise bağlamında noter benzeri işlevler üstlenen Symbolaiographos, idari ve dinî rollerin iç içe geçtiğini göstermektedir. Bu durum, geçmişten gelen bazı özelliklerin bu küçük kentte varlığını sürdürdüğünü göstermesi bakımından önemlidir.
+
+Dinî ve siyasi değişimlerin Prusias ad Hypium'un Roma dönemindeki yapısını değiştirdiği; gymnasium, agora, hamamlar ve tiyatro gibi yapıların işlevlerinin kaybolmasına ya da dönüşmesine yol açtığı anlaşılmaktadır. Bununla birlikte, Roma döneminde kamusal yaşamın merkezinde yer alan tiyatro ve çevresi, işlev değişikliklerine rağmen yüzyıllar boyunca merkezî rolünü korumuştur. Kentin dönüşüm süreci ve arkeolojik araştırmalar göz önünde bulundurulduğunda, çeşitli onarım çalışmalarının büyük olasılıkla yarım bırakıldığı ileri sürülmektedir. Ayrıca yetersiz mali kaynaklar nedeniyle yeni yapılar inşa etmek yerine mevcut yapılardan birçoğunun yeniden kullanıldığı düşünülmektedir. Yine de mevcut arkeolojik bulgular, Geç Antik Çağ'daki yapı dönüşümlerini tam olarak anlamak için hâlâ yetersizdir.
+
+§ 17
+Kentteki insan merkezli dönüşüm daha çarpıcı ve belirgindir. Yerel seçkinlerin kent hayatından çekilmesine koşut olarak, kamusal yaşamın denetimi piskoposlara geçti. Prusias'ın ilk Hristiyanlarından Bizans dönemi din adamlarına kadar, en az yüzyıllar boyunca çeşitli figürler görünür olmuştur. Nitekim konsillere katılan ya da kenti temsil eden pek çok din adamı tespit edilmiştir; Michael Maleinos'un bölgede faaliyet gösterdiği bilgisi de Prusias'ın ve çevresinin Bizans döneminde Hristiyanlık içinde saygın bir konuma ulaştığını düşündürmektedir.
+
+Kaynakça ve Kısaltmalar
+
+§ 18
+Onur Sadık KARAKUŞ
+220
+
+Braund, D. 2005
+Karadeniz'in Karşı Yakasına: Roma Küçük Asya'sının Kuzey Çeperinde Denizcilik Alışverişinin Örüntüleri. Roma Küçük Asya'sının Ekonomisinde Örüntüler, S. Mitchell, C. Katsari (ed.), Classical Press, Swansea: 115–138.
+
+Brelaz, C. 2013
+Roma İmparatorluk Dönemi Yunan kentlerinde demokratik yaşam: okuma notları ve araştırma yönelimleri, Topoi 18/2: 367-399.
+
+Brennecke, H. C. 2020
+Nikomedia ve Nikaia'da Hristiyanlık. AMS 96, İmparatorluk Konutu ve Konsil Mekânı. Nikaia / Nikomedia Metropol Bölgesi, A. Lichtenberger et al. (ed.), Rudolf Habelt, Bonn: 173-191.
+
+Chirica, E. 1998
+Pontus Herakleiası'nda Herakles Pharangeites kültü. Revue des Études Grecques 111: 722-731.
+
+Codex Theodosianus
+Theodosius Yasası ve Novellae'ları ile Sirmondus Constitutio'ları, C. Pharr (çev.), Lawbook Exchange, New Jersey, 2001.
+
+Concilium Nicaenum Primum
+Nicaenum Concilium. Primum generale, in quatuor libros distinctum per Alphonsum Pisanum, Societatis Iesu.
+
+Collections invisibles 2017
+Warocqué Şatosu'ndan Yarının Müzesine. Ziyaretçi Rehberi.
+
+Corsten, T. 2016
+Bithynia'nın ünlü Kassierleri. Philia Suppl. I, Vir Doctus Anatolicus, Sencer Şahin Anısına Çalışmalar, B. Takmer, A.N. Akdoğu-Arca, N. Gökalp-Özdil (ed.), Kabalcı, İstanbul: 206-210.
+
+Çığır 1939
+Çığır Dergisi, sayı 6, Bolu.
+
+Dalyancı-Berns, A. 2020
+Kent kimliğinin simgesi olarak sur duvarı: 3. yüzyılda Nikaia'nın kent görünümü. AMS 96, İmparatorluk Konutu ve Konsil Mekânı. Nikaia / Nikomedia Metropol Bölgesi, A. Lichtenberger et al. (ed.), Rudolf Habelt Gmbh, Bonn: 71-82.
+
+Darrouzès J. 1992
+Kilise edebiyatı ve coğrafyası üzerine notlar. Revue des études byzantines 50: 87-112.
+
+de Villefosse, A.H. 1913
+Epigrafik notlar. Revue épigraphique 1: 11-25.
+
+Doaks. BZS.
+Dumbarton Oaks, Bizans Mühürleri
+
+Dörner, F.K. 1952
+Bithynia'ya Yapılan Bir Gezi Üzerine Rapor, Röhrer, Viyana.
+
+Dörner, F.K. 1957
+Prusias (kent). RE XXIII 1, G. Wissowa, W. Kroll, K. Mittelhaus ve K. Ziegler (ed.), Alfred Druckenmüller Verlag, Stuttgart: 1128-1148.
+
+Eyice, S. 1974
+Tarihte Bolu. Türkiye Turing ve Otomobil Kurumu, İstanbul.
+
+§ 19
+Fernoux, H.L. 2004
+Notables et élites des cités de Bithynie aux époques hellénistique et romaine (IIIe s. av.-IIIe s. ap. J.-C.). Essai d'histoire sociale, Maison de l'Orient et de la Méditerranée Jean Pouilloux, Lyon.
+
+Foss, C. 1996
+Survey of Medieval Castles of Anatolia II: Nicomedia, The British Institute at Ankara, Ankara.
+
+Gerstel S.E., Lauffenburger, J.A. 2001
+A Lost Art Rediscovered: The Architectural Ceramics of Byzantium, Penn State University Press, Pennsylvania.
+
+Gerstel, S.E. 2017
+Tiles of Nicomedia and The Cult of Saint Panteleimon. Byzantine Religious Culture, Studies in Honor of Alice-Mary Talbot, Brill, Leiden: 173-186.
+
+Goltz, A. 2008
+Die Völker an der mittleren und nordöstlichen Reichsgrenze. Die Zeit der Soldatenkaiser: Krise und Transformation des Römischen Reiches im 3. Jahrhundert n. Chr. (235-284), Vol. I, K. P. Johne et al. (ed.), Akademie Verlag, Berlin: 449–464.
+
+Haensch, R. 1997
+Capita provinciarum. Statthaltersitze und Provinzialverwaltung in der römischen Kaiserzeit. Kölner Forschungen, Band 7. Verlag Philipp von Zabern, Mainz am Rhein.
+
+Haldon, J. 2024
+Arab Byzantine warfare, 660 1040 CE. Routledge Handbook of the Global History of Warfare (1st ed.). K. Roy, W. M. Charney, (ed.), Routledge, London: 156-176.
+
+Heim, M. 1998
+Archimandrit. Kleines Lexikon der Kirchen Geschichte, C.H.Beck, München: 37.
+
+IG
+Inscriptiones Graecae
+
+I.Prusias
+Ameling, W., Die Inschriften von Prusias ad Hypium, IGSK 27; Bonn 1985.
+
+I.Smyrna
+Petzl, G., Die Inschriften von Smyrna, I-II ½, IGSK 23-24 1/2; Bonn 1982-1990.
+
+Jacobs, I. 2014
+Late Antique Anatolia, Archaeology of. Encyclopedia of Global Archaeology (2.nd ed.), C. Smith (ed.), Springer, New York: 6467-6480.
+
+Janin, R. 2022
+Les eglises et les monasteres des grands centres byzantins: (Bithynie, Hellespont, Latros, Galesios, Trebizonde, Athenes, Thessalonique). Peeters.
+
+Johnson, G.J. 1995
+Early-Christian Epitaphs from Anatolia. Scholars Press, Atlanta.
+
+Karakuş, O.S. 2017
+Roma İmparatorluk Döneminde Prusias ad Hypium. Anadolu University, Social Science Institute, History Department, (Unpublished MA Thesis), Eskişehir/ Turkey.
+
+Karakuş, O.S. 2018
+Severus Hanedanı Dönemindeki Parth seferleri sırasında Prusias Ad Hypium kenti. Uluslararası Konur Alp Gazi ve Düzce Tarihi, A. Ertuğrul, F. Yaşa (ed.), Türk Tarih Kurumu, Ankara: 16-37.
+
+§ 20
+Onur Sadık KARAKUŞ
+222
+
+Karakuş, O.S. 2020
+Epigrafik Belgeler Işığında Prusias ad Hypium Kentinin İdari Yapısı. Eskiçağ Yazıları 14 – Akron 18: 219-236.
+
+Karakuş, O.S. 2024
+Roma Egemenliğinde Bithynia: Toplum, Ekonomi ve Din, Kabalcı, İstanbul.
+
+Kettenhofen, E. 1992
+Die Einfälle der Heruler ins Römische Reich im 3. Jh. n. Chr. Klio 74: 291–313.
+
+Kienast, D., Eck, W., Heil, M. 2017
+Römische Kaisertabelle: Grundzüge einer römischen Kaiserchronologie. 6. gözden geçirilmiş baskı, Wissenschaftliche Buchgesellschaft, Darmstadt.
+
+Khoniates
+O City of Byzantium: Annals of Niketas Choniates (Byzantine Texts in Translation). H. J. Magoulias (çev.), Wayne State University Press, Detroit, Michigan, 1984.
+
+Kolb, A. 2003
+Δεκάνιον – ein Hapax legomenon. EA 36: 115-119.
+
+Kolb, F. 1974
+Zur Geschichte der Stadt Hierapolis in Phrygien: Die Phyleninschriften im Theater. ZPE 15: 255-270.
+
+Kökten, İ.K. 1951
+Kuzeybatı Anadolu'nun tarihöncesi hakkında yeni gözlemler. Ankara Üniversitesi Dil-Tarih ve Coğrafya Fakültesi Dergisi IX (III): 201-214.
+
+Kunnert, U. 2012
+Bürger unter sich. Phylen in den Städten des kaiserzeitlichen Ostens, Schwabe AG Verlag, Basel.
+
+Lebreton, S. 2021
+Ô Méandre Sauveur, sois-nous secourable. La place des fleuves dans le processus de constructions identitaires des communautés anatoliennes, L. Locatelli, É. Piguet, S. Podestà (yay.), Presses universitaires de Franche-Comté, Besançon: 175-198.
+
+Levick, B. 2004
+The Roman Economy: Trade in Asia Minor and the Niche Market. Greece & Rome 51, no. 2: 180-198.
+
+Mansi, J. 1901
+Mansi, G. D., Sacrorum conciliorum nova et amplissima collectio, H. Welter, Paris.
+
+Marek, C. 2002
+Die Phylen von Klaudiupolis, Die Geschichte Der Stadt Und Die Topographie Ostbithyniens. Museum Helveticum 59, no. 1: 31–50.
+
+Mitchell, S. 1982
+The Life of Saint Theodotus of Ancyra. Anatolian Studies 32: 93-113.
+
+Mortensen, S. 2004
+Hadrian. Eine Deutungsgeschichte, Rudolf Habelt Gmbh, Bonn.
+
+Nollé, J. 2006
+Bronzene Reflexe einer Krise. Das städtische Münzwesen Kleinasiens als Indikator von Phänomenen der Reichskrise des 3. Jahrhunderts und von zeitgenössischem Krisenempfinden. Deleto paene imperio Romano. Transformationsprozesse des Römischen Reiches im 3. Jahrhundert
+
+§ 21
+Okan, E., Aydın, S. 2021
+Prusias ad Hypium Tiyatrosu Kazılarında Bulunmuş Kırmızı Astarlı (Pontik) Roma Seramikleri. Colloquium Anatolicum 20: 1–26.
+
+Okan, E., Bulut, H. 2019
+Prusias ad Hypium Antik Tiyatrosunda Bir Geç Antik Çağ Kemik Atölyesi. Arkeolojiyle Geçen Yarım Asır: Sevil Gülçur Armağanı, P. Çaylı, I. Demirtaş, B. Eser (ed.), Bilgin Yayınevi, Ankara: 165-188.
+
+Okan, E., Bilir, A. 2020
+Prusias ad Hypium Tiyatrosundaki Geç Antik Çağ Kemik Atölyesinden Bir Heraclea Pontica Amphora Grubu. PEUCE, Serie Nouă XVIII: 333-355.
+
+Okan, E., Bilir, A., Çalışkan, D. 2022
+Prusias ad Hypium Antik Tiyatrosu: Yeni Kazılar, İlk Veriler. Höyük 9: 33-66.
+
+Öztürk, B. 2022
+Epigrafik Buluntular Işığında Doğu Bithynia'nın Bizans Dönemi Yaşamına Bir Bakış. Türkiye'de Bizans Çalışmaları: Yeni Araştırmalar, Farklı Eğilimler, N. Necipoğlu – K. Durak – T. Uyar (ed.), Türkiye İş Bankası Kültür Yayınları, İstanbul: 317-344.
+
+Paganoni, E. 2019
+Taç'ın Dövülmesi. Bithynia Krallığı'nın Başlangıcından I. Prusias'a Tarihi, Erma di Bretschneider, Roma – Bristol.
+
+Pallis, G. 2019
+Geç Antik Çağ ve Bizans Dönemi Küçük Asya'sında Yazıtların İkinci Hayatı: Yazıtlı Malzemenin Yeniden Kullanımı Üzerine Bazı Değerlendirmeler. Gephyra 18: 59-76.
+
+Partitio terrarum imperii Romaniae
+Carile, A., Partitio terrarum Imperii Romanie, Leo S. Olschki, Floransa, 1965.
+
+Penella, R. J. 2007
+İnsan ve Söz: Himerios'un Söylevleri (1. baskı). University of California Press, Berkeley.
+
+Petzl, G. 2019
+Sardis: Yunanca ve Latince Yazıtlar, Kısım II: 1958'den 2017'ye Buluntular, Harvard University Press, Cambridge, Massachusetts.
+
+PmbZ
+Orta Bizans Dönemi Prosopografyası
+
+Price, R., Gaddis, M. 2005
+Khalkedon Konsili Tutanakları, Cilt II, Liverpool University Press, Liverpool.
+
+Rapp, C. 2014
+Geç Antik Çağ'da Hristiyan Topluluk Kavramları Olarak Kent ve Yurttaşlık. Klasik ve Klasik Sonrası Dünyada Kent: Değişen Güç ve Kimlik Bağlamları, C. Rapp, H. A. Drake (ed.), Cambridge University Press, New York.
+
+Rizos, E., Sayar, M.H. 2017
+Geç Antik Çağ'da Boğaz Bölgesinde Kentsel Dinamikler. Geç Antik Çağ'da Yeni Kentler: Belgeler ve Arkeoloji, E. Rizos (ed.), Brepols: Turnhout: 85-100.
+
+§ 22
+Robert, L. 1980
+Küçük Asya Boyunca. Atina Fransız Okulu ve Paris, de Boccard, Paris.
+
+Rollas, A.N. 1967
+Konuralp-Üskübü kılavuzu (Çev: Nezih Fıratlı), Türkiye Turing ve Otomobil Kurumu, İstanbul.
+
+Ruffing, K. 2006
+Helenistik-Roma dönemi Küçük Asya'sında kentsel ekonomi politikası? Emporiaların işlevi üzerine. Roma İmparatorluk Çağı'nda Devletlilik ve Siyasi Eylem, H.-U. Wiemer (ed.), De Gruyter, Berlin-New York: 123-150.
+
+Saradi, H. 2006
+Altıncı Yüzyılda Bizans Kenti, Messenia Arkeoloji Çalışmaları Derneği, Atina.
+
+Saradi-Mendolovici, H. 1988
+Antik Kentin Çöküşü ve Doğu Roma İmparatorluğu'nda Ortaçağ Kentinin Ortaya Çıkışı. Echos du Monde Classique/Classical Views XXXII, n.s. 7: 365-401.
+
+Saradi-Mendolovici, H. 2009
+Yunan Noterlik Sisteminin Tarihi. Avrupa Geleneklerinde Noterlik Tarihi El Kitabı, Μ. Schmoeckel, W. Schubert (ed.), Rheinische Schriften zur Rechtsgeschichte 12, Nomos, Bonn: 523-558.
+
+Schwarz, H., Stauner, K. 2007
+İmparatorun ve Ordusunun Kuzeybatı Küçük Asya'daki Parapompé'si. Gephyra 4: 1-35.
+
+Schwarcz, A. 2020
+Üçüncü Yüzyılın İkinci Yarısında Roma İmparatorluğu'na Yönelik Got ve Herul Deniz Akınları. Empire in Crisis: Gothic Invasions and Roman Historiography, Tyche Vol. Supplementband 12, F. Mitthof, G. Martin, J. Gruskova (ed.), Holzhausen, Viyana: 389–402.
+
+Simon, M. 1936
+"Cesur ol, kimse ölümsüz değildir": Dinî sözcük dağarcığı üzerine bir inceleme. Revue de l'histoire Des Religions 113: 188–206.
+
+TAM
+Tituli Asiae Minoris
+
+TIB IX
+Belke, K., Paphlagonien und Honorias. Tabula Imperii Byzantini. Band. IX, Viyana: Verlag der Österreichischen Akademie der Sissenschaften. 1996.
+
+Touloumakos, J. 1971
+Roma Egemenliği Döneminde Yunanların Tarih Bilinci Üzerine, Rudolf Habelt Gmbh, Koblenz.
+
+Volk, C. 2020
+Milattan Önce Üçüncü Yüzyılda Kuzey Küçük Asya'da Kriz Olguları. Nikaia ve Gotlar. Wiener Beiträge zur Alten Geschichte online (WBAGon) Bd. 2: 109-118.
+
+Zavagno, L. 2021
+Herakleios'tan Dördüncü Haçlı Seferi'ne Bizans Kenti, 610–1204, Palgrave Pivot, Cham.
+
+Zeyrek T.H., Baran Çelik, G. 2005
+Prusias Ad Hypium (Kieros) Anadolu'nun Kuzeybatısında bir kent (Konuralp/Üskübü). Ege Yayınları, İstanbul.

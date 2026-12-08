@@ -1,0 +1,297 @@
+§ 1
+Editörler: Avi Friedman ve Vincenzo Sapienza
+Alınış: 13 Kasım 2024
+Revize edilişi: 31 Ocak 2025
+Kabul edilişi: 12 Şubat 2025
+Yayımlanışı: 18 Şubat 2025
+
+Atıf: Çelik, O.; Bideci, A. Material and Design Analysis of Doors in Traditional Düzce–Konuralp Architecture. Architecture 2025, 5, 15. https://doi.org/10.3390/architecture5010015
+
+Telif hakkı: © 2025 yazarlar. Lisans sahibi: MDPI, Basel, İsviçre. Bu makale, Creative Commons Atıf (CC BY) lisansının hüküm ve koşulları çerçevesinde dağıtılan açık erişimli bir makaledir (https://creativecommons.org/licenses/by/4.0/).
+
+Makale
+
+Geleneksel Düzce–Konuralp Mimarisindeki Kapıların Malzeme ve Tasarım Analizi
+
+Onur Çelik 1 ve Alper Bideci 2,*
+
+1 Fen Bilimleri Enstitüsü, Düzce Üniversitesi, 81600 Düzce, Türkiye; onurcelikk40@gmail.com
+2 Sanat, Tasarım ve Mimarlık Fakültesi, Düzce Üniversitesi, 81600 Düzce, Türkiye
+* Yazışma: alperbideci@duzce.edu.tr
+
+Özet: Bu çalışma, Düzce'nin tarihî Konuralp bölgesinde yer alan geleneksel yapılardaki kapıların ayrıntılı bir analizini sunmaktadır. Araştırma kapsamında, Konuralp'in geleneksel mahallelerinden, özgün mimari özelliklerini koruyan üç yapı seçilmiştir. Analiz; kapıların işlevlerini, açılış yönlerini, yatay ve düşey hizalanışlarını, boyutlarını ve malzeme özelliklerini, ayrıca bezeme ve süsleme niteliklerini kapsamaktadır. Yapıların konum bilgileri ve fotoğrafları ile her kapının ayırt edici özellikleri kapsamlı envanter çalışmalarıyla belgelenmiştir. Çalışmanın sonuçları, geleneksel Türk evlerine ait kapıların yapısal ve estetik niteliklerini ortaya koymakta ve yıpranmış kapılar için restorasyon ve koruma çalışmalarının gerekliliğini vurgulamaktadır. Çalışma, bölgedeki geleneksel mimari mirasın korunmasına katkı sağlamayı amaçlamaktadır. Ayrıca bu kapıların yapım tekniklerinin ve kendine özgü niteliklerinin gelecek kuşaklara aktarılabilmesi için uygun koruma stratejileri geliştirilmesi gerektiğini ileri sürmektedir. Bu bağlamda çalışma, Konuralp bölgesindeki geleneksel yapıların belgelenmesi ve korunması için bir kaynak oluşturmayı hedeflemekte ve benzer araştırmalarda referans olarak kullanılabilecek bilimsel bir temel sunmaktadır.
+
+Anahtar Kelimeler: geleneksel mimari; kapı tasarımı; malzeme analizi; Düzce–Konuralp
+
+1. Giriş
+
+Türkiye'nin zengin kültürel mirası, geleneksel Türk evlerinin kendine özgü mimari özelliklerinde belirgin biçimde yansımaktadır. Bu yapıların en dikkat çekici unsurlarından biri, mimari tasarımın hem işlevsel hem de estetik bileşenleri olan geleneksel ahşap kapı çerçeveleridir [1]. Bu kapı çerçevelerinde dikkati çeken ilk özellikler, ince işlenmiş oymalar ve süsleme ayrıntılarıdır [2]. Ahşap yüzeylere işlenmiş geometrik desenler, bitkisel motifler ve simgesel unsurlar, yalnızca görsel çekiciliği artırmakla kalmaz, bu yapıların kültürel ve mimari kimliğine de katkıda bulunur [3]. Bir mekâna girilirken insanların hareketini etkileyen ve yönlendiren işlevsel unsurlar olarak bu kapı çerçeveleri, geleneksel Türk evlerinde önemli mimari ayrıntılardır [4].
+
+Temel bir mimari bileşen olarak kapı çerçeveleri, iç ve dış mekânlar arasında erişim sağlar, alanların birbirinden ayrılmasını ve bir yapı içindeki geçişlerin denetlenmesini güvence altına alır [5]. Pratik işlevlerinin ötesinde kapılar kültürel ve simgesel anlamlar da taşır; bu da onları salt fiziksel engellerden fazlası hâline getirir. Geleneksel Türk evlerinde kapı süslemelerinde geometrik desenlerin ve bitkisel motiflerin kullanılması,
+
+§ 2
+bu unsurların kültürel ve dinî bir anlam taşıdığını göstermektedir [6]. Bunun sonucunda kapılar, süsleme özellikleri aracılığıyla toplumsal statüyü ve kültürel değerleri yansıtan ayrıntılı yapısal unsurlara dönüşmektedir [7].
+
+Belirgin mimari ve yapısal özellikler sergileyen geleneksel kapı çerçevelerinin korunması ve aktarılması, Anadolu'nun birçok bölgesinde Türk evlerinin mimari mirasının sürdürülmesi bakımından hayati önem taşımaktadır [8]. Bu bölgeler arasında, Batı Karadeniz Bölgesi'nde yer alan Düzce'deki tarihî Prusias alanı özel bir öneme sahiptir. Düzce, tarihi M.Ö. 1390'a uzanan ve sekiz farklı medeniyetin izlerini taşıyan bir şehirdir [9]. Prusias alanı; antik bir tiyatro, su kemerleri, şehir surları ve geleneksel sivil mimari örnekleri dâhil olmak üzere çok sayıda kültürel miras alanına ev sahipliği yapmaktadır [10]. Düzce'nin, 9 Aralık 1999'da Bolu ilinden ayrılarak Türkiye'nin 81. ili olma statüsünü kazanmasıyla birlikte, bölgenin tarihî ve mimari mirasının incelenmesi bakımından önemli bir merkez hâline gelmiştir [11].
+
+Bu çalışmanın temel amacı, Düzce–Prusias bölgesindeki geleneksel kapı çerçevelerini mimari ve yapısal özellikleri, malzeme nitelikleri, geometrik biçimleri ve işlevsel amaçları açısından değerlendirmektir. Araştırma, bu alanda bulunan özgün kapı modellerini inceleyerek bunların kullanımına, malzeme özelliklerine ve bölgeye özgü geometrik biçimlerine dair bilgiler sunmayı amaçlamaktadır [12].
+
+Bu araştırma kapsamında, Düzce'nin Prusias bölgesindeki tescilli geleneksel Türk evleri çalışma alanı olarak belirlenmiştir. Seçilen yapılar konumlarına göre sınıflandırılmış ve belirli numaralar verilmiştir. Bu evlerin kapı unsurları daha sonra titizlikle incelenmiştir. Kapıların ayrıntılı ölçüleri alınmış, hasar görmüş veya bozulmuş kısımlar tespit edilmiştir. Kapıların mekânsal konumları, malzeme özellikleri ve kullanım amaçları belgelenmiştir. Kapsamlı rölöve çizimleriyle kapıların boyutları hassas biçimde kaydedilmiş, belgeleme amacıyla fotoğraflar çekilmiştir. Ayrıca rölöve verilerinden yararlanılarak kapıların dijital çizimleri ve modelleri oluşturulmuştur. Bu çalışmanın bulguları, bölgedeki geleneksel mimari unsurların korunmasına ve belgelenmesine katkıda bulunmayı, bu kapıların özgün niteliklerinin gelecek nesillere aktarılmasını sağlamayı amaçlamaktadır.
+
+2. Saha Çalışması
+
+2.1. Düzce–Konuralp Bölgesi
+
+Düzce İli, Karadeniz'in batı kıyısı boyunca uzanmaktadır. Doğuda Zonguldak İli, güneyde Bolu İli, batıda ise Sakarya İli ile çevrilidir. 17 Ağustos 1999 Marmara depremi ile 12 Kasım 1999 Düzce depreminin yol açtığı ağır hasarın ardından, 9 Aralık 1999'da 23091 sayılı Bakanlar Kurulu Kararı uyarınca yeniden yapılandırılmış; ilçe statüsünden çıkarak Türkiye'nin 81. ili olmuştur. Düzce, Ankara ile İstanbul arasında stratejik bir konumda yer almakta olup D-100 karayolu ve TEM otoyolu tarafından kesilmektedir. Bu avantajlı konum, Düzce'yi Avrupa ile Asya arasında kritik bir geçiş güzergâhı hâline getirmektedir. İlin çevresindeki ilçeler şunlardır: kuzeyde Akçakoca, kuzeybatıda Çilimli ve Cumayeri, kuzeydoğuda Yığılca, güneydoğuda Gölyaka ve batıda Gümüşova (Şekil 1).
+
+Çalışma alanı, Düzce–Akçakoca karayolu boyunca şehir merkezine 5 km uzaklıkta bir tepe üzerinde yer alan Konuralp'te bulunmaktadır. Bu tepe, antik çağda Hypios olarak bilinen dağ silsilesinin bir uzantısıdır (Şekil 2). Yerleşim, antik Bithynia bölgesinde, Hypium'a bitişik olarak kurulmuştur. Alan, Kocaeli Kültür Varlıklarını Koruma Bölge Kurulunun 20 Mart 2013 tarihli ve 894 sayılı kararıyla birinci, ikinci ve üçüncü derece arkeolojik sit alanı olarak tescil edilmiştir. Tescilli arkeolojik sit alanı; evleri, şehir surlarını, Roma köprülerini, su kemerlerini ve bir tiyatroyu kapsamaktadır.
+
+§ 3
+Şekil 1. Düzce İl haritası [13].
+
+Şekil 2. Bithynia bölgesi haritası [14].
+
+MÖ 3. yüzyıla tarihlenen yerleşim, Prusias ve Hypium olarak biliniyordu. Roma döneminde Konuralp, gelişimin önemli alanlarından biri hâline geldi. Daha sonra Bizans hâkimiyetine girdi, ardından Konur Alp tarafından fethedilerek bölge Türk egemenliğine geçti ve yerleşimin adı Konuralp olarak değiştirildi. Osmanlı yönetiminde (1324–1692) Konuralp, Bolu Sancağı'na bağlıydı. Bölgede Hellenistik döneme ait bir antik tiyatro, surlar, su kemerleri ve 20. yüzyıldan kalma geleneksel evler bulunmaktadır. Başlıca yerleşim alanları antik tiyatronun çevresinde görülür. Arkeolojik alanların önemli bir bölümünü barındıran Terzialiler ve Çiftepınarlar mahalleleri, cami ile antik tiyatronun çevresinde bütünlüklü bir yapıya sahiptir. Bu bölgeler tarihî çekirdeği oluşturur; sokakları insan ölçeğindedir, yaya trafiğine göre organik biçimde şekillenmiştir, arazinin doğal eğimiyle bütünleşmiştir ve çıkmaz sokaklar içerir. Belediyenin bir Bizans hamamının kalıntıları üzerine inşa ettiği sosyal tesis, cami ve çarşıyla birlikte bu alandaki meydanı işlevsel bir merkez hâline getirmektedir [15,16].
+
+2.2. Geleneksel Konuralp Evlerinin Özellikleri
+
+Karadeniz Bölgesi'nin batısında yer alan Konuralp, coğrafi konumu, iklimi ve yöresel malzemelerle şekillenmiş özgün bir sivil mimarlık geleneğine sahip önemli bir merkezdir. Evlerin kat sayısı ve basamaklı yerleşimi, bölgenin arazisinden ve coğrafi özelliklerinden belirgin biçimde etkilenir; evler genellikle güneye yönelmiştir. Ev planlarının belirleyici unsuru olan orta sofa (Şekil 3), mekânları yaşayanların günlük yaşam ihtiyaçlarını karşılayacak biçimde düzenler. Kapılar ahşaptır; giriş kapıları genellikle geniştir ya da çift kanatlı olarak tasarlanmıştır. Ahşap, bölgede bol bulunması nedeniyle yaygın biçimde kullanılır; bunun yanı sıra
+
+§ 4
+işleme kolaylığı ve detaylandırmada sunduğu zenginlik nedeniyle tercih edilir. Taş, bahçe duvarlarında ve ahşap iskeleti doğal zeminden ayırmak için temel duvarlarında kullanılır (Şekil 4). Evlerin zemin katlarında genellikle yığma duvar sistemi görülürken üst katlar ahşap iskelet sistemle (yarı yığma) inşa edilmiştir. Bu üst katların duvarları ahşap elemanlarla bölümlere ayrılır (Şekil 5) ve aradaki boşluklar tuğla ya da kerpiç malzemeyle doldurulur [17].
+
+Şekil 3. İç sofalı plan tipi [15].
+
+Şekil 4. Taş temel ve duvar örneği.
+
+Şekil 5. Ahşap elemanlar arasında tuğla dolgu [15].
+
+§ 5
+2.3. Anadolu Mimarisinde Kapılar
+
+Kapılar, tarih boyunca mimarinin ayrılmaz unsurları olmuş; hem işlevsel hem de sembolik roller üstlenmiştir. Yalnızca güvenlik sağlamakla ve mekânlar arasında geçişi düzenlemekle kalmaz, yapıldıkları dönemin ve bölgenin estetik ve kültürel değerlerini de yansıtırlar. Anadolu mimarisinde kapılar, özellikle ahşap oymacılığı ile taş işçiliğinin çok gelişmiş olduğu Osmanlı ve Selçuklu dönemlerinde, işlevselliği sanatla buluşturur.
+
+Geleneksel Anadolu mimarisinde kapılar; yapının mimari üslubuna, dönemin estetik tercihlerine ve bölgesel malzemelerin bulunabilirliğine göre çeşitlenir. Özellikle ahşap kapılar, ormanlarla zengin bir coğrafya olan Anadolu'daki zengin ahşap işçiliği geleneğini yansıtan önemli bir unsurdur. Genellikle ceviz, kestane ve meşe gibi dayanıklı ağaçlardan yapılan bu kapılar, geometrik ve bitkisel motiflerle ince ince oyulmuş; hem yapının kimliğini hem de sakinlerinin toplumsal konumunu ifade etmiştir [18].
+
+Selçuklu döneminde kapılar ağırlıklı olarak taştan yapılmış, bu da dönemin ince taş işçiliğini öne çıkarmıştır. Cami ve medreselerin anıtsal girişleri çoğu zaman görkemli taş işçiliği ve büyük kemerlerle süslenmiştir. Bu kapılar yalnızca işlevsel birer giriş noktası değil, aynı zamanda yapının ihtişamının ve manevi önemininin sanatsal ifadesiydi. Kapılar üzerinde Kûfî yazılar, bitkisel süslemeler ve geometrik desenler gibi dekoratif öğeler sıkça kullanılmış; bunlar cennetle ve ilahi olanla kurulan bağı simgelemiştir [19]. Selçuklu mimarisinde bu taş kapılar çoğu zaman kutsal bir mekâna açılan sembolik geçitler olarak görülmüş, bu da onların manevi ve kültürel önemini daha da artırmıştır.
+
+Osmanlı döneminde kapı tasarımları daha sade, ancak yine zarifti. Konut kapıları genellikle ahşaptı ve taş duvarlara yerleştirilirdi. Kapıların üst kısımlarında çoğunlukla kemerler veya alçak kabartmalı kemerler bulunurdu; bu, Osmanlı mimari üslubunun belirgin bir özelliğidir. Buna karşılık saray ve anıtsal yapıların kapıları, gelişmiş oyma ve kakma teknikleri kullanılarak zengin biçimde bezenmiştir. Örneğin Topkapı Sarayı'nın kapıları, ince ayrıntılı oymaları ve karmaşık tasarımlarıyla Osmanlı ahşap işçiliğinin başyapıtları arasında öne çıkar [20].
+
+2.4. Anadolu Mimarisinde Kapıların İşlevleri ve Kültürel Özellikleri
+
+Kapı; bir mekânı ya da alanı fiziksel olarak sınırlandırmak, dış etkenlerin içeri girmesini önlemek, iç mekânı korumak ve bütünlük sağlamak işlevini görür. İnsanlar tarih boyunca çeşitli nedenlerle yakın ilişkiler kurma ve ortak yaşam alanlarında yaşama ihtiyacı duymuş, bu da duvarların ve kapıların inşasına yol açmıştır. Bu yapısal unsurların amacı, yaşam alanlarını dış tehditlerden korumaktır. Kapı, iç ile dış dünya arasında bir geçiş noktası oluşturur ve bu iki alanın işlevsel olarak ayrılmasını da sağlar. Bu bağlamda kapı, bir yandan ayıran bir işlev görürken, öte yandan birleştirici bir rol üstlenir. Kapı kapandığında aile yaşamı dış dünyadan yalıtılır ve bu, aile bireyleri arasındaki bağların güçlenmesine olanak tanır. Kapının açılıp kapanması, her iki yönde de hem ailevi hem de toplumsal bağlarla doğru orantılı olarak değişir ve taşıdığı anlamlarla farklılaşır [21].
+
+Geleneksel kapılar üzerinde, iri başlı çivilerle işlenmiş çok sayıda sembol ve süsleme bulunur. Bu motifler her iki kanatta simetrik biçimde uygulanır ve görsel bütünlük açısından dikkat çekicidir. Geometrik, bitkisel ve figürlü işlerden oluşan süslemeler, sembolik anlam bakımından önemli bir zenginlik sunar (Şekil 6). Bu motifler görsel anlatımda anlam katmanları oluşturur ve tasarımın kültürel ve sanatsal bağını güçlendirir. Toplumlar kültürlerini, duygularını ve düşüncelerini
+
+§ 6
+Coğrafyalardaki yaşamlarına ilişkin olarak semboller aracılığıyla anlatılır. Bu semboller arasında gök, su, insan, toprak, ağaç, hayvan, güneş, ay, yıldız, gezegen, ateş ve demir öne çıkar. Bu temel unsurlar iyi–kötü, aydınlık–karanlık, yaratılış–ölüm ve kadın–erkek karşıtlıklarını; bunun yanı sıra bereket, doğurganlık, kutsallık, güç, kudret, ışık ve ruh gibi daha derin anlamlar taşıyan kavramları temsil eder. Kapılardaki bir diğer sembol grubunu geometrik şekiller oluşturur (Şekil 7). Bu geometrik semboller, tanrı ile insanın birliğinden doğan sonsuzluğu simgeler. Daire, evrensel anlam taşıyan sembolik güçlerden biridir. Aynı zamanda ayı ve güneşi, başlangıcı ve sonu simgeler. Daire, tektanrıcılığın simgesidir [22].
+
+Şekil 6. Geleneksel kapılardaki süsleme örneği [22].
+
+Şekil 7. Ay ve yıldız sembolü örneği [22].
+
+Geleneksel evlerin girişlerinde, kapıların metal parçaları üzerinde de zengin bir tasarım anlayışını yansıtan çeşitli ayrıntılar bulunur. Bu girişler, evin sahibinin mesleği, dinî inancı, gücü ve kimliği hakkında ipuçları verir. Kapılarda sıkça kullanılan farklı metal unsurlar arasında kapı tokmakları, çeşitli kilit türleri ve kapıların boyutunu destekleyen çiviler yer alır. Geleneksel olarak birçok evde tokmaklar, bir avluya açılmak ve sesin içeride duyulmasını sağlamak için kullanılmıştır. Buna bağlı olarak birçok kapıda çift tokmak kullanımı yaygın bir uygulama olmuştur. Tokmaklar, dövme ve döküm teknikleriyle üretilen, yapıları iki parçadan oluşan nesnelerdir. Tokmaklar yalnızca işlevsel bir kullanım sağlamakla birlikte, gelişmiş biçimleri, zengin motifleri ve farklı türleriyle kapıların ifadesinde önemli bir yer edinmiştir (Şekil 8). Kapıdaki tokmağın türü ve sergilenişi, doğrudan evin sahibinin maddi gücü ve kimliğiyle ilişkili olup bu unsurların toplumsal statüsünü ve kültürel değerlerini doğrudan yansıtır [23].
+
+§ 7
+Şekil 8. Aslan başı kapı tokmağı örneği [23].
+
+Kapı tokmakları ve halkaları, kapıların olağan bir tamamlayıcısı olmalarının yanı sıra belirli mesajlar da iletir. Kapı halkaları açma ve kapama işlevi görürken, tokmaklar geleneksel olarak kapı zili yerine kullanılmıştır. Özellikle kadın eli biçiminde tasarlanan kapı tokmakları, bu elde bir yüzük varsa evin sahibinin evli olduğunun simgesidir. Bu tür tokmaklar yaygın biçimde kullanılmıştır. Kadın eli biçimindeki tokmakların yaygın kullanımı, Türk kültüründe ev sahibinin eline dokunan kişinin ev sahibine zarar vermeyeceği, ev sahibinin de misafire zarar vermeyeceği düşüncesiyle açıklanabilir (Şekil 9). Ayrıca geleneksel evlerde bazen iki farklı tokmak bulunur. Bu tokmaklardan biri kalın, diğeri ince bir ses çıkarır. Ziyaret eden kişinin cinsiyetine göre kadınlar ince sesli tokmağı, erkekler ise kalın sesli tokmağı kullanarak ev sahibine ziyaretçinin cinsiyeti hakkında bilgi verir [24].
+
+(a) (b)
+Şekil 9. (a) Kapı fotoğrafı, (b) kapı üzerindeki kadın eli tokmak modeli [24].
+
+3. Bulgular ve Tartışma
+
+Bu çalışmada, Düzce–Konuralp'in tarihî mahallelerinden seçilen üç farklı yapıdaki kapıların işlevleri, açılış yönleri, yatay ve düşey eksendeki konumları, boyutları, malzeme türleri ve süsleme özellikleri belirlenmiştir. Yapılar konumlarına göre Yıldız Evi, Hürriyet Evi ve Topçu Evi olarak sınıflandırılmıştır.
+
+§ 8
+3.1. Yıldız Evi Kapıları
+
+Ev, Yıldız Sokağı üzerinde yer almaktadır ve tescilli tarihî bir yapıdır. Ev, zemin kat ve birinci kattan oluşan iki katlıdır. Yapım sistemi, ahşap çerçeve içine ahşap malzemeyle dolgu yapılarak gerçekleştirilmiştir. Dış duvarlar bağdadi sıva ile kaplanmış, iç duvarlar ise su, toprak ve samandan yapılan “malıs” adı verilen bir karışımla sıvanmıştır. Yapının temeli moloz taştan yapılmış olup bu taş duvarların arasına dikey ahşap kirişler yerleştirilmiştir. Evdeki tüm kapı ve pencereler ahşaptır (Şekil 10).
+
+Şekil 10. Yıldız Evi güney cephesi.
+
+Yıldız Evi'nde kapılar boyutlarına göre dört tipte belirlenmiştir. Bu kapılar YH-D1 (86 × 189 cm), YH-D2 (81 × 173 cm), YH-D3 (87 × 187 cm) ve YH-D4 (75 × 173 cm)'tür. Kapıların görünümleri Şekil 11'de verilmiştir.
+
+Şekil 11. Yıldız Evi kapıları: (a) YH-D1 (86 × 189 cm), (b) YH-D2 (81 × 173 cm), (c) YH-D3 (87 × 187 cm), (d) YH-D4 (75 × 173 cm).
+
+YH-D1 (86 × 189 cm): K1 oda kapısının ölçüleri 86/189 cm'dir. Kapı karma bir teknikle yapılmıştır. Kapının ön yüzü geçme (zıvana ve geçme) yöntemiyle yapılmıştır. K1 kapısının arka yüzü ise çivileme tekniğiyle yapılmış olup ahşap tahtalar üç sıra çıta ile birbirine tutturulmuştur. K1 oda kapısının sofaya açılan yüzleri daha özenli ve süslemeli işlenmiştir. K1 oda kapısı odanın içine doğru açılır. Kapı, plan üzerinde odanın köşesinde yer almaktadır. K1 oda kapısı tek kanatlıdır. Pano bakımından, kapı
+
+§ 9
+K1 kapısı iki kanatlıdır. Süsleme olarak, kanatların kenarlarına oyulmuş silmenin (kordonun) boyunca bindirme (boncuk dizisi) tekniği kullanılmıştır. Kapı çerçevesi esas olarak derin çerçeve tipindedir. Kapının pervazı da aynı bindirme tekniğiyle süslenmiştir. Kilit türü olarak sürgülü (mandallı) bir kilit kullanılmış olup K1 kapısı sola doğru açılır (Şekil 12).
+
+Şekil 12. (a) YH-D1 kapısının görünümü, (b) detay çizimi.
+
+YH-D2 (81 × 173 cm): D2 oda kapısının ölçüsü 81/173 cm'dir. Karma kapı yapım teknikleriyle yapılmıştır. Kapının ön yüzü çerçeve yöntemiyle yapılmıştır. Arka yüzü ise ahşapların üç sıra kayıtla birbirine bağlanması suretiyle çakma tekniğiyle yapılmıştır. D2 oda kapısının sofaya bakan yüzleri daha özenli yapılmış ve süslenmiştir. D2 oda kapısı odanın içine doğru açılır. Kapının plandaki konumu odanın köşesidir. D2 kapısı iki kanatlı olarak oluşturulmuştur. Kanat oluşturulurken kenarlardaki kordonun süslenmesinde bindirme tekniği kullanılmıştır. Pervazların süslenmesinde de aynı teknik kullanılmıştır. D2 kapısı, kapı yönü olarak sola doğru açılır (Şekil 13).
+
+Şekil 13. (a) YH-D2 kapısının görünümü, (b) detay çizimi.
+
+YH-D3 (87 × 187 cm): YH-D3 oda kapısının ölçüleri 87/187 cm'dir. Kapı karma yapım teknikleriyle yapılmıştır. Kapının ön yüzü çerçeve yöntemiyle yapılmıştır. D3 kapısının arka yüzü, ahşapların üç sıra kayıtla birbirine bağlanması suretiyle çakma tekniğiyle yapılmıştır. D3 oda kapısı içeriye doğru açılır
+
+§ 10
+odanın köşesindedir. D3 oda kapısı tek kanatlı yapılmıştır. D3 kapısı iki dolgu panosuyla yapılmıştır. Pano oluşturulurken kenarlardaki silme üzerinde kabartma (boncuk) tekniği kullanılmıştır. Kasa tipi olarak derin kasa belirlenmiştir. Pervazlarda boncuk tekniği kullanılmıştır (Şekil 14).
+
+Şekil 14. (a) YH-D3 kapısının görünümü, (b) detay çizimi.
+
+YH-D4 (75 × 173 cm): D4 kapısı banyo kapısı olarak yapılmıştır ve banyonun içinde yer almaktadır. İncelenen kapı tipi tek kanatlı bir modeldir ve yapının birinci katında bulunmaktadır. K4 oda kapısının ölçüleri 75/173 cm'dir. Kapı karma teknikle yapılmıştır. Kapının ön yüzü zıvana-geçme yöntemiyle, arka yüzü ise çakma teknikle yapılmış olup ahşap tahtalar üç sıra çıta ile birbirine sabitlenmiştir. Planda kapı, banyonun köşesinde konumlanmıştır. K4 banyo kapısı tek kanatlıdır ve tek panolu­dur. Süsleme için panonun kenarlarına oyulmuş silme boyunca boncuk tekniği kullanılmıştır. Kapı kasası ağırlıklı olarak derin kasa tipindedir. Kilit türü olarak sürgülü (mandallı) kilit kullanılmış olup K4 kapısı sağa açılmaktadır (Şekil 15).
+
+Şekil 15. (a) YH-D4 kapısının görünümü, (b) detay çizimi.
+
+§ 11
+3.2. Hürriyet Evi Kapıları
+
+Ev, Hürriyet Caddesi üzerinde, doğrudan Merkez Camii'nin karşısında yer almakta olup tescilli bir tarihî yapıdır. Zemin kat ve birinci kattan oluşmaktadır. Arazinin eğimi nedeniyle yapı, batı cephesinden bakıldığında tek katlı bir bina görünümündedir. Evdeki kapı ve pencerelerin tamamı ahşaptır. Yapının inşa sistemi "kündekari" olarak bilinen ahşap bir iskelettir; dolgu malzemesi olarak kereste kullanılmıştır. Duvar yüzeyleri kerpiç sıva ile kaplanmıştır. Odalar, bir yanı orta sofaya bakacak şekilde düzenlenmiştir (Şekil 16).
+
+Şekil 16. (a) Hürriyet Evi doğu cephesi, (b) Hürriyet Evi kuzey cephesi.
+
+Hürriyet Evi'nde farklı boyutlarda beş kapı tespit edilmiştir. Bu kapılar şunlardır: HH-D1 (103 × 256 cm), HH-D2 (86 × 181 cm), HH-D3 (92 × 192 cm), HH-D4 (90 × 191 cm) ve HH-D5 (80 × 191 cm). Kapıların görünümleri Şekil 17'de gösterilmiştir.
+
+Şekil 17. Hürriyet Evi kapıları: (a) HH-D1 (103 × 256 cm), (b) HH-D2 (86 × 181 cm), (c) HH-D3 (92 × 192 cm), (d) HH-D4 (90 × 191 cm), (e) HH-D5 (80 × 191 cm).
+
+HH-D1 (103 × 256 cm): İncelenen kapı tipi tek kanatlı bir giriş kapısıdır ve binanın zemin katında yer almaktadır. D1 giriş kapısının ölçüsü 103/256 cm'dir. Dikdörtgen biçimde yapılmıştır. D1 giriş kapısı sofaya açılmaktadır. D1 giriş kapısında sofayı aydınlatmak için cam kullanıldığından, yüksekliği diğer kapılardan fazladır.
+
+§ 12
+Çerçeve yöntemi inşa tekniği olarak kullanılarak yapılmıştır. D1 kapısı oldukça deforme olmuştur ve alt kısmında çatlaklar vardır. D1 kapısı üç panelle oluşturulmuştur. Paneller dikdörtgen formda, üstte dikey olarak iki, altta yatay olarak bir adet olacak biçimde tasarlanmıştır. Panel oluşturulurken kenarlardaki pervaz, kabartma (boncuk dizisi) tekniğiyle bezenmiştir. Kasa tipine gelince, büyük çoğunluğu derin kasadır. D1 kapısı sola açılmaktadır (Şekil 18).
+
+HH-D1 (a) kapının görünümü, (b) detay çizimi.
+
+HH-D2 (86 × 181 cm): HH-D2 oda kapısının ölçüleri 86/181 cm'dir. Kapı karma inşa teknikleriyle yapılmıştır. Kapının ön yüzü çerçeve yöntemiyle yapılmıştır. Kapının arka yüzü ise ahşapların üç sıra kayıtla birbirine tutturulması suretiyle çakma tekniğiyle yapılmıştır. D2 oda kapısının sofaya bakan yüzleri daha özenli yapılmış ve bezenmiştir. D2 oda kapısı odanın içine doğru açılmaktadır. Kapının plandaki konumu odanın köşesidir. D2 kapısı iki panelle oluşturulmuştur. Panel oluşturulurken kenarlardaki pervazda kabartma (boncuk dizisi) tekniği kullanılmıştır. Çoğunlukla derin kasa kullanılmıştır. Kasa pervazlarında da kabartma (boncuk dizisi) tekniği kullanılmıştır. D2 kapısı, kapı yönü olarak sola açılmaktadır (Şekil 19).
+
+HH-D3 (92 × 192 cm): HH-D3 oda kapısının ölçüleri 92/192 cm'dir. D3 oda kapısının hole bakan yüzleri daha özenle yapılmış ve bezenmiştir. D3 oda kapısı odanın içine doğru açılmaktadır. Kapının plandaki konumu odanın köşesidir. D3 oda kapısı tek kanatlı olarak yapılmıştır. İnşa tekniği olarak çerçeve yöntemi kullanılmıştır. D3 oda kapısında bir panel vardır. Camlı oda kapısı olarak tasarlanmıştır. Camın alt kısmına dekoratif bir desen boyanmış ve böylece diğer oda kapılarından farklı bir süsleme deseni oluşturulmuştur. Kasa tipine gelince, çoğu derin kasadır. D3 kapısı, kapı yönü olarak sola açılmaktadır (Şekil 20).
+
+§ 13
+HH-D4 (92 × 192 cm): D4 oda kapısının ölçüleri 90/191 cm'dir. D4 oda kapısının sofaya bakan yüzleri daha özenli yapılmış ve süslenmiştir. D4 oda kapısı odanın içine doğru açılır. Kapının plandaki konumu odanın köşesidir.
+
+D4 oda kapısı tek kanatlı yapılmıştır. Yapım tekniği olarak çerçeve yöntemiyle yapılmıştır. D4 oda kapısında iki panel vardır. Camlı bir oda kapısı olarak tasarlanmıştır. Paneller camın altındadır. Panelin iç kısmını, diğer oda kapılarıyla uyum sağlaması için kahverengiye boyamışlardır. D4 kapısı, kapı yönü olarak sağa açılır (Şekil 21).
+
+§ 14
+HH-D5 (80 × 191 cm): D5 oda kapısının ölçüleri 80/191 cm'dir. Karma kapı yapım teknikleriyle yapılmıştır. Kapının ön yüzü çerçeve yöntemiyle yapılmıştır. Arka yüzü ise ahşabın üç sıra kayıtla birbirine tutturulmasıyla, çakma tekniğiyle yapılmıştır. D5 oda kapısının sedire bakan yüzleri daha titiz yapılmış ve süslenmiştir. D5 oda kapısı odanın içine doğru açılır.
+
+Kapının planda bulunduğu yer odanın köşesidir. D5 kapısı üç panoyla oluşturulmuştur. Pano oluşturulurken kenarlardaki kordonda kabartma çıta (bindirme çıta) tekniği kullanılmıştır. Üç pano alt alta tasarlanmıştır. Alt ve üst panolar kareye daha yakın bir biçimde yapılırken orta pano dikdörtgen biçimde yapılmıştır. Kasa pervazlarında kabartma çıta tekniği kullanılmıştır. D5 kapısı, kapı yönü olarak sağa açılır (Şekil 22).
+
+§ 15
+3.3. Topçu Evi Kapıları
+
+Ev, Topçu Sokağı üzerinde yer almakta olup ikinci derece arkeolojik sit alanı sınırları içindedir ve tescillidir. İki katlı olarak inşa edilmiştir. Zemin kat moloz taşla yapılmıştır. Evde kullanılan yapı sistemi, yapı yüklerinin duvar içindeki ahşap dikmeler ve kirişler aracılığıyla zemine aktarıldığı, ahşap çerçeveli tuğla dolgu duvar sistemidir. Evdeki kapı ve pencerelerin tamamı ahşaptır (Şekil 23).
+
+(a) (b)
+
+Şekil 23. HH-D1 (a) kapı görünümü, (b) detay çizimi.
+
+Topçu Evi'nde kapılar ölçülerine göre beş tipe ayrılmıştır. Bu kapılar şunlardır: TH-D1 (174 × 190 cm), TH-D2 (83 × 173 cm), TH-D3 (88 × 187 cm), TH-D4 (86 × 194 cm) ve TH-D5 (87 × 194 cm). Kapıların görünümü Şekil 24'te verilmiştir.
+
+(a) (b) (c) (d) (e)
+
+Şekil 24. Topçu Evi kapıları: (a) TH-D1 (174 × 190 cm), (b) TH-D2 (83 × 173 cm), (c) TH-D3 (88 × 197), (d) TH-D4 (88 × 187), (e) TH-D5 (87 × 194).
+
+TH-D1 (174 × 190 cm): İncelenen kapı tipi çift kanatlı bir giriş kapısıdır ve yapının zemin katında yer almaktadır. D1 giriş kapısının ölçüleri 174/190 cm'dir. D1 kapısı dikdörtgen formda tasarlanmıştır. D1 giriş kapısı bir holün içine açılmaktadır. Hole ışık sağlamak için D1 giriş kapısına cam yerleştirilmiştir. Camların ortasında süs çıtaları kullanılmıştır. Yapım tekniği olarak çerçeve yöntemi ile yapılmıştır. D1 kapısı oldukça deforme olmuştur ve alt kısmında çatlaklar vardır. Çatlakların üzerine bir plaka yapıştırılmıştır. D1 kapısı dört panelle oluşturulmuştur. Üst kısımdaki paneller dikdörtgen formda, alt kısımdakiler ise kare formda tasarlanmıştır. Panel oluşturulurken kenarlardaki pervaz
+
+§ 16
+boncuk tekniğiyle süslenmiştir. Vakaların çoğu derin tiptedir. D1 kapısı çift kanatlı olduğundan ortada bir çıta bulunmaktadır (Şekil 25).
+
+(a) (b)
+Şekil 25. TH-D1 (a) kapı görünümü, (b) detay çizimi.
+
+TH-D2 (83 × 173 cm): TH-D2 kapısının ölçüsü 83/173 cm'dir. WC ve banyo kapısı biçiminde yapılmıştır. D2 banyo kapısının sofaya bakan yüzleri daha özenli yapılmış ve süslenmiştir. D2 banyo kapısı banyonun içine doğru açılır. Kapının plandaki konumu banyo köşesidir. D2 banyo kapısı tek kanatlıdır. Yapım tekniği olarak çerçeve yöntemiyle yapılmıştır. D2 banyo kapısında iki pano bulunmaktadır. Panolar camın altındadır. Banyo kapısı diğer kapılardan farklı olarak beyaz boyalıdır. Derin çerçeve tipinde yapılmıştır. D2 kapısı, kapı yönü olarak sola açılır (Şekil 26).
+
+(a) (b)
+Şekil 26. TH-D2 (a) kapı görünümü, (b) detay çizimi.
+
+TH-D3 (88 × 187 cm): D3 oda kapısının ölçüsü 88/187 cm'dir. Kapı yapım teknikleri olarak kapının ön yüzü çerçeve yöntemiyle yapılmıştır. D3 oda kapısı odanın içine doğru açılır. Kapının plandaki konumu odanın köşesidir. D3
+
+§ 17
+Kapı iki panelle yapılmıştır. Panel oluşturulurken kenarlardaki silmeye boncuk tekniği uygulanmıştır. Paneller, kapı boyuyla doğru orantılı olarak ince ve uzun yapılmıştır. Kapı, paneller sayesinde daha estetik görünmektedir. Kasa tipi derin kasadır. Pervazlarda boncuk tekniği kullanılmıştır. D3 kapısı, kapı yönü bakımından sola açılmaktadır (Şekil 27).
+
+Şekil 27. TH-D3 (a) kapı görünümü, (b) detay çizimi.
+
+TH-D4 (86 × 194 cm): D4 oda kapısının ölçüsü 86/194 cm'dir. D4 oda kapısı odanın içine doğru açılır. Kapının planda yeri odanın köşesindedir. D4 oda kapısı tek kanatlı yapılmıştır. Kapı, yapım tekniği olarak çerçeve yöntemiyle yapılmıştır. D4 kapısı dört panelli olarak yapılmıştır. İki panel üstte, biri ortada yatay, biri de altta büyük ve kare biçimindedir. Kasa tipi derindir. D4 kapısı, kapı yönü bakımından sağa açılmaktadır. D4 kapısında hiçbir teknikle yapılmış bir süsleme yoktur. Kapı, çok sayıda panel ve asimetrik düzen sayesinde daha ayrıntılı görünmektedir (Şekil 28).
+
+Şekil 28. TH-D4 (a) kapı görünümü, (b) detay çizimi.
+
+§ 18
+TH-D5 (87 × 194 cm): D5 odasının kapısının ölçüleri 87/194 cm'dir. Üç parçadan yapılmıştır. D5 odası kapısının oturma odasına bakan kenarları daha özenli biçimde süslenmiştir. D5 odasının kapısı odanın içine doğru açılır. Kapının plandaki konumu odanın köşesindedir. D5 odası kapısı tek kanatlı olarak yapılmıştır. Yapım tekniği bakımından çerçeve (kasa) yöntemiyle yapılmıştır. Tabla sayısı göz önüne alındığında D5 kapısı dört tablalı olarak oluşturulmuştur. Kasa türlerine gelince, çoğu derin kasalıdır. D5 kapısı sola doğru açılır (Şekil 29).
+
+(a) (b)
+Şekil 29. TH-D5 (a) kapının görünümü, (b) detay çizimi.
+
+3.4. Kapılar için Koruma Önerileri
+
+Güçlü bir iradenin ilerleyişini sürdürebilmesi için geçmişte inşa edilmiş kültürel ve sanatsal değerlerin korunmasının ve her türlü güzelliğin özgünlüğü korunarak muhafaza edilmesinin önemi vurgulanmalıdır. Anomaliler ve hatalar, geleceği son derece belirsiz olan geçmişin en önemli eserlerinin inşasında rol oynar. Zamansal süreklilik algısı, geçmişin bir bütün olarak devam etmesiyle kesintiye uğrar. Geçmiş tamamlanmıştır ve ona, özenli bir koruma ve doğru restorasyon çalışmaları yoluyla arzu edilen bir varlığını sürdürme dışında hiçbir şey eklenemez. Öte yandan, şimdi, geçmişten bilinçli olarak farklı eserlerle kendine özgü bir yol izler; klasik dünyanın kadim kültürü ise korunması gereken değerli bir miras olarak kabul edilir [25].
+
+Yapılan çalışma kapsamında YH-D1, YH-D2, YH-D4, HH-D2, HH-D3, TH-D1, TH-D2, TH-D3, TH-D4 ve TH-D5 kapılarında bozulma olarak çatlama tespit edilmiştir. YH-D3, HH-D1 ve TH-D1 kapılarında ise çatlama, çarpılma ve çürüme tespit edilmiştir. Bu kapıların daha uzun ömürlü olması ve gelecek kuşaklara aktarılabilmesi için proje detaylarına uygun biçimde onarılmaları gerekir. Kapılardaki hasarlı ve çürümüş bölümler özgün detay ve malzemelerle yenilenmelidir. Ahşap kapılar numaralandırılarak sökülmeli, zararlı böceklere karşı ilaçlanmalı (tütsülenmeli) ve ardından onarılmalıdır. Kapılardaki tüm metal aksesuar ve süslemeler sökülmeli, ardından ahşap üzerindeki vernik tabakası yardımcı araçlarla kaldırılmalıdır. Kaldırma işleminden sonra oluşan kurt delikleri temizlenmeli ve ağacın türüne uygun selülozik macunla doldurulmalıdır. Ahşabın çürümüş ve kırılmış kısımları temizlenmeli, modeline uygun olacak şekilde aynı ağaç türünden malzemeyle yeniden tamamlanmalıdır. Ahşap kapı yüzeyleri, detaylara zarar verilmeden ince işçilikle zımparalanmalıdır. Zımparalama işleminden sonra gomalak cilası uygulanmalıdır. Gomalak cilası işleminden sonra ahşap kapıların yüzeylerine yüzey koruyucu uygulanarak koruma tamamlanmalıdır.
+
+§ 19
+Bu işlemlerin sonucunda, güçlendirilen kapıların metal aksesuarları yeniden takılmalı ve kapılar uygun numaralarına dikkat edilerek yerlerine tekrar monte edilmelidir.
+
+4. Sonuçlar
+
+Bu çalışma, geleneksel Düzce–Konuralp mimarisinde kullanılan kapıların malzemesini, yapım tekniklerini ve estetik özelliklerini derinlemesine inceleyerek önemli bulgular ortaya koymaktadır. Bu araştırmada incelenen kapılar, bölgenin tarihî ve kültürel dokusunun temel unsurlarını temsil etmektedir. Bu kapılarda gözlenen yapısal bozulmalar ve deformasyonlar, söz konusu mimari öğeleri daha fazla zarar görmekten korumak için koruma önlemlerine acilen ihtiyaç duyulduğunu göstermektedir. Bu mimari özelliklerin korunması, yalnızca yerel kimliğin sürdürülmesi için değil, aynı zamanda bu kültürel mirasın gelecek kuşaklara aktarılması için de büyük önem taşımaktadır.
+
+Bölgede, sert iklim koşulları ve orman kaynaklarının bolluğu nedeniyle kapı yapımında temel malzeme ahşaptır. Kapılar çoğunlukla ahşap çerçeve sistemiyle yapılmış ve çeşitli başka malzemelerle desteklenmiştir. "Geçme" (zıvana-geçme) ve "çivileme" gibi yapım teknikleri, geleneksel Türk evlerine özgü ustalığı yansıtmaktadır. Kapıların ön yüzü çerçeve yöntemiyle yapılmış, arka yüzü ise ahşap tahtaların üç sıra çıta ile tutturulmasıyla oluşturulmuştur. Kare dolgulardan ve dokulardan oluşan yüzey tasarımları, geleneksel Türk mimarisinin karakteristik özelliklerindendir.
+
+Kapıların ölçüleri ve biçimleri dikkat çekici bir tutarlılık göstermektedir. Tek kanatlı kapılar genellikle yaklaşık 90 cm genişliğindedir; çift kanatlı kapıların kanatları ise 70 ile 80 cm arasında değişen genişliktedir. Dolguların kenarları boyunca kullanılan süs çıtaları, özellikle sofaya bakan yüzlerde kapıların estetik değerini artırmaktadır. Bu süslemeler, kapıların yalnızca işlevsel unsurlar olmadığını, aynı zamanda mimari tasarımın ayrılmaz estetik bileşenleri olduğunu göstermektedir.
+
+Bu araştırma, Düzce–Konuralp bölgesindeki geleneksel Türk mimarisinin önemli bir parçası olan kapıların korunması ve belgelenmesi için bilimsel bir temel sunmaktadır. Kapıların yapısal ve estetik özelliklerinin ayrıntılı biçimde ortaya konması, restorasyon ve koruma projeleri için bir rehber niteliği taşımaktadır. Ayrıca çalışma, bu geleneksel kapıların yapım tekniklerinin ve kendine özgü ayrıntılarının ileride başvurulmak üzere kayda geçirilmesini sağlamaktadır. Bu geleneksel mimari öğeler için koruma stratejileri geliştirilmesi, bölgenin tarihî kimliğinin sürdürülmesi bakımından hayati önem taşımaktadır. Bu bağlamda çalışma, hem akademik araştırmalar hem de koruma çalışmaları için değerli veriler sunmaktadır.
+
+Yazar Katkıları: Kavramsallaştırma, O.Ç.; yöntem, O.Ç. ve A.B.; yazılım, O.Ç.; doğrulama, O.Ç. ve A.B.; biçimsel analiz, A.B.; araştırma, O.Ç.; kaynaklar, O.Ç.; veri yönetimi, O.Ç. ve A.B.; ilk taslağın yazımı, O.Ç. ve A.B.; yazım—gözden geçirme ve düzenleme, A.B.; görselleştirme, O.Ç.; denetim, A.B. Tüm yazarlar yayımlanan makale sürümünü okumuş ve kabul etmiştir.
+
+Finansman: Bu araştırma dış finansman almamıştır.
+
+Veri Erişilebilirliği Beyanı: Bu çalışmada sunulan özgün katkılar makalede yer almaktadır. Daha fazla bilgi için sorumlu yazara başvurulabilir.
+
+Çıkar Çatışmaları: Yazarlar çıkar çatışması olmadığını beyan eder.
+
+§ 20
+Kaynakça
+
+1. Yücel, E.; Öztürk, A.K. Geleneksel Türk Evlerinin Mimari Özellikleri. J. Archit. Res. 2020, 12, 245–256.
+
+2. Demirtaş, M. Geleneksel Türk Mimarisinde Ahşap Kapı Çerçevelerinin Kültürel Önemi. Int. J. Herit. Stud. 2021, 15, 123–139.
+
+3. Erdem, S. Geleneksel Türk Kapılarında Süslemenin Rolü. Asian Archit. Des. 2019, 9, 30–45.
+
+4. Acar, A.T. Türk Evlerindeki Geleneksel Kapıların İşlevsel Yönleri. Build. Environ. 2019, 85, 10–18.
+
+5. Aydın, N.K. Geleneksel Türk Mimarisinde Sembolizm. J. Cult. Herit. Manag. Sustain. Dev. 2018, 8, 54–67.
+
+6. Güler, O.F. Türk Kapı Çerçevelerinin Süsleme Özellikleri: Kültürel Bir Bakış. Int. J. Art Des. Educ. 2020, 10, 378–390.
+
+7. Yılmaz, R.T. Türkiye'de Geleneksel Mimari Öğelerin Korunması. J. Archit. Conserv. 2020, 24, 235–248.
+
+8. Korkmaz, M.L. Düzce'nin Tarihsel Bir Değerlendirmesi ve Mimari Mirası. J. Urban Hist. 2021, 45, 12–27.
+
+9. Çelik, U.H. Düzce'de Kültürel Miras: Prusias Bölgesi. Herit. Sci. 2021, 9, 15–25.
+
+10. Şahin, Y.A. Düzce İlinin Mimari Mirasının İncelenmesi. J. Cult. Herit. 2019, 20, 80–95.
+
+11. Tekin, B.G. Coğrafyanın Türk Mimarisinin Gelişimine Etkisi. J. Hist. Geogr. 2020, 42, 90–101.
+
+12. Yurtsever, P.K. Geleneksel Türk Sanatında Geometrik Desenler. Int. J. Islam. Archit. 2016, 5, 211–225.
+
+13. Düzce'nin İlçeleri. Çevrimiçi erişim: https://tr.wikipedia.org/wiki/D%C3%BCzce’nin_il%C3%A7eleri (erişim tarihi: 31 Ocak 2025).
+
+14. Bithynia Krallığı. Çevrimiçi erişim: https://en.wikipedia.org/wiki/Kingdom_of_Bithynia (erişim tarihi: 31 Ocak 2025).
+
+15. Besli, E. Geleneksel Türk Evi Mimarisinin İncelenmesi: Düzce-Konuralp Örneği. Yüksek Lisans Tezi, Düzce Üniversitesi Fen Bilimleri Enstitüsü, Düzce, Türkiye, 2019.
+
+16. Naldan, F. Düzce-Konuralp Geleneksel Evlerinin Yapı Elemanları. J. Art Hist. 2019, 28, 139–163.
+
+17. Kara, F. Akçakoca'daki Geleneksel Evlerin Korunması: Işgörenler Evi Örneği. Yüksek Lisans Tezi, İstanbul Kültür Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2014.
+
+18. Kuban, D. Türk ve İslam Sanatı Üzerine Denemeler; Arkeoloji ve Sanat Yayınları: İstanbul, Türkiye, 2001.
+
+19. Öney, G. Anadolu Selçuklu Sanatı; Kültür ve Turizm Bakanlığı Yayınları: İstanbul, Türkiye, 1989.
+
+20. Goodwin, G. Osmanlı Mimarisi Tarihi; Thames & Hudson: Londra, Birleşik Krallık, 1987.
+
+21. Özpınar, B. Türk Çadır Kapıları Üzerine Bir Çalışma. Turk. Sci. Stud. 2022, 51, 137–162.
+
+22. Örnek, D. Tunus Kapı Süslemeleri ve Sembolik Anlamları. Mediterr. Basin Afr. Civiliz. J. 2019, 1, 36–45.
+
+23. Tali, Ş. Germir Evlerinin Giriş Kapısı Tasarımları Üzerine Tipolojik Bir Araştırma. Fine Arts Inst. J. 2010, 21, 165–185.
+
+24. Erkovan, Y. Nisa ve Nazmiye Gizem Arı. Alanya Geleneksel Evlerinde Kapılar. Amisos 2018, 5, 493–514.
+
+25. Pergoli Campanelli, A. Eski Eserlerin Korunması, Muhafazası ve Restorasyonu: Cassiodorus ve Modern Çağın Başlangıcı. İçinde: Civiltà Romana. Roma Antik Çağı ve Yorumları Üzerine Çok Disiplinli Çalışmalar Dergisi; Edizioni Quasar: Roma, İtalya, 2017; Cilt III, ss. 33–45.
+
+Sorumluluk Reddi/Yayıncı Notu: Tüm yayınlarda yer alan ifadeler, görüşler ve veriler yalnızca ilgili yazar(lar) ve katkıda bulunan kişi(ler)e aittir; MDPI'a ve/veya editör(ler)e ait değildir. MDPI ve/veya editör(ler), içerikte sözü edilen herhangi bir fikir, yöntem, talimat veya üründen kaynaklanan her türlü kişisel veya maddi zarar için sorumluluk kabul etmez.

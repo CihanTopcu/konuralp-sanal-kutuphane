@@ -1,0 +1,304 @@
+§ 1
+Araştırma Makalesi
+
+Düzce Geleneksel Konut Mimarisinin Özellikleri: Düzce Konuralp Örneği
+
+Elif BESLİ a, Özlem SALLI BİDECİ b,*
+
+a Düzce Üniversitesi, Fen Bilimleri Enstitüsü, İnşaat Mühendisliği Bölümü, Ankara, TÜRKİYE
+b Düzce Üniversitesi, Sanat Tasarım ve Mimarlık Fakültesi, Mimarlık Bölümü, Düzce, TÜRKİYE
+* Sorumlu yazarın e-posta adresi: ozlembideci@duzce.edu.tr
+DOI: 10.29130/dubited.1503177
+
+ÖZET
+
+Geleneksel Türk evi, Türklerin tarih sahnesine çıktığı andan itibaren gelişerek günümüze kadar ulaşan, kültür mirası olarak nitelendirilebilecek bir ev tipidir. Geleneksel evler, ait olduğu çevrenin fiziki şartlarına ve kültürel özelliklerine göre inşa edilen, tarihselleşmiş ve ulusal bir simgeye dönüşmüş sivil mimari eserlerdir. Evlerin meydana gelişindeki ana fikir, ait olduğu dönemin geleneksel yapım kuralları ve yapı malzemeleri ile doğrudan ilişkilidir. Çalışmanın yürütüldüğü Batı Karadeniz Bölgesi'nde, Düzce iline bağlı Konuralp Mahallesi'ndeki geleneksel evlerin mimarisi üzerine incelemeler yapılmıştır. Antik dönemden günümüze kadar birçok tarihsel katmanın bir arada görülebildiği bir yerleşim yeri olan Konuralp Mahallesi, antik Roma kenti Prusias ad Hypium üzerine kurulmuştur. Çalışmada, tarihi dokusunu koruyarak birçok sivil mimari eserle günümüze ulaşan tescilli altı geleneksel ev, geleneksel Türk evinin mimari özellikleriyle benzerliğini belirlemek amacıyla bina-sokak ilişkisi, plan tipolojisi, cephe özellikleri, malzeme ve yapım teknikleri bakımından değerlendirilmiştir. İncelenen geleneksel evlerin Türk evi kavramıyla benzerlik gösterdiği belirlenmiştir.
+
+Anahtar Kelimeler: Geleneksel mimari, Prusias ad Hypium, Konuralp Mahallesi
+
+Geleneksel Konut Mimarisi Özellikleri; Düzce Konuralp Örneği
+
+ÖZ
+
+Geleneksel Türk evi, Türklerin tarih sahnesine çıktığı andan itibaren gelişerek günümüze kadar ulaşan, kültür mirası olarak nitelendirilebilecek bir ev tipidir. Geleneksel evler, ait olduğu çevrenin fiziki şartlarına ve kültürel özelliklerine göre inşa edilen, tarihselleşmiş ve ulusal bir simgeye dönüşmüş sivil mimari eserlerdir. Evlerin meydana gelişindeki ana fikir, ait olduğu dönemin geleneksel yapım kuralları ve yapı malzemeleri ile doğrudan ilişkilidir. Çalışmanın yürütüldüğü Batı Karadeniz Bölgesi'nde, Düzce iline bağlı Konuralp Mahallesi'ndeki geleneksel evlerin mimarisi üzerine incelemeler yapılmıştır. Antik dönemden günümüze kadar birçok tarihsel katmanın bir arada görülebildiği yerleşim yeri olan Konuralp Mahallesi, antik Roma kenti olan Prusias ad Hypium antik kenti üzerine kurulmuştur. Çalışmada tarihi dokusunu koruyarak birçok sivil mimari eserle günümüze kadar ulaşan tescilli 6 geleneksel evin, geleneksel Türk evi mimari özellikleriyle benzerliğinin tespiti amacıyla bina-sokak ilişkisi, plan tipolojisi, cephe özellikleri, malzeme ve yapım teknikleri bakımından değerlendirilmiştir. İncelenen geleneksel evlerin Türk evi kavramıyla benzerlik gösterdiği belirlenmiştir.
+
+Anahtar Kelimeler: Geleneksel mimari, Prusias ad Hypium, Konuralp Mahallesi
+
+Alınma: 21/06/2024, Düzeltme: 04/07/2024, Kabul: 08/07/2024
+
+Düzce Üniversitesi Bilim ve Teknoloji Dergisi, 12 (2024) 1217-1232
+
+§ 2
+I. GİRİŞ
+
+Türk evi, Türklerin yüzyıllar boyunca yaşadığı çeşitli coğrafyalardan taşınan mimari özelliklerin sentezi sonucunda gelişmiş; yaşam biçimi ve kültürle bütünleşerek kendine özgü nitelikler kazanmıştır. Bunun sonucunda Türk evi, kendine has malzemeleri, tasarım ögeleri ve süslemeleriyle belirli bir kültürü ve yaşam tarzını yansıtır. Özellikle 17. yüzyıldan itibaren Osmanlı egemenliği altındaki bölgelerde ortak mekânsal düzenlemelerin gelişmesine olanak sağlamış ve karakteristik cepheleriyle yaygınlaşmıştır [1]. Türklerin yerleşik hayata geçmesi, Türk evi tipinin oluşmasındaki en önemli etkenlerden biridir. Bu geçiş, ihtiyaçların değişmesine yol açmış, hem yaşam kültüründe hem de mimari anlayışta değişimleri başlatmıştır. Konargöçer yaşamı simgeleyen çadırlardan ayrılan Türk evleri; mekân düzeni, kütle oluşumu ve yapım teknikleri gibi tasarım ölçütleri bakımından, başta iklim koşulları, arazi yapısı, mevcut yapı malzemeleri ve işçilik olmak üzere çeşitli etkenlere bağlı olarak farklılık gösterir. Bu etkenler evlerin biçimlenmesindeki çeşitliliğe katkıda bulunmuştur. Türkiye zengin bir coğrafyaya ve tarihe sahiptir; bu nedenle geleneksel mimari eserlerin özgünlüğünü korumak ve kültürel miras olarak gelecek kuşaklara aktarmak için bunları incelemek büyük önem taşır.
+
+Kültürel mirasımızın önemli bir yansıması olan tarihî yapılar, geçmiş uygarlıklarla bugün arasında bir bağ kurar. Bu yapılar aracılığıyla uygarlıkları anlamak ve yorumlamak mümkündür. Bu nedenle bu yapıların düzenli aralıklarla restore edilmesi ve korunması, kalıcılıkları ve gelecek kuşaklara aktarılmaları bakımından büyük önem taşır [2, 3].
+
+Batı Karadeniz Bölgesi'nde yer alan ve tarih boyunca farklı kökenlerden insanlara ev sahipliği yapan Düzce ilindeki Konuralp Mahallesi; Bithynia, Roma, Bizans ve Osmanlı dönemleri dahil, yaklaşık M.Ö. 1300'lere uzanan kadim uygarlıkların mirasçısıdır. Mahalle; antik tiyatro, arkeolojik alanlar, Roma Köprüsü, Konuralp batı kale surları, su kemerleri, nekropoller, mimari kalıntılar, Osmanlı dönemine ait bir mezarlık, tarihî camiler ve geleneksel evler gibi sivil mimari örnekleri dahil olmak üzere önemli taşınmaz kültür varlıklarını barındırır.
+
+Bu çalışma, Düzce'nin 8 km kuzeyinde, antik Prusias ad Hypium kenti üzerinde kurulmuş olan Konuralp Mahallesi'nin korunmuş tarihî dokusunu değerlendirmekte ve karşılaştırmaktadır. Odak noktası, tescilli altı geleneksel evdir; bu evlerin geleneksel Türk evi mimari özelliklerine benzerliği, yapı-sokak ilişkisi, plan tipolojileri, cephe özellikleri, malzeme ve yapım teknikleri analiz edilerek incelenmektedir.
+
+II. GELENEKSEL TÜRK EVLERİ
+
+A. TÜRK EVİNİN TANIMI
+
+"Ev" sözcüğü, eski Türkçedeki "eb" sözcüğünden gelir ve insanların barınması için yapılmış konut anlamına gelir [4]. Aynı zamanda tek bir ailenin barınmasına uygun büyüklükte ve biçimde yapılmış konutu tanımlamak için de kullanılır [5]. Celal Esad Arseven'e göre mimaride ev, kulübe ya da barakadan daha büyük ve daha özenle inşa edilmiş, kâgir ya da ahşap yapıyı ifade eder [6]. Soykan'a göre ev dişildir; besler, destekler ve korur. Rahatlık sağlar ve kolay bir yaşam biçimini mümkün kılar [7]. Geleneksel Türk evi ise doğrudan Türk kültürünü ve geleneklerini yansıtır [8]. D. Kuban'a göre Türk evi, yüzyıllar boyunca Türk halkının ihtiyaçlarına hizmet etmiş, geleneksel Türk ailesinin yaşam kültürü ve göreneklerine uygun biçim ve plan özellikleri gösteren bir konut türü olarak tanınır ve tanımlanır [9]. Çevresi ve sakinleriyle uyum içinde bütünleşen geleneksel Türk evi, belirli bir iç ve dış mekân düzeniyle kendini gösterir. Sakinlerinin fiziksel-işlevsel ihtiyaçlarını, kültürel-toplumsal yapısını, aile dinamiklerini, yaşam tarzını ve coğrafi
+
+§ 3
+Komşuluk çevresinin topografik özellikleri de bunlara dahildir. Bu özellikler, bazı yerleşimlerde yüzyıllar boyunca bütünlüğünü yitirmeden evrilmiş ve özünü günümüze kadar korumuştur [10].
+
+B. TÜRK EVİNİN OLUŞUMUNU ETKİLEYEN FAKTÖRLER
+
+Türk evinin oluşumunu etkileyen faktörler üç ana başlık altında toplanabilir: coğrafi faktörler, tarihsel faktörler ve toplumsal faktörler.
+
+B. 1. Coğrafi Faktörler
+
+Coğrafi faktörlerin evlerin oluşumu üzerindeki etkisi iki ana başlığa ayrılır: iklimsel etkiler ve topografik etkiler. Türk evlerinin görüldüğü bölgeler genel olarak ılıman kuşak içinde yer alır; ancak kuzey ile güney, kıyı ile iç kesimler arasında ve yerel topografyaya bağlı olarak iklim, sıcaklık ve yağış bakımından önemli farklılıklar gösterir [11]. Örneğin Erzurum'daki geleneksel evler, güçlü karasal iklim etkisi altında, ısı kaybını en aza indirmek için yerden yüksekte konumlandırılmış küçük pencerelere ve kalın duvarlara sahiptir; sofalar da küçültülmüştür [12].
+
+Plan tiplerinin seçimi de iklimsel ve sosyo-ekonomik etkileri yansıtır. Kuzey Anadolu'da kapalı sofalar yaygınken, Ege ve Akdeniz kıyılarında açık sofa tercih edilir. Diyarbakır ve Mardin'de ise avlulu plan tiplerine sıkça rastlanır [13]. Hem topografik hem de iklimsel özelliklerden kaynaklanan bu farklılıklar, Türk evlerinin genel yapısını ve malzemelerini önemli ölçüde etkilemiştir.
+
+Coğrafi bölgelerdeki farklı iklim koşulları; yapımda kullanılan malzemelerde, yapıların arazi üzerindeki konumlandırılmasında ve yapım tekniklerinde çeşitlenmeye yol açmıştır. Örneğin Kuzey Anadolu'nun yağış bakımından zengin bölgelerinde ormanlık alanlardan elde edilen ahşap kullanılırken, İç Anadolu gibi kurak bölgelerde taş ve kerpiç ağırlıktadır [8,14]. Bu evlerin tasarımındaki en dikkat çekici özelliklerden biri, Anadolu'nun engebeli arazisinin etkisiyle dış çevreden belirgin biçimde ayrılmalarıdır. Organik, doğal bütünlük içindeki mahallelerde evler, doğal ışıktan azami ölçüde yararlanmak için çoğunlukla eğimli arazide yer alır [14]. Evlerin mekânsal ve işlevsel nitelikleri farklı coğrafi bölgelerde birbirine benzer kalırken, dış biçimleri belirgin biçimde değişir [15].
+
+Türk evlerinin tipolojisi yedi ana bölgede değerlendirilir: Karadeniz kıyısı, İstanbul ve Marmara bölgesi, Ege bölgesi, Akdeniz bölgesi, İç Anadolu bölgesi, Doğu Anadolu bölgesi ve Güneydoğu Anadolu bölgesi [16]. Türkler yapı malzemelerini geleneksel olarak yerel çevreden temin etmiştir; Anadolu'nun çeşitli coğrafyası ve iklimi, Türk evinin oluşumunu ve çevresiyle kurduğu ilişkileri derinden etkilemiştir.
+
+B. 2. Toplumsal Faktörler
+
+Türk evinin oluşumunu etkileyen toplumsal faktörler iki ana başlık altında toplanabilir: toplum ve aile yapısı. Mimari çevrelerin oluşumu, dönüşümü ve gelişimi, aile yapısından ve yaşam biçimi kültüründen derin biçimde etkilenir [17]. Aile büyüklüğü, yaşam biçimi, dinî inançlar, konut kullanım kalıpları, toplumsal ilişkiler, ekonomik durum, üretim-tüketim ilişkileri ile aile içindeki âdet ve gelenekler gibi parametreler, konutların mimarisinin biçimlenmesinde önemli rol oynar; mekânsal örgütlenmeyi ve yapı ile çevre arasındaki ilişkiyi doğrudan etkiler [18].
+
+Türk evinin planlanması, ailenin yaşam biçiminden ve kültürel değerlerden etkilenmiştir. Evdeki her oda, tüm kullanıcıların ihtiyaçlarını karşılayacak biçimde tasarlanmıştır [19]. İnsana, doğaya ve yakın çevreye gösterilen saygı, geleneksel Türk evlerinin inşasındaki temel ilkelerden biri sayılır [20]. İslam'ın kabulünün ardından Türkler arasında kadın ve erkek arasında daha belirgin bir iş bölümü ortaya çıkmıştır. İslam'a özgü mahremiyet anlayışı
+
+§ 4
+Dini inanç, Türk evlerinin içe dönük tasarımını önemli ölçüde etkilemiştir. Ataerkil aile yapısının bir sonucu olarak en önemli oda, misafirlerin ağırlandığı ve hizmetli ilişkilerinin buna göre düzenlendiği, çoğunlukla "başoda" ya da "selamlık" olarak anılan erkekler bölümü olmuştur. Zamanla bu işlevsel rolü "sofa" devralmıştır. Türk evlerinde kadınların kullandığı odalar, genellikle erkeklerin kullandığı odalara kıyasla daha gösterişsizdir. Dış çevre ile ev arasındaki ilişki, odalar arası ilişkiler ve evin ev kadınının gündelik yaşamına göre biçimlendirilmesi de belirgindir [21]. Eski Türk evlerinde aile mahremiyetini korumak amacıyla "kehriz" adı verilen yıkanma alanları oluşturulmuştur. Bunlar, ocağın iki yanında bulunan dolapların içindeki döşeme tahtalarının kaldırılıp çıkarılmasıyla yapılırdı [22].
+
+B. 3. Tarihsel Etkenler
+
+Türkler, iklim ve coğrafi koşullar nedeniyle Orta Asya'da göçebe bir yaşam sürmüşlerdir; çadırın simgelediği taşınabilir konutlar Türk evinin oluşumunu etkilemiştir. Türk evi kavramı, Anadolu'da yerleşik hayata geçişle birlikte gerçek kimliğine kavuşmuştur. Türk evini farklılaştıran odalar ile çadırların iç düzenlemesi arasında kullanım alanları, işlevsellik ve bölümler arası ilişkiler bakımından önemli benzerlikler vardır. Çadırların bir kare etrafında toplandığı yerin, yani Türk evi sofasının, odaların kaynağını oluşturduğu görülebilir [23]. Türklerin bir kısmı Anadolu'da yerleşik yaşama geçmiş, bir kısmı ise hayvanları için otlak bulmak üzere sürekli yer değiştirerek "yurt" ya da "ak-öy" denilen çadırlarda yaşamayı sürdürmüştür. Orta Asya'da "kule ev" olarak bilinen, yüksek duvarlı ve çevresi açık kule evler, Türk evine ana katın üst katta yer alması biçiminde yansımıştır [21]. Ancak Kuban (1993), kule evin savunma düşüncesiyle ilişkili olduğunu, çoğunlukla soylulara ait yapılarda görüldüğünü ve Türk evi kavramına yabancı olduğunu belirtmiştir [24]. Türklerin Anadolu'ya geldikten sonra karşılaştıkları ve örnek aldıkları ev tipleri de Türk evinin kökenleri arasında sayılabilir. İlk Çağlarda, İç Anadolu'da yaygın olan kerpiç mimarisinde yarım ay biçimli planın girişi, çatısı ve üç yanı kapalı, açık bir dış sofayı andırıyordu. Bugün Buhara ve Hive'de görülen "eyvan" bu yarım ayla aynıdır. Truva, Beycesultan ve Kültepe'de ortaya çıkan megaronların önündeki ön oda da açık bir dış sofaya benziyordu. Sonraki dönemlerde Yunan ve Roma tapınaklarının sütunlu galerileri ile avlulu yapıları da evlerin oluşumunda benzer etkiler yapmıştır. Düz toprak çatılar ile ocak, fırın ve diğer yapı öğelerinde gözlenen süreklilik, aynı bölgelerde bugün de sürmektedir ve bir kerpiç mimarisi geleneğine işaret eder. Ahşap yapıda ayaklı ve kirişli yöntem de Anadolu'da İlk Çağlarda uygulanmış, Orta Asya'da da bu coğrafya içinde aynı teknikle sürdürülmüştür. Bizans döneminde üst kat başlıca yaşama alanıydı; bu durum üst katın Bizans ve Osmanlı dönemlerinde eşit derecede önemli olduğunu gösterir. Bizans döneminde Anadolu'da ahşap karkas yapı geleneğinin yaygın olup olmadığı belirsizdir, ancak bu teknik ormanlık bölgelerde sıkça kullanılmıştır [25].
+
+C. TÜRK EVİNİN MİMARİ ÖZELLİKLERİ
+
+Türk evi; plan özellikleri, cephe özellikleri, malzeme ve yapım teknikleri başlıkları altında incelenmiştir.
+
+C. 1. Plan Özellikleri
+
+Türk evinin plan tipinin biçimlenmesinde çeşitli etkenler rol oynamıştır. Kültürel ve coğrafi etkenler, bu planların oluşumunu doğrudan etkileyen en belirleyici etkenlerdir. Plan tipini oluşturan başlıca öğeler odalar, sofalar, geçitler ve merdivenlerdir. Araştırmalar, Türk göçebe konutu olan çadır ile Türk evinin odaları arasında önemli benzerlikler olduğunu göstermektedir [15, 24, 26]. Çadır gibi tek odalı konutların ardından oda sayısının artması plan tiplerini çeşitlendirmiş ve odalar arasında ortak alan olarak sofa biriminin ortaya çıkmasına yol açmıştır. Sofa, Türk evlerinin en karakteristik plan öğelerinden biridir; oturma ve toplanma etkinlikleri için bir dolaşım alanı işlevi görür. Sofa, Türkçede bölgelere göre sergâh, sergi, sayvan, çardak ve divanhane gibi çeşitli adlarla bilinir. Sofa uzantılarıyla birbirinden ayrılan odalar daha az değişken bir yaşam birimini temsil ederken, sofanın kendisi değişken bir birimdir.
+
+§ 5
+Bu nedenle sofa, ev planını belirler [27]. S.H. Eldem, Türk evinin plan tipini belirleyen sofa ve oda düzenlemelerini bilimsel olarak sınıflandırmıştır. Sofa, odalar arası ilişkilerin sürdürüldüğü, bütün işlevlerin toplandığı ve dağıldığı ortak mekândır. Sofanın ucundaki eyvan, sedirleri (alçak oturma sekileri) ve sekileri (yükseltilmiş platformlar) içerir. Eyvan, halılarla kaplı ve minderlerle donatılmış bir yerdir; kadınların oturabildiği, ev işlerini yaptığı, arkadaşlarıyla görüşüp sohbet ettiği günlük faaliyetler için kullanılır [28]. Ayrıca eyvanın biçiminin erken İslam mimarisine dayandığı, Arapçada "beyt", Farsçada "talar" olarak bilindiği belirtilmektedir [24]. S.H. Eldem'in sınıflandırmasına göre sofa tipleri; sofasız tip, dış sofalı tip, iç sofalı tip ve orta sofalı tiptir (Şekil 1).
+
+Şekil 1. Plan tipleri a) Sofasız b) Dış sofalı c) İç sofalı d) Orta sofalı
+
+Sofasız plan; çadırdan sonra gelişen ilk ve en ilkel plan tipidir. Bu plan tipine daha çok sıcak olan güney bölgelerinde rastlanır. Birden çok katlı evlerde alt katlar arasındaki bağlantı avlular, kaldırımlar ve yaya yolları aracılığıyla sağlanırken, üst katları bağlayan en önemli mekânsal öğe balkonlardır [27, 29].
+
+Dış sofalı plan, Türk evi plan tipinin ikinci aşamasıdır. Önünde sofa bulunan basit bir oda sırasından oluşur. Odalar arasındaki ilişkiyi sağlayan sofa birimi bu plan tipiyle ortaya çıkmıştır. Bu plan tiplerinde simetriye önem verilmez ve planlar esnektir. Sofanın plandaki konumuna göre ön açık sofa, köşe açık sofa, hayatlı sofa ve sergahlı sofa gibi çeşitli adlarla anılır. Dış sofalı plan şemalarının "I", "L" ve "U" biçimli türevleri kırsal alanlarda daha yaygın olarak tercih edilir [29]. Eyvanlar ve köşkler bu plan tipine zenginlik katar. Eyvanlar, sofayı genişletmek için odalar arasında boşluklar bırakılarak oluşturulur [23, 30].
+
+İç sofalı plan, en çok tercih edilen plan tipidir. Sofa, karşılıklı dizilmiş odaların arasında yer alır ve genellikle kare ya da dikdörtgen biçimlidir. İç sofalı plan tipi "karnıyarık" olarak da bilinir. Sofa manzaraya, sokağa ya da ışığa doğru yönlendirilir. Planı zenginleştirmek için sofanın bir ucunda ya da her iki ucunda köşe veya oturma alanları gibi özel mekânlar düzenlenir [23].
+
+Orta sofalı plan, Türk evi plan tiplerinin en gelişmiş aşamasıdır. Sofa evin merkezinde yer alır ve dört yanı odalarla çevrilidir. Sofayı aydınlatmak için odalar arasındaki eyvanlardan yararlanılır. Eyvanların yanı sıra odalar arasında merdiven, kiler ve mutfak gibi servis mekânları da bulunabilir. Başlangıçta kare biçimli olan sofa zamanla eliptik, çokgen ya da oval bir biçim almıştır. Korunaklı yapısı nedeniyle bu plan tipi soğuk iklimli bölgelerde tercih edilir [27].
+
+C. 2. Cephe Özellikleri
+
+Dönemlerinin özelliklerini yansıtan geleneksel evler, ait oldukları toplumun ekonomik, sosyolojik ve kültürel yönlerini gösteren önemli somut varlıklardır. Geleneksel evlerin cepheleri, kent dokusunun özgünlüğüne katkıda bulunan ve ait oldukları kültürü kentsel çevrede yansıtan öğelerdir. Türk evleri genel tasarım ilkeleri bakımından çok sade çizgiler sergilerken; çıkmalar, cumbalar, kapılar, pencereler, süslemeler ve saçaklar gibi parametreler cepheyi biçimlendirerek sokak perspektifinin estetik değerini artırır [6, 31]. Mahremiyet duygusu nedeniyle,
+
+§ 6
+İçe dönük yaşam biçimine yol açtı; başlangıçta ana odalarda yapılan çıkmalar (cumbalar) daha sonra sokak tarafındaki diğer odalara da uygulanmaya başlandı [20].
+
+C. 3. Kat Özellikleri
+
+Türk evleri genellikle tek ya da iki katlıdır, ancak kat sayısı zaman içinde artmıştır. Türk evinin temel özellikleri ilk olarak tek katta gözlemlenmiştir. Işığı, güneşi, havayı ve manzarayı en üst düzeye çıkarmak için, yerden 1,5-2 m yükseklikte ahşap direkler üzerine yükseltilen asıl yaşam katı, geleneksel Türk evlerinin tipolojilerini belirleyen çalışmaların konusu olmuştur. Çok katlı evlerde zemin kat, ihtiyaca göre düzenlenen bir geçiş katı işlevi görür. Bu nedenle, asıl yaşam katı ile doğal çevre arasında ilişki kurulmasını kolaylaştıran zemin kat, gelişigüzel bir yaklaşımla inşa edilmiştir (Şekil 2) [15, 30].
+
+Şekil 2. Türk evlerinde üst katlar ve yapının doğayla ilişkisi [15].
+
+Zemin kat, bahçe duvarlarından ve evi taşıyan ahşap direklerden oluşur; oturmak için kullanılmaz. Zamanla zemin katın amacı değişmiş; duvarlarla kapatılmış ve depo, ahır, samanlık ve ağıl olarak kullanılmıştır. Daha sonra zemin kat ile ana kat arasına, yapının bütün alanını kaplamayan bir ara kat eklenmiştir. Tavan yüksekliği diğer katlardan azdır. Ara kattaki odalar genellikle kış odası olarak kullanılır; bu nedenle daha korunaklıdır, daha az sayıda ve daha küçük pencereleri vardır. Ara katların önemi zamanla artmış olsa da iç düzeni ve cephe görünümünü her zaman üst kat belirlemiştir [19, 30].
+
+C. 4. Malzeme ve Yapım Teknikleri
+
+Ahşap, taş ve kerpiç geleneksel Türk evlerinin başlıca yapı malzemeleridir; kerpiç ise çoğunlukla dolgu malzemesi olarak kullanılır. Bölgenin iklimi ve topografyasının etkilediği yapı malzemesi bulunabilirliği, malzeme seçimini belirleyen en önemli etkendir. Örneğin yağışın fazla olduğu ormanlık bölgelerde ahşap kullanılırken, kurak bölgelerde taş ve kerpiç tercih edilir. Böylece yapım sistemlerinde ve yapı elemanlarında kullanılan malzemeler yerel olarak temin edilir [11].
+
+Saman, kil ve suyun karıştırılmasıyla yapılan kerpiç, çok eski zamanlardan beri yapı malzemesi olarak kullanılmaktadır. Düşük maliyeti ve gözenekli yapısı nedeniyle kerpiç sağlıklı ve kolay elde edilebilir bir malzemedir. Geleneksel Türk evlerinde kerpiç; yaygın olarak taşıyıcı duvarlarda, ara sıra temellerde, duvarlarda dolgu malzemesi olarak, ayrıca döşemelerde, sıvada ve harçta kullanılır [32, 33, 34]. Geleneksel ahşap iskeletli yapılarda dolgu malzemesi seçiminde en belirleyici etken erişilebilirliktir. Kerpiç, taş, tuğla ve ahşap, geleneksel Türk evlerinde sıkça rastlanan dolgu türleridir. Ahşap iskeletli yapılarda dolgu ve ahşap yapı, deprem kuvvetlerine karşı birlikte çalışır. Deprem kuvvetleri yapının kütlesiyle birlikte arttığından, ahşap iskeletli yapıların hafif iskelet sistemi avantajlıdır. Özellikle hafif dolgu malzemeleri kullanıldığında, ahşap iskeletli sistemler depreme asgari hasarla dayanır.
+
+Geleneksel Türk evlerinde ahşap iskelet ya da ahşap dolgu sistemleri dahil çeşitli yapım sistemleri kullanılmıştır. Alt katlarda taş hatıllı ahşap kullanılırken, üst katlarda kerpiç ya da tuğla dolgulu ahşap iskelet kullanılır. Pencere, kapı, çatı, döşeme ve merdiven gibi elemanlar için malzeme seçimi, yapının taşıyıcı sisteminin doğal taş ve kerpiç mi yoksa ahşap esaslı mı olduğuna bağlıdır [7, 35, 36]:
+
+§ 7
+-Ahşap Dolgu Sistemi: Bu sistemde kütükler, doğal hâlleriyle ya da işlenmiş olarak yatay biçimde üst üste yerleştirilir ve köşelerde bindirme birleşimi tekniğiyle birleştirilir. Duvarlar aynı zamanda taşıyıcı eleman olarak da görev yapar.
+
+-Ahşap Çerçeve Sistemi: Bu sistemde nemden yalıtım sağlamak için ahşap, taş duvar temeller üzerine belirli bir yüksekliğe kadar yerleştirilir. Duvar yüzeyinin oluşturulmasında kullanılan tekniğe bağlı olarak bu sistem alt gruplara ayrılır:
+
+-Ahşap çerçeveler arasının kerpiç, tuğla, taş veya ahşapla doldurulması.
+-Ahşap çerçeveler arasının tuğla, taş veya kerpiçle düzensiz biçimde doldurulması; yüzeyin çamur sıvayla ya da ahşap kaplamayla bitirilmesi.
+-Ahşap çerçeve sisteminin ayrı bir modüler (panel) yapım biçimiyle kurulması; arasının ahşap veya taşla doldurulması.
+-Ahşap çerçeveler arasının boş bırakılması, dış yüzeyin ahşapla kaplanması ve iç yüzeyin çamur sıva tekniğiyle sıvanması.
+
+-Karma Sistem: Farklı yapım sistemlerinin birlikte kullanılmasıdır.
+
+III. GELENEKSEL KONURALP EVLERİ
+
+Çalışma alanı, Konuralp Mahallesi'nde bulunan evleri kapsamaktadır: Topçu Sokak'ta arkeolojik sit sınırları içinde yer alan 1 No'lu ev, Yeşilyurt Sokak'taki 2 No'lu ev, Yıldız Sokak'taki 3 No'lu ev, Cumhuriyet Caddesi'ndeki 4 No'lu ev, Başol Sokak'taki 5 No'lu ev ve Hamam Sokak'taki 6 No'lu ev. Açıklamalarda bu evlere kendi numaralarıyla atıfta bulunulacaktır. Şekil 3'te, 1'den 6'ya kadar numaralandırılmış evlerle birlikte Konuralp Mahallesi'nin yerleşim planı gösterilmektedir.
+
+Şekil 3. Konuralp Mahallesi Yerleşim Planı
+
+A. MİMARİ PLAN ÖZELLİKLERİ
+
+Konuralp evlerinin iki veya üç katlı olması, kış katı olarak bilinen tek veya iki katlı eski Türk evlerinden gelen bir gelişimle ilişkilendirilebilir; bu katlar zamanla daha yaygın hâle gelmiş, sonunda normal katlara dönüşmüş ve böylece kat sayısı artmıştır. İncelenen evlerde normal katların kat yükseklikleri yaklaşık 240 cm ile 290 cm arasında değişmektedir. Konuralp evlerinde üst katların yaşama alanı olarak düzenlenmesi, her katın farklı ihtiyaçlara hizmet ettiği çok katlı eski Türk evlerine benzerlik gösterir; zemin katlar ise bodrum bulunmadığında depo, ahır ve samanlık gibi işlevlere ayrılır. 5 No'lu evde bodrum vardır; 3, 4 ve 6 No'lu evler zemin ve birinci kattan, 1 ve 2 No'lu evler ise zemin, birinci ve ikinci kattan oluşur. 6 No'lu ev, geleneksel Konuralp evlerinin tipik zemin kat kullanım özelliklerini göstermez. Hem zemin kat hem birinci kat yaşamsal işlevlerin yerine getirilmesine uygundur. Kesiti
+
+§ 8
+2, 3, 4, 7 ve 6 numaralı evlerin kesit planları Şekil 4'te verilmiştir. Adı geçen evlerin kesit planı çizimleri Şekil 4'te gösterilmiştir.
+
+Şekil 4. 1, 2, 3, 4, 5 ve 6 Numaralı Evlerin Kesit Planları
+
+İncelenen evlerde en yaygın plan tipi iç sofalı plandır. Geleneksel Türk evlerinde sıkça görülen iç sofalı plan tipi, içe dönük bir yaşam biçimini yansıtır. Geleneksel Türk evi plan tipolojisine göre 3 numaralı ev dış sofalı plan tipine sahipken, 1, 2, 4 ve 6 numaralı evler iç sofalı plan tipi göstermektedir. İncelenen Konuralp evlerinden sofa plan tipi bulunmayanlar arasında ise 3 numaralı ev I tipi dış sofalıdır, 5 numaralı ev ise köşeye açık sofalıdır. Öte yandan, çift kollu merdivenli sofaya sahip 1, 3 ve 6 numaralı evlerin merdivenlerinin ahşap basamak ve korkuluklardan oluştuğu, dış girişli 4 ve 5 numaralı evlerin merdivenlerinin ise tek kollu ve betonarme yapıda olduğu görülmüştür. Şekil 5'te 1, 2, 3, 4, 5 ve 6 numaralı evlerin zemin kat planları, Şekil 6'da 1, 2, 3, 4, 5 ve 6 numaralı evlerin birinci kat planları, Şekil 7'de ise 1 ve 2 numaralı evlerin ikinci kat planları sunulmuştur.
+
+Şekil 5. 1, 2, 3, 4, 5 ve 6 Numaralı Evlerin Zemin Kat Planları
+
+§ 9
+Evler eğimli bir arazide yer aldığından, bazı evlerin farklı cephelerinde kat sayıları değişmektedir. Evlere girişin ya doğrudan yol cephesinden ya da bir bahçe veya avlu üzerinden sağlandığı belirlenmiştir. 2, 3, 4 ve 5 numaralı evlerin girişleri kuzey cephesinden, 1 ve 6 numaralı evlerin girişleri ise güney cephesindedir. İncelenen evlerin parsellerindeki konumlarına bakıldığında, 4 numaralı evin doğrudan sokağa baktığı, diğer evlerin ise bahçeli olduğu ve sokağa bahçeleriyle baktığı görülmüştür. Sokaklar arasındaki yolların genişliği 3,00 m ile 4,00 m arasında değişmekte, Konuralp Meydanı'ndaki kavşaklarda ise genişliğin 4,00 m'yi aştığı tespit edilmiştir. Bahçe giriş kapıları metal, ev giriş kapıları ise ahşaptır. Evlere ait bahçeler genellikle arka cephelerde yer almakta ve tel örgülerle çevrilmiştir. Bu bahçelerde depo olarak kullanılan bağımsız eklentiler de bulunmaktadır. Şekil 8'de 1, 2, 3, 4, 5 ve 6 numaralı evlerin yapı-sokak ilişkileri ve giriş yönleri gösterilmektedir. İncelenen evleri çevreleyen bazı sokakların kuzeye doğru eğimli olduğu ve bazı evlerin bahçelerinin, geleneksel Türk evlerinde görülen mahremiyet anlayışına benzer biçimde, yüksek duvarlarla sokaktan ayrıldığı gözlenmiştir. Evlerin sokağa bakan cephelerindeki pencere sayısının diğer cephelere göre az olması bu anlayışla örtüşmektedir. Odaların güneye bakan cephelerindeki pencere sayısının, güneş ışığından ve manzaradan daha fazla yararlanmak amacıyla diğer cephelere göre fazla olduğu görülmüştür.
+
+§ 10
+Türk evlerine özgün kimliğini kazandıran en önemli etken, bu evlerin farklı iklim ve topografik özelliklere sahip çeşitli bir Anadolu coğrafyasına yayılmış olmasıdır. Bu iklimsel ve topografik özellikler geleneksel Türk evlerinin biçimini, mekânsal ilişkilerini, yapı malzemesi seçimini ve yapım tekniklerini etkilemiştir. Malzemelere erişilebilirlik, yapım sistemi ve malzemeler açısından bakıldığında Konuralp evlerinin Türk evine özgü nitelikler taşıdığını göstermektedir. İncelenen evlerin çoğunda ahşap karkas sistem görülür. 1, 2 ve 5 numaralı evlerde tuğla dolgulu ahşap karkas kullanılmıştır; 4 numaralı evde tuğla dolgulu ahşap karkas ile ahşap dolgulu ahşap karkas yapım sistemi birlikte kullanılmış, 6 numaralı evde ise kerpiç dolgulu ahşap karkas kullanılmıştır. 3 numaralı ev ise ahşap dolgulu ahşap karkas yapım sistemine sahiptir (Şekil 9). Bu açıklama, incelenen evlerde kullanılan yapım sistemlerine ve malzemelere genel bir bakış sunmakta; yerel erişilebilirliğin ve geleneksel Türk evi özelliklerinin etkisiyle ortaya çıkan çeşitliliği vurgulamaktadır.
+
+Temellerde çoğunlukla moloz taş kullanılmış; döşemelerde, taş bloklar üzerine yerleştirilen dikmelerde ve payandalarda ile çatı yapımında ahşap kullanılmıştır. Şekil 10, 1, 2, 3, 4, 5 ve 6 numaralı evlerin zemin katına, temel yapım sistemine ve kullanılan malzemelere ilişkin görselleri sunmaktadır.
+
+§ 11
+Şekil 10. 1, 2, 3, 4, 5 ve 6 numaralı evlerde kullanılan yapı sistemleri ve malzemeleri
+
+A.2. Mimari Öğeler ve Süslemeler
+
+A.2.1. Tavan Özellikleri
+
+Evlerin çoğunda tavanlar, ait oldukları kata göre farklılık göstermektedir. Bodrum ve zemin katlarda ahşap tavan kirişlerinin açıkça görüldüğü uygulamalar tercih edilirken, üst katlarda düz ahşap tavanlar bulunmaktadır. Tavanlar genellikle süslemeden yoksundur. Tavan göbeği ve köşe birleşimi biçimindeki süslemelere yalnızca 6 numaralı evde rastlanmıştır. Şekil 11, 1, 2, 3, 4, 5 ve 6 numaralı evlerin tavan görüntülerini sunmaktadır. Bu bölümde, incelenen evlerdeki tavanların özellikleri, yapım teknikleri ve varsa süsleme öğeleri, Şekil 11'e özel atıfla ayrıntılı olarak anlatılmaktadır.
+
+Şekil 11. 1, 2, 3, 4, 5 ve 6 numaralı evlerin tavan görüntüleri
+
+§ 12
+A.2.2. Merdivenler
+
+Katlar arasındaki ahşap merdivenler, alt kısımları çoğunlukla kapalı olan geleneksel Türk evlerinin aksine kirişlerle (limonlarla) taşınmaktadır. Şekil 12'de 1, 2, 3, 4, 5 ve 6 numaralı evlerin merdiven görüntüleri yer almaktadır. 1, 2, 3, 4 ve 6 numaralı evlerin merdivenleri ahşap yarı dönel merdivenlerdir. 5 numaralı evin merdiveninin tek kollu olduğu görülmektedir. 2 ve 5 numaralı evlerin merdiven korkulukları kesitte dairesel olup oyma işlidir.
+
+Şekil 12. 1, 2, 3, 4, 5 ve 6 Numaralı Evlerin Merdiven Görüntüleri
+
+A.2.3. Kapı Özellikleri
+
+İncelenen evlerde ana giriş kapıları genellikle çift kanatlı ve ahşaptır. Bu kapıların metal kulpları ve diğer bileşenlerinde genellikle süsleme bulunmamaktadır. 1 numaralı evde, hiçbir süsleme içermeyen, 200*190 cm ölçülerinde çift kanatlı ahşap bir kapı bulunduğu görülmüştür. 2 numaralı evin dış kapısının 85*200 cm ve 90*190 cm ölçülerinde olduğu ve tamamen ahşap tahta ile çakma tekniğiyle yapıldığı tespit edilmiştir. 3 numaralı eve 80*190 cm ölçülerinde tek kanatlı bir ahşap kapıdan girildiği ve kapının iç yüzeyinin üç ahşap kuşakla birbirine bağlandığı belirlenmiştir. 4 numaralı evin oda kapılarının ahşap ve tek kanatlı olduğu, 5 numaralı evin giriş kapısının ise 230*210 cm ölçülerinde olduğu ve çakma tekniğiyle yapıldığı tespit edilmiştir. Ayrıca 5 numaralı ev, günümüze özgünlüğünü koruyarak ulaşmış bir kapı nişinde yer almaktadır. Bu sayede cepheye derinlik duygusu kazandırılmış, giriş de dış etkilere karşı daha korunaklı hale getirilmiştir. Camlı, ahşap, çift kanatlı kapının iki de aydınlık penceresi vardır. Kapıda süsleme bulunmamakta olup kulpları metaldendir. 6 numaralı evin ise 160*220 cm ölçülerinde, ahşap, çift kanatlı bir kapıya sahip olduğu belirlenmiştir. Şekil 13'te 1, 2, 3, 4, 5 ve 6 numaralı evlerin ana giriş kapısı görüntüleri verilmektedir.
+
+§ 13
+Şekil 13. 1, 2, 3, 4, 5 ve 6 No'lu Evlerin Ana Giriş Kapıları
+
+A.2.4. Pencere Özellikleri
+
+Odaların güney cephelerinde, güneş ışığından ve manzaradan azami ölçüde yararlanmak amacıyla diğer cephelere kıyasla daha fazla pencere bulunduğu görülmüştür. Şekil 14'te 1, 2, 3, 4, 5 ve 6 No'lu evlerin pencere görselleri verilmiştir. Pencere türleri incelendiğinde, üst katlarda geleneksel Türk evlerinde sıkça rastlanan, dikey yönde açılan tek kanatlı ahşap sürme pencerelerin yaygın olarak kullanıldığı belirlenmiştir (Şekil 14. 1., 4., 5. ve 6.). Zorunlu işlevleri bulunmayan bodrum ve zemin katlarda ise sürme pencereler yerine tek veya çift kanatlı pencereler kullanılmıştır (Şekil 14.2.). Bu bağlamda, geleneksel Türk evlerinde üst katlara uygulanan özenli tasarımların Konuralp evlerine de yansıdığı görülebilmektedir.
+
+Bazı evlerde, odalara ışık girmesini sağlamak üzere yaşama alanına bakan duvarlara ahşap iç pencereler yerleştirilmiştir (Şekil 14.3.). İç pencerelerin Konuralp evlerinde sıkça görülmesi, bu evlerin geleneksel Türk evleriyle paylaştığı bir diğer benzerliktir. Şekil 14'te 1, 2, 3, 4, 5 ve 6 No'lu evlerin pencere görselleri verilmiştir.
+
+Şekil 14. 1, 2, 3, 4, 5 ve 6 No'lu Evlerin Pencereleri
+
+§ 14
+A.2.5. Ocak ve Dolaplar
+
+Sofanın iki yanında sıralanan odalarda, yöresel adıyla "ocak" olarak anılan en az bir ocak taşı ve ocağın her iki yanında çeşitli ihtiyaçları karşılamak üzere tasarlanmış dolaplar bulunmuştur. Ocaklar dairesel biçimlidir ve süslemesizdir. Değişen yaşam koşulları nedeniyle, başlangıçta ısınma amacıyla kullanılan ocaklar işlevini yitirmiştir. Isınma ihtiyacı, ocağın üzerindeki deliğe soba borusu bağlanarak karşılanmaya çalışılmıştır. Ocağın yanındaki dolaplar banyo, gardırop, kiler ve mutfak gibi işlevler görmektedir. Ancak banyo olarak tasarlanan dolaplar zamanla işlevini yitirmiştir. Bu durum, banyoların planın farklı bölümlerinde çözülmesiyle ilişkilendirilebilir. Ocağın ve dolapların bulunduğu duvar, oda kapısının açılış yönünde konumlanmıştır. Duvarın oda giriş kapısının bulunduğu duvarla kurduğu bu bağlantı, geleneksel Türk evlerini anımsatmaktadır. Şekil 15'te 2, 3, 5 ve 6 numaralı evlerde bulunan geleneksel ocak ve dolapların görüntüleri yer almaktadır.
+
+Şekil 15. 2, 3, 5 ve 6 Numaralı Evlerdeki Geleneksel Ocaklar ve Dolaplar
+
+IV. SONUÇ
+
+Günümüze kadar ulaşabilmiş olan Konuralp mahallesi için tarihî dokunun ve taşınmaz kültür varlıklarının geleneksel kimliğini koruyarak muhafaza edilmesi büyük önem taşımaktadır. Yok olma riskiyle karşı karşıya olan Konuralp'taki askerî, dinî ve sivil mimarlık yapıları korunmalı ve yaşatılmalıdır. Giderek daha fazla tehlike altına giren Konuralp'taki tescilli evler, bölgenin ihtiyaçları göz önünde bulundurularak tarihî dokuyu bozmayan restorasyon çalışmalarından geçirilmelidir.
+
+Çalışma sonucunda, incelenen evlerden elde edilen bilgilere göre; coğrafi, toplumsal ve tarihsel etkenlerden etkilenen yapı-sokak ilişkisinin, plan tipinin, cephe özelliklerinin ve yapı malzemesi seçiminin geleneksel Türk evi anlayışına benzer olduğu belirlenmiştir.
+
+TEŞEKKÜR: Bu çalışma, 2019 yılında Düzce Üniversitesi Fen Bilimleri Enstitüsü tarafından kabul edilen "Geleneksel Türk Evi Mimarisinin İncelenmesi: Düzce, Konuralp Örneği" başlıklı tezden türetilmiştir.
+
+V. KAYNAKLAR
+
+[1] H. Karpuz, "Türk evi," Türk Yurdu Dergisi, c. 31, sy. 290, ss. 55-63, 2011.
+
+[2] Ş. Gürsoy, Y. Turcan, K. Şık., "Ahşap yapıların deprem yükleri altında farklı yönetmeliklere göre tasarımlarının karşılaştırılması," Sakarya Uluslararası Deprem Mühendisliği Sempozyumu
+
+§ 15
+1231
+
+"Marmara Depremi'nin İlk On Yılında Çıkarılan Dersler", 1-3 Ekim, Kocaeli, Türkiye, 2009, 8-18.
+
+[3] M. Saatci, Ş. Gürsoy, Y. Turcan, "Türkiye'de kullanılan farklı geleneksel ahşap taşıyıcı sistem türlerinin yapı davranışına etkilerinin incelenmesi," ICONARP Uluslararası Mimarlık ve Planlama Dergisi, 10 (1), 2022, ss. 179-202.
+
+[4] M. Larousse, "Ev" maddesi, 4 C., Meydan Yayıncılık, İstanbul, Türkiye, 1990.
+
+[5] D. Hasol, Ansiklopedik mimarlık sözlüğü, Yem Yayınları, İstanbul, Türkiye, no. 184, 1990.
+
+[6] C. E. Arseven, Türk sanatı tarihi, Maarif Yayınları, VII. Fasikül, İstanbul, Türkiye, s. 535.
+
+[7] Ö. N. Soykan, "Ev üstüne felsefece bir deneme," Cogito Dergisi, no. 18, ss. 101-112, 1999.
+
+[8] Y. Göğebakan, "Değerli özelliklere sahip geleneksel Türk evinin oluşumunu belirleyen etkenler ve bu evlerin genel özellikleri," İnönü Üniversitesi Kültür ve Sanat Dergisi, c. 1, no. 1, ss. 41-55, 2015.
+
+[9] D. Kuban, Sanat tarihimizin sorunları, Çağdaş Yayınları, İstanbul, 1975.
+
+[10] M. M. Önal, S. Çellek, "Anadolu'daki geleneksel Türk evleri ve yapısal özellikleri, örnek çalışma: Yozgat ve Kırşehir," Uluslararası Bozok Sempozyumu, Yozgat, Türkiye, 2016, ss. 315-331.
+
+[11] S. Başlılar Altun, "Geleneksel Türk evleri, kullanılan yapı malzemeleri, yapı elemanları ve yapım teknikleri," Yüksek lisans tezi, Mimarlık, Fen Bilimleri Enstitüsü, Karadeniz Teknik Üniversitesi, Trabzon, Türkiye, 2008.
+
+[12] Y. Gök, A. Kayserili, "Erzurum geleneksel evlerinin kültürel coğrafya açısından incelenmesi," Doğu Coğrafya Dergisi, c. 18, no. 30, ss. 175-216, 2014.
+
+[13] C. Karagülle, "Konut tasarım sürecinde yerel verilerin değerlendirilmesi: Mardin örneği," Doktora tezi, Mimarlık, Fen Bilimleri Enstitüsü, İstanbul Teknik Üniversitesi, İstanbul, Türkiye, 2009.
+
+[14] M. Baran, M. Yıldırım, "Geleneksel Türk evi ve renk kullanımı," Elektronik Sosyal Bilimler Dergisi, c. 7, sayı 26, ss. 223-234, 2008.
+
+[15] Ö. Küçükerman, "Mekânsal kimlik arayışında Türk evi," Türkiye Turing ve Otomobil Kurumu, 2. baskı, İstanbul, Türkiye, 1985.
+
+[16] Y. Arat, "Geleneksel Türk evi iç mekân bileşenlerinin antropometrik verilere dayalı analizi; Konya evleri," Doktora tezi, Mimarlık, Fen Bilimleri Enstitüsü, Selçuk Üniversitesi, Konya, Türkiye, 2011.
+
+[17] M. Davulcu, "Bartın kırsal yerleşimlerinde halk mimarisi," TURUK Uluslararası Dil, Edebiyat ve Halkbilim Araştırmaları Dergisi, yıl 4, no. 8, ss. 93-144, 2016.
+
+[18] G. Yeler, "Konut mimarisinde ekolojik ve sosyo-kültürel faktörlerin analizi," Yüksek lisans tezi, Mimarlık, Fen Bilimleri Enstitüsü, Trakya Üniversitesi, Edirne, Türkiye, 2004.
+
+[19] E. B. Burkut, "Osmanlı / Türk evi mekân kurgusunun modern konut mimarisinde okunması (Wright, Corbusier, Eldem ve Cansever'in evleri)," Yüksek lisans tezi, Mimarlık, Mühendislik ve Fen Enstitüsü, Fatih Sultan Mehmet Vakıf Üniversitesi, İstanbul, 2014.
+
+§ 16
+[20] 
+K.H. Yıldırım, M. Lütfi, "Türk yaşam kültürünün geleneksel Türk evlerindeki yansımaları," 4. Uluslararası Türk Kültürü ve Sanatı Kongresi/Sanat Etkinliği, Mısır, 2009, ss. 114-120.
+
+[21] 
+M. E. Coşkun, "Türk evlerinde yapı malzemeleri ve teknikleri," Yüksek lisans tezi, Mimarlık, Fen Bilimleri Enstitüsü, Haliç Üniversitesi, İstanbul, Türkiye, 2013.
+
+[22] 
+S. Oymael, H. K. Çakır, Ö. Sallı Bideci, "Geleneksel mimari uygulamaların yorumlanması," 6. Uluslararası İleri Teknolojiler Sempozyumu (IATS'11), Elazığ, Türkiye, 2011, ss. 75-80.
+
+[23] 
+S. G. Bozkurt, "19. yüzyıl Osmanlı konut mimarisinde iç mekân donanımının Safranbolu evleri örneğinde incelenmesi," İstanbul Üniversitesi Orman Fakültesi Dergisi, c. 62, sayı 2, ss. 37-70, 2013.
+
+[24] 
+D. Kuban, "Türk 'Hayat'lı Evi," Eren Yayıncılık, İstanbul, Türkiye, 1995.
+
+[25] 
+H. Yürekli ve F. Yürekli, Türk evi: Kısa bir yeniden değerlendirme, Yapı-Endüstri Merkezi Yayınları, İstanbul, Türkiye, 2005.
+
+[26] 
+E. Aksoy, "Orta mekân: Türk sivil mimarisinde temel kuruluş prensibi," Mimarlık ve Sanat Dergisi, c. 20, ss. 39-92, 1963.
+
+[27] 
+D. Özakbaş, "1923-1940 yılları arasında İstanbul konut mimarisinin gelişim süreci," Akademik Sosyal Bilimler Araştırmaları Dergisi, Uluslararası Sosyal Bilimler Dergisi, c. 40, ss. 283-309, 2015.
+
+[28] 
+N. Bayazıt, "Safranbolu evlerinin plan tipolojisi ve kullanıcı ihtiyaçları hiyerarşisi," Tasarım+Kuram Dergisi, c. 10, sayı 17, ss. 1-15, 2014.
+
+[29] 
+H. Ürer, "Eskigediz'deki geleneksel Türk evinin cephe sistemleri," Sanat Tarihi Dergisi, c. 22, sayı 2, ss. 189-230, 2013.
+
+[30] 
+S. H. Eldem, Türk evi plan tipleri, İTÜ Mimarlık Fakültesi Yayınları, 2. Baskı, İstanbul, Türkiye, s. 10, 1968.
+
+[31] 
+Y. Çetin, "Geleneksel Türk evinde cumba," Sanat Tarihi Dergisi, c. 15, sayı 2, ss. 18-27, 2006.
+
+[32] 
+B. Kahraman, "Geleneksel Türk evinde ahşap iç mimari elemanlar," Yüksek lisans tezi, Fen Bilimleri Enstitüsü, Mimar Sinan Üniversitesi, İstanbul, 1997.
+
+[33] 
+R. Naumann, Eski Anadolu mimarlığı, Türk Tarih Kurumu Yayınları, Ankara, 1991.
+
+[34] 
+H. Tayla, "Geleneksel Türk mimarisinde yapı sistem ve elemanları," Anıt, Çevre ve Turizm Değerlerini Koruma Vakfı, İstanbul, Türkiye, 2007.
+
+[35] 
+T. Çobancaoğlu, "Türkiye'de ahşap evin bölgelere göre yapısal olarak incelenmesi ve restorasyonlarında yöntem," Doktora tezi, Mimarlık, Fen Bilimleri Enstitüsü, Mimar Sinan Üniversitesi, İstanbul, Türkiye, 1998.
+
+[36] 
+K. Güler, A. C. Bilge, "Doğu Karadeniz Bölgesi'nde ahşap iskelet yapı geleneği ve koruma sorunları," Geleneksel Ahşap Yapıların Restorasyonu ve Korunması Sempozyumu, İstanbul, Türkiye, ss. 178-193, 2013.

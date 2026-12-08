@@ -1,0 +1,324 @@
+§ 1
+Alıntı: Sallı Bideci, Ö.; Sabuncu, B. Geleneksel Yapı Malzemelerinin Analizi: Konuralp, Düzce-Türkiye'de Onarım Uygulamaları Üzerine Bir Vaka Çalışması. Architecture 2024, 4, 763–777.
+
+Makale
+
+Geleneksel Yapı Malzemelerinin Analizi: Konuralp, Düzce-Türkiye'de Onarım Uygulamaları Üzerine Bir Vaka Çalışması
+
+Özlem Sallı Bideci 1,* ve Büşra Sabuncu 2
+
+1 Sanat, Tasarım ve Mimarlık Fakültesi, Düzce Üniversitesi, 81600 Düzce, Türkiye
+2 Fen Bilimleri Enstitüsü, Düzce Üniversitesi, 81600 Düzce, Türkiye
+
+Özet: Geleneksel yapıların onarım ve restorasyonu sırasında uygulanan bazı yanlış kararlar ve hatalı uygulamalar, onarımda kullanılan malzemeler nedeniyle yapılara daha fazla zarar vermektedir. Bu çalışmanın amacı, Konuralp bölgesindeki geleneksel yapıların onarımında malzeme seçimi için kimyasal ve petrografik analizler yoluyla bilimsel bir temel oluşturmaktır. Bu çalışmada, Düzce İli Konuralp Mahallesi'nde özgün yapısal özelliklerini koruyarak günümüze ulaşmış ve geleneksel konut özelliklerini yansıtan tescilli bir yapıdan tuğla, harç, sıva ve ahşap örnekleri alınmıştır. Örnekler üzerinde kimyasal ve petrografik analizler yapılmıştır. Bu analizler doğrultusunda, geleneksel yapıların onarım ve yeniden kullanım süreçlerinde malzeme özelliklerinin seçimi için bilimsel bir temel oluşturulmuş ve Konuralp'teki geleneksel yapılara özgü malzemelerin analizine yönelik öneriler getirilmiştir.
+
+Anahtar Kelimeler: geleneksel yapı; imalat teknikleri; disiplinlerarası iş birliği; Konuralp; malzeme analizi
+
+1. Giriş
+
+Kültürel miras, bir toplumu oluşturan kültür unsurlarının sürekliliğini simgeler. Yenilenemeyen ve yeniden üretilemeyen kültürel mirasın gelecek nesillere aktarılması toplumsal bir sorumluluktur. Mimari miras, bütüncül koruma mevzuatına göre korunması gereken tüm yapıları ve yapı gruplarını kapsar; çeşitli ölçeklere ve eşsiz değerlere sahiptir [1].
+
+Kültürel mimari mirasımızın bir parçası olan ve değer taşıyan geleneksel yapılarımız, Anadolu'nun farklı bölgelerinde değişen yapım sistemleri ve malzeme özellikleriyle inşa edilmiştir. Koruma yaklaşımlarına rağmen, geleneksel yapılarda zaman içinde meydana gelen yapısal hasarlar ile uygunsuz yöntem ve malzemelerle yapılan onarımlar sorunlara yol açmıştır. Bu nedenle, yeniden üretilemeyen geleneksel kültürel mirasımız Anadolu'nun her köşesinde var olma mücadelesi vermektedir. Bununla birlikte, sürdürülebilirliği dönüşüm ve uygun koruma politikaları yoluyla sağlanabilir.
+
+Koruma ve onarımda yanlış malzeme seçiminden kaynaklanabilecek hasarların önlenmesi, yapının özgün malzemelerinin kimyasal, fiziksel ve mekanik özelliklerinin belirlenmesi ve onarımda kullanılacak malzemenin analiz sonuçlarına göre üretilmesi suretiyle yapısal ve kültürel sürekliliğin sağlanması önemlidir [2]. Arslan ve arkadaşları, Düzce Konuralp Çiftepınarlar Mahallesi sınırları içinde, I. Derece arkeolojik sit alanı sınırları içinde yer alan bir antik tiyatroyu ve çevresindeki tescilli yapıları incelemişlerdir. Tiyatro çevresindeki tarihî dokunun sokak ve zemin dokusunda varlığını koruduğu sonucuna varmışlardır. Ancak betonarme kullanılarak yapılan yeni yapıların, yerleşimin genel özelliği olan ahşap karkas–yarı yığma (hımış) yapım tekniği üzerinde olumsuz etkisi olmuştur [3]. Tuna, bütüncül bir koruma yaklaşımını şu çerçevede sundu:
+
+§ 2
+Düzce Konuralp arkeoloji parkının, çevredeki yapıların mevcut koruma alanıyla bütünleşerek sosyal, kültürel ve ticari bir ortam içinde ele alınması hedeflenmektedir [4].
+
+Geleneksel ve tarihî yapı malzemelerinin özelliklerini tanımlamak ve bu malzemelerin yeniden üretimine katkı sağlamak amacıyla çeşitli çalışmalar yapılmıştır. Karabulut, Doğu Karadeniz Bölgesi'nde Trabzon Akçaabat Orta Mahallesi'ndeki geleneksel evlerden alınan iç sıva, dış sıva ve taş örneklerine fiziksel, mekanik ve kimyasal analizler uygulayarak bazı yapı malzemelerinin standartlarla uyumunu bilimsel veriler ışığında belgelemiştir [5]. Koç, Bursa Gölyazı Bölgesi'nin yapısal özelliklerini belgelemek amacıyla bir yerleşimdeki yapıların sistem ve malzeme özelliklerini incelemiştir. Seçilen yapılardan alınan tuğla, harç, ahşap ve taş örnekleri üzerinde fiziksel, mekanik ve kimyasal analizler yapılmış, örneklerin karşılaştırmalı sonuçları paylaşılmıştır [6].
+
+Malzemelerin yapısal özellikleri belirlenerek yeni yapı malzemeleri üretilirken, ham maddelerle uyumlu katkılar kullanılarak malzeme üretimini mümkün kılan çalışmalar da yapılmıştır. Bu anlayışla hareket eden Çağlar, yıkılması planlanan Kastamonu geleneksel evlerinde dış duvar dolgu malzemesi olarak kullanılan karışık tuğlanın özelliklerini iyileştirmeyi amaçlamıştır. Çalışma sonucunda, karışık tuğla üretiminde bor atığı katkısının kullanılabileceği belirlenmiştir [7]. Şahin, 19. yüzyıla ait Bab-ı Seraskeri Hastanesi'nin (İstanbul Üniversitesi Siyasal Bilgiler Fakültesi) inşasında kullanılan tuğlaların karakterizasyonunu belirlemek için, yapının restorasyonu ve farklı dönemlerdeki müdahaleleriyle birlikte, farklı dönemlere ait yapılardan alınan tuğla, harç ve sıva örnekleri üzerinde kapsamlı analizler yapmıştır. Test sonuçları, farklı dönemlerde kullanılan örneklerin farklı fiziksel ve mekanik özellikler gösterdiğini ve mineralojik yapılarının farklılaştığını ortaya koymuştur [8]. Sayın tarafından aynı yapıya ait harç, sıva ve ahşap malzemeler üzerinde yürütülen bir başka çalışmada kimyasal ve mineralojik analizler yapılmıştır. Ahşap örnekler petrografik analizle tanımlanmıştır. Harç ve sıvaların protein–yağ aktivite testleri ile suda çözünen tuzları analiz edilmiştir. Asitte kayıp, ateşte kayıp, petrografik analizler ile bağlayıcı–agrega tanımları ve içerikleri belirlenmiş, onarımda kullanılacak malzemelere yönelik önerilerde bulunulmuştur [9]. Akbulut Ekşi'nin, tarihî yapıların rehabilitasyonunda kullanılan kireç harçlarının yapıdaki özgün malzemelerle oluşturulan harçlarla uyumunu araştırdığı çalışmada, silis esaslı kum ve tuğla kırığı olmak üzere iki farklı agrega türünün kullanılması ve bağlayıcı olarak kireç, silis dumanı, uçucu kül, cüruf ve tuğla tozu gibi puzolanik özelliğe sahip malzemelerin kullanılması yönünde harç seçimine ilişkin öneriler verilmiştir [10]. Gür, tarihî yapılardaki onarımlar için puzolan katkılı hidrolik kireç esaslı harç üretiminin uygulanabilirliğini araştırmıştır. Üretilen örneklerin farklı puzolan türlerinde farklı sonuçlar verdiği, üretilen onarım harçlarının özgün yapı malzemelerine benzer fiziksel özellikler gösterdiği sonucuna varılmıştır [11]. Bir çalışmada Ozgunler ve Ozgunler, tarihî yapıların onarımında kullanılmak üzere geleneksel kireç esaslı harçların yerel malzemelerle yeniden üretilerek kullanılabilirliğini incelemiştir. Puzolan katkılı bir onarım harcı üretilmiş ve özelliklerinin özgün harçlarınkine benzer olduğu sonucuna varılmıştır [12].
+
+Bu çalışmada, Düzce ili Konuralp Mahallesi Kaleler Caddesi'nde, 1766 numaralı parselde yer alan ve özgün yapısal özelliklerini günümüze kadar koruyan geleneksel bir yapıdan alınan malzeme örnekleri üzerinde kimyasal ve petrografik analizler yapılmıştır. Elde edilen bulgular, onarım süreçlerinde malzeme seçimine yönelik öneriler sunmaktadır. Elde edilen veriler, yapıların restorasyon ve yeniden kullanım süreçlerinde malzeme seçimine yön vermek için kullanılabilir ve bilimsel çerçeveye katkı sağlar.
+
+§ 3
+2. Materyal ve Yöntemler
+
+2.1. Materyal
+
+Düzce'nin Konuralp Mahallesi'nde 1766 numaralı parsel üzerinde bulunan yapı, Kocaeli Kültür Varlıklarını Koruma Bölge Kurulu'nun 13 Mart 2013 tarihli ve 889 sayılı kararıyla 2. Derece arkeolojik sit alanı olarak ilan edilen alanın sınırları içinde yer almaktadır. Konuralp'in Çifte Pınarlar mevkiindeki parselde bulunan yapı ise aynı kurulun 30 Eylül 2015 tarihli ve 2221 sayılı kararıyla 2. Grup kültür varlığı olarak tescil edilmiştir. Söz konusu parselin konum haritası ve konumuna ilişkin bir görsel Şekil 1'de gösterilmiştir.
+
+Şekil 1. Söz konusu parselin konum haritası ve konumuna ilişkin görsel.
+
+2.1.1. 1766 Numaralı Parseldeki Yapı
+
+Konuralp Merkez Camii yapının güneydoğusunda, Prusias ad Hypium Antik Tiyatrosu ise kuzeydoğusunda yer almaktadır. Zemin kat ve birinci kattan oluşan iki katlı ev, ahşap çatı sistemiyle inşa edilmiş olup dolgu malzemesi olarak ahşap kullanılmıştır. Ahşap elemanlar arasında dolgu harcı olarak kerpiç kullanılmıştır. İç ve dış duvarlarda çamur sıva üzerine boya uygulanmıştır. Yapının kuşbakışı görünümü, planları, kesiti ve yerleşim planları Şekil 2'de verilmiştir.
+
+§ 4
+Şekil 2. Yapının kuşbakışı görünümü, planları, kesiti ve yerleşim planları.
+
+2.1.2. 1766 Nolu Parselden Alınan Örnekler
+
+Yapının genel strüktürü, ahşap çerçeveler arasında ahşap dolgudan oluşmaktadır. Dolgu ahşapla yapılan bölümlerde bağlayıcı olarak dolgu harcı kullanılmıştır. Yapının doğu cephesinden ahşaplar arasındaki dolgu harcından, kuzey cephesinden dış sıvadan, iç mekândan ise iç sıvadan örnek alınmıştır. Alınan örnekler Şekil 3'te gösterilmiştir.
+
+(a) (b) (c)
+
+Şekil 3. 1766 numaralı yapıya ait harç ve sıva örnekleri: (a) H5 numaralı iç sıva, (b) H6 numaralı dış sıva ve (c) H7 numaralı dolgu harcı.
+
+Geleneksel Türk evlerinde, genellikle odalarda bulunan ocakların yanında yüklük/gömme dolap adı verilen alanlar sıkça yer almaktadır. Bu gömme dolaplar yapım sırasında planlamaya dâhil edilmiştir. Odalardan birindeki dolapta kullanılan ahşabın türünü belirlemek amacıyla yapıdan örnekler alınmıştır. Yapının taş kaidesi yeterince yüksek değildir; bu durum döşeme kaplamasının zemine çok yakın yapılmasına yol açmış ve bazı yerlerde döşeme kaplamaları çökmüş ve çürümüştür. Türünü belirlemek amacıyla yapının bir odasından döşeme kaplaması örneği alınmıştır. Ahşap örnekleri Şekil 4'te gösterilmiştir.
+
+§ 5
+Şekil 4. Ahşap örnek görüntüleri: (a) dolap doğraması ve (b) zemin kaplaması.
+
+Örnek alımı sırasında sistemli ilerlemek ve alınan örneklerin yerlerini kaydetmek için Düzce Belediyesi'nden [13] temin edilen yapının rölöve çizimleri kullanılmıştır. Şekil 5'te zemin kat örnekleme paftaları gösterilmektedir.
+
+Şekil 5. 1766 numaralı parsel. Zemin kat örnek numaraları plan üzerinde verilmiştir.
+
+Yapıdan alınan örneklerin tanımları ve kodlama sistemi ile bu örneklerin ait olduğu yapıyı gösteren liste Tablo 1'de verilmiştir.
+
+Tablo 1. Örnek kodları ve yapılar.
+
+Örnek Kodu: H5 – Tür: İç sıva – Yapı: 1766 numaralı parsel
+
+A2 – Ahşap dolap doğraması
+
+A3 – Ahşap zemin kaplaması
+
+H6 – Dış sıva
+
+H7 – Dolgu harcı
+
+§ 6
+2.2. Yöntem
+
+Düzce-Türkiye'deki Konuralp Mahallesi'nde bulunan tescilli yapılardan harç, iç sıva, dış sıva ve ahşap örnekleri alınmıştır. Analizler kapsamında harç ve sıva örnekleri üzerinde asitte çözünme kaybı, kızdırma kaybı, elek analizi (5000 µ, 2500 µ, 1000 µ, 500 µ, 250 µ, 125 µ ve 63 µ elekler ile), protein–yağ testleri ve tuz testleri yapılmıştır. Asitte çözünme kaybı: Harçlardaki kalsiyum karbonat bağlayıcıların miktarı, hidroklorik asit kullanılarak çözündürme yoluyla analiz edilir. Bu işlemde yaklaşık 20–30 g ağırlığındaki bir numune, önce serbest nemi de dahil olmak üzere etüvde 105 °C'de sabit ağırlığa ulaşana kadar kurutulur ve tartılır. Ardından numune, hacimce %10'luk hidroklorik asit (HCl) ile muamele edilir ve reaksiyon tamamlanana kadar işleme devam edilir. Reaksiyondan sonra asitte çözünmeyen agregalar, nötrleşmeleri için saf suyla yıkanır ve 105 °C'de dört saat kurutulur. Geriye kalan kuru kütle kaydedilir. Kızdırma kaybı analizinde, toz haline getirilmiş numune ağırlığı bilinen bir kaba konur ve sabit ağırlığa ulaşana kadar 105 °C'de kurutulduktan sonra tartılır. Numune daha sonra sırasıyla 550 °C ve 1050 °C'de ısıtılır ve her aşamadaki ağırlık kayıpları kaydedilir. 105 °C'de gözlenen ağırlık kaybı, numunedeki serbest nem miktarını gösterir. 550 °C'ye ısıtıldıktan sonraki ağırlık kaybı, moleküler suyun ve organik maddenin uzaklaşmasına karşılık gelir. 1050 °C'ye ısıtıldıktan sonraki ağırlık kaybı, numunedeki kalsiyum karbonat (CaCO3) miktarıyla ilişkili olan karbondioksit (CO2) salınımına bağlanır. 1050 °C'de CaCO3 → CaO + CO2 reaksiyonu gerçekleşir; bu da kalsiyum karbonatın ayrışmasına ve karbondioksit gazının açığa çıkmasına yol açar. Kalsiyum karbonat miktarı, ilgili bileşiklerin molekül ağırlıkları esas alınarak hesaplanır.
+
+Tuz testleri için toz haline getirilmiş numunelerden 1 g alınarak 100 mL saf suyla karıştırılır ve süspansiyon oluşturulur; bunun iletkenliği bir kondüktometre ile ölçülür, ardından süspansiyon süzülür. Kalan stok çözeltiye, klorür (Cl−), nitrat (NO3−), sülfat (SO42−) ve karbonat (CO32−) gibi suda çözünen tuzların varlığını belirlemek için damlatma (spot) testleri uygulanır. [14]'te belirtilen yöntemlere göre tuz testleri şu şekilde yürütülür:
+
+Klorür (Cl−) testi için çözeltiden 5 mL iki ayrı deney tüpüne konur ve biri kontrol numunesi olarak kullanılır. Diğer tüpe 1–2 damla nitrik asit ve 2–3 damla gümüş nitrat çözeltisi eklenir. Cl−(aq) + Ag+(aq) → AgCl(k) reaksiyonuyla (Kçç = 1,8 × 10−10) beyaz gümüş klorür çökeleği oluşursa, bu klorür varlığını gösterir. Deniz suyu, iyi yıkanmamış deniz kumu ve çimento gibi malzemeler klorür tuzlarının oluşumuna yol açabilir.
+
+Sülfat (SO42−) ve karbonat (CO32−) testleri için çözeltiden 5 mL iki ayrı deney tüpüne konur ve biri kontrol numunesi olarak kullanılır. Diğer tüpe 2–3 damla baryum klorür (BaCl2) çözeltisi eklenir. Beyaz çökelek oluşması, SO42−(aq) + Ba2+(aq) → BaSO4(k) (Kçç = 1,1 × 10−10) ve CO32−(aq) + Ba2+(aq) → BaCO4(k) (Kçç = 5,1 × 10−10) reaksiyonlarında görüldüğü üzere sülfat veya karbonat varlığını gösterir. Sıcaklık, nem ve rüzgâr gibi etkenlerle yapı malzemelerinin yüzeylerine taşınan sülfat tuzları, malzemelerde önemli kimyasal hasara yol açabilir [14].
+
+Nitrat (NO3−) testi için, stok çözeltiden 1–2 damla difenilamin kristali üzerine damlatılıp kurumaya bırakıldıktan sonra 1–2 damla derişik sülfürik asit eklenir. Mavi renk görülmesi nitrat varlığını gösterir.
+
+Toz haline getirilmiş harç ve sıva numuneleri üzerinde tuz testleri için hazırlanan çözeltilerin elektriksel iletkenliğini belirlemek amacıyla iletkenlik ölçümleri yapılmıştır. Stok çözeltiyi hazırlamak için kullanılan suyun elektriksel iletkenliği düşük olduğundan (8–10 µS), numunelerin iletkenlik potansiyeli tuz içeriğinden kaynaklanmaktadır. Çözeltide tespit edilen suda çözünen tuzların iletkenlik değeri, kondüktometrenin özgül faktörüne göre hesaplanır ve alınan numune miktarına oranlanır.
+
+§ 7
+Testler, [14]'te ana hatlarıyla verilen kurum içi yöntem prosedürlerine göre yapılmıştır. Protein testinde, bir ucu kapalı bir kılcal tüpe az miktarda toz numune konur ve açık uca reaktife batırılmış bir filtre kâğıdı yerleştirilir. Ardından numune ısıtılır; filtre kâğıdında pembe-mor rengin görülmesi numunede protein bulunduğunu gösterir. Yağ testinde ise toz numune bir saat camı gibi cam bir yüzeye konur ve az miktarda bakır sülfat (CuSO4) kristali ile birkaç damla hidrojen peroksit (H2O2) ile tepkimeye sokulur. Ardından derişik amonyak (NH3) eklenmesi, kalıcı bir sabun köpüğü oluşumuna yol açar; bu da yağ ya da yağ asitlerinin varlığını gösterir [14].
+
+Numunelerin ince ve kalın kesitleri hazırlanarak yapılan petrografik analiz, agregaların ve minerallerin belirlenmesi ve dokusal özelliklerinin tespit edilmesi amacıyla stereo mikroskop ve polarizan mikroskop ile gerçekleştirilmiştir. Petrografik analiz için malzemelerin makroskobik ve mikroskobik incelemeleri TS EN 12407 [15] ve TS EN 12440 [16] standartlarına uygun olarak yapılmıştır. Numunelerin petrografik incelemesi için kesit hazırlama işlemi METKON GEOFORM (Metkon, Bursa, Türkiye) kesit hazırlama cihazı ile yapılmıştır. Stereo mikroskop görüntülemesi, Nikon SMZ 800 mikroskop (Nicon, Tokyo, Japonya) ve mikroskoba entegre TOUPCAM E3ISPM20000KPA kamera (ToupTek, Hangzhou, Çin) ile gerçekleştirilmiştir. Polarizan mikroskop görüntülemesi, Nikon Eclipse Ci-POL mikroskop (Nikon, Tokyo, Japonya) ve mikroskoba entegre Imaging Source DFK NME33UX265 kamera (The Imaging Source, Charlotte, Amerika Birleşik Devletleri) ile yapılmıştır. Ağaç türü tayini için numune hazırlama LEICA SM 2400 mikrotom (Leica, Wetzlar, Almanya) ile yapılmış, görüntüleme ise Zen/Zencore programı kullanılarak Carl Zeiss AxioscopeA1 mikroskop (Carl Zeiss Microscopy GmbH, Jena, Almanya) ve mikroskoba entegre Carl Zeiss Microimaging Axiocam HRC kamera (Carl Zeiss Microscopy GmbH, Jena, Almanya) ile gerçekleştirilmiştir. Harç ve sıvaların kimyasal, petrografik ve SEM-EDS (EDX) analizleri ile ahşap malzemelerin tür tayini analizleri, İstanbul Büyükşehir Belediyesi Kültür Varlıkları Daire Başkanlığı Koruma Uygulama ve Denetim Müdürlüğü'nün belirttiği kurum içi yöntemlere göre Restorasyon ve Koruma Laboratuvarı'nda yapılmıştır [14]. Tuğla numunelerinin fiziksel testleri ise Düzce Üniversitesi İnşaat Mühendisliği Bölümü Malzeme Laboratuvarı'nda gerçekleştirilmiştir.
+
+3. Bulgular ve Tartışma
+
+3.1. Kimyasal Analiz
+
+Her iki yapıdan alınan harç ve sıva numuneleri üzerinde yanma kaybı, asit kaybı, asit kaybı sonrası elek analizi, tuz testleri ve protein-yağ testleri yapılmıştır. Yanma kaybı ve asit kaybı sonuçları sırasıyla Tablo 2 ve 3'te verilmiştir. Numune, asit karşısında değişime uğramayan kısımların iri-ince dane boyutu dağılımını belirlemek için elek analizine tabi tutulmuş olup bu analizin sonuçları Şekil 6'da sunulmuştur.
+
+Tablo 2. Harç ve sıvaların yanma kaybı analiz sonuçları.
+
+Yanma Kaybı (%)
+Numune Kodu
+Nem
+550 ◦C
+CaCO3
+H5 (İç sıva)
+3,04
+5,13
+9,73
+H6 (Dış sıva)
+2,56
+5,26
+19,55
+H7 (Dolgu harcı)
+2,66
+5,53
+10,60
+
+§ 8
+Tablo 3. Harç ve sıvaların asitte çözünme kaybı analiz sonuçları.
+
+Asitte Kayıp (%)
+
+Numune Kodu — Kayıp — Kalan
+H5 (İç sıva) — 14,02 — 85,98
+H6 (Dış sıva) — 22,90 — 77,10
+H7 (Dolgu harcı) — 12,07 — 87,93
+
+Şekil 6. Asit değişimine uğramayan kısımların iri boyut dağılımlarının elek analizi.
+
+105 °C'deki ağırlık kayıpları %2,56 ile %3,04 arasında değişmiştir. Sonuçlar, tüm numunelerin az miktarda nem içerdiğini göstermektedir. 550 °C'deki ağırlık kayıpları incelendiğinde, numunelerin %5,13 ile %5,53 aralığında bağıl su ve organik katkı içerdiği belirlenmiştir.
+
+Asitte kayıp ve elek analizi sonuçları incelendiğinde, H5 ve H7 numunelerinin (1766 numaralı yapıya ait) bağlayıcı–agrega oranlarının 1:6–7, H6 numunesinin oranının ise 1:5 olduğu belirlenmiştir. Uygun [17], Halhallı Camii'nden alınan harç ve sıvaların bağlayıcı–agrega oranının 1:4, Kaya Bey Camii'nden alınan sıvanın bağlayıcı–agrega oranının ise 1:3 olduğunu tespit etmiştir. Bu çalışmanın sonuçlarına göre, yapıdan alınan harç ve sıva numunelerinin bağlayıcı–agrega oranlarının literatürde bildirilen bulgularla tutarlı olduğu görülmektedir.
+
+Harç ve sıvaların suda çözünen tuz analizi ile iletkenlik ölçümlerinin sonuçları ve protein ile yağ testlerinin sonuçları Tablo 4'te verilmiştir. Harç ve sıvalar üzerinde yapılan tuz testleri sonucunda ciddi bir tuzlanma sorunu belirlenmemiş, ancak H5 numunesinde az miktarda klor tespit edilmiştir. Numunelerin iletkenlik değerleri ile tuz testleri benzer olmakla birlikte, H6 numunesinin iletkenlik değerinin, iletkenlik değeri belirlenmemiş başka bir tuzdan kaynaklanmış olabileceği düşünülmektedir. Protein ve yağ testi sonuçları incelendiğinde, harç ve sıva numunelerinin hiçbirinde yağ saptanmamış, buna karşılık tüm numunelerde protein varlığı belirlenmiştir. Numunelerde proteinin bulunması, harcın özelliklerini iyileştirmek ve bağlayıcılık niteliklerini güçlendirmek amacıyla yumurta akı gibi organik katkıların kullanıldığını göstermektedir. Bu tür katkılar harcın kırılgan yapısını azaltır ve plastikliğini artırır [18].
+
+§ 9
+Tablo 4. Harç ve sıva örneklerinin suda çözünebilir tuz analizi ve iletkenlik ölçümleri.
+
+Tuz Testi / Protein–Yağ Testi
+
+No: H5 — Klor (Cl⁻): +; Sülfat (SO₄²⁻): −; Karbonat (CO₃²⁻): −; Nitrat (NO₃⁻): −; İletkenlik (µS): 158; % Tuz miktarı: 1,00; Protein: +; Yağ: −.
+No: H6 — Klor: −; Sülfat: −; Karbonat: −; Nitrat: −; İletkenlik: 264; % Tuz miktarı: −; Protein: +; Yağ: −.
+No: H7 — Klor: −; Sülfat: −; Karbonat: −; Nitrat: −; İletkenlik: 168; % Tuz miktarı: −; Protein: +; Yağ: −.
+
+Şener'in [19] çalışmasında, yapıdaki klorür tuzlarının varlığı, güney cephesinin bitişikteki sokaktaki yoğun araç ve yaya trafiğine maruz kalmasına ve kışın yolların buzlanmasını önlemek için buz çözücü tuz kullanılmasına bağlanmaktadır. Ayrıca binanın denize yakınlığı ve hâkim rüzgârların deniz serpintisini cepheye taşıması da klorür varlığının olası nedenleri olarak anılmaktadır. Uygun [17], örnekteki yüksek klorür içeriğinin esas olarak bağlayıcıdan kaynaklandığını, bu tür tuzların yağmur suyundan, atmosferik gazlardan ve kılcal yolla su emilimi yoluyla da gelebileceğini belirtmiştir. H5 örneğindeki Cl içeriğinin analizi, bu örneğin zemine yakın bir bölgeden alındığını ve kılcal su emilimi nedeniyle benzer koşullara maruz kaldığını göstermiştir. Ayrıca Şener [19], yağ ve protein testlerinde hiçbir örnekte yağ saptanmadığını, buna karşılık proteinin hemen hemen tüm örneklerde bulunduğunu belirtmiştir. Proteinin varlığı, taşın yapısal özelliklerine ya da zaman içinde yapıya karışan organik malzemelere bağlanabilir. Oğuz ve ark. [20], malzemelerdeki proteinin genellikle yumurta, kan ya da kazein gibi protein esaslı katkılara atfedildiğini, ancak kullanılan malzemelerin kirlenmesinden de kaynaklanabileceğini ileri sürmüştür. Uygun [17], sıva örneğinde proteinin bağlayıcıdaki saman kıtığından kaynaklandığının düşünüldüğünü belirtmektedir.
+
+3.2. Petrografik Analiz
+
+Kalın ve İnce Kesit Analizleri
+
+1766 numaralı yapının zemin kat iç bölme duvarından alınan H5 örneği, kahverengi renkli, zayıf, bol kıtıklı bir sıva örneğidir; bağlayıcısının %5–10 oranında sönmüş kireçle güçlendirilmiş bol killi toprak olduğu belirlenmiştir. Örnek agregalarının yaklaşık %3–5'i kül, %3–5'i karbonatlı kayaç parçalarıdır; geri kalan tüm agregalar potasyum esaslı feldispatların ayrışmasıyla oluşmuş bol killi topraktır. Mineraller esas olarak kuvars, feldispat ile az miktarda mika ve amfibolden oluşmaktadır. Harcın metreküpü başına 8–10 kg kıtık kullanıldığı belirlenmiştir. Örneğin stereomikroskop ve polarizan mikroskop görüntüleri Şekil 7'de gösterilmiştir.
+
+(a) (b)
+
+Şekil 7. H5 örneğinin (a) stereomikroskop ve (b) polarizan mikroskop görüntüleri.
+
+1766 numaralı yapının zemin kat doğu cephesinden alınan H6 örneği, kahverengi renkli, zayıf yapılı, bol kıtıklı ve beyaz kütleler içeren bir dış sıva örneğidir; bağlayıcısının %15–20 oranında sönmüş kireçle güçlendirilmiş
+
+§ 10
+Numune ağırlıklı olarak killi toprak içeriyordu. Numune agregalarının yaklaşık %3–5'i kül, %3–5'i kireçtaşı ve mermer parçaları, %1–2'si ise harç içeriğinde safsızlık olarak bulunan tuğla kırıntısı parçacıklarıydı; geri kalan tüm agregalar, potasyum esaslı feldspatların ayrışması sonucu oluşmuş, karasal kökenli bol killi topraktı. Mineraller başlıca kuvars, feldspat ve az miktarda mikadan oluşuyordu. Harcın her metreküpünde 2–2,5 kg kenevir lifi (tow) kullanıldığı belirlenmiştir. Numuneye ait stereomikroskop ve polarizan mikroskop görüntüleri Şekil 8'de gösterilmiştir.
+
+(a) 
+(b)
+
+Şekil 8. H6 numunesine ait (a) stereomikroskop ve (b) polarizan mikroskop görüntüleri.
+
+1766 numaralı yapının zemin kat güney cephesinden alınan H7 numunesi; kum agregaları, beyaz kütleler ve az sayıda tow lifi içeren, kahverengi renkli, dağılgan bir harç numunesiydi; bağlayıcısı %10–15 oranında sönmüş kireçle güçlendirilmiş bol killi toprak olarak belirlenmiştir. Numune agregalarının yaklaşık %5–8'i kül, %2–3'ü karbonatlı kaya parçacıklarıydı; geri kalan agregaların tamamı, potasyum esaslı feldspatların ayrışması sonucu oluşmuş karasal kökenli bol killi topraktı. Mineraller başlıca kuvars, feldspat ve az miktarda amfibolden oluşuyordu. Numunede tow lifi parçaları tespit edilmiştir. Numuneye ait stereomikroskop ve polarizan mikroskop görüntüleri Şekil 9'da verilmiştir.
+
+(a)
+(b)
+
+Şekil 9. H7 numunesine ait (a) stereomikroskop ve (b) polarizan mikroskop görüntüleri.
+
+Rezaei [21], toprak sıvalara keçi kılı, deve yünü, saman ve pirinç kabuğu eklenmesinin çatlamayı önlediğini belirtmektedir. Güleç [22] de benzer biçimde, bazı bölgelerde sıvaların dayanıklılığını artırmak için keten, saman ve ot gibi bitkisel liflerin yanı sıra hayvan kıllarının da eklendiğini kaydetmektedir. Aynı şekilde Özen [23], sıvalara kum ve saman gibi organik malzemelerin eklenmesinin dayanıklılıklarını artırdığını ileri sürmektedir. Bu çalışmada harçlarda gözlemlenen yapılar, bu bulgularla uyumlu görünmektedir.
+
+3.3. SEM-EDS (EDX) Analizleri
+
+Harç Analizi
+
+SEM-EDX analizinde, harç numunelerinin bağlayıcı kısımlarından SEM görüntüleri alınmış ve bu görüntülerin işaretlenen bölgelerinde EDX analizleri yapılmıştır. SEM
+
+§ 11
+SEM görüntüleri ile H5, H6 ve H7 örneklerinin EDX analizi elementleri ve oksit oranları Şekil 10'da gösterilmiştir.
+
+Şekil 10. (a) H5, (b) H6 ve (c) H7 örneklerinin SEM görüntüleri ile EDX analizi element ve oksit oranları.
+
+Şekil 9'da görüldüğü üzere, H5 sıva harcı örneğinin bağlayıcısı yaklaşık %5–10 oranında kireç kökenli kalsiyum karbonattı; %90–95'lik kısmı ise potasyum esaslı feldspatların ayrışmasıyla oluşmuş, karasal kökenli bol miktarda kil topraktı. Örnek %57,37
+
+§ 12
+silisyum, kil kaynaklıdır; bunun yanında daha az miktarlarda alüminyum, demir, kalsiyum, potasyum, magnezyum, sodyum ve titanyum bulunmaktadır. H6 sıva harcı numunesinin bağlayıcısı, yaklaşık %8-10 oranında kireç kökenli kalsiyum karbonattır; %90-92'si ise potasyum bazlı feldspatların ayrışmasından oluşmuş, karasal kökenli, bol miktarda kil içeren topraktır. Numunenin %57,67 oranında kil kaynaklı silisyum içerdiği, bu elementten daha az miktarlarda ise alüminyum, demir, kalsiyum, potasyum, magnezyum, sodyum ve titanyum bulunduğu belirlenmiştir. H7 dolgu harcı numunesinin bağlayıcısı, yaklaşık %10-15 oranında kireç kökenli kalsiyum karbonattır; %85'i ise potasyum bazlı feldspatların ayrışmasıyla oluşmuş, karasal kökenli, bol miktarda kil içeren topraktır. Numune, %53,85 oranında kil kaynaklı silisyum ile daha az miktarlarda alüminyum, kalsiyum, demir, potasyum, magnezyum, titanyum ve sodyum içermektedir.
+
+SEM-EDX analizi sonuçlarına göre H5, H6 ve H7 harçları, yüksek kil içeriği nedeniyle çok yüksek silika içeriğine sahiptir.
+
+Çalışmanın bulgularına ve KUDEB raporundaki [24] önerilere dayanarak, numunelerin temsil ettiği alanlarda kullanılması önerilen H5 onarım sıva harcı, bir parça sönmüş kireç hamuru ile altı parça, 1 mm'nin altında elenmiş, yöresel, kil bakımından zengin topraktan oluşabilir. Harcın hazırlanmasında her metreküp (m³) malzeme için yaklaşık 8 kg ezilmiş saman lifi eklenmelidir. Ayrıca saman lifi agregası, kireç eklenmeden, kuru halde karıştırılmalı, ardından sönmüş kireç eklenerek karıştırma işlemine devam edilmelidir.
+
+H6 onarım sıva harcı için karışımın, bir parça sönmüş kireç hamuru ile beş parça, 1 mm'nin altında elenmiş, yöresel, kil bakımından zengin topraktan oluşması gerektiği belirtilmektedir. Hazırlık sırasında her metreküp (m³) malzeme için yaklaşık 2 kg ezilmiş saman lifi eklenmeli ve H5 karışımında olduğu gibi saman lifi agregası, sönmüş kireç eklenmeden önce kuru halde karıştırılmalı, ardından karıştırma işlemine devam edilmelidir.
+
+H7 onarım harcı için karışımın, bir parça sönmüş kireç hamuru ile altı parça, 1 mm'nin altında elenmiş, yöresel, kil bakımından zengin topraktan oluşması önerilmektedir. Bu bileşenler yerel malzemelerle hazırlandığından hem yerel koşullara uygundur hem de restorasyon süreci için pratik bir çözüm sunar.
+
+3.4. Ağaç Türü Analizi
+
+1766 numaralı yapının dolap kısmından alınan, beyaz boya tabakalı ve mantar zararlı bir ahşap örneği olan A2 numunesinin enine kesit özellikleri incelenmiştir (Şekil 11). Yıllık halka sınırlarının belirgin olduğu, ilkbahar odunundan yaz odununa geçişin hızlı olduğu ve yapısında reçine kanallarının bulunduğu gözlenmiştir. Radyal kesit özelliklerinde, boyuna trakeidlerin radyal duvarlarındaki geçit çeperlerinin tek sıralı olduğu, öz ışınlarının heterojen olduğu ve trakeid hücre duvarlarının iri dişli olduğu görülmüştür. Ayrıca çapraz alan geçitlerinin geniş pencere tipinde olduğu gözlenmiştir. Teğet kesit özelliklerinde, öz ışınlarının çoğunlukla 1-12 hücre yüksekliğinde olduğu belirlenmiştir. Makroskopik ve mikroskopik incelemeler sonucunda, dolap doğramasından alınan A2 numunesinin cinsinin sarıçam (Pinus sylvestris L.) olduğu belirlenmiştir.
+
+Enine kesit
+Radyal kesit
+Teğet kesit
+Şekil 11. A2 numunesinin ince kesit görüntüleri.
+
+§ 13
+A3 numunesinin kesit özellikleri incelendi. A3, 1766 numaralı yapının zemin kaplamasından alınmış, boya tabakası bulunmayan, mantar ve böceklerden zarar görmüş bir ahşap örnektir (Şekil 12). Yıllık halka sınırlarının belirgin olduğu, ilkbahar odunundan yaz odununa geçişin ani olduğu ve yapısında reçine kanallarının bulunduğu görüldü. Radyal kesit özelliklerinde, boyuna trakeid hücrelerinin radyal duvarlarındaki geçitlerin tek sıralı, öz ışınlarının heterojen olduğu ve trakeid duvarlarının kaba dişli olduğu gözlendi. Çapraz alan geçitlerinin de geniş pencere tipinde olduğu görüldü. Teğet kesit özelliklerinde öz ışınlarının çoğunlukla 1–12 hücre yüksekliğinde olduğu belirlendi. Makroskobik ve mikroskobik incelemeler sonucunda, döşemeden alınan A3 numunesinin türü sarıçam (Pinus sylvestris L.) olarak belirlendi.
+
+Şekil 12. A3 numunesinin ince kesit görüntüleri (enine kesit, radyal kesit, teğet kesit).
+
+Çeşitli kullanım alanlarına sahip olan Pinus sylvestris L.'in kapı, pencere ve kasa gibi malzemelerin yapımında [25]; masa, kapı, pencere, petek yapılar ve inşaat kerestesi olarak [26]; fıçı, su şişesi ve tarım aletlerinde [27] kullanıldığı bildirilmiştir. Bu çalışmada, literatürdeki kullanımına benzer biçimde Pinus sylvestris L.'in ahşap dolap doğramacılığında ve ahşap zemin kaplamasında kullanıldığı görülmüştür.
+
+4. Sonuçlar ve Öneriler
+
+Konuralp bölgesindeki geleneksel yapıların ayrıntılı biçimde incelenmesi, bölgesel mimari çalışmalara ilişkin literatürü desteklemekte ve bu alanda yeni bakış açıları sunmaktadır.
+
+Konuralp'teki, özgün yapısal özelliklerini koruyarak günümüze ulaşmış geleneksel evlerden alınan malzemelerin kimyasal ve petrografik analizleri aşağıda sunulmuştur.
+
+1766 numaralı yapıdan alınan harç numuneleri incelenmiş; H5 ve H7 numunelerinin yaklaşık %10–15, H6 numunesinin ise %15–20 oranında kil içeren, kireç takviyeli, kül, karbonatlı kayaç parçaları ve tuğla parçaları içeren agregalı, karasal kökenli kerpiç harcı olduğu belirlenmiştir. H5 ve H7 numunelerinde agrega–bağlayıcı oranı 1:6–7 iken H6 numunesinde bu oran yaklaşık 1:5'tir.
+
+1766 numaralı yapıdan alınan harç numunelerine ilişkin SEM-EDX sonuçlarına göre, H5, H6 ve H7 numaralı harçların bağlayıcı kısımlarının kilden kaynaklanan yüksek miktarda silisyum ile değişen oranlarda daha az miktarda alüminyum, demir, kalsiyum, potasyum, magnezyum, sodyum ve titanyum içerdiği belirlenmiştir.
+
+Protein ve yağ testi sonuçları incelendiğinde, harç ve sıva numunelerinin hiçbirinde yağ tespit edilmemiş, tüm numunelerde az miktarda protein belirlenmiştir. Bu durum, harç ve sıvaların oluşturulmasında organik katkıların kullanıldığını göstermektedir.
+
+1766 numaralı yapının zemin kaplaması ve dolap doğramacılığı numunelerinin ağaç türü sarıçam (Pinus sylvestris L.) olarak belirlenmiştir. Onarım aşamasında bölgeye özgü bir ağaç türü olarak aynı odunun kullanılabileceği öngörülmektedir; bu, restorasyon projelerinde kullanılan malzemelerin özgün olanlarla uyumlu olmasını sağlamak açısından değerlidir.
+
+§ 14
+Bu analizler sonucunda, yapıların korunması ve onarımında kullanılan malzemelerin özgün malzemelerle benzer özellikler göstermesini sağlamak mümkün olacaktır. Bu anlayış doğrultusunda, yapıların iyileştirilmesi ve yeniden kullanımı alanında çok disiplinli bir yaklaşım benimsemek ve bu alandaki uzmanlarla birlikte çalışmak kültürel bir sorumluluktur.
+
+Yazar Katkıları: Kavramsallaştırma, Ö.S.B. ve B.S.; yöntem, Ö.S.B.; yazılım, B.S.; doğrulama, Ö.S.B. ve B.S.; biçimsel analiz, Ö.S.B. ve B.S.; araştırma, B.S.; kaynaklar, B.S.; veri yönetimi, Ö.S.B.; yazım–özgün taslağın hazırlanması, Ö.S.B. ve B.S.; yazım–gözden geçirme ve düzenleme, Ö.S.B. ve B.S.; görselleştirme, B.S.; denetim, Ö.S.B. Tüm yazarlar, makalenin yayımlanan sürümünü okumuş ve kabul etmiştir.
+
+Finansman: Bu araştırma dış kaynaklı bir finansman almamıştır.
+
+Kurumsal İnceleme Kurulu Beyanı: Bu çalışma etik onay gerektirmemektedir.
+
+Bilgilendirilmiş Onam Beyanı: Çalışma insanları kapsamamaktadır.
+
+Veri Erişilebilirliği Beyanı: Bu çalışmada sunulan veriler makale içinde mevcuttur.
+
+Teşekkür: Bu çalışma, Düzce Üniversitesi Fen Bilimleri Enstitüsü Mimarlık Anabilim Dalı'nda yazılan "Geleneksel evlerin yeniden kullanımı ve onarımında malzeme analizinin önemi: Düzce-Konuralp örneği" başlıklı tezden üretilmiştir.
+
+Çıkar Çatışmaları: Yazarlar herhangi bir çıkar çatışması bulunmadığını beyan eder.
+
+Kaynakça
+
+1. ICOMOS. Türkiye Mimari Mirası Koruma Bildirgesi; Uluslararası Anıtlar ve Sitler Konseyi Türkiye Milli Komitesi: İstanbul, Türkiye, 2013. Çevrimiçi erişim: http://www.icomos.org.tr/Dosyalar/ICOMOSTR_tr0784192001542192602.pdf (erişim tarihi: 25 Ağustos 2022).
+
+2. Sabuncu, B.; Sallı Bideci, Ö. Tarihî Yapılarda Kullanılan Tuğla ve Harçların Mühendislik Özelliklerine Genel Bir Bakış. Seljuk 6. Uluslararası Uygulamalı Bilimler Konferansı Bildirileri, Konya, Türkiye, 11–13 Ekim 2022; ss. 156–167, ISBN 978-605-71767-9-0.
+
+3. Arslan, H.; Gökçen, D.; Tanrıverdi Kaya, A. Konuralp Antik Tiyatro 1. Derece Arkeolojik Sit Alanının Mekânsal Analizi; Düzce'de Tarih, Kültür ve Sanat; Gaye Yayıncılık: Bursa, Türkiye, 2015; ss. 246–253.
+
+4. Tuna, A. Sürdürülebilir Antik Kentler Kapsamında Arkeolojik Parklar; Düzce-Konuralp Örneği. Doktora Tezi, Ankara Üniversitesi Fen Bilimleri Enstitüsü, Ankara, Türkiye, 2014.
+
+5. Karabulut, B.B. Kültürel Mirasın Sürdürülebilirliği Amacıyla Tarihî Akçaabat Ortamahalle Evlerinin Yapım Sistemi ve Yapı Malzemeleri Açısından İncelenmesi. Yüksek Lisans Tezi, İstanbul Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2018.
+
+6. Koç, K. Bursa Gölyazı Bölgesine Ait Yapım Özelliklerinin Belgelenmesi ve İncelenmesi. Yüksek Lisans Tezi, İstanbul Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2019.
+
+7. Çağlar, A. Geleneksel Kastamonu Evlerinde Kullanılan Karışık Tuğlanın Özelliklerinin Bor Atığı Katkısıyla İyileştirilmesi Üzerine Deneysel Araştırma. Doktora Tezi, Selçuk Üniversitesi Fen Bilimleri Enstitüsü, Konya, Türkiye, 2018.
+
+8. Şahin, G. Bab-ı Seraskeri Hastanesi'nin (İÜ Siyasal Bilgiler Fakültesi) Yapımında Kullanılan Tuğlaların Karakterizasyonu ve Korunmalarına Yönelik Öneriler. Yüksek Lisans Tezi, İstanbul Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2017.
+
+9. Sayın, B. Tarihi yığma yapıların malzeme özelliklerinin belirlenmesi ve uygulama önerileri. Dicle Üniv. Müh. Fak. Müh. Derg. 2016, 70, 387–398.
+
+10. Akbulut Ekşi, D. Tarihî Yapıların Onarımında Kullanılacak Harçların Seçimi İçin Bir Öneri. Doktora Tezi, Yıldız Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2006.
+
+11. Gür, D. Tarihî Yığma Onarımları İçin Puzolan Katkılı Hidrolik Kireç Harçları Üzerine Bir Çalışma. Yüksek Lisans Tezi, İstanbul Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 2019.
+
+12. Ozgunler, M.; Ozgunler Acun, S. Tarihî yapıların onarım harçlarında puzolanik katkı olarak Karamürsel bölgesi volkanik tüfü üzerine bir araştırma. Sci. Res. Essays 2011, 6, 641–647.
+
+13. Düzce Belediyesi. İmar ve Şehircilik Müdürlüğü, 1766 Parsel Rölöve Raporu; Düzce Belediyesi: Düzce, Türkiye, 2022.
+
+14. İstanbul Büyükşehir Belediyesi Kültür Varlıkları Daire Başkanlığı Koruma Uygulama ve Denetim Şube Müdürlüğü (İ.B.B. KUDEB). Restorasyon ve Konservasyon Laboratuvarları Kitabı; Şan Yayıncılık: İstanbul, Türkiye, 2009.
+
+15. TS EN 12407; Doğal Taş Deney Yöntemleri – Petrografik İnceleme. Türk Standartları Enstitüsü: Ankara, Türkiye, 2019.
+
+16. TS EN 12440; Doğal Taş – Adlandırma Kriterleri. Türk Standartları Enstitüsü: Ankara, Türkiye, 2010.
+
+§ 15
+17.
+Uygun, Y. Balıkesir'deki Tarihi Kaya Bey, İbrahim Bey ve Halhallı Camilerinin Yapı Malzemesi Özelliklerinin İncelenmesi. Yüksek Lisans Tezi, Balıkesir Üniversitesi Fen Bilimleri Enstitüsü, Balıkesir, Türkiye, 2019.
+
+18.
+Özgen, Ö. Horasan Harcı Üzerine Deneysel Çalışmalar. Yüksek Lisans Tezi, T.C. Kültür ve Turizm Bakanlığı Rölöve ve Anıtlar Genel Müdürlüğü, İstanbul, Türkiye, 2012.
+
+19.
+Şener, E.V. İstanbul Üniversitesi Edebiyat Fakültesi Güney Dış Cephesi Örneğinde Tarihi Taş Yapılardaki Bozulmaların ve Temizleme Yöntemlerinin Değerlendirilmesi. Yüksek Lisans Tezi, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, İstanbul, Türkiye, 2020.
+
+20.
+Oğuz, C.; Türker, F.; Koçkal, N.U. Myra ve Andriake Limanı'nda Roma Dönemi Harç, Tuğla ve Taşların Özellikleri, 5. Tarihi Eserlerin Güçlendirilmesi ve Geleceğe Güvenle Devredilmesi Sempozyumu. Chamb. Civ. Eng. 2015, 1, 113–134.
+
+21.
+Rezaei, D. Büyük Selçuklu Döneminin Mimari Gelenekleri ve Günümüze Aktarılan Bu Geleneklerin Restorasyonda Kullanımı. Doktora Tezi, Gazi Üniversitesi Fen Bilimleri Enstitüsü, Ankara, Türkiye, 2007.
+
+22.
+Güleç, A. Bazı Tarihi Yapıların Harç ve Sıvalarının Karakterizasyonu. Doktora Tezi, İstanbul Teknik Üniversitesi Fen Bilimleri Enstitüsü, İstanbul, Türkiye, 1992.
+
+23.
+Özen, G.Ö. Tarihi Yığma Yapıların Düşük Yük Seviyelerinde Elastik ve Elastik Olmayan Davranışlarının Karşılaştırılması. Yüksek Lisans Tezi, Orta Doğu Teknik Üniversitesi Fen Bilimleri Enstitüsü, Ankara, Türkiye, 2006.
+
+24.
+İstanbul Büyükşehir Belediyesi Kültür Varlıkları Daire Başkanlığı Koruma Uygulama ve Denetim Şube Müdürlüğü (İBB KUDEB). Malzeme Analiz Raporu; KUDEB-2022-2004-0028; İstanbul Büyükşehir Belediyesi: İstanbul, Türkiye, 2022.
+
+25.
+Erdinç Usta, B.; Altundağ Çakır, E. Düzce'nin Derdin Köyünde Odunsu Bitkilerin Geleneksel Kullanımları Üzerine Bir Çalışma (Türkiye). Eurasian J. For. Sci. 2020, 8, 221–243. [CrossRef]
+
+26.
+Kahveci, E.; Malkoçoğlu, S.; Yeşilkaya, M. Tokat İl Merkezi ve İlçelerinde Yetişen Bazı Odunsu Bitkilerin Etnobotanik Özellikleri. Gaziosmanpasa J. Sci. Res. 2017, 6, 62–75.
+
+27.
+Kültür, Ş. Kırklareli'nin Etnobotanik Bir Çalışması (Türkiye). Phytol. Balc. 2008, 14, 279–289.
+
+Sorumluluk Reddi/Yayıncı Notu: Tüm yayınlarda yer alan ifadeler, görüşler ve veriler yalnızca ilgili yazar(lar) ve katkıda bulunanlara aittir; MDPI ve/veya editör(ler)e ait değildir. MDPI ve/veya editör(ler), içerikte atıfta bulunulan herhangi bir fikir, yöntem, talimat veya üründen kaynaklanan her türlü kişisel veya maddi zarara ilişkin sorumluluk kabul etmez.
