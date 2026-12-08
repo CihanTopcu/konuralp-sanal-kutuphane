@@ -1,0 +1,739 @@
+§ 1
+
+Academic Editors: Avi Friedman and
+Vincenzo Sapienza
+Received: 13 November 2024
+Revised: 31 January 2025
+Accepted: 12 February 2025
+Published: 18 February 2025
+Citation:
+Çelik, O.; Bideci, A.
+Material and Design Analysis of
+Doors in Traditional Düzce–Konuralp
+Architecture. Architecture 2025, 5, 15.
+https://doi.org/10.3390/
+architecture5010015
+Copyright: © 2025 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+Article
+Material and Design Analysis of Doors in Traditional
+Düzce–Konuralp Architecture
+Onur Çelik 1 and Alper Bideci 2,*
+1
+Graduate School of Natural and Applied Sciences, Düzce University, 81600 Düzce, Türkiye;
+onurcelikk40@gmail.com
+2
+Faculty of Art, Design and Architecture, Düzce University, 81600 Düzce, Türkiye
+*
+Correspondence: alperbideci@duzce.edu.tr
+Abstract: This study presents a detailed analysis of the doors found in traditional buildings
+located in the historical Konuralp region of Düzce. Within the scope of the research, three
+structures were selected from the traditional neighborhoods of Konuralp, focusing on
+those that have preserved their original architectural features. The analysis encompasses
+the functions of the doors, their opening directions, horizontal and vertical alignments,
+dimensions, and material properties, as well as decorative and ornamental characteris-
+tics. Location information and photographs of the buildings, along with the distinctive
+features of each door, were documented through comprehensive inventory studies. The
+results of the study reveal the structural and aesthetic qualities of the doors belonging to
+traditional Turkish houses and emphasize the necessity for restoration and preservation
+efforts for doors that have experienced deterioration. This study aims to contribute to the
+preservation of the traditional architectural heritage in the region. Furthermore, it suggests
+that appropriate conservation strategies should be developed to transmit the construction
+techniques and unique characteristics of these doors to future generations. In this context,
+the study aims to serve as a resource for documenting and preserving traditional structures
+in the Konuralp region and provides a scientific foundation that can be used as a reference
+in similar research studies.
+Keywords: traditional architecture; door design; material analysis; Düzce–Konuralp
+1. Introduction
+Turkey’s rich cultural heritage is prominently reflected in the unique architectural
+features of traditional Turkish houses. One of the most striking elements of these structures
+is the traditional wooden door frames, which serve as both functional and aesthetic compo-
+nents of architectural design [1]. The initial characteristics that draw attention to these door
+frames are the intricate carvings and decorative details [2]. The geometric patterns, floral
+motifs, and symbolic elements carved into the wooden surfaces not only enhance the visual
+appeal but also contribute to the cultural and architectural identity of these buildings [3].
+Serving as functional elements that influence and direct people’s movement upon entering
+a space, these door frames stand as significant architectural details in traditional Turkish
+homes [4].
+As a fundamental architectural component, door frames provide access between
+interior and exterior spaces, ensuring the separation of areas and controlling transitions
+within a structure [5]. Beyond their practical function, doors also embody cultural and
+symbolic meanings, transforming them into more than just physical barriers. In traditional
+Turkish houses, the use of geometric patterns and plant motifs in door decorations indicates
+Architecture 2025, 5, 15
+https://doi.org/10.3390/architecture5010015
+
+§ 2
+
+Architecture 2025, 5, 15
+2 of 20
+that these elements carry cultural and religious significance [6]. Consequently, the doors
+become elaborate structural elements that reflect social status and cultural values through
+their ornamental features [7].
+The preservation and transmission of traditional door frames, which exhibit distinct
+architectural and structural characteristics, are vital for sustaining the architectural heritage
+of Turkish houses in many regions of Anatolia [8]. Among these regions, the historical
+Prusias area in Düzce, located in the Western Black Sea region, holds particular significance.
+Düzce is a city with a history dating back to 1390 B.C., bearing the traces of eight different
+civilizations [9]. The Prusias area hosts numerous cultural heritage sites, including an
+ancient theater, aqueducts, city walls, and traditional civil architecture examples [10].
+With Düzce gaining provincial status as Turkey’s 81st province on 9 December 1999, after
+separating from the Bolu province, it has become an important center for studying the
+region’s historical and architectural heritage [11].
+The primary aim of this study is to evaluate the traditional door frames of the
+Düzce–Prusias region in terms of their architectural and structural characteristics, ma-
+terial properties, geometric shapes, and functional purposes. By examining the distinctive
+door models present in this area, the research seeks to provide insights into their usage,
+material properties, and the geometrical shapes specific to the region [12].
+For the purpose of this research, registered traditional Turkish houses in the Prusias
+region of Düzce were identified as the study area. The selected buildings were categorized
+based on their locations and assigned specific numbers. The door elements of these
+houses were then meticulously examined. Detailed measurements of the doors were
+taken, and damaged or deteriorated parts were identified. The spatial positions, material
+properties, and usage purposes of the doors were documented. Through comprehensive
+survey drawings, the dimensions of the doors were precisely recorded, and photographs
+were taken for documentation. Additionally, digital drawings and models of the doors
+were created using the survey data. The findings of this study aim to contribute to the
+preservation and documentation of the traditional architectural elements in the region,
+ensuring that the unique features of these doors are transmitted to future generations.
+2. Field Study
+2.1. Düzce–Konuralp Region
+Düzce Province is situated along the western coast of the Black Sea. It is bordered
+by Zonguldak Province to the east, Bolu Province to the south, and Sakarya Province to
+the west. Following the severe damage caused by the Marmara earthquake on 17 August
+1999, and the Düzce earthquake on 12 November 1999, the province was restructured on
+9 December 1999, under Cabinet Decision No. 23091, transitioning from a district status to
+become the 81st province of Turkey. Düzce is strategically located between Ankara and
+Istanbul, intersected by the D-100 highway and the TEM motorway. This advantageous
+position positions Düzce as a critical transit route between Europe and Asia. The province is
+bordered by several districts: Akçakoca to the north, Çilimli and Cumayeri to the northwest,
+Yı˘gılca to the northeast, Gölyaka to the southeast, and Gümü¸sova to the west (Figure 1).
+The study area is located in Konuralp, situated on a hill 5 km away from the city
+center along the Düzce–Akçakoca highway. This hill is an extension of the mountain range
+known in antiquity as Hypios (Figure 2). The settlement was established in the ancient
+region of Bithynia, adjacent to Hypium. The site has been designated as an archeological
+site of the first, second, and third degree by the Kocaeli Cultural Heritage Preservation
+Regional Board in its decision No. 894, dated 20 March 2013. The registered archeological
+site includes houses, city walls, Roman bridges, aqueducts, and a theater.
+
+§ 3
+
+Architecture 2025, 5, 15
+3 of 20
+ 
+Figure 1. Düzce Province map [13].
+ 
+Figure 2. Bithynia region map [14].
+The settlement, dated to the 3rd century BCE, was known as Prusias and Hypium.
+During the Roman period, Konuralp became one of the key areas of development. Later,
+it fell under Byzantine rule and was subsequently conquered by Konur Alp, bringing
+the region under Turkish dominion, after which the settlement was renamed Konuralp.
+Under Ottoman rule (1324–1692), Konuralp was connected to the Bolu Sanjak. The area
+houses an ancient theater from the Hellenistic period, city walls, aqueducts, and traditional
+houses from the 20th century. The primary areas of settlement are observed around the
+ancient theater. The Terzialiler and Çiftepınarlar neighborhoods, which contain a significant
+portion of archeological sites, have a cohesive structure surrounding the mosque and the
+ancient theater. These regions form the historical core, characterized by streets that are
+human-scaled, organically shaped according to pedestrian traffic, and integrated with the
+natural slope of the terrain, featuring dead-end streets. The social facility built by the
+municipality over the remains of a Byzantine bathhouse, along with the mosque and bazaar,
+makes the square in this area a functional hub [15,16].
+2.2. Characteristics of Traditional Konuralp Houses
+Located in the western part of the Black Sea region, Konuralp is an important center
+with a unique tradition of civil architecture, shaped by its geographical location, climate,
+and locally available materials. The number of floors and the terraced layout of the houses
+are significantly influenced by the region’s terrain and geographical features; the houses
+are generally oriented towards the south. The central hall (sofa) (Figure 3), a defining
+element in the house plans, organizes the spaces in a way that meets the daily living needs
+of the inhabitants. The doors are made of wood, and entrance doors are typically wide or
+designed as double-leaf. Wood is extensively used due to its abundance in the region, its
+
+§ 4
+
+Architecture 2025, 5, 15
+4 of 20
+ease of processing, and the richness it offers in detailing. Stone is used in garden walls and
+foundation walls to separate the wooden frame from the natural ground (Figure 4). The
+ground floors of the houses typically feature a masonry wall system, while the upper floors
+are constructed with a timber frame system (semi-masonry). The walls of these upper
+floors are divided into sections by wooden elements (Figure 5), and the gaps are filled with
+brick or adobe material [17].
+Figure 3. Interior sofa plan type [15].
+ 
+Figure 4. Stone foundation and wall example.
+ 
+Figure 5. Brick filling between wooden elements [15].
+
+§ 5
+
+Architecture 2025, 5, 15
+5 of 20
+2.3. Doors in Anatolian Architecture
+Doors have been integral elements in architecture, serving both functional and sym-
+bolic roles throughout history. They not only provide security and transition between
+spaces but also reflect the aesthetic and cultural values of the period and region in which
+they are crafted. In Anatolian architecture, doors blend functionality with artistry, partic-
+ularly during the Ottoman and Seljuk periods, where wood carving and stone masonry
+were highly developed.
+In traditional Anatolian architecture, doors vary based on the architectural style of the
+building, the aesthetic preferences of the time, and the availability of regional materials.
+Wooden doors, in particular, have been a significant feature, reflecting the rich tradition
+of wood craftsmanship in Anatolia, a region abundant in forests. Typically crafted from
+durable woods such as walnut, chestnut, and oak, these doors were intricately carved with
+geometric and vegetal motifs, embodying both the identity of the structure and the social
+status of its inhabitants [18].
+During the Seljuk period, doors were predominantly made from stone, highlighting
+the refined stone masonry of the era. The monumental entrances of mosques and madrasas
+were often adorned with exquisite stonework and grand arches. These doors were not
+merely functional entry points but also served as artistic expressions of the building’s
+grandeur and spiritual significance. Decorative elements on the doors, such as Kufic
+inscriptions, vegetal ornaments, and geometric patterns, were commonly used, symbolizing
+a connection to paradise and the divine [19]. In Seljuk architecture, these stone doors were
+often considered symbolic gateways to a sacred space, further enhancing their spiritual
+and cultural significance.
+In the Ottoman period, door designs were more restrained but remained elegant.
+Residential doors were typically wooden and embedded into stone walls. The upper
+sections of the doors often featured arches or low-relief arches, a hallmark of Ottoman
+architectural style. However, the doors of palaces and monumental buildings were richly
+decorated, using advanced carving and inlay techniques. The doors of Topkapı Palace, for
+example, stand out as masterpieces of Ottoman woodcraft, with finely detailed carvings
+and intricate designs [20].
+2.4. Functions and Cultural Characteristics of Doors in Anatolian Architecture
+The door functions to physically limit a space or area, prevent outside elements from
+entering, protect the interior space, and provide integrity. Throughout history, people
+have felt the need to establish close relationships and live in common living spaces for
+various reasons, which has led to the construction of walls and doors. The purpose of
+these structural elements is to protect living spaces from external threats. The door both
+creates a transition point between the interior and the outside world, and also ensures
+the functional separation of these two areas. In this context, the door fulfills a separating
+function on the one hand, while on the other hand, it assumes a unifying role. When the
+door is closed, the family life is isolated from the outside world, and this allows the bonds
+between family members to strengthen. The act of opening and closing the door changes
+in direct proportion to both family and social ties in both directions and differs with the
+meanings it carries [21].
+There are many symbols and ornaments on traditional doors, processed with large-
+headed nails. These motifs are applied symmetrically on both wings and are striking in
+terms of visual integrity. The ornaments consisting of geometric, plant, and figurative
+works offer an important richness in terms of symbolic meaning (Figure 6). These motifs
+create layers of meaning in visual expression and strengthen the cultural and artistic
+connection of the design. Societies have expressed their cultures, feelings, and thoughts
+
+§ 6
+
+Architecture 2025, 5, 15
+6 of 20
+related to their lives in geographies through symbols. Among these symbols, sky, water,
+human, soil, tree, animal, sun, moon, star, planet, fire, and iron stand out. These basic
+elements represent good–evil, light–darkness, creation–death, and female–male—as well
+as concepts with deeper meanings such as fertility, fertility, divinity, power, might, light,
+and spirit. Another group of symbols on the doors consists of geometric shapes (Figure 7).
+These geometric symbols symbolize the infinity born from the unity of god and humans.
+The circle is one of the symbolic powers with universal meaning. It also symbolizes the
+moon and the sun, the beginning and the end. The circle is a symbol of monotheism [22].
+ 
+Figure 6. Example of decoration on traditional doors [22].
+ 
+Figure 7. Moon and star symbol example [22].
+In the entrances of traditional houses, there are also various details on the metal
+parts of the doors, reflecting a rich design concept. These entrances give clues about the
+profession, religious belief, power, and identity of the owner of the house. Among the
+different metal elements frequently used on doors are knockers, different types of locks,
+and nails supporting the size of the doors. Traditionally, knockers were used in many
+houses to open to a courtyard and to make the sound heard inside. Accordingly, the use
+of double knockers in many doors has been a common practice. Knockers are objects
+produced with forging and casting techniques, with their structures consisting of two parts.
+Knockers, while providing only a functional use, have also gained an important place in the
+expression of doors with their advanced forms, rich motifs and different types (Figure 8).
+The type of knocker on the door and its display, directly obtained with the material power
+and identity of the owner of the house, directly reflect the social status and cultural values
+of these elements [23].
+
+§ 7
+
+Architecture 2025, 5, 15
+7 of 20
+ 
+Figure 8. Lion head door knocker example [23].
+Door knockers and rings, in addition to being a regular complement to doors, also
+convey certain messages. Door rings serve the function of opening and closing, while
+knockers were traditionally used instead of doorbells. Door knockers, especially those
+designed in the shape of a woman’s hand, are a symbol of the married owner of the house
+if there is a ring on this hand. Such door knockers were widely used. The widespread
+use of knockers in the shape of a woman’s hand can be explained by the idea that the
+person touching the hand of the host in Turkish culture will not harm the host, and the
+host will not harm the guest (Figure 9). In addition, there are sometimes two different
+knockers in traditional houses. One of these knockers makes a thick sound, and the other
+a high-pitched sound. Depending on the gender of the person visiting, women use the
+high-pitched knocker, while men use the low-pitched knocker to inform the host about the
+gender of the visitor [24].
+ 
+ 
+(a) 
+(b) 
+Figure 9. (a) Door photo, (b) woman hand knocker model on the door [24].
+3. Results and Discussion
+In this study, the functions, opening directions, horizontal and vertical axis positions,
+dimensions, material types, and decorative features of the doors in three different buildings
+selected from the historical neighborhoods of Düzce–Konuralp have been identified. The
+buildings have been categorized based on their locations as Yıldız House, Hürriyet House,
+and Topçu House.
+
+§ 8
+
+Architecture 2025, 5, 15
+8 of 20
+3.1. Yıldız House Doors
+The house is located on Yıldız Street and is a registered historical structure. The house
+consists of two floors: a ground floor and a first floor. The construction system was executed
+using timber materials infilled within a wooden frame. The exterior walls are covered with
+Ba˘gdadi plaster, while the interior walls are plastered with a mixture known as “malıs”,
+made from water, soil, and straw. The foundation of the building is made of rubble stone,
+with vertical wooden beams inserted between these stone walls. All doors and windows in
+the house are made of wood (Figure 10).
+ 
+Figure 10. Yıldız House south facade.
+Four types of doors were determined in the star house according to their dimensions.
+These doors are YH-D1 (86 × 189 cm), YH-D2 (81 × 173 cm), YH-D3 (87 × 187 cm), and
+YH-D4 (75 × 173 cm). The appearances of the doors are given in Figure 11.
+(a) 
+(b) 
+(c) 
+(d) 
+Figure 11. Yıldız House doors: (a) YH-D1 (86 × 189 cm), (b) YH-D2 (81 × 173 cm), (c) YH-D3
+(87 × 187 cm), (d) YH-D4 (75 × 173 cm).
+YH-D1 (86 × 189 cm): The dimensions of the K1 room door are 86/189 cm. The door
+was constructed using a mixed technique. The front face of the door was made using the
+mortise-and-tenon method. The back face of the K1 door was constructed using the nailing
+technique, with three rows of battens securing the wooden planks together. The faces of
+the K1 room door that open toward the sofa were crafted with more care and decoration.
+The K1 room door opens inward into the room. The door is positioned in the corner of the
+room on the floor plan. The K1 room door is a single-leaf door. In terms of paneling, the
+
+§ 9
+
+Architecture 2025, 5, 15
+9 of 20
+K1 door consists of two panels. For decoration, a beading technique was used along the
+cordon carved into the edges of the panels. The door frame is primarily of the deep frame
+type. The door’s trim was also decorated using the beading technique. A latch lock was
+used as the type of lock, and the K1 door opens to the left (Figure 12).
+ 
+ 
+(a) 
+(b) 
+Figure 12. (a) YH-D1 door appearance, (b) detail drawing.
+YH-D2 (81 × 173 cm): The size of the D2 room door is 81/173 cm. It was made with
+mixed door construction techniques. The front face of the door was made with the frame
+method. The back face of the door was made with the nailing technique by attaching the
+wood together with three rows of records. The faces of the D2 room door facing the sofa
+were made more meticulously and decorated. The D2 room door opens into the room. The
+location of the door in the plan is the corner of the room. The D2 door was created with
+two panels. While creating the panel, the beading technique was used to decorate the cord
+on the edges. The beading technique was used to decorate the jambs. The D2 door opens
+to the left as the door direction (Figure 13).
+ 
+ 
+(a) 
+(b) 
+Figure 13. (a) YH-D2 door appearance, (b) detail drawing.
+YH-D3 (87 × 187 cm): The dimensions of the YH-D3 room door are 87/187 cm. The
+door was made with mixed construction techniques. The front face of the door was made
+with the frame method. The back face of the D3 door was made with the nailing technique
+by attaching the wood together with three rows of records. The D3 room door opens into
+
+§ 10
+
+Architecture 2025, 5, 15
+10 of 20
+the room. The location of the door in the plan is the corner of the room. The D3 room door
+was made with a single wing. The D3 door was made with two panels. While creating
+the panel, the beading technique was used on the cord on the edges. A deep case was
+determined as the case type. The beading technique was used on the jambs (Figure 14).
+ 
+ 
+(a) 
+(b) 
+Figure 14. (a) YH-D3 door appearance, (b) detail drawing.
+YH-D4 (75 × 173 cm): The D4 door was constructed as a bathroom door and is located
+inside the bathroom. The analyzed door type is a single-leaf model, situated on the first
+floor of the building. The dimensions of the K4 room door are 75/173 cm. The door
+was constructed using a mixed technique. The front face of the door was made using the
+mortise-and-tenon method, while the back face was constructed using the nailing technique,
+with three rows of battens securing the wooden planks together. In the floor plan, the
+door is positioned in the corner of the bathroom. The K4 bathroom door is single-leaf and
+features one panel. For decoration, a beading technique was used along the cordon carved
+into the edges of the panel. The door frame is primarily of the deep frame type. A latch
+lock was used as the type of lock, and the K4 door opens to the right (Figure 15).
+ 
+(a) 
+(b) 
+Figure 15. (a) YH-D4 door appearance, (b) detail drawing.
+
+§ 11
+
+Architecture 2025, 5, 15
+11 of 20
+3.2. Hürriyet House Doors
+The house is located on Hürriyet Street, directly across from the Merkez Mosque, and
+is a registered historical building. It consists of a ground floor and a first floor. Due to the
+slope of the terrain, the structure appears as a single-story building when viewed from
+the west facade. The doors and windows in the house are entirely made of wood. The
+construction system of the building is a wooden framework known as “kündekari”, with
+timber used as the infill material. The wall surfaces are covered with adobe plaster. The
+rooms are arranged with one side facing the central sofa area (Figure 16).
+ 
+ 
+(a) 
+(b) 
+Figure 16. (a) Hürriyet House east facade, (b) Hürriyet House north facade.
+Five doors of different sizes have been identified in the Hürriyet House. These doors
+are as follows: HH-D1 (103 × 256 cm), HH-D2 (86 × 181 cm), HH-D3 (92 × 192 cm),
+HH-D4 (90 × 191 cm), and HH-D5 (80 × 191 cm). The appearances of the doors are shown
+in Figure 17.
+ 
+(a) 
+(b) 
+(c) 
+(d) 
+(e) 
+Figure 17. Hürriyet House doors: (a) HH-D1 (103 × 256 cm), (b) HH-D2 (86 × 181 cm), (c) HH-D3
+(92 × 192 cm), (d) HH-D4 (90 × 191 cm), (e) HH-D5 (80 × 191 cm).
+HH-D1 (103 × 256 cm): The examined door type is a single-wing entrance door and is
+located on the ground floor of the building. The size of the D1 entrance door is 103/256 cm.
+It is made in a rectangular form. The D1 entrance door opens to the hall. Since glass is
+used to illuminate the hall in the D1 entrance door, its height is higher than the other doors.
+
+§ 12
+
+Architecture 2025, 5, 15
+12 of 20
+It was made using the frame method as a construction technique. The D1 door is quite
+deformed and there are cracks at the bottom. The D1 door was created with three panels.
+The panels are designed with two vertically at the top and one horizontally at the bottom
+in a rectangular form. The cord on the edges was decorated using the beading technique
+while creating the panel. Regarding the case type, the majority are deep cases. The D1 door
+opens to the left (Figure 18).
+ 
+(a) 
+(b) 
+Figure 18. HH-D1 (a) door appearance, (b) detail drawing.
+HH-D2 (86 × 181 cm): The dimensions of the HH-D2 room door are 86/181 cm. The
+door was made with mixed construction techniques. The front face of the door was made
+with the frame method. The back face of the door was made with the nailing technique
+by attaching the wood together with three rows of records. The faces of the D2 room door
+facing the sofa were made more meticulously and decorated. The D2 room door opens into
+the room. The location of the door in the plan is the corner of the room. The D2 door was
+created with two panels. While creating the panel, the beading technique was used on the
+cord on the edges. A deep case was mostly used. The beading technique was used on the
+jambs. The D2 door opens to the left as the door direction (Figure 19).
+HH-D3 (92 × 192 cm): The size of the HH-D3 room door is 92/192 cm. The sides of
+the D3 room door facing the hall were made with more care and decoration. The D3 room
+door opens into the room. The location of the door in the plan is the corner of the room.
+The D3 room door was made with a single wing. It was made using the frame method as
+a construction technique. There is one panel on the D3 room door. It was designed as a
+glass room door. A decorative pattern was painted on the lower part of the glass, creating a
+different ornamentation pattern than the other room doors. As for the case type, most of
+them are deep cases. The D3 door opens to the left as the door direction (Figure 20).
+
+§ 13
+
+Architecture 2025, 5, 15
+13 of 20
+ 
+ 
+(a) 
+(b) 
+Figure 19. (a) HH-D2 door appearance, (b) detail drawing.
+ 
+ 
+(a) 
+(b) 
+Figure 20. HH-D3 (a) door appearance. (b) detail drawing.
+HH-D4 (92 × 192 cm): The dimensions of the D4 room door are 90/191 cm. The sides
+of the D4 room door facing the sofa were made more carefully and decorated. The D4 room
+door opens into the room. The location of the door in the plan is the corner of the room.
+The D4 room door was made with a single wing. It was made with the frame method as
+a construction technique. There are two panels on the D4 room door. It was designed as
+a glass room door. The panels are under the glass. They painted the inside of the panel
+brown to match the other room doors. The D4 door opens to the right as the door direction
+(Figure 21).
+
+§ 14
+
+Architecture 2025, 5, 15
+14 of 20
+ 
+ 
+(a) 
+(b) 
+Figure 21. (a) HH-D4 door appearance, (b) detail drawing.
+HH-D5 (80 × 191 cm): The size of the D5 room door is 80/191 cm. It was made with
+mixed door construction techniques. The front face of the door was made with the frame
+method. The back face of the door was made with the nailing technique by attaching the
+wood together with three rows of records. The faces of the D5 room door facing the sofa
+were made more meticulously and decorated. The D5 room door opens into the room.
+The location of the door in the plan is the corner of the room. The D5 door was created
+with three panels. While creating the panel, the beading technique was used on the cord
+at the edges. The three panels were designed to be one under the other. While the upper
+and lower panels were made closer to a square shape, the middle panel was made in a
+rectangular shape. The beading technique was used on the jambs. The D5 door opens to
+the right as the door direction (Figure 22).
+ 
+ 
+(a) 
+(b) 
+Figure 22. (a) HH-D5 door appearance, (b) detail drawing.
+
+§ 15
+
+Architecture 2025, 5, 15
+15 of 20
+3.3. Topçu House Doors
+The house is located on Topçu Street and is within the borders of a second-degree
+archeological site, and it is registered. It was built with two floors. The ground floor was
+built with rubble stones. The building system used in the house is a brick wall system with
+wooden frames, in which the building loads are transferred to the ground through wooden
+pillars and beams inside the wall. The doors and windows in the house are made entirely
+of wood (Figure 23).
+(a) 
+(b) 
+Figure 23. HH-D1 (a) door appearance, (b) detail drawing.
+In the Topçu House, five types of doors were determined according to their sizes. These
+doors are as follows: TH-D1 (174 × 190 cm), TH-D2 (83 × 173 cm), TH-D3 (88 × 187 cm),
+TH-D4 (86 × 194 cm) and TH-D5 (87 × 194 cm). The appearance of the doors is given in
+Figure 24.
+(a) 
+(b) 
+(c) 
+(d) 
+(e) 
+Figure 24. Topçu House doors: (a) TH-D1 (174 × 190 cm), (b) TH-D2 (83 × 173 cm), (c) TH-D3
+(88 × 197), (d) TH-D4 (88 × 187), (e) TH-D5 (87 × 194).
+TH-D1 (174 × 190 cm): The examined door type is a double-winged entrance door
+and is located on the ground floor of the building. The dimensions of the D1 entrance
+door are 174/190 cm. The D1 door was designed in a rectangular form. The D1 entrance
+door opens to a hole. Glass was placed on the D1 entrance door to provide light to the
+hole. Decorative slats are used in the middle of the windows. It was made using the frame
+method as a construction technique. The D1 door is quite deformed and there are cracks on
+the bottom. A plate is glued on the cracks. The D1 door was created with four panels. The
+panels on the upper part were designed in a rectangular form and the ones on the lower
+part were designed in a square form. While creating the panel, the cord on the edges was
+
+§ 16
+
+Architecture 2025, 5, 15
+16 of 20
+decorated using the beading technique. The majority of cases are of the deep type. Since
+the D1 door is double-winged, there is a slat in the middle (Figure 25).
+ 
+ 
+(a) 
+(b) 
+Figure 25. TH-D1 (a) door appearance, (b) detail drawing.
+TH-D2 (83 × 173 cm): The size of the TH-D2 door is 83/173 cm. It is made in the
+form of a WC and bathroom door. The sides of the D2 bathroom door facing the sofa are
+made more carefully and decorated. The D2 bathroom door opens into the bathroom. The
+location of the door in the plan is the bathroom corner. The D2 bathroom door is made
+with a single wing. It was made with the frame method as a construction technique. There
+are two panels in the D2 bathroom door. The panels are under the glass. The bathroom
+door is painted white, unlike other doors. It is made of a deep frame type. The D2 door
+opens to the left as the door direction (Figure 26).
+ 
+ 
+(a) 
+(b) 
+Figure 26. TH-D2 (a) door appearance, (b) detail drawing.
+TH-D3 (88 × 187 cm): The size of the D3 room door is 88/187 cm. As door construction
+techniques, the front face of the door was made with the frame method. The D3 room door
+opens into the room. The location of the door in the plan is the corner of the room. The D3
+
+§ 17
+
+Architecture 2025, 5, 15
+17 of 20
+door was made with two panels. While creating the panel, the beading technique was used
+on the cord on the edges. The panels were made thin and long in direct proportion to the
+door length. The door looks more aesthetically pleasing thanks to the panels. A deep case
+was the case type. The beading technique was used on the jambs. The D3 door opens to the
+left as the door direction (Figure 27).
+ 
+ 
+(a) 
+(b) 
+Figure 27. TH-D3 (a) door appearance, (b) detail drawing.
+TH-D4 (86 × 194 cm): The size of the D4 room door is 86/194 cm. The D4 room door
+opens into the room. The location of the door in the plan is the corner of the room. The D4
+room door was made with a single wing. The door was made with the frame method as
+the construction technique. The D4 door was made with four panels. Two panels are on
+top, one horizontally in the middle and one large square at the bottom. It has a deep case
+type. The D4 door opens to the right as the door direction. There is no decoration with any
+technique on the D4 door. The door is shown in more detail with a large number of panels
+and an asymmetrical arrangement (Figure 28).
+ 
+ 
+(a) 
+(b) 
+Figure 28. TH-D4 (a) door appearance, (b) detail drawing.
+
+§ 18
+
+Architecture 2025, 5, 15
+18 of 20
+TH-D5 (87 × 194 cm): The size of the D5 room door is 87/194 cm. It was made with
+three pieces. The edges of the D5 room door facing the living room are more carefully
+decorated. The door of room D5 opens into the room. The location of the door in the
+plan is the corner of the room. The D5 room door was made as a single wing. In terms
+of construction techniques, it was made using the door frame method. Considering the
+number of panels, the D5 door was created with four panels. When it comes to case types,
+most of them are deep cases. The D5 door opens to the left (Figure 29).
+ 
+ 
+(a) 
+(b) 
+Figure 29. TH-D5 (a) door appearance, (b) detail drawing.
+3.4. Protection Recommendations for Doors
+The importance of preserving the cultural and artistic values built in the past and
+preserving all kinds of beauty by preserving their originality should be emphasized in
+order to maintain the progress of a strong will. Anomalies and errors play a role in the
+construction of the most important works of the past, with a very uncertain future. The
+perception of temporal continuity is interrupted by the continuation of the past as a whole.
+The past is complete, and nothing can be added to it except a desirable survival through
+careful preservation and correct restoration work. On the other hand, the present follows
+a unique path with works that are consciously different from the past, and the ancient
+culture of the classical world is considered a valuable heritage that must be protected [25].
+Within the scope of the study carried out, cracking was detected as deterioration in the
+doors named YH-D1, YH-D2, YH-D4, HH-D2, HH-D3, TH-D1, TH-D2, TH-D3, TH-D4, and
+TH-D5. Cracking, warping and rot deterioration were detected on the YH-D3, HH-D1, and
+TH-D1 doors. In order for these doors to last longer and be passed on to future generations,
+they should be repaired in accordance with the project details. Damaged and rotten areas
+on the doors should be renewed with original details and materials. Wooden doors should
+be numbered and removed, fumigated against harmful insects, and then repaired. All
+metal accessories and decorations on the doors should be removed, and then the varnish
+layer on the wood should be removed with auxiliary tools. After removal, the worm holes
+that have formed should be cleaned and filled with cellulosic paste according to the type of
+wood. The rotten and broken parts of the wood should be cleaned and completed again
+with material from a type of tree in a way that suits its model. The wooden door surfaces
+should be sanded with fine workmanship without damaging the details. After the sanding
+process, shellac polish should be applied. After the shellac polish process, the conservation
+should be completed by applying a surface protector to the surfaces of the wooden doors.
+
+§ 19
+
+Architecture 2025, 5, 15
+19 of 20
+As a result of the processes, the metal accessories of the strengthened doors should be
+re-attached and the doors should be re-assembled in their places by paying attention to
+their appropriate numbers.
+4. Conclusions
+This study provides an in-depth analysis of the material, construction techniques, and
+aesthetic features of the doors used in traditional Düzce–Konuralp architecture, revealing
+significant findings. The doors examined in this research represent key elements of the
+region’s historical and cultural fabric. Observed structural deterioration and deformations
+in these doors highlight the urgent need for preservation measures to protect such archi-
+tectural elements from further damage. The conservation of these architectural features is
+crucial not only for maintaining local identity but also for passing on this cultural heritage
+to future generations.
+In the region, wood is the primary material used for door construction due to the harsh
+climate conditions and the abundance of forest resources. The doors are mostly built using
+a wooden frame system, supported by various other materials. Construction techniques,
+such as the “mortise-and-tenon” and “nailing” methods, reflect the craftsmanship typical
+of traditional Turkish houses. The front face of the doors is made using the frame method,
+while the back face is constructed by fastening wooden planks with three rows of battens.
+The surface designs, including square panels and textures, are characteristic of traditional
+Turkish architecture.
+The dimensions and forms of the doors show a notable consistency. Single-leaf doors
+are generally around 90 cm wide, while the wings of double-leaf doors range from 70 to
+80 cm in width. The use of decorative beading along the edges of the panels enhances the
+aesthetic value of the doors, particularly on the sides facing the hall. These embellishments
+demonstrate that the doors serve not only as functional elements but also as integral
+aesthetic components of the architectural design.
+This research provides a scientific foundation for the preservation and documentation
+of the doors, which are an important part of the traditional Turkish architecture in the
+Düzce–Konuralp region. The detailed presentation of the structural and aesthetic features
+of the doors serves as a guide for restoration and conservation projects. Additionally,
+the study ensures that the construction techniques and unique details of these traditional
+doors are recorded for future reference. The development of preservation strategies for
+these traditional architectural elements is vital for maintaining the historical identity of
+the region. In this context, the study offers valuable data for both academic research and
+conservation efforts.
+Author Contributions: Conceptualization, O.Ç.; methodology, O.Ç. and A.B.; software, O.Ç.;
+validation, O.Ç. and A.B.; formal analysis, A.B.; investigation, O.Ç.; resources, O.Ç.; data cura-
+tion, O.Ç. and A.B.; writing—original draft preparation, O.Ç. and A.B.; writing—review and editing,
+A.B.; visualization, O.Ç.; supervision, A.B. All authors have read and agreed to the published version
+of the manuscript.
+Funding: This research received no external funding.
+Data Availability Statement: The original contributions presented in this study are included in the
+article. Further inquiries can be directed to the corresponding author.
+Conflicts of Interest: The authors declare no conflicts of interest.
+
+§ 20
+
+Architecture 2025, 5, 15
+20 of 20
+References
+1.
+Yücel, E.; Öztürk, A.K. Architectural Features of Traditional Turkish Houses. J. Archit. Res. 2020, 12, 245–256.
+2.
+Demirta¸s, M. Cultural Significance of Wooden Door Frames in Traditional Turkish Architecture. Int. J. Herit. Stud. 2021, 15,
+123–139.
+3.
+Erdem, S. The Role of Decoration in Traditional Turkish Doors. Asian Archit. Des. 2019, 9, 30–45.
+4.
+Acar, A.T. Functional Aspects of Traditional Doors in Turkish Houses. Build. Environ. 2019, 85, 10–18.
+5.
+Aydın, N.K. Symbolism in Traditional Turkish Architecture. J. Cult. Herit. Manag. Sustain. Dev. 2018, 8, 54–67.
+6.
+Güler, O.F. Ornamental Features of Turkish Door Frames: A Cultural Perspective. Int. J. Art Des. Educ. 2020, 10, 378–390.
+7.
+Yılmaz, R.T. Preservation of Traditional Architectural Elements in Turkey. J. Archit. Conserv. 2020, 24, 235–248.
+8.
+Korkmaz, M.L. A Historical Overview of Düzce and Its Architectural Heritage. J. Urban Hist. 2021, 45, 12–27.
+9.
+Çelik, U.H. Cultural Heritage in Düzce: The Prusias Region. Herit. Sci. 2021, 9, 15–25.
+10.
+¸Sahin, Y.A. Analyzing the Architectural Heritage of Düzce Province. J. Cult. Herit. 2019, 20, 80–95.
+11.
+Tekin, B.G. The Impact of Geography on the Development of Turkish Architecture. J. Hist. Geogr. 2020, 42, 90–101.
+12.
+Yurtsever, P.K. Geometric Patterns in Traditional Turkish Art. Int. J. Islam. Archit. 2016, 5, 211–225.
+13.
+Düzce’nin Ilçeleri.
+Available online:
+https://tr.wikipedia.org/wiki/D%C3%BCzce’nin_il%C3%A7eleri (accessed on
+31 January 2025).
+14.
+Kingdom of Bithynia. Available online: https://en.wikipedia.org/wiki/Kingdom_of_Bithynia (accessed on 31 January 2025).
+15.
+Besli, E. Examination of Traditional Turkish House Architecture: Case of Düzce-Konuralp. Master’s Thesis, Düzce University
+Graduate School of Natural and Applied Sciences, Düzce, Türkiye, 2019.
+16.
+Naldan, F. Structure Elements of Düzce-Konuralp’s Traditional Houses. J. Art Hist. 2019, 28, 139–163.
+17.
+Kara, F. Protection of Traditional Houses at Akçakoca: Example of I¸sgörenler House. Master’s Thesis, ˙Istanbul Kültür University
+Graduate School of Natural and Applied Sciences, Istanbul, Türkiye, 2014.
+18.
+Kuban, D. Essays on Turkish and Islamic Art; Arkeoloji ve Sanat Yayınları: Istanbul, Turkey, 2001.
+19.
+Öney, G. Anatolian Seljuk Art; Ministry of Culture and Tourism Publications: Istanbul, Turkey, 1989.
+20.
+Goodwin, G. A History of Ottoman Architecture; Thames & Hudson: London, UK, 1987.
+21.
+Özpınar, B. A Study on Turkish Tent Doors. Turk. Sci. Stud. 2022, 51, 137–162.
+22.
+Örnek, D. Tunisian Door Decorations and Their Symbolic Meanings. Mediterr. Basin Afr. Civiliz. J. 2019, 1, 36–45.
+23.
+Tali, ¸S. A Typological Research on the Entrance Door Designs of Germir Houses. Fine Arts Inst. J. 2010, 21, 165–185.
+24.
+Erkovan, Y. Nisa, ve Nazmiye Gizem Arı. Doors in Alanya Traditional Houses. Amisos 2018, 5, 493–514.
+25.
+Pergoli Campanelli, A. Conservazione, tutela e restauro delle antichità: Cassiodoro e l’inizio dell’era moderna. In Civiltà Romana.
+Rivista Pluridisciplinare di Studi su Roma Antica e le Sue Interpretazioni; Edizioni Quasar: Rome, Italy, 2017; Volume III, pp. 33–45.
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual
+author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to
+people or property resulting from any ideas, methods, instructions or products referred to in the content.
