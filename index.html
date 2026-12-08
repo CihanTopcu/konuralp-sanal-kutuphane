@@ -407,8 +407,11 @@ dialog.dil p{color:var(--fil2);margin:0 0 10px}
 .sn-alt{font-size:clamp(18px,1.7vw,34px);color:var(--fil2);max-width:52ch;line-height:1.45}
 .sn-kredi{position:absolute;right:2vw;top:2.2vh;font-size:clamp(11px,.8vw,15px);color:rgba(241,233,214,.65);text-align:right;max-width:40vw}
 .sn-metin{position:absolute;inset:0 0 max(11vh,76px) 0;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 30%,#33240f 0%,#140e07 65%,#0b0805 100%)}
-.sn-metin .kutu{width:min(78vw,1500px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:3vh 5vw;align-items:center}
-.sn-metin .yil{font-family:Cinzel,serif;font-size:clamp(60px,9vw,190px);color:var(--altin2);line-height:.9;text-align:right}
+.sn-metin .kutu{width:min(84vw,1600px);display:grid;grid-template-columns:minmax(0,30fr) minmax(0,70fr);gap:3vh 4vw;align-items:center}
+.sn-metin .yil{font-family:Cinzel,serif;font-size:clamp(48px,7vw,150px);color:var(--altin2);line-height:.95;text-align:right;overflow-wrap:break-word;hyphens:manual}
+.sn-metin .yil.uzun{font-size:clamp(34px,4vw,88px);line-height:1.05}
+.sn-metin .yil.cokuzun{font-size:clamp(28px,3vw,64px);line-height:1.1}
+.sn-metin .sn-bas{font-size:clamp(34px,3.6vw,76px)}
 .sn-metin .yil small{display:block;font-size:.2em;letter-spacing:.3em;color:var(--altin);margin-top:1.4vh}
 .sn-metin .cizgi{width:1px;align-self:stretch;background:linear-gradient(transparent,var(--altin),transparent)}
 .sn-metin .sag{border-left:1px solid var(--cizgi);padding-left:4vw}
@@ -1152,7 +1155,7 @@ function html(s){
   switch(s.tur){
     case "kapak":return {h:`<div class="sn-foto"><img class="kb" src="img/sunum/hava2.jpg" alt="" style="--tx:${r()};--ty:${r()}"></div><div class="sn-yazi"><div class="sn-ust">KİEROS · PRUSİAS AD HYPİUM · ÜSKÜBÜ</div><div class="sn-bas" style="font-family:Cinzel,serif;letter-spacing:.1em">KONURALP</div><div class="sn-alt">Aynı tepede beş bin yıl. Eski fotoğraflar, belgeler ve hikâyelerle Konuralp'in tarihi.</div></div><div class="sn-kredi">Fotoğraf: Ahmt.durak, CC BY-SA 4.0, Wikimedia Commons</div>`,t:12000};
     case "foto":return {h:`<div class="sn-foto"><img class="kb" src="${esc(s.img)}" alt="${esc(s.bas)}" style="--ox:${40+Math.random()*20}%;--oy:${35+Math.random()*30}%;--tx:${r()};--ty:${r()}"></div><div class="sn-yazi"><div class="sn-ust">${esc(s.ust)}</div><div class="sn-bas">${esc(s.bas)}</div>${s.alt?`<div class="sn-alt">${esc(s.alt)}</div>`:""}</div>${s.kredi?`<div class="sn-kredi">${esc(s.kredi)}</div>`:""}`,t:11000};
-    case "metin":return {h:`<div class="sn-metin"><div class="kutu"><div class="yil">${esc(s.yil)}<small>${esc(s.ust)}</small></div><div class="sag"><div class="sn-bas">${esc(s.bas)}</div><p>${esc(s.metin)}</p>${s.kaynak?`<div class="kaynak">Kaynak: ${esc(s.kaynak)}</div>`:""}</div></div></div>`,t:sure(s.metin)};
+    case "metin":return {h:`<div class="sn-metin"><div class="kutu"><div class="yil${String(s.yil).length>12?" cokuzun":String(s.yil).length>6?" uzun":""}">${esc(s.yil)}<small>${esc(s.ust)}</small></div><div class="sag"><div class="sn-bas">${esc(s.bas)}</div><p>${esc(s.metin)}</p>${s.kaynak?`<div class="kaynak">Kaynak: ${esc(s.kaynak)}</div>`:""}</div></div></div>`,t:sure(s.metin)};
     case "alinti":return {h:`<div class="sn-alinti"><div class="kutu"><div class="sn-ust" style="color:#7a2e1c">GEZGİNLERİN DEFTERİ</div><q style="margin-top:3vh">${esc(s.q)}</q><div class="kim">${esc(s.kim)}<small>${esc(s.kimAlt)}</small></div></div></div>`,t:sure(s.q)};
     case "kisi":{const hf=(String(s.ad).replace(/^(I|II|III|IV)\.?\s+/,"").trim()[0]||"").toLocaleUpperCase("tr");return {h:`<div class="sn-kisi"><div class="kutu"><div class="harf">${esc(hf)}</div><div class="sn-ust">YÜZLER VE ADLAR · ${esc(s.rol)}</div><div class="sn-bas">${esc(s.ad)}</div><p>${esc(s.metin)}</p></div></div>`,t:sure(s.metin)}}
     case "sikke":return {h:`<div class="sn-sikke"><div class="ikili"><img src="${esc(s.on)}" alt="">${s.arka?`<img src="${esc(s.arka)}" alt="">`:""}</div><div><div class="sn-ust">PRUSİAS DARPHANESİ · ${esc(s.yil)}</div><div class="sn-bas">${esc(s.bas)}</div><div class="sn-alt">${esc(s.metin)}</div></div></div><div class="sn-kredi">${esc(s.kredi)}</div>`,t:13000};
