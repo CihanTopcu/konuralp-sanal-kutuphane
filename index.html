@@ -37,6 +37,17 @@ p{margin:0 0 1em}
 .ust nav a{font-family:Cinzel,serif;font-size:14px;letter-spacing:.12em;text-decoration:none;color:var(--fil2);padding:6px 0;border-bottom:1px solid transparent}
 .ust nav a:hover{color:var(--altin2);border-color:var(--altin)}
 .menubtn{display:none}
+.katla-btn{display:none}.basa{display:none}.ilerle{display:none}
+@media(max-width:700px){
+.katla:not(.acik){max-height:165vh;overflow:hidden;position:relative}
+.katla:not(.acik)::after{content:"";position:absolute;inset:auto 0 0 0;height:38vh;background:linear-gradient(rgba(13,10,7,0),var(--gece) 85%);pointer-events:none}
+.katla.acik-zemin:not(.acik)::after{background:linear-gradient(rgba(246,240,226,0),#f6f0e2 85%)}
+.katla-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:calc(100% - 32px);margin:-6px 16px 34px;min-height:52px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.12em;background:#1d1610;color:var(--altin2);border:1px solid var(--altin);border-radius:4px;cursor:pointer;position:relative;z-index:2}
+.katla-btn small{font-family:inherit;opacity:.7;letter-spacing:.06em}
+.basa{position:fixed;right:14px;bottom:18px;z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--altin);background:rgba(13,10,7,.9);color:var(--altin2);font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.basa.gor{opacity:1;pointer-events:auto}
+.ilerle{display:block;position:fixed;top:0;left:0;height:3px;width:0;background:var(--altin);z-index:31}
+}
 @media(max-width:700px){.ust{padding:10px 16px;background:rgba(13,10,7,.94);gap:8px 10px}.marka img{width:34px;height:34px}.marka span{font-size:16px}
 .menubtn{display:inline-flex;align-items:center;gap:6px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.12em;padding:9px 14px;min-height:40px;background:transparent;color:var(--altin2);border:1px solid var(--altin);border-radius:3px;cursor:pointer}
 .menubtn[aria-expanded="true"]{background:var(--altin);color:#1a120a}
@@ -950,6 +961,18 @@ $("#okCevir").addEventListener("click",async()=>{
   ciz()});
 {const ust=document.querySelector(".ust"),mb=$("#menuAc");if(mb){mb.addEventListener("click",()=>{const a=!ust.classList.contains("menu-acik");ust.classList.toggle("menu-acik",a);mb.setAttribute("aria-expanded",String(a));mb.textContent=a?"✕ KAPAT":"☰ MENÜ"});
 ust.addEventListener("click",e=>{if(e.target.closest("nav a,.dilbtn")&&ust.classList.contains("menu-acik")){ust.classList.remove("menu-acik");mb.setAttribute("aria-expanded","false");mb.textContent="☰ MENÜ"}})}}
+{const KATLA=["bilinmez","kronoloji","gezginler","yuzler","vitrin","album","radyo"],ACIK=["gezginler","salon"];
+ const mq=matchMedia("(max-width:700px)");
+ KATLA.forEach(id=>{const s=document.getElementById(id);if(!s)return;s.classList.add("katla");if(getComputedStyle(s).backgroundColor.match(/24[0-9], 2[34][0-9]/))s.classList.add("acik-zemin");
+  const ad=(s.querySelector("h2")?.textContent||"").trim();const b=document.createElement("button");b.type="button";b.className="katla-btn";b.setAttribute("aria-expanded","false");
+  const yaz=()=>{const a=s.classList.contains("acik");b.innerHTML=a?"▲ BÖLÜMÜ DARALT":`▼ BÖLÜMÜN TAMAMINI GÖSTER <small>(${Math.max(1,Math.round(s.scrollHeight/innerHeight))} ekran)</small>`;b.setAttribute("aria-expanded",String(a))};
+  b.addEventListener("click",()=>{const a=!s.classList.contains("acik");s.classList.toggle("acik",a);yaz();if(!a)s.scrollIntoView({block:"start"})});
+  s.after(b);setTimeout(yaz,1500);
+  // bölüm içine bağlantıyla gelinirse aç
+  addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h&&h!==id&&s.querySelector("#"+CSS.escape(h))){s.classList.add("acik");yaz()}})});
+ const bt=document.createElement("button");bt.type="button";bt.className="basa";bt.setAttribute("aria-label","Sayfanın başına dön");bt.textContent="↑";bt.onclick=()=>scrollTo({top:0});document.body.append(bt);
+ const il=document.createElement("div");il.className="ilerle";il.setAttribute("aria-hidden","true");document.body.append(il);
+ let z=0;addEventListener("scroll",()=>{if(z)return;z=requestAnimationFrame(()=>{z=0;const h=document.documentElement.scrollHeight-innerHeight;bt.classList.toggle("gor",scrollY>innerHeight*1.5);il.style.width=(h>0?scrollY/h*100:0)+"%"})},{passive:true})}
 function kapat(){aktifId="";if(dlg.open)dlg.close();dlg.removeAttribute("open");if(location.hash.startsWith("#oku-"))history.replaceState(null,"","#salon")}
 $("#okKapat").addEventListener("click",kapat);
 dlg.addEventListener("cancel",e=>{e.preventDefault();kapat()});
