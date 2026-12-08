@@ -143,6 +143,39 @@ dialog.okuyucu::backdrop{background:rgba(8,6,4,.82)}
 .ok-metin .govde{white-space:pre-wrap;overflow-wrap:anywhere}
 .ok-metin .sy{display:block;margin:28px 0 10px;font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:var(--kirmizi);border-top:1px solid #e3d8bd;padding-top:8px;white-space:normal}
 .ok-metin mark{background:#f0d27c;color:inherit}
+dialog.okuyucu.kitapmod{width:min(1440px,100vw);height:min(97vh,1300px);background:radial-gradient(ellipse at 50% 35%,#3a2914 0%,#1e150b 60%,#120c06 100%);color:var(--murekkep)}
+.kitapmod .ok-ust{background:rgba(18,12,6,.6);border-color:#4a3720}.kitapmod .ok-ust h3{color:var(--fil);font-size:clamp(18px,2vw,24px)}.kitapmod .ok-ust .kapat{color:var(--fil);border-color:var(--altin)}
+.kitapmod .ok-arac{background:rgba(18,12,6,.45);border-color:#4a3720;color:var(--fil2)}.kitapmod .ok-arac input{background:#1a120a;border-color:#5a4426;color:var(--fil)}
+.ok-git{display:flex;align-items:center;gap:8px;font-family:Cinzel,serif;font-size:12px;letter-spacing:.14em}.ok-git input{flex:0 0 70px!important;min-height:38px!important;text-align:center}
+.ok-toplam{font-family:Cinzel,serif;font-size:12px;letter-spacing:.12em;color:var(--altin2)}
+.ok-sonraki{min-height:38px;padding:0 12px;border:1px solid var(--altin);background:none;color:var(--altin2);cursor:pointer;font:inherit;font-size:14px}
+.kitap{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:58px minmax(0,1fr) 58px;align-items:center;gap:6px;padding:16px 8px 20px;min-height:0;height:100%}
+.kitap[hidden]{display:none}
+.yapraklar{position:relative;height:100%;min-height:0;width:100%;max-width:1240px;margin:0 auto;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:1fr 1fr;perspective:2400px;filter:drop-shadow(0 28px 40px rgba(0,0,0,.65))}
+.yapraklar::before{content:"";position:absolute;inset:-10px -12px;border-radius:10px;background:linear-gradient(90deg,#4b3016,#6b4520 49.5%,#2a1a0a 50%,#6b4520 50.5%,#4b3016);z-index:-1}
+.yaprak{position:relative;min-height:0;display:flex;flex-direction:column;padding:clamp(22px,3.4vw,46px) clamp(20px,3.6vw,52px) clamp(18px,2.4vw,30px);background:radial-gradient(ellipse at 50% 38%,#f8f0dc 0%,#efe2c1 62%,#e0cb9c 100%);color:#2b2112;backface-visibility:hidden;will-change:transform}
+.yaprak::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:repeating-linear-gradient(0deg,rgba(120,90,40,.025) 0 1px,transparent 1px 3px)}
+.yaprak.sol{border-radius:6px 0 0 6px;box-shadow:inset -38px 0 42px -26px rgba(70,45,15,.55),inset 1px 0 0 rgba(255,255,255,.4)}
+.yaprak.sag{border-radius:0 6px 6px 0;box-shadow:inset 38px 0 42px -26px rgba(70,45,15,.55)}
+.yaprak[hidden]{display:none}
+.yaprak .bas-y{font-family:Cinzel,serif;font-size:11px;letter-spacing:.2em;color:#8a7348;text-align:center;padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid rgba(138,115,72,.35);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yaprak .govde p{margin:0 0 .7em;text-indent:1.3em}.yaprak .govde p:first-child{text-indent:0}
+.yaprak .govde{flex:1;min-height:0;overflow:auto;white-space:normal;overflow-wrap:anywhere;font:16.5px/1.72 "Source Serif 4",Georgia,serif;scrollbar-width:thin;scrollbar-color:#c9b48a transparent}
+.yaprak .ayak{text-align:center;font-family:Cinzel,serif;font-size:12px;letter-spacing:.16em;color:#8a7348;margin-top:12px}
+.yaprak .ayak small{display:block;font-family:"Source Serif 4",serif;letter-spacing:0;font-size:11px;opacity:.75}
+.yaprak mark{background:#f0cf73;color:inherit;border-radius:2px}
+.yaprak.kunye .govde{white-space:normal;display:flex;flex-direction:column;text-align:center}.kunye .cerceve-k{margin-block:auto}
+.kunye .cerceve-k{border:1px solid rgba(138,115,72,.55);outline:1px solid rgba(138,115,72,.35);outline-offset:6px;padding:clamp(18px,3vw,34px) clamp(14px,2.4vw,28px)}
+.kunye .ust-k{font-family:Cinzel,serif;font-size:11px;letter-spacing:.3em;color:#8a7348}
+.kunye h4{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.4vw,32px);line-height:1.2;margin:14px 0}
+.kunye .susle{color:#a33a24;margin:6px 0 12px;letter-spacing:.6em}
+.kunye dl{text-align:left;font-size:14.5px;margin:0}
+.kunye dt{font-family:Cinzel,serif;font-size:11px;letter-spacing:.18em;color:#8a7348;margin-top:12px}.kunye dd{margin:3px 0 0;overflow-wrap:anywhere}
+.yaprak .bos-s{flex:1;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-style:italic;color:#9a8457;font-size:20px}
+.cev{width:52px;height:52px;border-radius:50%;border:1px solid var(--altin);background:rgba(13,10,7,.7);color:var(--altin2);font-size:30px;line-height:1;cursor:pointer;justify-self:center}
+.cev:disabled{opacity:.25;cursor:default}
+.cev:not(:disabled):hover{background:var(--altin);color:var(--gece)}
+@media(max-width:899px){.yapraklar{grid-template-columns:1fr}.yapraklar::before{background:linear-gradient(90deg,#2a1a0a,#6b4520 3%,#4b3016)}.yaprak.sol{border-radius:0 6px 6px 0;box-shadow:inset 26px 0 30px -22px rgba(70,45,15,.5)}.kitap{grid-template-columns:40px minmax(0,1fr) 40px;padding:10px 2px 12px}.cev{width:40px;height:40px;font-size:24px}.yaprak .govde{font-size:16px}.kitapmod .ok-ust{padding:12px 14px 8px}.kitapmod .ok-arac{padding:8px 14px}}
 .ok-bilgi{font-size:16px;max-width:62ch;margin:0 0 20px}
 .ok-bilgi dt{font-family:Cinzel,serif;font-size:12px;letter-spacing:.18em;color:#7a6c50;margin-top:16px}
 .ok-bilgi dd{margin:4px 0 0;overflow-wrap:anywhere}
@@ -337,6 +370,70 @@ dialog.dil article{padding:24px 28px 32px}
 dialog.dil h2{font-family:"Cormorant Garamond",serif;font-size:38px;margin-bottom:12px}
 dialog.dil h3{font-family:Cinzel,serif;font-size:14px;letter-spacing:.16em;color:var(--altin);margin:22px 0 6px}
 dialog.dil p{color:var(--fil2);margin:0 0 10px}
+/* sunum modu */
+.sunbtn{text-decoration:none;display:inline-flex;align-items:center}
+.sunum{position:fixed;inset:0;z-index:9999;background:#0b0805;color:var(--fil);overflow:hidden;font-family:"Source Serif 4",Georgia,serif}
+.sunum[hidden]{display:none}
+.sunum.bosta{cursor:none}
+.sn-katman{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.sn-katman.gor{opacity:1}
+.sn-foto{position:absolute;inset:0;overflow:hidden}
+.sn-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:var(--ox,50%) var(--oy,50%)}
+.sn-katman.gor .sn-foto img.kb{animation:snKb var(--sure,12s) linear forwards}
+@keyframes snKb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(var(--tx,-1.5%),var(--ty,-1%))}}
+.sn-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,6,3,.92) 0%,rgba(8,6,3,.55) 32%,rgba(8,6,3,0) 62%),linear-gradient(90deg,rgba(8,6,3,.5),transparent 55%)}
+.sn-yazi{position:absolute;left:6vw;right:30vw;bottom:15vh}
+.sn-ust{font-family:Cinzel,serif;letter-spacing:.32em;font-size:clamp(14px,1.35vw,26px);color:var(--altin)}
+.sn-bas{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(40px,5.2vw,110px);line-height:1.04;margin:1.2vh 0 1.4vh;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.sn-alt{font-size:clamp(18px,1.7vw,34px);color:var(--fil2);max-width:52ch;line-height:1.45}
+.sn-kredi{position:absolute;right:2vw;top:2.2vh;font-size:clamp(11px,.8vw,15px);color:rgba(241,233,214,.65);text-align:right;max-width:40vw}
+.sn-metin{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 30%,#33240f 0%,#140e07 65%,#0b0805 100%)}
+.sn-metin .kutu{width:min(78vw,1500px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:3vh 5vw;align-items:center}
+.sn-metin .yil{font-family:Cinzel,serif;font-size:clamp(60px,9vw,190px);color:var(--altin2);line-height:.9;text-align:right}
+.sn-metin .yil small{display:block;font-size:.2em;letter-spacing:.3em;color:var(--altin);margin-top:1.4vh}
+.sn-metin .cizgi{width:1px;align-self:stretch;background:linear-gradient(transparent,var(--altin),transparent)}
+.sn-metin .sag{border-left:1px solid var(--cizgi);padding-left:4vw}
+.sn-metin p{font-size:clamp(22px,2vw,40px);line-height:1.5;color:var(--fil);margin:2vh 0 0}
+.sn-metin .kaynak{font-size:clamp(12px,.9vw,17px);color:var(--fil2);margin-top:2.4vh;opacity:.8}
+.sn-alinti{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#f6eedb 0%,#e6d5ae 70%,#c9b07c 100%);color:#2b2112}
+.sn-alinti .kutu{width:min(74vw,1400px);text-align:center}
+.sn-alinti q{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(30px,3.3vw,68px);line-height:1.3;quotes:"“" "”"}
+.sn-alinti .kim{margin-top:4vh;font-family:Cinzel,serif;letter-spacing:.24em;font-size:clamp(16px,1.4vw,28px);color:#7a2e1c}
+.sn-alinti .kim small{display:block;letter-spacing:.1em;font-family:"Source Serif 4",serif;font-size:.7em;color:#6b5a3a;margin-top:1vh}
+.sn-kiyas{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#0b0805}
+.sn-kiyas figure{position:relative;margin:0;overflow:hidden}
+.sn-kiyas img{width:100%;height:100%;object-fit:cover}
+.sn-kiyas .e img{filter:sepia(.25)}
+.sn-kiyas .et{position:absolute;top:4vh;left:2vw;font-family:Cinzel,serif;font-size:clamp(20px,2vw,40px);letter-spacing:.2em;padding:.6vh 1.2vw;background:rgba(11,8,5,.8);color:var(--altin2)}
+.sn-kiyas .baslik{position:absolute;left:0;right:0;bottom:12vh;text-align:center}
+.sn-kiyas .baslik .sn-bas{font-size:clamp(36px,4vw,86px)}
+.sn-kiyas::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(0deg,rgba(8,6,3,.9),transparent);pointer-events:none}
+.sn-kiyas .baslik{z-index:2}
+.sn-sikke{position:absolute;inset:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:5vw;align-items:center;padding:0 7vw;background:radial-gradient(ellipse at 28% 50%,#2c2112 0%,#0b0805 70%)}
+.sn-sikke .ikili{display:flex;gap:2.4vw}
+.sn-sikke img{width:min(22vw,40vh);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.7))}
+.sn-kisi{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 30%,#2a1f12,#0b0805 70%)}
+.sn-kisi .kutu{width:min(70vw,1300px);text-align:center}
+.sn-kisi .harf{width:clamp(110px,10vw,200px);height:clamp(110px,10vw,200px);margin:0 auto 3vh;border-radius:50%;display:grid;place-items:center;border:2px solid var(--altin);font-family:Cinzel,serif;font-size:clamp(50px,5vw,100px);color:var(--altin2);background:radial-gradient(circle at 35% 30%,#3a2a15,#120d08)}
+.sn-kisi p{font-size:clamp(22px,2vw,40px);line-height:1.5;color:var(--fil2);margin-top:2vh}
+.sn-cubuk{position:absolute;left:0;right:0;bottom:0;height:9vh;min-height:64px;display:flex;align-items:center;gap:2vw;padding:0 2.4vw;background:linear-gradient(0deg,rgba(8,6,3,.96),rgba(8,6,3,.7));border-top:1px solid var(--cizgi);z-index:5}
+.sn-cubuk img.logo{height:62%}
+.sn-cubuk .ad{font-family:Cinzel,serif;letter-spacing:.24em;font-size:clamp(14px,1.3vw,26px);color:var(--fil)}
+.sn-cubuk .ad small{display:block;letter-spacing:.12em;font-size:.6em;color:var(--altin)}
+.sn-cubuk .bos{flex:1}
+.sn-cubuk .saat{font-family:Cinzel,serif;text-align:right;font-size:clamp(22px,2vw,40px);color:var(--altin2);line-height:1}
+.sn-cubuk .saat small{display:block;font-size:.42em;letter-spacing:.12em;color:var(--fil2);margin-top:.6vh}
+.sn-ilerleme{position:absolute;left:0;bottom:9vh;height:3px;background:var(--altin);width:0;z-index:6}
+.sn-qr{position:absolute;right:2.4vw;bottom:11.5vh;z-index:6;display:flex;align-items:center;gap:1vw;padding:1vh 1vw;background:rgba(246,240,226,.95);color:#1d1810;border-radius:6px}
+.sn-qr img{width:clamp(80px,8vw,160px);height:auto;display:block}
+.sn-qr span{font-family:Cinzel,serif;font-size:clamp(11px,.9vw,17px);letter-spacing:.12em;line-height:1.5;max-width:11em}
+.sn-cikis{position:absolute;top:2vh;left:2vw;z-index:7;background:rgba(11,8,5,.7);border:1px solid var(--altin);color:var(--altin2);font-family:Cinzel,serif;letter-spacing:.14em;padding:10px 16px;cursor:pointer;transition:opacity .5s}
+.sunum.bosta .sn-cikis{opacity:0}
+.sn-baslat{position:absolute;inset:0;z-index:8;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#2a1e10,#0b0805 70%)}
+.sn-baslat[hidden]{display:none}
+.sn-baslat h2{font-family:Cinzel,serif;font-size:clamp(40px,6vw,120px);letter-spacing:.14em}
+.sn-baslat p{color:var(--fil2);font-size:clamp(16px,1.4vw,26px);max-width:40ch;margin:2vh auto 4vh}
+.sn-baslat button{font-size:clamp(16px,1.4vw,26px);min-height:64px;padding:0 40px}
 footer{padding:50px max(5vw,16px) 90px;border-top:1px solid var(--cizgi);font-size:14px;color:var(--fil2)}
 footer .ic{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px 50px}
 footer h3{font-family:Cinzel,serif;font-size:14px;letter-spacing:.18em;color:var(--altin);margin-bottom:10px}
@@ -348,7 +445,7 @@ footer ul{padding-left:1.1em;margin:10px 0}
 <body>
 <header class="ust" id="ust">
   <a class="marka" href="#giris"><img src="img/logo.png" alt=""><span>KONURALP</span></a>
-  <nav aria-label="Ana menü"><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Radyo</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button>
+  <nav aria-label="Ana menü"><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Radyo</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button><a class="dilbtn sunbtn" href="#sunum" title="Televizyon için sunum modu">📺 SUNUM</a>
 </header>
 
 <section class="giris" id="giris">
@@ -540,8 +637,9 @@ footer ul{padding-left:1.1em;margin:10px 0}
 <dialog class="okuyucu" id="okuyucu" aria-labelledby="okBaslik">
   <div class="ok-ic">
     <div class="ok-ust"><h3 id="okBaslik"></h3><button class="kapat" id="okKapat" type="button" aria-label="Kapat">×</button></div>
-    <div class="ok-arac" id="okArac"><input id="okAra" type="search" placeholder="Metinde ara" aria-label="Metinde ara"><span id="okSonuc"></span></div>
+    <div class="ok-arac" id="okArac"><input id="okAra" type="search" placeholder="Kitapta ara" aria-label="Kitapta ara"><span id="okSonuc" aria-live="polite"></span><button type="button" class="ok-sonraki" id="okSonraki" hidden>Sonraki sonuç ›</button><label class="ok-git">Sayfa <input id="okGit" type="text" inputmode="numeric" size="4" aria-label="Sayfaya git"></label><span class="ok-toplam" id="okToplam"></span></div>
     <div class="ok-metin" id="okMetin" tabindex="0"></div>
+    <div class="kitap" id="okKitap" hidden><button class="cev" id="okGeri" type="button" aria-label="Önceki sayfa">‹</button><div class="yapraklar" id="okYap"><article class="yaprak sol" aria-live="polite"></article><article class="yaprak sag"></article></div><button class="cev" id="okIleri" type="button" aria-label="Sonraki sayfa">›</button></div>
   </div>
 </dialog>
 
@@ -600,9 +698,19 @@ footer ul{padding-left:1.1em;margin:10px 0}
   <div class="ic">
     <div><h3>KONURALP TANITIM</h3><p>Konuralp'in ve Düzce'nin tarihini kaynaklarıyla, gönülden anlatan yerel tarih sayfası. Her bilgi kaynaklıdır; halk anlatısı ayrıca belirtilir; hassas konular saygıyla, yargısız anlatılır.</p></div>
     <div><h3>GÖRSELLER</h3><p>Fotoğraflar Wikimedia Commons'tan, çekenlerinin adıyla ve CC BY-SA lisansıyla kullanılmıştır. Üskübü fotoğrafı: İstanbul Üniversitesi Nadir Eserler Kütüphanesi, Yıldız albümü 90794. Tiyatro çizimi: Perrot, Guillaume, Delbet 1862 (kamu malı; dijital kopya Université Bordeaux Montaigne). Çizimler: Konuralp Tanıtım.</p></div>
+    <div><h3>İŞLETMELER İÇİN SUNUM MODU</h3><p>Kahvenizde, otelinizde, dükkânınızda televizyonda Konuralp'in tarihi dönsün: eski fotoğraflar, tarihte bugün, sikkeler, gezgin notları. Televizyonun tarayıcısında bu sitenin adresinin sonuna <b>#sunum</b> ekleyin ya da menüdeki 📺 düğmesine basın. Sunum kendiliğinden, durmadan döner.</p><p><a class="btn" href="#sunum" style="min-height:40px;font-size:12px">Sunumu başlat</a></p></div>
     <div><h3>OKUMA SALONU</h3><p>Tam metinler telifi bitmiş eserlerden ve açık lisanslı (Creative Commons) yayınlardan alınmıştır; diğer açık erişimli yayınlara yayıncısının sayfasından bağlantı verilir. Hepsi yazar, dergi ve yayıncı künyesiyle sunulur. Hak sahiplerinin talebi üzerine metin kaldırılır.</p><details><summary>Fotoğrafların tam listesi</summary><ul id="krediler"></ul></details></div>
   </div>
 </footer>
+
+<div class="sunum" id="sunum" hidden role="region" aria-label="Sunum modu">
+  <div class="sn-katman" id="snA"></div><div class="sn-katman" id="snB"></div>
+  <div class="sn-ilerleme" id="snIler"></div>
+  <div class="sn-qr"><img src="img/qr.png" alt="Sitenin karekodu"><span>TELEFONUNUZLA OKUTUN, KONURALP'İN TARİHİNİ KEŞFEDİN</span></div>
+  <div class="sn-cubuk"><img class="logo" src="img/logo.png" alt=""><div class="ad">KONURALP TANITIM<small>KONURALP SANAL KÜTÜPHANESİ VE MÜZESİ</small></div><div class="bos"></div><div class="saat" id="snSaat"></div></div>
+  <button class="sn-cikis" id="snCik" type="button">✕ ÇIKIŞ</button>
+  <div class="sn-baslat" id="snBaslat"><div><h2>KONURALP</h2><p>Sunum tam ekran açılır ve kendiliğinden döner. Çıkmak için Esc'ye ya da sol üstteki çıkış düğmesine basın.</p><button class="btn" id="snBasla" type="button">▶ SUNUMU BAŞLAT</button></div></div>
+</div>
 
 <dialog class="dil" id="dil" aria-label="Summary in English and German"><div class="ust-d"><div class="sek"><button type="button" data-d="en" aria-pressed="true">English</button><button type="button" data-d="de" aria-pressed="false">Deutsch</button></div><button class="kapat" type="button" aria-label="Close">×</button></div>
 <article data-d="en" lang="en"><h2>Konuralp · five thousand years on one hill</h2><p>Konuralp is a small town on a hill above the Düzce plain in northwestern Türkiye, near the Black Sea. Under its houses lies an ancient city that had many names: Kieros, Prusias ad Hypium, Prousias, and, in Ottoman times, Üskübü.</p>
@@ -716,30 +824,92 @@ $("#dahaS").addEventListener("click",()=>{adet+=24;raf()});
 raf();
 
 const dlg=$("#okuyucu"),okMetin=$("#okMetin"),okAra=$("#okAra"),okSonuc=$("#okSonuc"),okArac=$("#okArac");
-let hamMetin="",aktifId="";
-function bicim(t,q){
-  let h=esc(t);
-  if(q&&q.length>1){const r=new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");let n=0;h=h.replace(r,m=>(n++,`<mark>${m}</mark>`));okSonuc.textContent=n?`${n} sonuç`:"Sonuç yok"}else okSonuc.textContent="";
-  return h.replace(/§ (\d+)/g,'<span class="sy">SAYFA $1</span>');
+const okKitap=$("#okKitap"),okYap=$("#okYap"),solY=okYap.querySelector(".sol"),sagY=okYap.querySelector(".sag");
+let hamMetin="",aktifId="",sayfalar=[],konum=0,araQ="",bulunan=[],kilit=false;
+const tekMq=matchMedia("(max-width:899px)"),azHareket=matchMedia("(prefers-reduced-motion: reduce)");
+function bilgi(x){return `<dl class="ok-bilgi"><dt>KÜNYE</dt><dd>${esc(x.t)}</dd>${x.n?`<dt>NOT</dt><dd>${esc(x.n)}</dd>`:""}<dt>SALONDA</dt><dd>${x.m?"Tam metin bu kitapta, sayfa sayfa. Alıntı yaparken lütfen yazarını ve yayınını kaynak gösterin.":(x.a?`Tam metne yayıncısının sitesinden ücretsiz ulaşabilirsiniz${x.u?`: <a href="${esc(x.u)}" target="_blank" rel="noopener">yayıncı sayfasını aç</a>`:""}.`:x.l==="Telifli"?"Bu eser telifli olduğu için tam metnini koymuyoruz; künyesiyle kütüphanelerde ya da yayıncısında bulunabilir.":"Bu eserin tam metni henüz salonumuzda yok. Taramamız sürüyor; künyesiyle kütüphanelerde bulunabilir.")}</dd>${x.l?`<dt>LİSANS</dt><dd>${esc(x.l)}</dd>`:""}${x.u?`<dt>YAYINCI KAYDI</dt><dd>${/^https?:/.test(x.u)?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.u)}</a>`:esc(x.u)}</dd>`:""}</dl>`}
+function sayfala(t){
+  const P=[{kunye:true}],rg=/^(?:§ (\d+)|===== sayfa (\d+) =====)[ \t]*$/gm;let parca=[],son=0,et=null,m;
+  while((m=rg.exec(t))){const o=t.slice(son,m.index);if(o.trim())parca.push([et,o]);et=m[1]||m[2];son=rg.lastIndex}
+  const k=t.slice(son);if(k.trim())parca.push([et,k]);
+  const SINIR=tekMq.matches?1500:2300;let sira=0;
+  for(const [e,metin] of parca){let s=metin.replace(/^\s*\n/,"").replace(/\s+$/,"");const bol=[];
+    while(s.length>SINIR){let c=s.lastIndexOf("\n\n",SINIR);if(c<SINIR*.5)c=s.lastIndexOf("\n",SINIR);if(c<SINIR*.5)c=s.lastIndexOf(" ",SINIR);if(c<=0)c=SINIR;bol.push(s.slice(0,c));s=s.slice(c).replace(/^\s+/,"")}
+    bol.push(s);bol.forEach((b,i)=>{sira++;P.push({no:e||String(sira),devam:i>0,kaynak:!!e,metin:b})})}
+  return P;
 }
-function bilgi(x){return `<dl class="ok-bilgi"><dt>KÜNYE</dt><dd>${esc(x.t)}</dd>${x.n?`<dt>NOT</dt><dd>${esc(x.n)}</dd>`:""}<dt>SALONDA</dt><dd>${x.m?"Tam metin aşağıda. Alıntı yaparken lütfen yazarını ve yayınını kaynak gösterin.":(x.a?`Tam metne yayıncısının sitesinden ücretsiz ulaşabilirsiniz${x.u?`: <a href="${esc(x.u)}" target="_blank" rel="noopener">yayıncı sayfasını aç</a>`:""}.`:x.l==="Telifli"?"Bu eser telifli olduğu için tam metnini koymuyoruz; künyesiyle kütüphanelerde ya da yayıncısında bulunabilir.":"Bu eserin tam metni henüz salonumuzda yok. Taramamız sürüyor; künyesiyle kütüphanelerde bulunabilir.")}</dd>${x.l?`<dt>LİSANS</dt><dd>${esc(x.l)}</dd>`:""}${x.u?`<dt>YAYINCI KAYDI</dt><dd>${/^https?:/.test(x.u)?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.u)}</a>`:esc(x.u)}</dd>`:""}</dl>`}
-async function ac(id){
-  const x=byId[id];if(!x)return;aktifId=id;hamMetin="";
-  $("#okBaslik").textContent=x.t;okAra.value="";okSonuc.textContent="";okArac.hidden=!x.m;
-  okMetin.innerHTML=bilgi(x)+(x.m?`<span class="sy">METİN YÜKLENİYOR…</span>`:"");okMetin.scrollTop=0;
+const kitapAdi=t=>{const m=t.match(/["“]([^"”]{6,})["”]/);if(m)return m[1];const p=t.split(/,\s/);return (p.length>1?p[1]:t).replace(/\s*\(.*$/,"").slice(0,140)};
+const kisaBas=x=>{const t=x.t.replace(/\s+/g," ");return t.length>80?t.slice(0,78)+"…":t};
+function isaretle(s){let h=esc(s);if(araQ.length>1){const r=new RegExp(esc(araQ).replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");h=h.replace(r,v=>`<mark>${v}</mark>`)}return h}
+function paragraf(s){
+  s=s.replace(/\r/g,"").replace(/([A-Za-zÀ-ÿĞğİıŞşÖöÜüÇç])-\n\s*([a-zà-ÿğışöüç])/g,"$1$2");
+  const satir=s.split("\n"),bos=satir.filter(l=>!l.trim()).length;
+  // satır arası boşluklu OCR: boş satırları yumuşak say
+  if(satir.length>8&&bos/satir.length>.35)s=s.replace(/\n[ \t]*\n(?=[a-zà-ÿğışöüç,;])/g,"\n");
+  return s.split(/\n[ \t]*\n+/).map(b=>b.replace(/\s*\n\s*/g," ").trim()).filter(Boolean).map(b=>`<p>${isaretle(b)}</p>`).join("");
+}
+function sayfaHTML(p,x){
+  if(!p)return `<div class="bos-s">❦</div>`;
+  if(p.kunye)return `<div class="govde"><div class="cerceve-k"><div class="ust-k">KONURALP SANAL KÜTÜPHANESİ</div><h4>${esc(kitapAdi(x.t))}</h4><div class="susle">◆ ◆ ◆</div>${bilgi(x).replace('<dl class="ok-bilgi">','<dl>')}</div></div><div class="ayak">KÜNYE</div>`;
+  return `<div class="bas-y">${esc(kisaBas(x))}</div><div class="govde" tabindex="0">${paragraf(p.metin)}</div><div class="ayak">— ${esc(p.no)}${p.devam?" · devam":""} —${p.kaynak?"":"<small>metin bölümü</small>"}</div>`;
+}
+function ciz(){
+  const x=byId[aktifId];if(!x||!sayfalar.length)return;const tek=tekMq.matches;
+  if(!tek&&konum%2)konum--;konum=Math.max(0,Math.min(konum,sayfalar.length-1));
+  solY.className="yaprak sol"+(sayfalar[konum]?.kunye?" kunye":"");solY.innerHTML=sayfaHTML(sayfalar[konum],x);
+  sagY.hidden=tek;if(!tek){const s=sayfalar[konum+1];sagY.className="yaprak sag"+(s?.kunye?" kunye":"");sagY.innerHTML=sayfaHTML(s,x)}
+  const top=sayfalar.length-1,ilk=sayfalar[konum],iki=!tek&&sayfalar[konum+1];
+  const ad=p=>p?(p.kunye?"künye":p.no):"";
+  $("#okToplam").textContent=`${ad(ilk)}${iki?" – "+ad(iki):""} · ${top} sayfalık metin`;
+  $("#okGeri").disabled=konum<=0;$("#okIleri").disabled=konum+(tek?1:2)>=sayfalar.length;
+  okYap.querySelector("mark")?.scrollIntoView({block:"center"});
+  const hs="#oku-"+aktifId+(konum?"/"+konum:"");if(location.hash!==hs)history.replaceState(null,"",hs);
+}
+function cevir(hedef){
+  if(kilit)return;const tek=tekMq.matches;hedef=Math.max(0,Math.min(hedef,sayfalar.length-1));if(!tek&&hedef%2)hedef--;if(hedef===konum)return;
+  const ileri=hedef>konum;
+  if(azHareket.matches||!okYap.animate){konum=hedef;ciz();return}
+  kilit=true;const cik=tek?solY:(ileri?sagY:solY),gir=tek?solY:(ileri?solY:sagY);
+  cik.style.transformOrigin=(tek?(ileri?"left":"right"):(ileri?"left":"right"))+" center";
+  cik.animate([{transform:"rotateY(0deg)",filter:"brightness(1)"},{transform:`rotateY(${ileri?-90:90}deg)`,filter:"brightness(.72)"}],{duration:240,easing:"ease-in"}).finished.then(()=>{
+    konum=hedef;ciz();gir.style.transformOrigin=(tek?(ileri?"right":"left"):(ileri?"right":"left"))+" center";
+    return gir.animate([{transform:`rotateY(${ileri?90:-90}deg)`,filter:"brightness(.72)"},{transform:"rotateY(0deg)",filter:"brightness(1)"}],{duration:260,easing:"ease-out"}).finished}).finally(()=>{kilit=false})
+}
+const adim=()=>tekMq.matches?1:2;
+$("#okIleri").addEventListener("click",()=>cevir(konum+adim()));
+$("#okGeri").addEventListener("click",()=>cevir(konum-adim()));
+dlg.addEventListener("keydown",e=>{if(okKitap.hidden||e.target.matches("input,textarea"))return;if(e.key==="ArrowRight"||e.key==="PageDown"){e.preventDefault();cevir(konum+adim())}if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();cevir(konum-adim())}});
+{let x0=null,y0=0;okYap.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+okYap.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)cevir(konum+(dx<0?adim():-adim()))},{passive:true})}
+tekMq.addEventListener("change",()=>{if(!hamMetin)return;const no=sayfalar[konum]?.no;sayfalar=sayfala(hamMetin);const i=sayfalar.findIndex(p=>p.no===no);konum=i<0?0:i;ciz()});
+$("#okGit").addEventListener("change",e=>{const v=e.target.value.trim();if(!v)return;let i=sayfalar.findIndex(p=>p.no===v&&!p.devam);if(i<0&&/^\d+$/.test(v))i=Math.min(+v,sayfalar.length-1);if(i>=0)cevir(i);e.target.value=""});
+function ara(){araQ=okAra.value.trim();bulunan=[];
+  if(araQ.length>1){const q=araQ.toLocaleLowerCase("tr");let top=0;sayfalar.forEach((p,i)=>{if(p.kunye)return;const t=p.metin.toLocaleLowerCase("tr");let k=t.indexOf(q),n=0;while(k>=0){n++;k=t.indexOf(q,k+q.length)}if(n){bulunan.push(i);top+=n}});
+    okSonuc.textContent=top?`${top} sonuç · ${bulunan.length} sayfada`:"Sonuç yok";$("#okSonraki").hidden=bulunan.length<2;
+    if(bulunan.length){const i=bulunan.find(i=>i>=konum)??bulunan[0];konum=tekMq.matches?i:i-(i%2);}}
+  else{okSonuc.textContent="";$("#okSonraki").hidden=true}
+  ciz()}
+let araZ=0;okAra.addEventListener("input",()=>{clearTimeout(araZ);araZ=setTimeout(ara,250)});
+$("#okSonraki").addEventListener("click",()=>{if(!bulunan.length)return;const s=konum+(tekMq.matches?1:2)-1;const i=bulunan.find(i=>i>s)??bulunan[0];cevir(i)});
+function duzMod(){dlg.classList.remove("kitapmod");okKitap.hidden=true;okMetin.hidden=false;okArac.hidden=true}
+window.okuyucuDuz=duzMod;
+async function ac(id,bas){
+  const x=byId[id];if(!x)return;aktifId=id;hamMetin="";sayfalar=[];araQ="";okAra.value="";okSonuc.textContent="";$("#okSonraki").hidden=true;
+  $("#okBaslik").textContent=x.t;duzMod();
+  okMetin.innerHTML=bilgi(x)+(x.m?`<span class="sy">KİTAP AÇILIYOR…</span>`:"");okMetin.scrollTop=0;
   if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}
-  if(location.hash!=="#oku-"+id)history.replaceState(null,"","#oku-"+id);
+  if(!location.hash.startsWith("#oku-"+id))history.replaceState(null,"","#oku-"+id);
   if(!x.m)return;
-  try{const r=await fetch("metin/"+encodeURIComponent(id)+".txt");if(!r.ok)throw 0;const t=await r.text();if(aktifId!==id)return;hamMetin=t;okMetin.innerHTML=bilgi(x)+`<div class="govde">${bicim(hamMetin,"")}</div>`}
+  try{const r=await fetch("metin/"+encodeURIComponent(id)+".txt");if(!r.ok)throw 0;const t=await r.text();if(aktifId!==id)return;hamMetin=t;
+    sayfalar=sayfala(t);konum=bas||0;dlg.classList.add("kitapmod");okMetin.hidden=true;okKitap.hidden=false;okArac.hidden=false;ciz();$("#okIleri").focus({preventScroll:true})}
   catch(e){okMetin.innerHTML=bilgi(x)+`<p class="ok-not">Bu eserin tam metni kütüphanemizin arşivinde. Yayın izni ve lisans denetimi tamamlanınca burada, salonumuzda okunabilecek.</p>`}
 }
-let araZ=0;okAra.addEventListener("input",()=>{clearTimeout(araZ);araZ=setTimeout(()=>{const x=byId[aktifId];if(!x||!hamMetin)return;okMetin.innerHTML=bilgi(x)+`<div class="govde">${bicim(hamMetin,okAra.value.trim())}</div>`;okMetin.querySelector("mark")?.scrollIntoView({block:"center"})},250)});
-function kapat(){if(dlg.open)dlg.close();dlg.removeAttribute("open");if(location.hash.startsWith("#oku-"))history.replaceState(null,"","#salon")}
+function kapat(){aktifId="";if(dlg.open)dlg.close();dlg.removeAttribute("open");if(location.hash.startsWith("#oku-"))history.replaceState(null,"","#salon")}
 $("#okKapat").addEventListener("click",kapat);
 dlg.addEventListener("cancel",e=>{e.preventDefault();kapat()});
 dlg.addEventListener("click",e=>{if(e.target===dlg)kapat()});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-oku]");if(b){e.preventDefault();ac(b.dataset.oku)}});
-const hashAc=()=>{const m=location.hash.match(/^#oku-([A-Za-z0-9]+)$/);if(m)ac(m[1])};
+const hashAc=()=>{const m=location.hash.match(/^#oku-([A-Za-z0-9-]+?)(?:\/(\d+))?$/);if(m&&m[1]!==aktifId)ac(m[1],+(m[2]||0))};
 addEventListener("hashchange",hashAc);hashAc();
 
 const A=[["hava2","Kırk Basamaklar ve Konuralp","Tiyatro ile minare aynı karede: katman katman bir şehir."],["basamak1","Tiyatronun basamakları",""],["kemer3","Sahne binasının kemerleri",""],["atkapi1","Atlı Kapı","Antik kentin ayakta kalan kapısı; altından bugün yol geçer."],["friz","Tiyatroda bezemeli taşlar",""],["mask3","Konuralp Müzesi'nden bir kabartma",""],["baslik","Sütun başlıkları",""],["pismis","Pişmiş toprak eserler, Konuralp Müzesi",""],["yikinti1","Antik kentin taşları",""],["muze1","Konuralp Müzesi",""],["lahit","Girlandlı lahit",""]];
@@ -798,7 +968,7 @@ if(R.length){
     <div class="ic"><time datetime="${esc(x.tarih)}">${esc(tarihYaz(x.tarih))}${yak?" · 20.00":""}</time><h4>${esc(x.baslik)}</h4><p>${esc(x.ozet)}</p>
     <div class="dug">${yak?"":`<a href="${esc(x.link)}" target="_blank" rel="noopener">▶ İzle</a>`}${!yak&&x.metin?`<button type="button" data-rmetin="${esc(x.id)}">Metni oku</button>`:""}${!yak&&x.kaynak?`<button type="button" data-rkaynak="${esc(x.id)}">Kaynaklar</button>`:""}</div></div></article>`}).join("");
   const dlg=$("#okuyucu"),byR=Object.fromEntries(R.map(x=>[x.id,x]));
-  const ac=(x,html)=>{$("#okBaslik").textContent=x.baslik;$("#okArac").hidden=true;$("#okMetin").innerHTML=`<dl class="ok-bilgi"><dt>BÖLÜM</dt><dd>${esc(x.dizi)} · ${esc(tarihYaz(x.tarih))}</dd><dt>KAYNAKLAR</dt><dd>${esc(x.kaynak)}</dd><dt>NOT</dt><dd>Nevzat Bey, Hatice Nine ve Efe hayalî karakterlerdir; sesleri ve görseller yapay zekâ ile üretilir.</dd></dl>`+html;$("#okMetin").scrollTop=0;if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}};
+  const ac=(x,html)=>{window.okuyucuDuz&&window.okuyucuDuz();$("#okBaslik").textContent=x.baslik;$("#okArac").hidden=true;$("#okMetin").innerHTML=`<dl class="ok-bilgi"><dt>BÖLÜM</dt><dd>${esc(x.dizi)} · ${esc(tarihYaz(x.tarih))}</dd><dt>KAYNAKLAR</dt><dd>${esc(x.kaynak)}</dd><dt>NOT</dt><dd>Nevzat Bey, Hatice Nine ve Efe hayalî karakterlerdir; sesleri ve görseller yapay zekâ ile üretilir.</dd></dl>`+html;$("#okMetin").scrollTop=0;if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}}};
   $("#rizgara").addEventListener("click",async e=>{const m=e.target.closest("[data-rmetin]"),k=e.target.closest("[data-rkaynak]");
     if(k){ac(byR[k.dataset.rkaynak],"")}
     if(m){const x=byR[m.dataset.rmetin];ac(x,`<span class="sy">METİN YÜKLENİYOR…</span>`);
@@ -852,7 +1022,7 @@ $("#derin").addEventListener("submit",async e=>{e.preventDefault();const q=$("#d
   if(!bulunan)$("#dDurum").textContent=`"${q}" hiçbir tam metinde geçmiyor. Farklı bir yazım deneyin (ör. Üsküb, Uskub).`;
 });
 $("#dSonuc").addEventListener("click",e=>{const b=e.target.closest("[data-dq]");if(!b)return;const q=b.dataset.dq;let n=0;
-  const bekle=setInterval(()=>{n++;if($("#okMetin .govde")||n>50){clearInterval(bekle);const a=$("#okAra");if(a&&$("#okMetin .govde")){a.value=q;a.dispatchEvent(new Event("input"))}}},100)});
+  const bekle=setInterval(()=>{n++;const hazir=!$("#okKitap").hidden&&$("#okYap .govde");if(hazir||n>60){clearInterval(bekle);const a=$("#okAra");if(a&&hazir){a.value=q;a.dispatchEvent(new Event("input"))}}},100)});
 }
 
 /* ---- Hatıra defteri ---- */
@@ -864,6 +1034,94 @@ $("#hatira").addEventListener("submit",e=>{e.preventDefault();const ad=$("#hAd")
 {const d=$("#dil");$("#dilAc").addEventListener("click",()=>{try{d.showModal()}catch(e){d.setAttribute("open","")}});
 d.querySelector(".kapat").addEventListener("click",()=>d.close());d.addEventListener("click",e=>{if(e.target===d)d.close()});
 d.querySelector(".sek").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;d.querySelectorAll(".sek button").forEach(x=>x.setAttribute("aria-pressed",x===b));d.querySelectorAll("article").forEach(a=>a.hidden=a.dataset.d!==b.dataset.d)});}
+}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const veri=id=>{try{const v=JSON.parse(document.getElementById(id).textContent);return v}catch(e){return null}};
+const AY=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const kar=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const kisalt=(s,n)=>{s=String(s||"").trim();if(s.length<=n)return s;const k=s.slice(0,n);const j=k.lastIndexOf(". ");return j>n*.5?k.slice(0,j+1):k.replace(/\s+\S*$/,"")+"…"};
+const sure=t=>Math.min(22000,Math.max(10000,6000+String(t).length*55));
+function slaytlar(){
+  const fotolar=[],metinler=[],ozel=[];
+  const alb=veri("albumVeri")||[];
+  alb.forEach(([k,b,t])=>fotolar.push({img:`img/alb/${k}.jpg`,ust:"ESKİ ÜSKÜBÜ ALBÜMÜ",bas:b,alt:t,kredi:"Fotoğraf: duzceresimleri.com arşivi, izniyle"}));
+  document.querySelectorAll("#serit figure").forEach(f=>{const img=f.querySelector("img"),b=f.querySelector("b");const kr=f.querySelector("figcaption").textContent.replace(b.textContent,"").trim();fotolar.push({img:img.getAttribute("src"),ust:"KONURALP BUGÜN",bas:b.textContent,alt:"",kredi:kr})});
+  (veri("gezginVeri")||[]).forEach(g=>(g.pasajlar||[]).forEach(p=>{if(p.tr&&p.tr.length<520)ozel.push({tur:"alinti",q:p.tr,kim:g.ad,kimAlt:`${g.yil} · ${p.sayfa}`})}));
+  (veri("yuzVeri")||[]).forEach(x=>ozel.push({tur:"kisi",ad:x.ad,rol:`${x.tarih} · ${x.rol}`,metin:kisalt(x.metin,260)}));
+  document.querySelectorAll("#bilinmez .hkart").forEach(k=>{const p=k.querySelector("p");metinler.push({tur:"metin",ust:"KONURALP'İN BİLİNMEYEN TARİHİ",yil:k.querySelector(".yil")?.textContent||"",bas:k.querySelector("h3")?.textContent||"",metin:kisalt(p?.textContent,330),kaynak:""})});
+  const vit=veri("vitrinVeri")||{};
+  (vit.sikke||[]).forEach(([on,arka,b,t,a,at])=>ozel.push({tur:"sikke",on:`img/vit/${on}.jpg`,arka:arka?`img/vit/${arka}.jpg`:"",bas:b,yil:t,metin:kisalt(a,220),kredi:at}));
+  (veri("onceVeri")||[]).forEach(x=>ozel.push({tur:"kiyas",eski:`img/alb/${x.eski}.jpg`,yeni:`img/${x.yeni}`,et1:x.eski_tarih,et2:x.yeni_tarih,bas:x.baslik,kredi:`Eski: duzceresimleri.com · Yeni: ${x.kredi}`}));
+  const bg=veri("bugunVeri")||[];
+  if(bg.length){const d=new Date(),gk=(d.getMonth()+1)*100+d.getDate();const sir=[...bg].sort((a,b)=>(a.a*100+a.g)-(b.a*100+b.g));
+    const bugun=sir.filter(x=>x.a*100+x.g===gk),yakin=sir.filter(x=>x.a*100+x.g>gk).slice(0,3);
+    metinler.unshift(...[...bugun,...(bugun.length?yakin.slice(0,1):yakin)].map(x=>({tur:"metin",ust:(x.a*100+x.g===gk?"TARİHTE BUGÜN":`YIL DÖNÜMÜ · ${x.g} ${AY[x.a-1].toLocaleUpperCase("tr")}`),yil:x.y,bas:x.baslik,metin:x.metin,kaynak:x.kaynak})))}
+  const rd=veri("radyoVeri")||[],bs=new Date().toISOString().slice(0,10);
+  const siradaki=[...rd].filter(x=>x.tarih>=bs).sort((a,b)=>a.tarih<b.tarih?-1:1)[0];
+  if(siradaki){const [y,a,g]=siradaki.tarih.split("-").map(Number);ozel.push({tur:"foto",img:siradaki.kapak||"img/nevzat.jpg",ust:"📻 KONURALP RADYOSU",bas:siradaki.baslik,alt:`${g} ${AY[a-1]} · saat 20.00 · Facebook ve Instagram'da: Konuralp Tanıtım`,kredi:"Görsel yapay zekâ ile hazırlanmıştır; Nevzat Bey hayalî bir spikerdir."})}
+  // karıştır ve harmanla: foto, metin, foto, özel …
+  const F=kar(fotolar),M=kar(metinler.slice(2)),O=kar(ozel);const bas=metinler.slice(0,2);const L=[{tur:"kapak"}];let i=0;
+  while(F.length||M.length||O.length||bas.length){
+    if(F.length)L.push({tur:"foto",...F.shift()});
+    if(bas.length)L.push(bas.shift());else if(M.length&&i%2===0)L.push(M.shift());
+    if(F.length)L.push({tur:"foto",...F.shift()});
+    if(O.length)L.push(O.shift());
+    i++;if(i%5===0)L.push({tur:"kapak"});
+  }
+  return L;
+}
+function html(s){
+  const r=()=>(Math.random()*4-2).toFixed(1)+"%";
+  switch(s.tur){
+    case "kapak":return {h:`<div class="sn-foto"><img class="kb" src="img/hava2.jpg" alt="" style="--tx:${r()};--ty:${r()}"></div><div class="sn-yazi" style="right:6vw;bottom:24vh"><div class="sn-ust">KİEROS · PRUSİAS AD HYPİUM · ÜSKÜBÜ</div><div class="sn-bas" style="font-family:Cinzel,serif;letter-spacing:.1em">KONURALP</div><div class="sn-alt">Aynı tepede beş bin yıl. Eski fotoğraflar, belgeler ve hikâyelerle Konuralp'in tarihi.</div></div><div class="sn-kredi">Fotoğraf: Ahmt.durak, CC BY-SA 4.0, Wikimedia Commons</div>`,t:12000};
+    case "foto":return {h:`<div class="sn-foto"><img class="kb" src="${esc(s.img)}" alt="${esc(s.bas)}" style="--ox:${40+Math.random()*20}%;--oy:${35+Math.random()*30}%;--tx:${r()};--ty:${r()}"></div><div class="sn-yazi"><div class="sn-ust">${esc(s.ust)}</div><div class="sn-bas">${esc(s.bas)}</div>${s.alt?`<div class="sn-alt">${esc(s.alt)}</div>`:""}</div>${s.kredi?`<div class="sn-kredi">${esc(s.kredi)}</div>`:""}`,t:11000};
+    case "metin":return {h:`<div class="sn-metin"><div class="kutu"><div class="yil">${esc(s.yil)}<small>${esc(s.ust)}</small></div><div class="sag"><div class="sn-bas">${esc(s.bas)}</div><p>${esc(s.metin)}</p>${s.kaynak?`<div class="kaynak">Kaynak: ${esc(s.kaynak)}</div>`:""}</div></div></div>`,t:sure(s.metin)};
+    case "alinti":return {h:`<div class="sn-alinti"><div class="kutu"><div class="sn-ust" style="color:#7a2e1c">GEZGİNLERİN DEFTERİ</div><q style="margin-top:3vh">${esc(s.q)}</q><div class="kim">${esc(s.kim)}<small>${esc(s.kimAlt)}</small></div></div></div>`,t:sure(s.q)};
+    case "kisi":{const hf=(String(s.ad).replace(/^(I|II|III|IV)\.?\s+/,"").trim()[0]||"").toLocaleUpperCase("tr");return {h:`<div class="sn-kisi"><div class="kutu"><div class="harf">${esc(hf)}</div><div class="sn-ust">YÜZLER VE ADLAR · ${esc(s.rol)}</div><div class="sn-bas">${esc(s.ad)}</div><p>${esc(s.metin)}</p></div></div>`,t:sure(s.metin)}}
+    case "sikke":return {h:`<div class="sn-sikke"><div class="ikili"><img src="${esc(s.on)}" alt="">${s.arka?`<img src="${esc(s.arka)}" alt="">`:""}</div><div><div class="sn-ust">PRUSİAS DARPHANESİ · ${esc(s.yil)}</div><div class="sn-bas">${esc(s.bas)}</div><div class="sn-alt">${esc(s.metin)}</div></div></div><div class="sn-kredi">${esc(s.kredi)}</div>`,t:13000};
+    case "kiyas":return {h:`<div class="sn-kiyas"><figure class="e"><img src="${esc(s.eski)}" alt=""><span class="et">${esc(s.et1)}</span></figure><figure><img src="${esc(s.yeni)}" alt=""><span class="et">${esc(s.et2)}</span></figure><div class="baslik"><div class="sn-ust">ÖNCE / SONRA</div><div class="sn-bas">${esc(s.bas)}</div></div></div><div class="sn-kredi">${esc(s.kredi)}</div>`,t:13000};
+  }
+  return {h:"",t:1000};
+}
+const kok=$("#sunum"),A=$("#snA"),B=$("#snB"),iler=$("#snIler");
+let L=[],i=-1,on=A,zam=0,dur=false,kilit=null,bosZ=0,kalan=0,basT=0;
+function saat(){const d=new Date();$("#snSaat").innerHTML=`${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}<small>${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase("tr")} ${d.getFullYear()}</small>`}
+function onyukle(s){[s?.img,s?.yeni,s?.eski,s?.on].forEach(u=>{if(u){const im=new Image();im.src=u}})}
+function goster(k){
+  if(!L.length)return;i=(k+L.length)%L.length;if(i===0&&k>0)L=slaytlar();
+  const s=L[i],{h,t}=html(s),arka=on===A?B:A;
+  arka.style.setProperty("--sure",(t/1000+2)+"s");arka.innerHTML=h;
+  const img=arka.querySelector("img");const gec=()=>{arka.classList.add("gor");on.classList.remove("gor");on=arka;};
+  if(img&&!img.complete){img.onload=img.onerror=gec}else gec();
+  onyukle(L[(i+1)%L.length]);
+  iler.style.transition="none";iler.style.width="0";void iler.offsetWidth;iler.style.transition=`width ${t}ms linear`;iler.style.width="100%";
+  clearTimeout(zam);kalan=t;basT=Date.now();if(!dur)zam=setTimeout(()=>goster(i+1),t);
+}
+async function uyanik(){try{kilit=await navigator.wakeLock?.request("screen")}catch(e){}}
+function bas(tam){
+  $("#snBaslat").hidden=true;L=slaytlar();i=-1;goster(0);saat();
+  if(tam&&kok.requestFullscreen)kok.requestFullscreen().catch(()=>{});
+  uyanik();
+}
+function ac(){kok.hidden=false;document.body.style.overflow="hidden";$("#snBaslat").hidden=false;saat();
+  if(/[?&]otomatik/.test(location.search))bas(false);else $("#snBasla").focus()}
+function kapa(){clearTimeout(zam);kok.hidden=true;document.body.style.overflow="";A.innerHTML=B.innerHTML="";A.classList.remove("gor");B.classList.remove("gor");
+  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});try{kilit?.release()}catch(e){};if(location.hash==="#sunum")history.replaceState(null,"",location.pathname+location.search)}
+$("#snBasla").addEventListener("click",()=>bas(true));
+$("#snCik").addEventListener("click",kapa);
+setInterval(()=>{if(!kok.hidden)saat()},15000);
+document.addEventListener("visibilitychange",()=>{if(!kok.hidden&&document.visibilityState==="visible")uyanik()});
+document.addEventListener("keydown",e=>{if(kok.hidden)return;
+  if(e.key==="Escape"){kapa()}
+  else if(e.key==="ArrowRight"){goster(i+1)}
+  else if(e.key==="ArrowLeft"){goster(i-1)}
+  else if(e.key===" "&&$("#snBaslat").hidden){e.preventDefault();dur=!dur;if(dur){clearTimeout(zam);kalan-=Date.now()-basT;iler.style.width=getComputedStyle(iler).width;}else{basT=Date.now();iler.style.transition=`width ${kalan}ms linear`;iler.style.width="100%";zam=setTimeout(()=>goster(i+1),kalan)}}});
+kok.addEventListener("mousemove",()=>{kok.classList.remove("bosta");clearTimeout(bosZ);bosZ=setTimeout(()=>kok.classList.add("bosta"),2500)});
+const hashKontrol=()=>{if(location.hash==="#sunum"&&kok.hidden)ac()};
+addEventListener("hashchange",hashKontrol);hashKontrol();
 }
 </script>
 </body>
