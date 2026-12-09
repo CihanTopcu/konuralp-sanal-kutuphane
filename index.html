@@ -411,6 +411,16 @@ dialog.dil article{padding:24px 28px 32px}
 dialog.dil h2{font-family:"Cormorant Garamond",serif;font-size:38px;margin-bottom:12px}
 dialog.dil h3{font-family:Cinzel,serif;font-size:14px;letter-spacing:.16em;color:var(--altin);margin:22px 0 6px}
 dialog.dil p{color:var(--fil2);margin:0 0 10px}
+.sofra{background:radial-gradient(ellipse at 70% 20%,#2b1a0e,var(--gece) 70%);padding:clamp(70px,9vw,130px) max(5vw,16px);border-top:1px solid var(--cizgi)}
+.sofra-izgara{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.yemek{display:flex;flex-direction:column;text-decoration:none;color:var(--fil);background:#1a130b;border:1px solid var(--cizgi);transition:border-color .3s,transform .3s}
+.yemek:hover{border-color:var(--altin);transform:translateY(-3px)}
+.yemek figure{margin:0;aspect-ratio:4/3;overflow:hidden}.yemek img{width:100%;height:100%;object-fit:cover;filter:sepia(.12)}
+.y-ic{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.y-ic h3{font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.1;margin:0;color:var(--altin2)}
+.y-ic p{margin:0;font-size:16px;line-height:1.5;color:var(--fil2)}.y-ic small{margin-top:auto;padding-top:8px;font-size:11px;color:#8d8169;line-height:1.4}
+.y-et{align-self:flex-start;font-family:Cinzel,serif;font-size:10px;letter-spacing:.16em;color:#1a120a;background:var(--altin);padding:3px 8px}
+.sofra-alt{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px}
 /* sunum modu */
 /* sunum: yeni slayt türleri */
 .sn-zaman{position:absolute;inset:0 0 max(11vh,76px) 0;display:flex;flex-direction:column;justify-content:center;padding:0 7vw;gap:4vh;background:radial-gradient(ellipse at 50% 20%,#33240f 0%,#140e07 60%,#0b0805 100%)}
@@ -589,7 +599,7 @@ footer ul{padding-left:1.1em;margin:10px 0}
 <header class="ust" id="ust">
   <a class="marka" href="#giris"><img src="img/logo.png" alt=""><span>KONURALP</span></a>
   <button class="menubtn" id="menuAc" type="button" aria-expanded="false" aria-controls="anaMenu">☰ MENÜ</button>
-  <nav aria-label="Ana menü" id="anaMenu"><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Videolar</a><a href="/gastronomi/">Gastronomi</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button><a class="dilbtn sunbtn" href="#sunum" title="Televizyon için sunum modu">📺 SUNUM</a>
+  <nav aria-label="Ana menü" id="anaMenu"><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Videolar</a><a href="#sofra">Gastronomi</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button><a class="dilbtn sunbtn" href="#sunum" title="Televizyon için sunum modu">📺 SUNUM</a>
 </header>
 
 <section class="giris" id="giris">
@@ -850,6 +860,13 @@ footer ul{padding-left:1.1em;margin:10px 0}
     <div class="akis"><h3 class="cg" style="font-size:30px;margin-bottom:16px">Yayın akışı</h3><ol id="akis"></ol><p style="font-size:14px;color:var(--fil2);margin-top:16px">Nevzat Bey, Hatice Nine ve Efe hayalî karakterlerdir; sesleri yapay zekâ ile üretilir. Her bilgi kaynaklıdır, halk anlatıları ayrıca belirtilir.</p></div>
   </div>
   <div class="rarsiv" id="rarsiv" hidden><h3 class="baslik">Bütün videolarımız</h3><p class="altn">Yayınlanan bütün bölümler: izleyin, metnini okuyun, kaynaklarına bakın.</p><div class="rizgara" id="rizgara"></div></div>
+</section>
+
+<section class="sofra" id="sofra">
+  <div class="bas"><div><div class="alt">GASTRONOMİ · KONURALP SOFRASI</div><h2>Kasabanın lezzetleri</h2></div><p>Coğrafi işaretli Konuralp pilavı ve pirinci, cevizli kasaba gözlemesi, fırında sütlaç, acılı sos, odun fırınının ekmekleri, kestane balı ve Kemerkasım'ın ot yemekleri. Her biri kaynağıyla; tarifler ve kaynaklar yemeğin sayfasında.</p></div>
+  <div class="sofra-izgara"><a class="yemek" href="/konuralp-pilavi/"><figure><img src="img/pilav_pirinc.jpg" alt="Yufkalı Konuralp Pilavı" loading="lazy" decoding="async"></figure><div class="y-ic"><span class=y-et>COĞRAFİ İŞARET</span><h3>Yufkalı Konuralp Pilavı</h3><p>Coğrafi işaretli düğün pilavı: kasaba pirinci, et, nohut, üstünde ılık suda yumuşatılmış yufka.</p><small>Görsel: Konuralp Tanıtım, yapay zekâ ile hazırlanmıştır</small></div></a><a class="yemek" href="/gastronomi/#konuralp-pirinci"><figure><img src="img/pilav_celtik.jpg" alt="Konuralp pirinci" loading="lazy" decoding="async"></figure><div class="y-ic"><span class=y-et>COĞRAFİ İŞARET</span><h3>Konuralp pirinci</h3><p>Padişahın çeltik tarlalarından bugüne &quot;kasaba pirinci&quot;. Coğrafi işaret tescilli.</p><small>Görsel: Konuralp Tanıtım, yapay zekâ ile hazırlanmıştır</small></div></a><a class="yemek" href="/gastronomi/#kasaba-gozlemesi"><figure><img src="img/sofra/gozleme.jpg" alt="Kasaba gözlemesi" loading="lazy" decoding="async"></figure><div class="y-ic"><span class=y-et>SÖZLÜ KAYNAK</span><h3>Kasaba gözlemesi</h3><p>Sacda pişen, içi ince çekilmiş cevizli gözleme; üstüne kızgın tereyağı.</p><small>Fotoğraf: E4024, CC BY-SA 4.0, Wikimedia Commons</small></div></a><a class="yemek" href="/gastronomi/#konuralp-pirincinden-firinda-sutlac"><figure><img src="img/sofra/sutlac.jpg" alt="Fırında sütlaç" loading="lazy" decoding="async"></figure><div class="y-ic"><h3>Fırında sütlaç</h3><p>Konuralp pirincinin pilavdan sonraki en tatlı hâli.</p><small>Fotoğraf: E4024, CC BY-SA 4.0, Wikimedia Commons</small></div></a><a class="yemek" href="/gastronomi/#konuralp-acili-sosu"><figure><img src="img/sofra/sos.jpg" alt="Konuralp acılı sosu" loading="lazy" decoding="async"></figure><div class="y-ic"><h3>Konuralp acılı sosu</h3><p>&quot;Konuralp&#x27;e özel bir lezzet&quot;: ev mantısının, etin, dolmanın yanında.</p><small>Fotoğraf: Off-shell, CC BY-SA 3.0, Wikimedia Commons</small></div></a><a class="yemek" href="/gastronomi/#odun-firinindan-misir-ekmegi-ve-belamurlu-koy-ekmegi"><figure><img src="img/sofra/ekmek.jpg" alt="Mısır ekmeği ve köy ekmeği" loading="lazy" decoding="async"></figure><div class="y-ic"><h3>Mısır ekmeği ve köy ekmeği</h3><p>Taş ve odun fırınlarından mısır ekmeği, börek, Belamurlu köy ekmeği.</p><small>Fotoğraf: E4024, CC BY-SA 4.0, Wikimedia Commons</small></div></a><a class="yemek" href="/gastronomi/#konuralp-kestane-bali"><figure><img src="img/sofra/bal.jpg" alt="Konuralp kestane balı" loading="lazy" decoding="async"></figure><div class="y-ic"><h3>Konuralp kestane balı</h3><p>Kestane çiçeğinden koyu, mis kokulu bal; köy yumurtası ve peyniriyle kahvaltının başı.</p><small>Fotoğraf (kestane çiçeği): stanze, CC BY-SA 2.0, Wikimedia Commons</small></div></a><a class="yemek" href="/gastronomi/#kemerkasim-in-sifali-otlari-ve-ot-yemekleri"><figure><img src="img/sofra/otlar.jpg" alt="Kemerkasım&#x27;ın ot yemekleri" loading="lazy" decoding="async"></figure><div class="y-ic"><span class=y-et>HALK ANLATISI</span><h3>Kemerkasım&#x27;ın ot yemekleri</h3><p>Isırgan, hoşgıran, yahşi otu, kaldirik: köyün otlarından pide, mantı, çorba ve çaylar.</p><small>Fotoğraf (ısırgan): Dominicus Johannes Bergsma, CC BY-SA 4.0, Wikimedia Commons</small></div></a></div>
+  <div class="sofra-alt"><a class="btn" href="/gastronomi/">Konuralp mutfağı: tarifler ve kaynaklar →</a><a class="btn" href="/duzce-mutfagi/">Düzce mutfağı →</a></div>
+  <p class="altn" style="text-align:center;margin-top:18px">Düzce'nin ortak yemeklerini (Çilimli gözlemesi, Düzce köftesi, acıka…) Konuralp'e mal etmeden ayrı sayfada veriyoruz.</p>
 </section>
 
 <section class="katki" id="katki">
@@ -1273,6 +1290,7 @@ function slaytlar(){
   const rd=veri("radyoVeri")||[],bs=new Date().toISOString().slice(0,10);
   const siradaki=[...rd].filter(x=>x.tarih>=bs).sort((a,b)=>a.tarih<b.tarih?-1:1)[0];
   if(siradaki){const [y,a,g]=siradaki.tarih.split("-").map(Number);ozel.push({tur:"cerceve",img:siradaki.kapak||"img/nevzat.jpg",ust:"📻 KONURALP RADYOSU",bas:siradaki.baslik,alt:`${g} ${AY[a-1]} · saat 20.00 · Facebook ve Instagram'da: Konuralp Tanıtım`,kredi:"Görsel yapay zekâ ile hazırlanmıştır; Nevzat Bey hayalî bir spikerdir."})}
+  document.querySelectorAll("#sofra .yemek").forEach(y=>{const im=y.querySelector("img");fotolar.push({tur:"cerceve",img:im.getAttribute("src"),ust:"KONURALP SOFRASI"+(y.querySelector(".y-et")?" · "+y.querySelector(".y-et").textContent:""),bas:y.querySelector("h3").textContent,alt:y.querySelector("p").textContent+" Tarifi ve kaynakları: konuralptanitim.com/gastronomi",kredi:y.querySelector("small").textContent})});
   (vit.harita||[]).forEach(([k,b,a,kr])=>fotolar.push({tur:"cerceve",img:`img/vit/${k}.jpg`,ust:"ESKİ HARİTALARDA KONURALP",bas:b,alt:kisalt(a,200),kredi:kr}));
   (vit.eser||[]).forEach(([k,b,t,a,kr])=>fotolar.push({tur:"cerceve",img:`img/vit/${k}.jpg`,ust:"DÜNYAYA DAĞILMIŞ PRUSİAS ESERLERİ · "+t,bas:b,alt:kisalt(a,200),kredi:kr}));
   rd.filter(x=>x.kapak&&x.tarih<bs).forEach(x=>fotolar.push({tur:"cerceve",img:x.kapak,ust:"📻 DİNLEDİNİZ Mİ? · "+(x.dizi||"KONURALP TANITIM").toLocaleUpperCase("tr"),bas:x.baslik,alt:kisalt(x.ozet||"",200)+" Facebook ve Instagram'da: Konuralp Tanıtım",kredi:"Görseller yapay zekâ ile hazırlanmıştır."}));
