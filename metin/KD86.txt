@@ -1,0 +1,1240 @@
+§ 1
+
+ 
+ 
+PEER-REVIEWED RESEARCH ARTICLE 
+257 / 278 
+Volume 7, Issue 2 
+ 
+ 
+*Corresponding Author 
+Received 12.02.2025; Received in revised form 17.12.2025; Accepted 30.12.2025 
+This article is licensed under a Creative Commons Attribution 4.0 International License 
+e-ISSN: 2687 - 3737 / © 2021 The Authors. Published by Anadolu University 
+https://doi.org/10.48119/toleho.1638609 
+ 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A 
+study on Çilimli black rice1 
+ 
+ 
+Atıf Akkila*, Emine Kaleb 
+ 
+ 
+ 
+a Düzce University, Turkiye, 
+ 
+ORCID: 0000-0002-6705-4965 / e-mail: atifakkil@duzce.edu.tr 
+ 
+b Nevşehir Hacı Bektaş Veli University, Turkiye, 
+ 
+ORCID: 0000-0002-0906-0590 / e-mail: ekale@nevsehir.edu.tr 
+ 
+ 
+ 
+ 
+ABSTRACT 
+ 
+ Agricultural production is no longer confined solely to food production; it is increasingly 
+recognized as a strategic domain for preserving cultural heritage, promoting rural development, 
+and sustaining gastronomic diversity. Within this context, Çilimli black rice, characterized by its 
+high nutritional value and distinctive aromatic profile, presents a comprehensive case for 
+evaluation across ecological, economic, sociocultural, and gastronomic dimensions. Accordingly, 
+the Çilimli Black Rice Project was addressed as a qualitative case study, as it represents a context-
+specific initiative that allows the phenomenon to be examined holistically within its real-life 
+setting. This study employed qualitative research methods, utilizing semi-structured interviews 
+conducted with seven participants selected through purposive sampling. The collected data were 
+analyzed through content analysis, with the analytical process supported by MAXQDA software. 
+The findings indicate that the region’s natural and geographical conditions provide a favorable 
+foundation for black rice cultivation, while the adoption of modern agricultural techniques 
+significantly increases productivity. In addition, effective marketing and branding strategies 
+enhance product recognition and visibility. The results further demonstrate that black rice 
+production positively influences producers’ income levels and offers notable economic benefits 
+at the local level. From a nutritional perspective, Çilimli black rice exhibits functional food 
+properties that support health and well-being. Moreover, innovative culinary applications within 
+gastronomy support the product’s long-term potential and adaptability. Overall, the findings 
+suggest that Çilimli black rice should be regarded not merely as an agricultural commodity but as 
+a multifunctional asset that contributes to the preservation of local identity, the continuity of 
+cultural heritage, and the strengthening of rural development within the framework of 
+sustainable gastronomy. 
+ 
+ 
+KEYWORDS 
+ 
+ Sustainability, sustainable gastronomy, local agriculture, Çilimli black rice, organic agriculture, 
+good agricultural practices, gastronomy tourism 
+ 
+1 This study was presented orally at the 8th International Congress on Gastronomy Tourism Research and 
+published as an abstract. 
+
+§ 2
+
+ 
+TOLEHO, 2025 
+258 
+ 
+ 
+Atıf Akkil, Emine Kale 
+INTRODUCTION 
+The agricultural sector has undergone a profound transformation since the early 
+twentieth century. The adoption of scientific farming practices, collectively referred to as the 
+Green Revolution, led to substantial increases in the production of staple crops such as rice and 
+wheat. These developments effectively challenged the nineteenth-century predictions of 
+widespread famine and food scarcity. The mechanization of agriculture, including the 
+introduction of tractors and other farming machinery, facilitated land preparation, expanded 
+cultivated areas, and significantly increased yields per unit area. Furthermore, the use of high-
+yield seed varieties, improved irrigation systems, the intensified application of chemical 
+fertilizers, and the widespread use of pesticides for pest control collectively contributed to 
+remarkable gains in agricultural productivity. 
+A notable example of this transformation can be observed in British wheat production, 
+which experienced a dramatic increase following the adoption of Green Revolution technologies. 
+After the onset of the Green Revolution in the twentieth century, wheat yields per hectare rose 
+exponentially from approximately 0.5 tonnes per hectare to nearly 7 tonnes per hectare within a 
+relatively short period (Hazell, 2009). However, despite these productivity gains, modern 
+agricultural development has also generated a range of environmental challenges. Pollution of 
+water resources has restricted access to safe water for agricultural irrigation. At the same time, 
+the long-term accumulation of chemical pesticide residues in crops and soils has caused severe 
+environmental degradation and poses significant risks to human health (Özgen, Avcı, & 
+Emiroğlu, 2010; Abbasov, 2015). 
+The accelerated shift toward irrigated agriculture in arid and semi-arid regions has been 
+driven by increasing investments in agricultural irrigation across many countries. Although 
+irrigation initially led to higher yields and expanded production, it also encouraged practices 
+that neglected environmental considerations, resulting in widespread soil salinization. 
+Consequently, both the productivity and quality of agricultural land declined. Nevertheless, 
+advancements in agricultural technology have enabled a transition from seasonally dependent 
+production to seasonally independent systems (Gıda, Tarım ve Hayvancılık Bakanlığı, 2013). The 
+development of greenhouses, storage facilities, and improved international transportation 
+networks has facilitated year-round production of both summer and winter crops. In addition, 
+advances in agricultural biotechnology have enabled the development of crop varieties with 
+enhanced disease resistance and improved yield potential (Açıkgöz, 2003). 
+In this context, the necessity of sustainable agricultural practices has become 
+increasingly apparent (Turhan, 2005). Examining the ecological, economic, and social impacts of 
+contemporary agricultural practices, as well as identifying their positive outcomes, is essential 
+for the dissemination and promotion of good agricultural practices. Although numerous 
+international studies have addressed the use of black rice as a functional food, its health benefits, 
+and its economic and social sustainability (Pratiwi & Purwestri, 2017; Kumari, 2020; Panda et 
+al., 2022; Goswami et al., 2023; Sharma & Singh, 2025), no comparable study has been identified 
+within the national literature. 
+The primary objective of this study is to examine the ecological, economic, and social 
+impacts of black rice production, which has become increasingly widespread following the 
+implementation of the Çilimli Black Rice Project initiated by the Çilimli Municipality in Düzce 
+Province. Accordingly, the research questions guiding this study are as follows: 
+• What are the ecological impacts of Çilimli black rice production? (Regional suitability 
+of black rice cultivation, productivity levels, and the environmental effects of applied 
+agricultural practices) 
+• What are the economic impacts of Çilimli black rice production? (Its contribution to 
+the regional economy, demand and marketability, role in gastronomic tourism, and 
+future potential) 
+• What are the social impacts of Çilimli black rice production? (Diversity of use in 
+terms of health and gastronomy, enhancement of social participation, and the 
+empowerment and support of farmers) 
+
+§ 3
+
+ 
+ 
+259 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+This study aims to contribute to the literature by addressing both the sustainability of 
+black rice production and the broader impacts of sustainable good agricultural practices. By 
+focusing on local agricultural initiatives, the research provides insights into sustainable 
+agricultural development within the national context. The findings are significant in highlighting 
+the positive ecological, economic, and social outcomes of sustainable agricultural practices and 
+in raising awareness of sustainability as a response to the environmental and socio-economic 
+challenges posed by unsustainable and uninformed agricultural practices. 
+ 
+LITERATURE REVIEW 
+ 
+Sustainability and Gastronomy 
+Sustainability, derived from the Latin root sustinere (to support or maintain), refers to 
+the principle of responsible use and transfer of resources to future generations (Onions, 1964). 
+The concept of sustainable development integrates economic growth with the protection of 
+human rights and the natural environment (Çelik, 2006). Within this framework, reducing the 
+environmental impacts of agricultural activities constitutes a fundamental objective (Boz et al., 
+2013). According to the United Nations Environment Programme (UNEP), sustainable 
+consumption and production are defined as “the use of services and related products that 
+respond to basic needs and bring a better quality of life, while minimizing the use of natural 
+resources, toxic materials, and the emissions of waste and pollutants over the life cycle of the 
+service or product, so as not to jeopardize the needs of future generations” (World Health 
+Organization et al., 2025). 
+Sustainability is generally conceptualized through three interrelated dimensions: 
+ecological, economic, and social sustainability, which continue to serve as the core pillars of the 
+sustainability discourse (Duran, Gogan, Artene, & Duran, 2015). Ecological sustainability refers 
+to patterns of resource use that allow natural systems to regenerate over the long term without 
+exceeding the carrying capacity of ecosystems. This dimension emphasizes the conservation of 
+biodiversity, the continuity of ecosystem services, and the protection of natural resources for 
+future generations. Ecological sustainability seeks to minimize the negative environmental 
+impacts of human activities by reducing excessive resource consumption, waste generation, and 
+environmental degradation, thereby maintaining a balanced interaction between humans and 
+nature (Bilgili, 2017). 
+Economic sustainability is grounded in the efficient use of resources, the maintenance of 
+a balance between production and consumption, and the fulfillment of present needs without 
+compromising the economic well-being of future generations (Goodland, 1995). It represents a 
+development approach in which economic growth is pursued with consideration of its 
+environmental and social costs, to sustain employment, income levels, capital accumulation, and 
+overall economic stability over the long term (Vivien, 2008; Altın & Kırçova, 2024). 
+Social sustainability focuses on ensuring social justice, equity, and long-term societal 
+well-being. This dimension encompasses the fulfillment of basic human needs, the promotion of 
+equality and social inclusion, the protection of cultural diversity, and the encouragement of 
+active social participation. By strengthening social cohesion and institutional trust, social 
+sustainability enhances the resilience and adaptive capacity of societies in the face of economic 
+and environmental challenges (McKenzie, 2004; Altın & Kırçova, 2024). 
+In the context of gastronomy, sustainability is closely associated with the preservation of 
+local agricultural products, the continuity of culinary traditions, and the reinforcement of local 
+and regional economies (Kuşat, 2013). Sustainable gastronomy provides a holistic framework 
+that supports agricultural production and food and beverage systems while simultaneously 
+protecting public health and enhancing socio-cultural and environmental quality (Scarpato, 
+2003; Yurtseven & Kaya, 2010). In gastronomic tourism, locally produced, nutritionally valuable, 
+authentic, and environmentally friendly foods prepared using traditional methods serve as 
+strong motivators for travel (Durlu Özkaya et al., 2013). 
+Moreover, contemporary movements such as the “slow food” movement have further 
+emphasized the importance of biodiversity conservation, the safeguarding of culinary heritage, 
+
+§ 4
+
+ 
+TOLEHO, 2025 
+260 
+ 
+ 
+Atıf Akkil, Emine Kale 
+the strengthening of local agriculture, and the increased presence of organic and locally sourced 
+products in restaurant menus (Durlu Özkaya et al., 2013; Yılmaz & Akman, 2018). Local and 
+regional foods thus contribute significantly to the sustainable competitiveness of destinations 
+(Ören & Şahin Ören, 2019). In this regard, countries such as France, Italy, and Spain have 
+successfully stimulated economic revitalization by effectively integrating local products into 
+gastronomy tourism strategies (Sims, 2009). 
+ 
+Sustainability and Agriculture 
+Sustainability and agriculture are closely interrelated, directly influence one another, and 
+are critical to the future of food systems. Sustainable agriculture refers to food production 
+systems that are environmentally sound, economically viable, and socially equitable, while 
+ensuring the conservation of natural resources. Achieving sustainable development in 
+agriculture is essential for maintaining ecological balance, promoting the efficient use of natural 
+resources, integrating contemporary sustainability principles into agricultural production 
+processes, and supporting the long-term economic and social viability of farming systems 
+(Yunlong & Smit, 1994). The primary approaches adopted to implement sustainable agriculture 
+include organic farming and Good Agricultural Practices (GAP). 
+Organic agriculture is a production system that excludes synthetic chemical inputs, 
+emphasizes biological pest control and organic matter management, and requires inspection and 
+certification throughout the production-to-consumption chain (Yıldız & Yılmaz, 2020). Since its 
+early development, organic agriculture has been strongly associated with sustainability and has 
+been defined as an integrated production approach encompassing economic, social, and 
+environmental dimensions (Onat & Keskin, 2019). In different countries, organic agriculture is 
+also referred to as “biological” or “ecological” agriculture. 
+In Türkiye, organic agriculture emerged in the 1980s in the Aegean Region, largely in 
+response to international market demand, and was institutionalized with the establishment of 
+the first legal framework in 1994 (Resmi Gazette, 1994). In the initial stages, approximately 80–
+90% of organic production was export-oriented; however, domestic demand has increased 
+considerably over time (Eti & Azabağaoğlu, 2023). Growing awareness of the negative 
+environmental and health impacts of chemical inputs used in conventional agriculture has 
+further strengthened demand for organic products. As a result, organic food production has 
+generated benefits not only for consumer health but also for producers and regional economies 
+(Yıldız & Yılmaz, 2020; Bozok et al., 2019). The main objectives of organic agriculture include the 
+conservation of natural resources, the sustainability of genetic diversity, and the widespread 
+adoption of environmentally friendly pest control methods (Işıldar, 2016). Consumers tend to 
+prefer organic foods due to perceptions of safety, health benefits, and superior taste (Özer 
+Canarslan & Uz Yılmaz, 2019). Owing to adaptation and support efforts, the number of organic 
+producers in Türkiye increased by approximately 4.17 times, while the cultivated area expanded 
+nearly threefold between 2007 and 2016 (Eryılmaz et al., 2019). Moreover, the use of organic 
+products in gastronomy establishments plays a significant role in enhancing consumer trust and 
+strengthening destination identity (Ayla & Altıntaş, 2017). 
+Good Agricultural Practices (GAP) are defined as agricultural systems that utilize 
+available technologies to enhance the production of safe and healthy food while ensuring 
+economic viability, environmental sustainability, and social responsibility (Poisot, Speedy & 
+Kueneman, 2004). GAP aims to ensure environmentally friendly production, food safety, product 
+quality, and traceability through a comprehensive, record-based monitoring system (Eryılmaz et 
+al., 2019). Unlike organic agriculture, the use of chemical inputs is not entirely prohibited; 
+instead, such inputs are applied in a controlled and documented manner to minimize risks to 
+human health and the environment (Eryılmaz & Kılıç, 2018). In Türkiye, the principles and 
+procedures of GAP were formalized in the regulation published in the Official Gazette on 
+December 7, 2010, No. 27778. These principles include proper soil management, appropriate 
+seed and seedling selection, detailed records of fertilization, spraying, and irrigation, and the 
+implementation of hygienic harvesting practices (Aksoy et al., 2013). Products cultivated under 
+GAP are certified by authorized bodies, and all stages of production—such as input types, 
+
+§ 5
+
+ 
+ 
+261 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+quantities, and timing; practitioner details; harvest period; and water quality—are 
+systematically monitored (Sayın et al., 2015). 
+GAP provides several advantages for producers, including improved access to 
+international markets and facilitated contractual relationships with retailers, while offering 
+consumers safe, reliable, and traceable products (Doğan & İkikat Tümer, 2019). Although gross 
+profits under GAP may, in some cases, be lower than those obtained through conventional 
+farming methods, financial support mechanisms help to offset these differences (Eryılmaz & 
+Kılıç, 2018). Since 2013, a rapid increase in the adoption of GAP has been observed in Türkiye, 
+largely driven by support programs that encourage farmers to transition toward 
+environmentally friendly agricultural practices (Eryılmaz et al., 2019). 
+ 
+Çılımlı Black Rice 
+Black rice is a variety of rice characterized by high nutritional value and is widely 
+regarded in the literature as a “superfood” due to its rich mineral and vitamin content. While the 
+grains appear black in their uncooked form, they acquire a distinctive purplish hue after cooking. 
+Black rice has been consumed in Chinese society since ancient times. It has historically been 
+referred to as “forbidden rice,” a designation that originated from its limited production and 
+exclusive consumption by emperors. After cooking, black rice exhibits a slightly sticky texture 
+rather than a loose, grainy structure, which has led to its frequent use in desserts and specialty 
+dishes within Asian cuisine (Kumari, 2020; Siyahpirinc.com, 2025). 
+Çilimli black rice, in particular, represents a regionally distinctive product with 
+considerable gastronomic potential, shaped by local knowledge and accumulated production 
+experience. Cultivation in accordance with sustainable agricultural principles can contribute to 
+food safety, effective quality control, and the conservation of natural resources. Moreover, 
+integrating Çilimli black rice into restaurant menus within the context of gastronomic tourism is 
+consistent with the “farm-to-restaurant” approach. It may enhance destination identity and local 
+brand value (Kurnaz & Arman, 2020). Consumer trust and traceability can be further 
+strengthened through certification under organic agriculture or Good Agricultural Practices 
+(GAP). When deemed appropriate, the acquisition of geographical indication status would 
+additionally safeguard the product–origin relationship and support its long-term sustainability. 
+ 
+METHOD 
+ 
+Research Design 
+This study was designed to examine the ecological, economic, sociocultural, and 
+gastronomic impacts of black rice within the framework of the Çilimli Black Rice Project, 
+initiated by the Çilimli Municipality in Düzce in 2022. Given the aim of obtaining an in-depth, 
+holistic understanding of the multiple dimensions and processes associated with a specific 
+project context, the study employed a qualitative case study research design. 
+The case study approach enables the detailed examination of a contemporary 
+phenomenon within its real-life context and allows exploration of its complex, multifaceted 
+nature (Yin, 2018). In line with this design, data were collected through semi-structured 
+interviews, which ensured consistency across interviews while simultaneously providing 
+flexibility for probing participants’ experiences, perceptions, and perspectives in greater depth. 
+Qualitative research methods are widely employed in the social sciences as they facilitate 
+a comprehensive understanding of individuals’ experiences and the social contexts in which 
+these experiences occur (Creswell & Creswell, 2021; Yıldırım & Şimşek, 2016). This approach 
+enables the examination of complex social phenomena across multiple dimensions (Patton, 
+2025). It supports the development of broader conceptual interpretations through an inductive 
+analytical process grounded in specific observations (Yin, 2018). 
+ 
+Working Group 
+The study group comprised farmers and project managers who were directly involved in 
+the Çilimli Black Rice Project. Participants were selected through judgmental sampling, a 
+
+§ 6
+
+ 
+TOLEHO, 2025 
+262 
+ 
+ 
+Atıf Akkil, Emine Kale 
+purposive sampling method that identifies individuals with the most relevant knowledge and 
+experience for the research problem. This sampling approach enhances both the reliability of the 
+sample and the depth of the data obtained (Karasar, 2005). 
+Within the scope of the research, a total of 11 registered participants were initially 
+identified. However, four individuals were excluded from the interview process due to inactive 
+participation in the project or residence outside the city. Consequently, data were collected from 
+seven active and accessible participants. The selection criteria were based on participants’ direct 
+involvement in black rice production and their active roles in implementing the project. 
+The sample size was determined in accordance with qualitative research principles, 
+taking into account purposive sampling, data saturation, and the characteristics of the 
+participant group. In qualitative research, the primary objective is not statistical generalization 
+through large samples, but rather the generation of information-rich data that enable an in-
+depth understanding of the phenomenon under investigation (Patton, 2025; Creswell & 
+Creswell, 2021). In the later stages of the interview process, the repetition of data at the 
+semantic level and the absence of analytically new codes or themes in the final interviews 
+indicate that data saturation was achieved in the study. During the interview process, the 
+repetition of responses and the absence of new themes or insights indicated that data saturation 
+had been achieved (Guest, Bunce, & Johnson, 2006). 
+The purposive inclusion of participants capable of making substantial contributions to 
+the research questions allowed for the attainment of sufficient analytical depth with a relatively 
+small number of participants. Given that thematic qualitative studies typically consider a sample 
+size of approximately 5–10 participants to be methodologically adequate (Morse, 1994), the 
+inclusion of seven participants in this study is considered both appropriate and sufficient. 
+ 
+Data Collection Tools 
+In this study, a semi-structured interview form was employed as the primary data 
+collection tool. The interview questions were developed through a systematic and theory-driven 
+process consistent with the qualitative research design. In the initial stage, a comprehensive 
+review of the national and international academic literature on gastronomy, sustainable 
+agriculture, local food systems, and gastronomic sustainability was conducted. In particular, 
+qualitative studies examining local agricultural products, geographically indicated foods, 
+sustainable production practices, and the economic and social impacts of traditional food 
+systems provided the conceptual and theoretical foundation for developing the interview 
+questions (Yıldırım & Şimşek, 2016; Creswell & Poth, 2018). 
+Based on this literature review, a preliminary set of interview questions was developed 
+to align with the study’s aim, main research problem, and sub-research questions. The questions 
+were structured to reflect key dimensions commonly emphasized in prior research, including 
+natural and geographical suitability, traditional and cultural significance, gastronomic 
+characteristics, sustainable agricultural practices, economic and social contributions, and 
+marketing and commercialization processes of local products. Accordingly, the interview 
+questions were not directly adopted from a single study; instead, they were analytically derived 
+and adapted from the thematic and conceptual frameworks presented in the relevant literature. 
+To leverage the flexibility of the semi-structured interview technique, open-ended 
+questions were included to enable in-depth exploration of participants’ experiences, 
+perceptions, and practices related to the research topic (Yıldırım & Şimşek, 2016). This 
+approach ensured both analytical consistency and sufficient flexibility for participants to 
+articulate their perspectives in detail. 
+The draft interview form was subsequently submitted for evaluation to three academics 
+with expertise in gastronomy and scholarly experience in sustainability studies. During the 
+expert review process, particular attention was paid to the alignment of the questions with the 
+research objectives, content validity, clarity, and the avoidance of leading questions. Based on 
+the feedback received, specific questions were restructured, overlapping items were merged, 
+and wording was refined to enhance conceptual clarity. This procedure is consistent with the 
+
+§ 7
+
+ 
+ 
+263 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+expert validation approach recommended for strengthening validity and reliability in qualitative 
+research (Creswell & Poth, 2018). 
+Following the expert evaluations, the interview form was finalized and structured to 
+effectively support the research objectives. Accordingly, the content validity of the interview 
+guide was strengthened, and efforts were made to enhance the depth and coherence of the data 
+obtained from participants. The final interview guide was designed to comprehensively capture 
+the current state of gastronomic sustainability practices, their perceived impacts, and their 
+implementation processes. 
+The data collection process was carried out between January 25, 2025, and February 10, 
+2025. Each interview lasted approximately 30–40 minutes. All interviews were audio-recorded 
+with the informed consent of the participants. To ensure data accuracy and integrity, the audio 
+recordings were transcribed verbatim and subsequently included in the data analysis process. 
+The interview questions were as follows: 
+1. Can you provide information about the geographical region in which black rice is 
+cultivated? How do the climatic conditions and soil characteristics of this region 
+influence rice production? 
+2. What can you say about the local cultural heritage associated with rice? What is the 
+traditional significance of this rice variety in the region? 
+3. What are the gastronomic characteristics and flavor profile of Çilimli black rice? In 
+what ways does it differ from other rice varieties? 
+4. What agricultural practices are employed in black rice production, and what are your 
+views on the environmental impacts of these practices? 
+5. How do you evaluate the integration of sustainable agricultural methods into black 
+rice production? To what extent are issues such as organic farming, water 
+management, and soil health emphasized? 
+6. What are the economic and social impacts of black rice production at the local level? 
+How does it contribute to the income levels of small-scale farmers? 
+7. What are your views on the marketing strategies and commercial potential of black 
+rice? How competitive do you consider local products to be in national and 
+international markets? 
+Through these questions, the study addressed multiple dimensions of Çilimli black rice, 
+including natural and geographical suitability; agricultural production practices and 
+technological applications; marketing strategies and brand value; economic and social 
+contributions; health and nutritional aspects; gastronomic use and innovative potential; and 
+sustainability perspectives, in a comprehensive and multidimensional manner. 
+ 
+Data Analysis 
+The interview data were analyzed using content analysis with the support of MAXQDA 
+qualitative data analysis software. Participant statements were systematically coded, and data 
+segments conveying similar meanings were clustered under predefined thematic categories. As a 
+result of the analytical process, the findings were organized around seven main themes: 
+• Natural and Geographical Suitability 
+• Agricultural Production and Technological Applications 
+• Marketing, Promotion, and Brand Value 
+• Economic and Social Contributions 
+• Health and Nutrition 
+• Gastronomic Use and Innovative Value 
+• Sustainability and Future Perspective 
+For each theme, coding tables were generated, and frequency distributions of codes were 
+calculated. The findings were subsequently interpreted using thematic analysis, enabling a 
+structured and comprehensive examination of the data. The use of MAXQDA facilitated 
+systematic data management and enhanced the transparency and rigor of the analytical process, 
+thereby strengthening the study’s validity and reliability. 
+
+§ 8
+
+ 
+TOLEHO, 2025 
+264 
+ 
+ 
+Atıf Akkil, Emine Kale 
+To further ensure methodological rigor, the data collection instruments and coding 
+framework were reviewed by subject-matter experts to enhance the clarity, scope, and 
+consistency of the codes. Expert evaluation was incorporated into the analysis process. In 
+addition, member checking was conducted by sharing the findings with selected participants to 
+verify the accuracy and credibility of the interpretations. To enhance transferability, direct 
+quotations from participants were included in the findings section to provide transparent and 
+contextualized support for the identified themes (Creswell & Poth, 2018). 
+ 
+Ethics Committee Approval 
+The research was conducted in accordance with the approval received from the Düzce 
+University Scientific Research and Publication Ethics Committee (Decision Date: 23.01.2025, 
+Decision No: 2025/30). Participants were informed about the purpose of the research, 
+participated voluntarily, and their personal data were kept confidential in accordance with the 
+Personal Data Protection Law. 
+ 
+FINDINGS 
+Participant information obtained from the interviews is presented in detail in Table 1, 
+which outlines the basic demographic and professional characteristics of the interviewees. The 
+study's findings were derived from the systematic coding of participants’ statements. In 
+accordance with the content analysis approach, each participant was assigned an identification 
+code (P1, P2, P3, P4, P5, P6, and P7) to ensure anonymity and facilitate analytical consistency. 
+This coding strategy enabled the identification of both shared patterns and individual 
+perspectives, thereby enhancing the reliability of the research findings (Büyüköztürk et al., 
+2024). The coded data were subsequently organized under seven overarching themes. The 
+coded data were subsequently organized under seven overarching themes. Participants’ views 
+were examined comprehensively within the framework of these themes, allowing for a 
+structured interpretation of the findings. The thematic analysis provided a coherent synthesis of 
+the data and contributed to validating the study’s main conclusions. 
+ 
+Table 1. 
+Participants Demographic Features (Source: Own research) 
+Participant 
+Age 
+Gender 
+Education Level 
+Job 
+P1 
+53 
+Male 
+Bachelor’s degree 
+Accountant 
+P2 
+36 
+Male 
+Bachelor’s degree 
+Cartographer 
+P3 
+50 
+Male 
+High school 
+Farmer 
+P4 
+55 
+Male 
+Secondary 
+education 
+Farmer 
+P5 
+30 
+Male 
+Bachelor’s degree 
+Chef 
+P6 
+45 
+Male 
+Bachelor’s degree 
+Farmer 
+P7 
+48 
+Male 
+High school 
+Farmer 
+ 
+Table 1 provides a systematic presentation of the demographic characteristics of the 
+study participants. All participants were male, with ages ranging between 30 and 55 years. 
+Regarding educational attainment, participants P1, P2, P5, and P6 held bachelor’s degrees, while 
+P3 and P4 were high school graduates. Participant P7 had completed secondary education. This 
+demographic profile reflects a certain degree of diversity among participants in terms of 
+educational background, which enables the inclusion of varied experiences and perspectives in 
+the analysis. Differences in educational attainment may shape participants’ perceptions, 
+experiences, and interpretations regarding agricultural practices and sustainability, thereby 
+allowing the research findings to be examined from multiple viewpoints. In this respect, such 
+diversity contributes to the study’s analytical depth and supports a comprehensive, nuanced 
+understanding of the phenomenon, consistent with the principles of qualitative research. Based 
+on insights derived from the literature review and participant responses, a set of themes and 
+
+§ 9
+
+ 
+ 
+265 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+subcodes was developed. The analyses were conducted in accordance with these themes and 
+coding structures. Figure 1 illustrates the hierarchical organization of the codes used in the 
+content analysis. 
+ 
+ 
+Figure 1. Code Hierarchy of the Research (Source: Own research) 
+ 
+Figure 1 presents the seven main themes and their associated subcodes identified 
+through the data analysis. These themes, natural and geographical suitability, agricultural 
+production and technological applications, marketing and brand value, economic and social 
+contributions, health and nutrition, gastronomic use and innovative value, and sustainability and 
+future perspectives, provide a systematic framework for the classification and interpretation of 
+the research data. 
+The hierarchical organization of the coding structure enables a more precise 
+visualization of the relationships among themes and subcodes throughout the analytical process, 
+thereby facilitating a more comprehensive understanding of the findings. This hierarchical 
+coding framework is illustrated in Figure 1. Detailed descriptions of each theme and its 
+corresponding subcodes are presented in Table 2. 
+In the figure, the term “rice” appears in the largest font, indicating that the product at the 
+center of the study constitutes the most frequently emphasized concept among participants. The 
+prominence of the terms “black” and “white” further suggests that participants frequently 
+engaged in comparative evaluations of different rice varieties. Words such as “product,” 
+“production,” “seed,” and “farmers” highlight the agricultural production process, while terms 
+including “health,” “patients,” “vitamin,” and “antioxidant” reflect the nutritional and health-
+related dimensions of black rice. Additionally, the presence of words such as “brand,” 
+“promotion,” “marketing,” and “economic” underscores the marketing, promotional, and 
+economic aspects associated with the product. This distribution of terms demonstrates that 
+black rice is perceived and evaluated holistically within the framework of gastronomic 
+sustainability, encompassing agricultural production, health and nutrition, and economic value. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+§ 10
+
+ 
+TOLEHO, 2025 
+266 
+ 
+ 
+Atıf Akkil, Emine Kale 
+Table 2. 
+Coding Hierarchy of the Research (Source: Own research) 
+Theme 
+Subcodes 
+1. Natural and Geographic Suitability 
+1.1. Soil Structure 
+1.2. Water Resources 
+1.3. Climatic Conditions 
+1.4. Historical Background 
+2. Agricultural Production and Technological Applications 
+2.1. Production Transition 
+2.2. Use of Technology 
+2.3. Environmental Awareness 
+3. Marketing, Promotion, and Brand Value 
+3.1. Promotional Tools 
+3.2. Brand Identity 
+3.3. Market Width 
+4. Economic and Social Contributions 
+4.1. Income Increase 
+4.2. Assurance 
+4.3. Local Contribution 
+5. Health and Nutrition 
+5.1. Dietary Compliance 
+5.2. Nutritional Value 
+5.3. Target Groups 
+6. Gastronomic Use and Innovative Value 
+6.1. Use in Gastronomy 
+6.2. Innovative Approach 
+7. Sustainability and Future Perspective 
+7.1. Sustainability 
+7.2. Future Perspective 
+ 
+Figure 2 presents participants’ views on the sub-dimensions of soil structure, water 
+resources, climatic conditions, and historical background within the theme of Natural and 
+Geographical Suitability. 
+ 
+ 
+Figure 2. Code-Sub-Code Sections Model Regarding Natural and Geographic Suitability (Source: Own 
+research) 
+ 
+
+§ 11
+
+ 
+ 
+267 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+Participant statements indicate that environmental and historical conditions play a 
+decisive role in the production of black rice. With regard to soil structure, P1 emphasizes 
+productivity by stating that “the Çilimli region has alluvial soil with a high lime content; therefore, 
+the product is more durable and of higher quality.” P5 highlights the influence of water resources 
+on product quality by noting that “the cold and clean water originating from forested areas 
+differentiates the aroma of the rice.” 
+In terms of climatic conditions, P5 underscores the importance of climatic suitability by 
+stating that “paddy rice requires heat; however, it is adversely affected by excessive rainfall and 
+fog.” Regarding historical background, P3 points to a transformation in production practices, 
+explaining that “initially, white rice was cultivated, and black rice was later introduced as an 
+alternative crop under the leadership of the municipality.” These statements collectively 
+demonstrate that environmental factors and historical developments significantly shape black 
+rice production practices. 
+Figure 3 presents participants’ views on the production transition, technology use, and 
+environmental awareness within the theme Agricultural Production and Technological 
+Applications. 
+ 
+ 
+Figure 3. Code-Sub-Code Sections Model for Agricultural Production and Technological Applications 
+(Source: Own research) 
+ 
+P6 describes the transformation in production practices by stating that “paddy farming 
+began in Çilimli in the 1970s. Initially, white rice was produced; however, over time, black rice 
+emerged as an alternative product.” With regard to the use of technology, P1 emphasizes the 
+contribution of technological innovations to the production process, noting that “drones are 
+used for planting, and technology is actively integrated into production. Black rice is planted in 
+the same manner as white rice; fertilizer requirements and production costs are low, and 
+pesticide use is minimal.” 
+Within the sub-dimension of environmental sensitivity, P1 states that “production 
+practices are similar to organic farming, with limited use of fertilizers and pesticides.” At the 
+
+§ 12
+
+ 
+TOLEHO, 2025 
+268 
+ 
+ 
+Atıf Akkil, Emine Kale 
+same time, P7 highlights the environmentally advantageous characteristics of black rice 
+production by explaining that “the product does not require intensive fertilization, which 
+reduces environmental burden, and pesticide use is restricted.” Collectively, these findings 
+indicate that integrating modern technologies into black rice production offers advantages in 
+yield and cost efficiency, while environmental considerations remain central to the production 
+process. 
+Figure 4 presents participants’ views on the theme of Marketing, Promotion, and Brand 
+Value, examined through the sub-dimensions of market size, brand identity, and promotional 
+tools. For instance, P7 emphasizes the importance of promotional activities by stating that 
+“product awareness can be increased through social media promotions, fairs, festivals, and 
+carnivals.” 
+ 
+ 
+Figure 4. Code-Sub-Code Sections Model for Marketing, Promotion and Brand Value (Source: Own 
+research) 
+ 
+With respect to brand identity, P6 states that “if brand value is constructed around health 
+and sustainability, competitiveness will be high.” Participants further indicate that using 
+promotional tools such as social media, fairs, festivals, and other events significantly increases 
+product awareness. These statements highlight the critical role of marketing in shaping the 
+future of the product. In this context, expanding production capacity, establishing a brand 
+identity centered on health and sustainability, and effectively leveraging promotional tools are 
+key to enhancing market competitiveness. 
+Figure 5 presents participants’ views related to the theme Economic and Social 
+Contributions. P6 summarizes the overarching framework of this theme by stating that “this 
+product adds value to the district both economically and socially.” 
+ 
+
+§ 13
+
+ 
+ 
+269 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+ 
+Figure 5. Model of Code-Sub-Code Sections Regarding Economic and Social Contributions (Source: 
+Own research) 
+ 
+Participant statements indicate that economic contributions are primarily shaped by 
+income generation and income security. P3 emphasizes the economic value of black rice for 
+producers by stating that “it brings more income than regular white rice.” Statements related to 
+security reveal that purchase guarantees constitute a critical factor for farmers. In this regard, 
+P7 highlights the atmosphere of trust created within the production process by noting that “the 
+purchase guarantee created confidence for farmers, which expanded production areas.” 
+Regarding local contributions, participants emphasize that the product generates not 
+only economic but also social benefits. P5 states that “this contributes to both the economy and 
+the social structure. Furthermore, promoting the product at fairs and festivals increases the brand 
+value of the district.” At the same time, P7 underscores the social dimension by asserting that “it 
+has also contributed to the social structure of the district because it adds both economic and 
+cultural value through its promotion at festivals and fairs.” Collectively, these statements 
+demonstrate that the product not only provides a direct increase in income for producers but 
+also ensures income security through purchase guarantees and contributes to the social and 
+cultural development of the local community. Figure 6 presents participants’ views under the 
+theme Health and Nutrition. 
+ 
+
+§ 14
+
+ 
+TOLEHO, 2025 
+270 
+ 
+ 
+Atıf Akkil, Emine Kale 
+ 
+Figure 6. Code-Sub-Code Sections Model for Health and Nutrition (Source: Own research) 
+ 
+Participant statements highlight the nutritional and health-related benefits of black rice. 
+P6 emphasizes the nutritional value of the product by stating that “black rice is rich in vitamins 
+and minerals and supports the immune system.” Furthermore, P4 underscores the functional food 
+characteristics of black rice by stating that “it is suitable for individuals with diabetes and is 
+recommended by physicians.” Collectively, these statements demonstrate that black rice 
+possesses functional health benefits and appeals to diverse consumer groups with varying 
+nutritional needs. 
+Figure 7 presents participants’ views under the theme of Gastronomic Use and 
+Innovative Value. 
+ 
+ 
+Figure 7. Code-Sub-Code Section Model for Gastronomic Use and Innovative Value (Source: Own 
+research) 
+
+§ 15
+
+ 
+ 
+271 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+ 
+Participant statements indicate that black rice can be used in gastronomy and for 
+innovative applications. For instance, P6 highlights the product’s culinary versatility by stating 
+that “it can be used in various gastronomic applications, including pilaf, rice pudding, custards, 
+cookies, salads, and even bread.” From an innovation perspective, P2 draws attention to the 
+product’s potential as a natural additive, noting that “when washed, it releases a purple color, 
+which can be used as a natural food colorant.” Furthermore, P5 emphasizes the potential uses of 
+black rice beyond the culinary field by stating that “its antioxidant properties are believed to 
+support skin health and help prevent premature aging; therefore, it may be utilized in cosmetic 
+products in addition to gastronomy.” These statements demonstrate that black rice has diverse 
+applications in traditional gastronomy and offers innovative potential as a natural additive and 
+raw material for cosmetics. 
+Figure 8 presents participants’ statements under the theme Sustainability and Future 
+Perspective. 
+ 
+ 
+Figure 8. Model of Code-Sub-Code Sections Regarding Sustainability and Future Perspective (Source: 
+Own research) 
+ 
+Participant statements emphasize the future potential of black rice and its significance 
+for sustainability. P7 articulates expectations regarding market expansion by stating that “due to 
+limited production, it is currently difficult for the product to gain a place in large supermarkets; 
+however, as production capacity increases, it may become available in both domestic and European 
+markets. In this process, health, sustainability, and local identity should be emphasized to 
+strengthen brand value.” 
+With regard to sustainability, P6 underscores the importance of long-term production 
+strategies by noting that “sustainable methods must be prioritized for the future of the product. 
+Production should be supported through organic farming practices, efficient water use, seed 
+conservation, and modern irrigation techniques.” As illustrated in Figure 9, these statements 
+indicate that black rice possesses strong future brand potential grounded in its health benefits, 
+sustainability attributes, and local identity. At the same time, they highlight the need for 
+institutional support and farmer cooperation to ensure sustainable production. 
+Figure 9 presents the themes and subcodes related to local agricultural products within 
+the context of gastronomic sustainability in a holistic framework. By displaying the thematic 
+
+§ 16
+
+ 
+TOLEHO, 2025 
+272 
+ 
+ 
+Atıf Akkil, Emine Kale 
+clusters collectively, the figure illustrates the scope of the research and clarifies the hierarchical 
+and relational structure among the themes. 
+ 
+ 
+Figure 9. Gastronomic Sustainability in Local Agricultural Products: Single-Case Model-Holistic View 
+(Source: Own research) 
+ 
+Figure 9 illustrates the themes Natural and Geographical Suitability, Agricultural 
+Production and Technology, Health and Nutrition, Gastronomic Use and Innovative Value, 
+Economic and Social Contributions, Marketing, Promotion, and Brand Value, and Sustainability 
+and Future Perspectives, all organized around a central concept. The subcodes for each theme 
+are presented in circular form, clearly highlighting the multidimensional nature of the research 
+topic. The centrally positioned concept, Gastronomic Sustainability in Local Agricultural 
+Products, is directly connected to all themes, indicating that gastronomic sustainability is not a 
+singular or isolated dimension. Rather, it emerges from the dynamic interaction of natural and 
+environmental conditions, production practices, nutritional and health-related attributes, 
+economic and social contributions, marketing and branding strategies, and future-oriented 
+sustainability perspectives. This holistic framework demonstrates that the gastronomic 
+evaluation of black rice should extend beyond production-related factors and incorporate 
+cultural, social, and economic dimensions, thereby providing a comprehensive understanding of 
+its role within sustainable local food systems. 
+ 
+DISCUSSION AND CONCLUSION 
+Agricultural production has historically played a central role in meeting the fundamental 
+needs of societies. However, in the contemporary context, it has evolved beyond a mere food-
+supply function and has become a strategic domain for preserving cultural heritage, supporting 
+rural development, and maintaining gastronomic diversity. In particular, amid the increasing 
+
+§ 17
+
+ 
+ 
+273 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+influence of globalization, protecting the identity and value of local products has become critical. 
+Consequently, examining the relationship between agricultural production and gastronomy 
+from a sustainable development perspective has become essential. 
+Within this framework, the present study investigated the ecological, economic, social, 
+and gastronomic impacts of black rice through interviews conducted with farmers and project 
+managers involved in the Çilimli Black Rice Project, initiated by the Municipality of Çilimli in 
+Düzce in 2022. The data from participants were analyzed using content analysis, and seven main 
+themes emerged: natural and geographical suitability; agricultural production and technology; 
+health and nutrition; gastronomic use and innovative value; economic and social contributions; 
+marketing, promotion, and brand value; and sustainability and future perspectives. 
+An examination of the ecological effects of black rice production indicates that natural 
+and geographical conditions provide a decisive advantage. Alluvial soils, clean and cold water 
+resources, and temperate climatic conditions were identified as key factors enhancing product 
+quality. This finding is consistent with prior research demonstrating that black rice is well-
+suited to environmentally friendly production systems (Dambale et al., 2024). The compatibility 
+of local foods with sustainable ecological conditions and their production under specific 
+environmental criteria is particularly important in the context of potential future climate change. 
+Moreover, the relationship between urban challenges and rural land use associated with local 
+food systems should be considered. For instance, the slow food movement, which also influences 
+the slow city initiative, emphasizes the significance of the place of production in food systems. 
+Additionally, ecological impacts resulting from changing personal and social preferences, such as 
+shifts toward vegetarian diets that affect land use patterns, should be taken into account (Duram 
+& Oberholtzer, 2010). 
+In terms of environmental sensitivity, the findings reveal a transition from traditional 
+production methods to modern agricultural techniques in black rice cultivation. Participants 
+indicated that modern technologies are employed not only to increase productivity but also to 
+support environmentally responsible practices. These findings suggest that technological 
+advancements can be implemented in alignment with the principles of sustainable agriculture. 
+Similar conclusions have been reported in previous studies (Khan et al., 2021; Sarkar et al., 
+2025). Today, unmanned aerial vehicles (UAVs) are utilized not only to improve sowing 
+efficiency but also for soil and water analysis, irrigation management, plant health monitoring, 
+pesticide application, and crop identification. In addition, emerging technologies such as the 
+Internet of Things (IoT), artificial intelligence (AI), and robotic systems further contribute to 
+sustainability in agricultural production (Khan et al., 2021). 
+From an economic perspective, black rice production appears to represent a significant 
+source of income for small-scale producers. Furthermore, the provision of purchase guarantees 
+facilitates the expansion of cultivation areas, thereby enhancing the economic potential of the 
+product. Supporting evidence from India indicates that black rice production yields high 
+economic returns and contributes positively to the welfare of local communities (Goswami et al., 
+2023). Similarly, a study examining municipal initiatives in Turkiye aimed at supporting 
+sustainable agriculture found that municipality-supported practices reduce product losses, 
+generate economic benefits for producers, promote environmental sustainability, facilitate 
+integration into global markets, and strengthen cooperation and communication among local 
+actors. 
+In terms of social contributions, promoting black rice at festivals and fairs strengthens 
+local social cohesion and enhances regional brand value. In terms of health and nutrition, the 
+functional food characteristics of black rice are particularly noteworthy. Participant statements 
+indicate that the product is especially preferred by individuals with diabetes and those who 
+prioritize healthy dietary practices. In this respect, black rice stands out not only for its 
+nutritional composition but also for its health-supporting functional properties. Evaluations 
+related to gastronomic use and innovative value further demonstrate the suitability of black rice 
+for a wide range of culinary applications. In addition, the findings indicate that black rice has the 
+potential to extend beyond the culinary domain into other sectors. Numerous studies support 
+
+§ 18
+
+ 
+TOLEHO, 2025 
+274 
+ 
+ 
+Atıf Akkil, Emine Kale 
+classifying black rice as a functional food, highlighting its health benefits and diverse 
+applications (Pratiwi & Purwestri, 2017; Kumari, 2020; Panda et al., 2022). 
+Assessments concerning sustainability and future perspectives suggest that black rice 
+can form part of a long-term production strategy. Participants emphasized the importance of 
+environmental sensitivity in future production planning and highlighted the product’s potential 
+in both national and international markets. These findings indicate that black rice should be 
+regarded as a strategic product not only for present conditions but also for future development. 
+Taken together, the results demonstrate that Çilimli black rice transcends its role as a 
+conventional agricultural product and embodies multifaceted value through its ecological 
+suitability, economic contributions, social significance, and gastronomic diversity. The product 
+encourages the adoption of modern production techniques that balance efficiency and 
+environmental responsibility, provides economic security for local producers, and offers 
+functional food benefits in terms of health and nutrition. Its innovative potential in gastronomy 
+further enhances diversity and aligns with long-term sustainability objectives. 
+Based on these findings, several recommendations can be proposed. Increasing farmers’ 
+awareness of sustainable agricultural practices, promoting organic production, and developing 
+effective water management strategies should be prioritized. Institutionalizing support from 
+local authorities and cooperatives would help ensure the economic continuity of black rice 
+production. Moreover, emphasizing the health benefits and gastronomic characteristics of 
+Çilimli black rice through effective promotion on social media and e-commerce platforms could 
+strengthen its position in national and international markets. Completing the geographical 
+indication process would further enhance the product’s brand value and create a sustainable 
+competitive advantage. 
+Despite its contributions, this study has certain limitations. The research was conducted 
+with a relatively small sample and relied solely on qualitative methods. In addition, the study 
+focused exclusively on experts and farmers directly involved in the Çilimli Black Rice Project and 
+did not include the perspectives of the wider local community or consumers. Consequently, the 
+generalizability of the findings is limited. Future research could adopt a comparative approach 
+by examining black rice production and sustainability practices in different regions. Moreover, 
+incorporating data from residents and consumers would allow for a more comprehensive 
+assessment of the product’s multifaceted impacts. 
+Overall, this study demonstrates that evaluating local agricultural products through the 
+lens of gastronomic sustainability offers a strategic approach to preserving cultural heritage, 
+maintaining environmental balance, and supporting rural development. Çilimli black rice, with 
+its multifaceted contributions to sustainable development, emerges as a valuable example of 
+how local products can be integrated into broader sustainability-oriented food systems. 
+ 
+ 
+REFERENCES 
+Abbasov, E. (2015). Sustainable solution for increasing the share of solar photovoltaic usages on residential 
+houses in Azerbaijan. Environmental Research, Engineering and Management, 71(4), pp. 11–18. 
+https://doi.org/10.5755/j01.erem.71.4.12070 
+Açıkgöz, N. (2003). Tarımsal biyoteknolojiye sosyo-ekonomik yaklaşımlar. Tarım ve Mühendislik, 66(7), pp. 62–68. 
+Aksoy, A., Dıvrak, B. B., & Sütlü, E. (2013). İyi tarım uygulamaları el kitabı. WWF-Türkiye. 
+Altın, B. K., & Kırçova, İ. (2024). Çevresel, sosyal ve ekonomik sürdürülebilirlik bilincinin ve algılanan tüketici 
+etkinliğinin sürdürülebilir tüketim bağlamında incelenmesi. Business & Management Studies: An 
+International Journal, 12(3), pp. 571–599. https://doi.org/10.15295/bmij.v12i3.2399 
+Ayla, D., & Altıntaş, D. (2017). Organik üretim ve pazarlama sorunları. Kastamonu Üniversitesi İktisadi ve İdari 
+Bilimler Fakültesi Dergisi, 19(4), pp. 7–17. https://doi.org/10.21180/kuiibf.2017434551 
+Bilgili, M. Y. (2017). Ekonomik, ekolojik ve sosyal boyutlarıyla sürdürülebilir kalkınma. The Journal of International 
+Social Research, 10(49), pp. 559–569. 
+
+§ 19
+
+ 
+ 
+275 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+Boz, İ., Şahin, A., Paksoy, M., Giray, F. H., & Direk, M. (2013). Çevre amaçlı tarımsal arazilerin korunması 
+programının (ÇATAK) yayılması ve benimsenmesi (Proje No. 110O747). TÜBİTAK. 
+Bozok, D., Narin, M., & Girgin, G. K. (2019). Organik tarım ve kırsal kalkınmaya etkisi: Kırtık Köyü örneği. 
+International 
+Journal 
+of 
+Social 
+and 
+Economic 
+Sciences, 
+6(1), 
+pp. 
+1–6. 
+https://ijses.org/index.php/ijses/article/view/173 
+Büyüköztürk, Ş., Kılıç Çakmak, E., Akgün, Ö. E., Karadeniz, Ş., & Demirel, F. (2024). Eğitimde bilimsel araştırma 
+yöntemleri. Pegem Academy. 
+Creswell, J. W., & Creswell, J. D. (2021). Araştırma tasarımı: Nitel, nicel ve karma yöntem yaklaşımları (E. Karadağ, 
+Çev. Ed.; 5. Basımdan Çeviri). Nobel Akademik Yayıncılık. 
+Creswell, J. W., & Poth, C. N. (2018). Qualitative inquiry and research design: Choosing among five approaches 
+(4th ed.). SAGE. 
+Çelik, Y. (2006). Sürdürülebilir kalkınma kavramı ve sağlık. Hacettepe Sağlık İdaresi Dergisi, 9(1), pp. 19–37. 
+Dambale, A. S., Goswami, J., Sharma, K. K., Kurmi, K., Das, K. N., & Das, R. (2024). Qualitative assessment of black 
+rice under an organic ecosystem of Northeast India. International Journal of Research in Agronomy, 
+7(3), pp. 681–689. https://doi.org/10.33545/2618060X.2024.v7.i3i.499 
+Doğan, B., & İkikat Tümer, E. (2019). Çiftçilerin iyi tarım uygulamalarına katılma istekliliklerini etkileyen 
+değişkenler: Kahramanmaraş ili örneği. Yüzüncü Yıl Üniversitesi Tarım Bilimleri Dergisi, 29(4), pp. 611–
+617. https://doi.org/10.29133/yyutbd.571505 
+Duram, L., & Oberholtzer, L. (2010). A geographic approach to place and natural resource use in local food 
+systems. 
+Renewable 
+Agriculture 
+and 
+Food 
+Systems, 
+25(2), 
+pp. 
+99–108. 
+https://doi.org/10.1017/S1742170510000104 
+Duran, D. C., Gogan, L. M., Artene, A., & Duran, V. (2015). The components of sustainable development - a 
+possible approach. Procedia Economics and Finance, 26, pp. 806–811. https://doi.org/10.1016/S2212-
+5671(15)00849-7 
+Durlu-Özkaya, F., & Sünnetçioğlu, S. (2013). Sürdürülebilir gastronomi turizmi hareketliliğinde coğrafi 
+işaretlemenin rolü. Journal of Tourism and Gastronomy Studies, 1(1), pp. 13–20. 
+Eryılmaz, G. A., & Kılıç, O. (2018). Türkiye’de sürdürülebilir tarım ve iyi tarım uygulamaları. Kahramanmaraş Sütçü 
+İmam 
+Üniversitesi 
+Tarım 
+ve 
+Doğa 
+Dergisi, 
+21(4), 
+pp. 
+624–631. 
+https://doi.org/10.18016/ksudobil.345137 
+Eryılmaz, G. A., Kılıç, O., & Boz, İ. (2019). Türkiye’de organik tarım ve iyi tarım uygulamalarının ekonomik, sosyal 
+ve çevresel sürdürülebilirlik açısından değerlendirilmesi. Yuzuncu Yıl University Journal of Agricultural 
+Sciences, 29(2), pp. 352–361. https://doi.org/10.29133/yyutbd.446002 
+Eti, H. S., & Azabağaoğlu, M. Ö. (2023). Organik gıdaların pazarlanması ve organik gıdalara karşı tüketici tutum ve 
+davranışları analizi. Trakya Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi, 12(2), pp. 1–20. 
+Gıda, 
+Tarım 
+ve 
+Hayvancılık 
+Bakanlığı 
+(2013). 
+2013–2017 
+stratejik 
+plan. 
+Available 
+at: 
+https://www.tarimorman.gov.tr/SGB/Belgeler/Stratejik_Plan_2013_2017.pdf 
+Goodland, R. (1995). The concept of environmental sustainability. Annual Review of Ecology and Systematics, pp. 
+1–24. https:/www.jstor.org/stable/2097196 
+Goswami, K., Thapa, D. B., Sandilya, J., & Deka, N. (2023). An assessment of economic profitability of black rice 
+(Oryza sativa L. indica) production in Assam, India. Journal of Applied Research on Medicinal and 
+Aromatic Plants, 34, 100488. https://doi.org/10.1016/j.jarmap.2023.100488 
+Guest, G., Bunce, A., & Johnson, L. (2006). How many interviews are enough? An experiment with data 
+saturation and variability. Field Methods, 18(1), pp. 59–82. https://doi.org/10.1177/1525822X05279903 
+Hazell, P. B. R. (2009). The Asian Green Revolution (IFPRI Discussion Paper No. 00911). International Food Policy 
+Research Institute. Available at: https://www.ifpri.org/publication/asian-green-revolution 
+Işıldar, P. (2016). Sürdürülebilirlik ve gastronomi. In H. Kurgun & D. Bağıran Özşeker (Eds.), Gastronomi ve turizm: 
+Kavramlar, uygulamalar, uluslararası mutfaklar ve reçeteler (pp. 45–58). Detay Yayıncılık. 
+
+§ 20
+
+ 
+TOLEHO, 2025 
+276 
+ 
+ 
+Atıf Akkil, Emine Kale 
+Karasar, N. (2005). Bilimsel araştırma yöntemi. Nobel Yayın Dağıtım. 
+Khan, N., Ray, R. L., Sargani, G. R., Ihtisham, M., Khayyam, M., & Ismail, S. (2021). Current progress and future 
+prospects of agriculture technology: Gateway to sustainable agriculture. Sustainability, 13(9), 4883. 
+https://doi.org/10.33545/2618060X.2024.v7.i3i.499 
+Kumari, S. (2020). Black rice: An emerging ‘super food’. Pantnagar Journal of Research, 18(1), pp. 15. 
+Kurnaz, A., & Arman, A. (2020). Sürdürülebilir gastronomi. In A. Akbaba & N. Çetinkaya (Eds.), Gastronomi ve 
+yiyecek tarihi (pp. 194–210). Detay Yayıncılık. 
+Kuşat, N. (2013). Yeşil sürdürülebilirlik için yeşil ekonomi: avantaj ve dezavantajlari–Türkiye incelemesi. Yaşar 
+Üniversitesi E-Dergisi, 8(29), pp. 4896–4916. 
+McKenzie, S. (2004). Social sustainability: Towards some definitions (Working Paper No. 27). Hawke Research 
+Institute, University of South Australia. Available at: https://unisa.edu.au/siteassets/episerver-6-
+files/global/research/hri/working-papers/wp27.pdf 
+Morse, J. M. (1994). Designing funded qualitative research. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of 
+Qualitative Inquiry (pp. 220–235). SAGE Publications. 
+Onat, G., & Keskin, E. (2019). Organik gıda kavramının kelime ilişkilendirme testi aracılığıyla analizi. Journal of 
+Tourism and Gastronomy Studies, 7(4), pp. 3275–3289. https://doi.org/10.21325/jotags.2019.528 
+Onions, C. T. (Ed.) (1964). The shorter Oxford English dictionary. Clarendon Press. 
+Ören, V. E., & Ören, T. Ş. (2019). Gastronomi turizmi kapsamında sürdürülebilirlik: Ebem köftesi örneği. Turkish 
+Studies (Social Sciences), 14(1), pp. 151–162. https://doi.org/10.7827/TurkishStudies.14741 
+Özer Canarslan, N., & Uz Yılmaz, C. (2019). Annelerin ve hamilelerin organik gıda satın alma davranışları. 
+Gaziantep 
+University 
+Journal 
+of 
+Social 
+Sciences, 
+18(1), 
+pp. 
+457–478. 
+https://doi.org/10.21547/jss.436433 
+Özgen, M., Birsin, M. A., & Emiroğlu, H. (2010). Bitki biyoteknolojisi: Dünyada ve Türkiye’de GDO’larda son 
+gelişmeler. In Türkiye Ziraat Mühendisliği VII. Teknik Kongresi Bildiriler Kitabı (pp. 11–15). TMMOB Ziraat 
+Mühendisleri Odası. 
+Panda, D. K., Jyotirmayee, B., & Mahalik, G. (2022). Black rice: A review from its history to chemical makeup to 
+health advantages, nutritional properties and dietary uses. Plant Science Today, 9(3), pp. 513–527. 
+https://doi.org/10.14719/pst.1817 
+Patton, M. Q. (2025). Nitel araştırma ve değerlendirme yöntemleri (M. Bütün & S. B. Demir, Çev. Ed.; 3. Basımdan 
+Çeviri). Pegem Akademi. 
+Poisot, A.-S., Speedy, A., & Kueneman, E. (2004). Good agricultural practices – A working concept: Background 
+paper for the FAO internal workshop on good agricultural practices (Background Paper). FAO Agriculture 
+Department. Available at: https://www.fao.org/3/y5110e/y5110e00.htm 
+Pratiwi, R., & Purwestri, Y. A. (2017). Black rice as a functional food in Indonesia. Functional Foods in Health and 
+Disease, 7(3), pp. 182–194. https://doi.org/10.31989/ffhd.v7i3.310 
+Resmi Gazete (1994, 18 Aralık). Bitkisel ve hayvansal ürünlerin ekolojik metodlarla üretilmesine ilişkin yönetmelik 
+(Sayı: 22145). Available at: https://www.resmigazete.gov.tr/arsiv/22145.pdf 
+Sarkar, S., Biswas, A., Biswas, S., & Pakhira, R. (2025). Organic farming and smart technology: A new era of 
+sustainability in agriculture. In Proceedings of the International Conference on Recent Advances in 
+Artificial Intelligence for Sustainable Development (RAISD 2025), 196 (pp. 270). Springer Nature. 
+Sayın, B., Çelikyurt, M., Kuzgun, M., & Aydın, B. (2015). Antalya ilinde örtüaltı yetiştiriciliği yapan üreticilerin iyi 
+tarım uygulamalarına yaklaşımı. Derim, 32(2), pp. 171–186. https://doi.org/10.16882/derim.2015.64269 
+Scarpato, R. (2003). Sustainable gastronomy as a tourist product. In A. M. Hjalager & G. Richards (Eds.), Tourism 
+and Gastronomy (pp. 146–166). Routledge. 
+Sharma, M., & Singh, R. (2025). Social sustainability analysis of black rice (Chak-hao) farms in Manipur, India. 
+Journal 
+of 
+Community 
+Mobilization 
+and 
+Sustainable 
+Development, 
+20(1), 
+pp. 
+69–73. 
+https://doi.org/10.5958/2231-6736.2025.00010.X 
+
+§ 21
+
+ 
+ 
+277 
+ 
+TOLEHO, 2025 
+ 
+ 
+Evaluation of local agricultural products within the scope of sustainable gastronomy: A study on Çılımlı black rice 
+Sims, R. (2009). Food, place and authenticity: Local food and the sustainable tourism experience. Journal of 
+Sustainable Tourism, 17(3), pp. 321–336. https://doi.org/10.1080/09669580802359293 
+Siyahpirinc.com (2025). Siyah pirinç. Available at: https://siyahpirinc.com/s55748-siyah-pirinc 
+Turhan, Ş. (2005). Tarımda sürdürülebilirlik ve organik tarım. Tarım Ekonomisi Dergisi, 11(1–2), pp. 13–24. 
+Vivien, F. D. (2008). Sustainable development: An overview of economic proposals. S.A.P.I.EN.S. Surveys and 
+Perspectives Integrating Environment and Society, 1(2), pp. 1–8. 
+World Health Organization, United Nations Environment Programme, & World Organisation for Animal Health 
+(2025). Antimicrobial Resistance Multi-Partner Trust Fund: Annual report 2024. World Health 
+Organization. 
+Yıldırım, A., & Şimşek, H. (2016). Sosyal bilimlerde nitel araştırma yöntemleri (10. baskı). Seçkin Yayıncılık. 
+Yıldız, M., & Yılmaz, M. (2020). Gastronomi alanındaki trendlere bir bakış. Sivas Interdisipliner Turizm 
+Araştırmaları Dergisi, (5), pp. 19–35. 
+Yılmaz, G., & Akman, S. (2018). Sürdürülebilir gastronomi çerçevesinde Edremit Körfezi yöresel mutfakları. 
+Journal 
+of 
+Tourism 
+and 
+Gastronomy 
+Studies, 
+6(4), 
+pp. 
+852–872. 
+https://doi.org/10.21325/jotags.2018.337 
+Yin, R. K. (2018). Vaka çalışması araştırması ve uygulamaları: Tasarım ve yöntemler. SAGE Publications. 
+Yunlong, C., & Smit, B. (1994). Sustainability in agriculture: A general review. Agriculture, Ecosystems & 
+Environment, 49(3), pp. 299–307. https://doi.org/10.1016/0167-8809(94)90059-0 
+Yurtseven, H. R., & Kaya, O. (2010, 2–5 Aralık). Eko-gastronomi ve sürdürülebilirlik. In O. E. Çolakoğlu (Ed.), 11. 
+Ulusal Turizm Kongresi bildiri kitabı (pp. 57–65). Detay Yayıncılık. 
+ 
+ 
+ 
+ 
+
+§ 22
+
+ 
+TOLEHO, 2025 
+278 
+ 
+ 
+Atıf Akkil, Emine Kale 
+ 
+ 
+ 
+CONTACT DETAILS 
+atifakkil@duzce.edu.tr 
+Düzce Üniversitesi Turizm Fakültesi 
+Akçakoca Yerleşkesi Osmaniye 
+Mahallesi Atatürk Cad. No: 221 
+Akçakoca/Düzce 81650 
+BIOGRAPHY 
+Dr. Atıf Akkil is a lecturer in the Department of Gastronomy and 
+Culinary Arts at Düzce University, Faculty of Tourism, Department of 
+Food and Beverage Management at Atatürk University, Faculty of 
+Tourism, in 2016, and completed his master’s degree in Gastronomy 
+and Culinary Arts at Gaziantep University in 2021. He is currently 
+pursuing his Ph.D. in Gastronomy and Culinary Arts at Nevşehir Hacı 
+Bektaş Veli University. 
+ 
+ 
+ 
+ 
+CONTACT DETAILS 
+ekale@nevsehir.edu.tr 
+Nevşehir Hacı Bektaş Veli Üniversitesi, 
+2000 Evler Mah. Zübeyde Hanım Cad. 
+50300 NEVŞEHİR 
+BIOGRAPHY 
+Emine Kale is an associate professor at Nevşehir Hacı Bektaş Veli 
+University, Faculty of Tourism, Department of Gastronomy and 
+Culinary Arts. She completed her master’s degree in Tourism 
+Management at Anadolu University in 2001 and her Ph.D. in Business 
+Administration at Erciyes University in 2010. Her research interests 
+include tourism management, strategic management, organizational 
+behavior, new tourism trends, and gastronomy tourism. 
+ 
+ 
+Atıf Akkil 
+ORCID: 0000-0002-6705-4965 
+Emine Kale 
+ORCID: 0000-0002-0906-0590
