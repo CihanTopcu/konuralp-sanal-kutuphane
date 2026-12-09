@@ -1377,5 +1377,12 @@ const hashKontrol=()=>{if(location.hash==="#sunum"&&kok.hidden)ac()};
 addEventListener("hashchange",hashKontrol);hashKontrol();
 }
 </script>
+<div id="cerezBant" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:640px;margin:auto;background:#17120c;color:#f1e9d6;border:1px solid #c9a55a;border-radius:6px;padding:14px 16px;font:15px/1.5 Georgia,serif;box-shadow:0 8px 30px rgba(0,0,0,.6)">
+<p style="margin:0 0 10px">Siteyi geliştirmek için ziyaret istatistiği tutmak istiyoruz (Google Analytics, çerez kullanır). Kişisel bilgi toplamıyoruz. İzin veriyor musunuz?</p>
+<div style="display:flex;gap:10px;justify-content:flex-end"><button type="button" id="cerezHayir" style="background:none;color:#cbbf9f;border:1px solid #cbbf9f;padding:8px 16px;border-radius:4px;font:inherit;cursor:pointer">Hayır</button><button type="button" id="cerezEvet" style="background:#c9a55a;color:#0d0a07;border:0;padding:8px 18px;border-radius:4px;font:inherit;font-weight:600;cursor:pointer">Kabul</button></div></div>
+<script>(function(){var K="kt_cerez",ID="G-279YXBQ5WN";function yukle(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",ID,{anonymize_ip:true})}
+var v=null;try{v=localStorage.getItem(K)}catch(e){}if(v==="evet")yukle();else if(v!=="hayir"&&location.hash!=="#sunum"){var b=document.getElementById("cerezBant");b.hidden=false;
+document.getElementById("cerezEvet").onclick=function(){try{localStorage.setItem(K,"evet")}catch(e){}b.hidden=true;yukle()};
+document.getElementById("cerezHayir").onclick=function(){try{localStorage.setItem(K,"hayir")}catch(e){}b.hidden=true}}})();</script>
 </body>
 </html>
