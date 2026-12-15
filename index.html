@@ -243,9 +243,11 @@ dialog.okuyucu.kitapmod{width:min(1440px,100vw);height:min(97vh,1300px);backgrou
 .kbk{padding:clamp(70px,9vw,130px) max(5vw,16px);background:radial-gradient(ellipse at 30% 40%,#2a0d10 0%,var(--gece) 70%);border-top:1px solid var(--cizgi)}
 .kbk-ic{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(30px,6vw,80px);align-items:center}
 .kbk-kapak{position:relative;margin:0}.kbk-kapak img{width:100%;height:auto;display:block;border-radius:2px 5px 5px 2px;box-shadow:0 34px 70px rgba(0,0,0,.65)}
-.kbk .yakinda{position:absolute;top:18px;right:-12px;background:var(--altin);color:#1a120a;font-family:Cinzel,serif;font-size:13px;font-weight:700;letter-spacing:.2em;padding:8px 16px;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+.kbk .yakinda{position:absolute;top:22%;right:-12px;background:var(--altin);color:#1a120a;font-family:Cinzel,serif;font-size:13px;font-weight:700;letter-spacing:.2em;padding:8px 16px;box-shadow:0 6px 16px rgba(0,0,0,.45)}
 .kbk .alt{font-family:Cinzel,serif;font-size:13px;letter-spacing:.22em;color:var(--altin)}
 .kbk h2{font-family:Cinzel,serif;font-size:clamp(38px,6vw,68px);color:var(--fil);margin:10px 0 6px;letter-spacing:.04em}
+.kbk .k-pre{font-family:Cinzel,serif;font-size:15px;letter-spacing:.28em;color:var(--altin);margin-top:14px}
+.kbk .k-ad{font-family:Cinzel,serif;font-size:clamp(17px,2vw,23px);letter-spacing:.12em;color:var(--fil);margin:0 0 14px}
 .kbk .k-alt{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(20px,2.4vw,27px);color:var(--altin2);margin:0 0 6px}
 .kbk .k-yazar{font-family:Cinzel,serif;font-size:14px;letter-spacing:.18em;color:var(--fil2);margin:0 0 26px}
 .kbk p.k-metin{font-size:clamp(16px,1.6vw,18px);line-height:1.75;color:var(--fil);margin:0 0 16px;max-width:62ch}
@@ -896,14 +898,16 @@ footer ul{padding-left:1.1em;margin:10px 0}
 
 <section class="kbk" id="kitap">
   <div class="kbk-ic">
-    <figure class="kbk-kapak"><img src="img/kitap_kapak.jpg" alt="Kapıcıbaşı kitabının kapağı: bordo zemin üzerinde altın yazılarla başlık" width="797" height="1240" loading="lazy" decoding="async"><span class="yakinda">YAKINDA</span></figure>
+    <figure class="kbk-kapak"><img src="img/kitap_kapak.jpg" alt="Üskübü Ayanı Kapıcıbaşı Topçuzade Mehmet Ağa kitabının kapağı: bordo zemin üzerinde altın yazılarla başlık" width="797" height="1240" loading="lazy" decoding="async"><span class="yakinda">YAKINDA</span></figure>
     <div>
       <div class="alt">KİTAP · KONURALP TANITIM YAYINLARI</div>
+      <div class="k-pre">ÜSKÜBÜ AYANI</div>
       <h2>Kapıcıbaşı</h2>
-      <p class="k-alt">Osmanlı'nın Taşrasında Bir Ayanın Hayatı ve Ölümü</p>
+      <div class="k-ad">TOPÇUZADE MEHMET AĞA</div>
+      <p class="k-alt">Osmanlı Taşrasında Bir Hayat, 1794–1821</p>
       <p class="k-yazar">CİHAN TOPÇU</p>
-      <p class="k-metin">1794'te Üskübü'de bir kale yıkıldı, bir ayanın eşyası deftere yazıldı, adı "şaki" diye kayda geçti. Ama hikâye orada bitmedi: Topçuzade Mehmet Ağa affedildi, kasabasına döndü ve 1803'te Konuralp'in çeşmesini yaptırdı.</p>
-      <p class="k-metin">Kitap, Osmanlı Arşivi'ndeki on dört belgeye, Boré, Perrot ve Diest gibi gezginlerin tanıklığına ve Alman Arkeoloji Enstitüsü'nün fotoğraflarına dayanarak bir taşra ailesinin hikâyesini anlatıyor. Yazarı, Topçuzade (Topçuoğulları) ailesinin soyundan geliyor.</p>
+      <p class="k-metin">Topçuzade Mehmet Ağa, Üskübü kazasının ayanıydı: kasabayı Osmanlı devleti katında temsil eden, devletin buyruklarını kasabada yürüten güçlü bir taşra ileri geleni. Sarayın iki rütbesini taşıdı: önce Haseki, sonra Kapıcıbaşı. 1794'te kalesi yıkıldı, eşyası deftere yazıldı, adı "şaki" diye kayda geçti. Ama affedildi, beraat etti ve yerine döndü; 1821'deki ölümüne kadar Üskübü'nün ayanı olarak kaldı.</p>
+      <p class="k-metin">Kitap, Osmanlı Arşivi'ndeki on dört belgeye, Boré, Perrot ve Diest gibi gezginlerin tanıklığına ve Alman Arkeoloji Enstitüsü'nün fotoğraflarına dayanarak bu ayanın hayatını ve temsil ettiği kasabanın hikâyesini anlatıyor. Yazarı, Topçuzade (Topçuoğulları) ailesinin soyundan geliyor.</p>
       <dl>
         <dt>YAYINEVİ</dt><dd>Konuralp Tanıtım Yayınları</dd>
         <dt>ISBN</dt><dd>978-625-02-0170-1</dd>
