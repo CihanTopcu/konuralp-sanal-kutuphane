@@ -78,7 +78,12 @@ p{margin:0 0 1em}
 .menubtn{order:1}.ust .sunbtn,.ust.menu-acik .sunbtn{display:inline-flex;align-items:center;order:2;margin-left:0;min-height:40px;border-color:var(--altin);font-size:13px;padding:0 12px}}
 @media(max-width:700px){.ust{padding:10px 16px}.marka img{width:34px;height:34px}.marka span{font-size:16px}.ust nav{grid-template-columns:1fr 1fr}}
 .giris{position:relative;height:100svh;min-height:560px;display:grid;place-items:center;text-align:center;overflow:hidden}
-.giris .zemin{position:absolute;inset:-6%;background:center/cover no-repeat;filter:brightness(.42) sepia(.25)}
+.giris .zemin{position:absolute;inset:-6%;background:center/cover no-repeat;filter:brightness(.42) sepia(.25);background-image:url(img/hava2.jpg);background-image:image-set(url(img/hava2.webp) type("image/webp"),url(img/hava2.jpg) type("image/jpeg"))}
+@media(max-width:820px){.giris .zemin{background-image:image-set(url(img/hava2_900.webp) type("image/webp"),url(img/hava2.jpg) type("image/jpeg"))}}
+.ziyaret{margin:22px auto 0;max-width:640px;font-size:15px;line-height:1.5;border:1px solid rgba(201,165,90,.45);background:rgba(10,8,6,.55);padding:10px 16px;color:var(--fil)}
+.ziyaret b{color:var(--altin2)}.ziyaret a{color:var(--altin2)}
+#anaMenu a.gez{color:var(--altin2)}
+@media(max-width:820px){.ust:not(.menu-acik) .sunbtn{display:none}}
 .giris::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(13,10,7,0) 0%,rgba(13,10,7,.75) 75%),linear-gradient(transparent 60%,var(--gece))}
 .giris .ic{position:relative;z-index:2;padding:0 16px}
 .giris h1{font-family:Cinzel,serif;font-weight:600;font-size:clamp(50px,11vw,148px);letter-spacing:.14em;color:var(--fil);text-shadow:0 2px 30px rgba(0,0,0,.6)}
@@ -617,16 +622,17 @@ footer details summary{cursor:pointer;color:var(--altin2);min-height:32px}
 footer ul{padding-left:1.1em;margin:10px 0}
 @media(prefers-reduced-motion:no-preference){.giris .zemin{animation:yak 28s ease-out forwards}@keyframes yak{from{transform:scale(1.12)}to{transform:scale(1)}}}
 </style>
+<link rel="preload" as="image" type="image/webp" href="img/hava2.webp" imagesrcset="img/hava2_900.webp 900w, img/hava2.webp 1600w" imagesizes="100vw">
 </head>
 <body>
 <header class="ust" id="ust">
   <a class="marka" href="#giris"><img src="img/logo.png" alt=""><span>KONURALP</span></a>
   <button class="menubtn" id="menuAc" type="button" aria-expanded="false" aria-controls="anaMenu">☰ MENÜ</button>
-  <nav aria-label="Ana menü" id="anaMenu"><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Videolar</a><a href="#sofra">Gastronomi</a><a href="#kitap">Kitap</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button><a class="dilbtn sunbtn" href="#sunum" title="Televizyon için sunum modu">📺 SUNUM</a>
+  <nav aria-label="Ana menü" id="anaMenu"><a class="gez" href="/konuralp-antik-kenti/">Gezi Rehberi</a><a href="#yolculuk">Yolculuk</a><a href="#bilinmez">Bilinmeyen Tarih</a><a href="#kronoloji">Kronoloji</a><a href="#gezginler">Gezginler</a><a href="#yuzler">Yüzler</a><a href="#salon">Okuma Salonu</a><a href="#vitrin">Vitrin</a><a href="#album">Albüm</a><a href="#radyo">Videolar</a><a href="#sofra">Gastronomi</a><a href="#kitap">Kitap</a></nav><button class="dilbtn" id="dilAc" type="button" aria-haspopup="dialog">EN · DE</button><a class="dilbtn sunbtn" href="#sunum" title="Televizyon için sunum modu">📺 SUNUM</a>
 </header>
 
 <section class="giris" id="giris">
-  <div class="zemin" style="background-image:url(img/hava2.jpg)"></div>
+  <div class="zemin"></div>
   <div class="ic">
     <div class="adlar">KİEROS · PRUSİAS AD HYPİUM · ÜSKÜBÜ</div>
     <div class="susleme" aria-hidden="true"><i></i>◆<i></i></div>
@@ -634,6 +640,7 @@ footer ul{padding-left:1.1em;margin:10px 0}
     <div class="susleme" aria-hidden="true"><i></i>◆<i></i></div>
     <p class="cg">Aynı tepede beş bin yıl. Gelin, birlikte yürüyelim.</p>
     <a class="btn" href="#d1">Yolculuğa başlayın ↓</a>
+    <p class="ziyaret"><b>Gezmeye mi geleceksiniz?</b> Antik tiyatro her gün açık ve ücretsiz · Konuralp Müzesi şu an kapalı · <a href="/konuralp-antik-kenti/">Gezi rehberi, harita ve ulaşım →</a></p>
   </div>
 </section>
 <aside class="bugun" id="bugun" aria-label="Tarihte bugün" hidden><div class="kutu"><div class="takvim"><b id="bgGun"></b><span id="bgAy"></span></div><div><div class="ust-y" id="bgUst">TARİHTE BUGÜN</div><h3 id="bgBaslik"></h3><p id="bgMetin"></p><small id="bgKaynak"></small><div class="gez"><button type="button" id="bgGeri" aria-label="Önceki yıl dönümü">◀ Önceki</button><button type="button" id="bgIleri" aria-label="Sonraki yıl dönümü">Sonraki ▶</button></div></div></div></aside>
